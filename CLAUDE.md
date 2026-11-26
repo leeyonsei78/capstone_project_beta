@@ -2035,3 +2035,14 @@ python paper\eval\harness.py --report
 - **다음**: (1) 대상 KCI 저널 선정 후 해당 template로 재서식, (2) 그림 2종(아키텍처 캐스케이드 + 결과 막대), (3) 사람
   전문가 블라인드 라벨 소량 → `import_rater_results.py`로 합류(모델 재실행 불필요), (4) 학술대회 축약본·영문 SCIE .docx는
   요청 시 동일 방식으로.
+- **후속(같은 세션) — 저자정보·저널추천·그림 2종 반영**: (저널) 추천 1순위 **지능정보연구(JIIS, 한국지능정보시스템학회)**
+  — scope에 AI/ML·블록체인/핀테크·Applications 명시, AI FINTECH 프로그램 정합, KCI 등재. 2순위 한국전자거래학회지, 3순위
+  정보처리학회논문지(KIPS). 보험학회지는 합성데이터 리스크로 보류. (저자) `main_draft_v3_ko.docx` 표지에 소속①연세대
+  정보대학원 AI FINTECH 석사과정 / 소속②라이나생명 법무·프라이버시 / 교신 privat@naver.com 기입 — **성명은 미제공이라
+  `[성명 기입]` placeholder, ORCID 없음(발급 권고)**. ⚠️ 이메일 철자(privat↔private) 사용자 확인 필요. (그림)
+  `paper/draft/fig_gen.py`(matplotlib, Malgun Gothic) → `figures/fig1_cascade.png`(캐스케이드), `fig2_terms_accuracy.png`
+  (실험2 그룹막대, Okabe-Ito 색맹안전 팔레트 `validate_palette.js` 통과). 둘 다 .docx에 ImageRun 임베드(그림1=3.1절,
+  그림2=6.2절, 한글 캡션). docx 빌더 `paper/draft/build_kci.js`(scratchpad 유실 방지로 저장소에 보존, 실행은 scratchpad
+  node_modules의 docx 필요). ⚠️ **③ JIIS 공식 template(폰트·여백·절번호 양식·참고문헌 스타일·영문초록 위치)은 검색으로
+  양식 원문을 못 구해 미적용** — 현재는 일반 KCI형 단일컬럼. 저널 확정 후 jiisonline.org 투고규정 받아서 재서식할 것.
+  커밋 `91cae86`(결과)·`d7cb870`(.docx+⑳)·`37dd310`(저자정보+빌더)·`deb53e5`(그림). push는 안 함.
