@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-073",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D6010은 임플란트 식립 수술에 해당하며, 청구 금액도 일반적인 임플란트 시술 비용 범위 내에 있어 설명과 앞뒤가 맞습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 53
+  }
+}

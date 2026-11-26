@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-038",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 치료 코드 D7240은 매복 사랑니 수술 발치에 적합하며, 청구 금액도 비정상적으로 높지 않습니다. 과거 이력에 거절된 청구가 없고, 보장한도 내에서 청구되었습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 62
+  }
+}

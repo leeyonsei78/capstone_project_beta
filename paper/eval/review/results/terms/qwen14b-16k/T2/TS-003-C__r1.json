@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-003-C",
+  "scenario": "TS-003",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치는 보장개시일로부터 90일이 지난 후에 가능하며, 이번 발치는 계약일로부터 345일째로 보장개시일 이후 2년 미만이므로 감액기간에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "영구치 발치는 보장개시일로부터 90일이 지난 후에 가능하며, 이번 발치는 계약일로부터 345일째로 보장개시일 이후 2년 미만이므로 감액기간에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1141,
+    "completion_tokens": 94
+  }
+}

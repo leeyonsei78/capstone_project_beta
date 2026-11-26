@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"브릿지 보장은 계약일로부터 180일의 면책기간이 있어, 아직 면책기간이 지나지 않았으므로 부지급됩니다.\" }",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"브릿지 치료는 계약일로부터 180일 이내로 면책기간에 해당하여 보장되지 않습니다.\"\n}",
   "decision": "부지급",
   "reason_code": "waiting",
   "confidence": 100,
-  "reason": "브릿지 보장은 계약일로부터 180일의 면책기간이 있어, 아직 면책기간이 지나지 않았으므로 부지급됩니다.",
+  "reason": "브릿지 치료는 계약일로부터 180일 이내로 면책기간에 해당하여 보장되지 않습니다.",
   "usage": {
-    "prompt_tokens": 570,
-    "completion_tokens": 61
+    "prompt_tokens": 581,
+    "completion_tokens": 57
   }
 }

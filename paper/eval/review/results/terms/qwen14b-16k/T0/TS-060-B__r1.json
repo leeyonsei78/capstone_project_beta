@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-060-B",
+  "scenario": "TS-060",
+  "profile": "B",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"약관 내용이 제공되지 않아 특정 조건을 판단할 수 없습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "약관 내용이 제공되지 않아 특정 조건을 판단할 수 없습니다.",
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 51
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 3건의 임플란트가 지급되어 연간 지급 건수 한도를 초과했습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 3건의 임플란트가 지급되어 연간 지급 건수 한도를 초과했습니다.",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"임플란트는 520일째로 면책기간 초과, 보장개시일 이후 발치, 이번 계약연도 첫 청구로 지급 가능성 높음.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "임플란트는 520일째로 면책기간 초과, 보장개시일 이후 발치, 이번 계약연도 첫 청구로 지급 가능성 높음.",
   "usage": {
-    "prompt_tokens": 364,
-    "completion_tokens": 60
+    "prompt_tokens": 351,
+    "completion_tokens": 69
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-028-B",
+  "scenario": "TS-028",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 1303일째 치료로 가입 2년 이상이지만, 이번 계약연도에 이미 지급된 임플란트 4건으로 연간 한도를 초과하여 감액 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 1303일째 치료로 가입 2년 이상이지만, 이번 계약연도에 이미 지급된 임플란트 4건으로 연간 한도를 초과하여 감액 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 81
+  }
+}

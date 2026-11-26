@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-012",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U3\",\"reason\":\"단기 만기와 다담보를 선택한 경향이 위험 요소로 판단됨.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U3",
+  "reason": "단기 만기와 다담보를 선택한 경향이 위험 요소로 판단됨.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 39
+  }
+}

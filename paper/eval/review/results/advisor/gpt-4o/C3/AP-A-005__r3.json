@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-005",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약자는 과거 청약 이력이 없으며 보장 한도 및 월보험료의 비율, 선택 담보 수, 만기, 만기환급율 등의 조건이 특별히 문제될 내용 없이 일반적인 수준입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자는 과거 청약 이력이 없으며 보장 한도 및 월보험료의 비율, 선택 담보 수, 만기, 만기환급율 등의 조건이 특별히 문제될 내용 없이 일반적인 수준입니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 69
+  }
+}

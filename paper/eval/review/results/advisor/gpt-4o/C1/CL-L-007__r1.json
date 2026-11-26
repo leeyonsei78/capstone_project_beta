@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-007",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D4342는 잇몸 치료에 해당하며, 환자가 설명한 \"여러 부위 잇몸 치료\"와 일치합니다. 청구 금액도 과도하지 않고, 과거 청구 이력에서도 거절된 사례가 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 65
+  }
+}

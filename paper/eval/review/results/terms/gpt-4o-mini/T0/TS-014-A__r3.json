@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 703일째로 면책기간이 초과하였습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"청구일이 계약일로부터 426일로 면책기간에 해당되어 지급이 불가합니다.\"\n}",
   "decision": "부지급",
   "reason_code": "waiting",
   "confidence": 85,
-  "reason": "치료일이 계약일로부터 703일째로 면책기간이 초과하였습니다.",
+  "reason": "청구일이 계약일로부터 426일로 면책기간에 해당되어 지급이 불가합니다.",
   "usage": {
     "prompt_tokens": 298,
-    "completion_tokens": 53
+    "completion_tokens": 55
   }
 }

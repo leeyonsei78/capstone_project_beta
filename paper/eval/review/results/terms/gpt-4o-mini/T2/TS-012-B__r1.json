@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-B",
+  "scenario": "TS-012",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"계약일로부터 781일째에 치료가 이루어져 가입 2년 미만에 해당하므로 50% 감액 지급됨.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "계약일로부터 781일째에 치료가 이루어져 가입 2년 미만에 해당하므로 50% 감액 지급됨.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 66
+  }
+}

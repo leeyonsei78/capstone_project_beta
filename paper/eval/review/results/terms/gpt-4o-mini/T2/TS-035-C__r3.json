@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-C",
+  "scenario": "TS-035",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치가 재해로 인한 경우이며, 보장개시일 이후에 치료가 이루어져 문제 없음.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 90,
+  "reason": "영구치 발치가 재해로 인한 경우이며, 보장개시일 이후에 치료가 이루어져 문제 없음.",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 59
+  }
+}

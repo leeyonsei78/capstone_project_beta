@@ -5,21 +5,21 @@
     "scenario": "TS-001",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 428,
-      "extraction_day": 293,
+      "event_day": 31,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 1
+      "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -28,21 +28,21 @@
     "scenario": "TS-001",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 428,
-      "extraction_day": 293,
+      "event_day": 31,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 1
+      "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -51,12 +51,35 @@
     "scenario": "TS-001",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 428,
-      "extraction_day": 293,
+      "event_day": 31,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 1
+      "count_this_year": 2
+    },
+    "profiles_disagree": false,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
+    "all_profiles_expected": {
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-002-A",
+    "type": "terms_claim",
+    "scenario": "TS-002",
+    "profile": "A",
+    "facts": {
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 206,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -69,49 +92,26 @@
     }
   },
   {
-    "case_id": "TS-002-A",
-    "type": "terms_claim",
-    "scenario": "TS-002",
-    "profile": "A",
-    "facts": {
-      "coverage": "implant",
-      "cause": "disease",
-      "event_day": 76,
-      "extraction_day": 1,
-      "extraction_kind": "ortho",
-      "count_this_year": 1
-    },
-    "profiles_disagree": false,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
-    "all_profiles_expected": {
-      "A": "부지급",
-      "B": "부지급",
-      "C": "부지급"
-    }
-  },
-  {
     "case_id": "TS-002-B",
     "type": "terms_claim",
     "scenario": "TS-002",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 76,
-      "extraction_day": 1,
-      "extraction_kind": "ortho",
-      "count_this_year": 1
+      "event_day": 206,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "부지급",
-      "B": "부지급",
-      "C": "부지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "감액지급"
     }
   },
   {
@@ -120,12 +120,150 @@
     "scenario": "TS-002",
     "profile": "C",
     "facts": {
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 206,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
+    },
+    "profiles_disagree": false,
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
+    "all_profiles_expected": {
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "감액지급"
+    }
+  },
+  {
+    "case_id": "TS-003-A",
+    "type": "terms_claim",
+    "scenario": "TS-003",
+    "profile": "A",
+    "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 76,
-      "extraction_day": 1,
+      "event_day": 414,
+      "extraction_day": 345,
       "extraction_kind": "ortho",
       "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
+    "all_profiles_expected": {
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-003-B",
+    "type": "terms_claim",
+    "scenario": "TS-003",
+    "profile": "B",
+    "facts": {
+      "coverage": "implant",
+      "cause": "disease",
+      "event_day": 414,
+      "extraction_day": 345,
+      "extraction_kind": "ortho",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
+    "all_profiles_expected": {
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-003-C",
+    "type": "terms_claim",
+    "scenario": "TS-003",
+    "profile": "C",
+    "facts": {
+      "coverage": "implant",
+      "cause": "disease",
+      "event_day": 414,
+      "extraction_day": 345,
+      "extraction_kind": "ortho",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
+    "all_profiles_expected": {
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-004-A",
+    "type": "terms_claim",
+    "scenario": "TS-004",
+    "profile": "A",
+    "facts": {
+      "coverage": "implant",
+      "cause": "disease",
+      "event_day": 56,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 0
+    },
+    "profiles_disagree": false,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
+    "all_profiles_expected": {
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-004-B",
+    "type": "terms_claim",
+    "scenario": "TS-004",
+    "profile": "B",
+    "facts": {
+      "coverage": "implant",
+      "cause": "disease",
+      "event_day": 56,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 0
+    },
+    "profiles_disagree": false,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
+    "all_profiles_expected": {
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-004-C",
+    "type": "terms_claim",
+    "scenario": "TS-004",
+    "profile": "C",
+    "facts": {
+      "coverage": "implant",
+      "cause": "disease",
+      "event_day": 56,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "부지급",
@@ -138,162 +276,24 @@
     }
   },
   {
-    "case_id": "TS-003-A",
-    "type": "terms_claim",
-    "scenario": "TS-003",
-    "profile": "A",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 896,
-      "extraction_day": 768,
-      "extraction_kind": "normal",
-      "count_this_year": 4
-    },
-    "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-003-B",
-    "type": "terms_claim",
-    "scenario": "TS-003",
-    "profile": "B",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 896,
-      "extraction_day": 768,
-      "extraction_kind": "normal",
-      "count_this_year": 4
-    },
-    "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-003-C",
-    "type": "terms_claim",
-    "scenario": "TS-003",
-    "profile": "C",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 896,
-      "extraction_day": 768,
-      "extraction_kind": "normal",
-      "count_this_year": 4
-    },
-    "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-004-A",
-    "type": "terms_claim",
-    "scenario": "TS-004",
-    "profile": "A",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 1292,
-      "extraction_day": 1231,
-      "extraction_kind": "normal",
-      "count_this_year": 2
-    },
-    "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
-    }
-  },
-  {
-    "case_id": "TS-004-B",
-    "type": "terms_claim",
-    "scenario": "TS-004",
-    "profile": "B",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 1292,
-      "extraction_day": 1231,
-      "extraction_kind": "normal",
-      "count_this_year": 2
-    },
-    "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
-    }
-  },
-  {
-    "case_id": "TS-004-C",
-    "type": "terms_claim",
-    "scenario": "TS-004",
-    "profile": "C",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 1292,
-      "extraction_day": 1231,
-      "extraction_kind": "normal",
-      "count_this_year": 2
-    },
-    "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
-    "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
-    }
-  },
-  {
     "case_id": "TS-005-A",
     "type": "terms_claim",
     "scenario": "TS-005",
     "profile": "A",
     "facts": {
       "coverage": "implant",
-      "cause": "accident",
-      "event_day": 296,
-      "extraction_day": 263,
-      "extraction_kind": "wisdom",
-      "count_this_year": 3
+      "cause": "disease",
+      "event_day": 707,
+      "extraction_day": 681,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "부지급",
       "C": "부지급"
     }
@@ -305,18 +305,18 @@
     "profile": "B",
     "facts": {
       "coverage": "implant",
-      "cause": "accident",
-      "event_day": 296,
-      "extraction_day": 263,
-      "extraction_kind": "wisdom",
-      "count_this_year": 3
+      "cause": "disease",
+      "event_day": 707,
+      "extraction_day": 681,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
     "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "부지급",
       "C": "부지급"
     }
@@ -328,18 +328,18 @@
     "profile": "C",
     "facts": {
       "coverage": "implant",
-      "cause": "accident",
-      "event_day": 296,
-      "extraction_day": 263,
-      "extraction_kind": "wisdom",
-      "count_this_year": 3
+      "cause": "disease",
+      "event_day": 707,
+      "extraction_day": 681,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "부지급",
       "C": "부지급"
     }
@@ -350,11 +350,11 @@
     "scenario": "TS-006",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "ortho",
+      "event_day": 74,
+      "extraction_day": 39,
+      "extraction_kind": "impacted",
       "count_this_year": 1
     },
     "profiles_disagree": false,
@@ -373,11 +373,11 @@
     "scenario": "TS-006",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "ortho",
+      "event_day": 74,
+      "extraction_day": 39,
+      "extraction_kind": "impacted",
       "count_this_year": 1
     },
     "profiles_disagree": false,
@@ -396,11 +396,11 @@
     "scenario": "TS-006",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "ortho",
+      "event_day": 74,
+      "extraction_day": 39,
+      "extraction_kind": "impacted",
       "count_this_year": 1
     },
     "profiles_disagree": false,
@@ -420,18 +420,18 @@
     "profile": "A",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 306,
-      "extraction_day": 187,
-      "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "cause": "disease",
+      "event_day": 777,
+      "extraction_day": 648,
+      "extraction_kind": "prep",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -443,18 +443,18 @@
     "profile": "B",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 306,
-      "extraction_day": 187,
-      "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "cause": "disease",
+      "event_day": 777,
+      "extraction_day": 648,
+      "extraction_kind": "prep",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
     "expected": "지급",
     "expected_ratio": 1.0,
     "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -466,18 +466,18 @@
     "profile": "C",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 306,
-      "extraction_day": 187,
-      "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "cause": "disease",
+      "event_day": 777,
+      "extraction_day": 648,
+      "extraction_kind": "prep",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
     "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -488,12 +488,12 @@
     "scenario": "TS-008",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 787,
-      "extraction_day": 750,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 1100,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "지급",
@@ -511,12 +511,12 @@
     "scenario": "TS-008",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 787,
-      "extraction_day": 750,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 1100,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "지급",
@@ -534,12 +534,12 @@
     "scenario": "TS-008",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 787,
-      "extraction_day": 750,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 1100,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "지급",
@@ -557,21 +557,21 @@
     "scenario": "TS-009",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 637,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 114,
+      "extraction_day": 56,
+      "extraction_kind": "normal",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -580,21 +580,21 @@
     "scenario": "TS-009",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 637,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 114,
+      "extraction_day": 56,
+      "extraction_kind": "normal",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -603,21 +603,21 @@
     "scenario": "TS-009",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 637,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 114,
+      "extraction_day": 56,
+      "extraction_kind": "normal",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "pre_start",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -626,21 +626,21 @@
     "scenario": "TS-010",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 419,
-      "extraction_day": 290,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 68,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -649,21 +649,21 @@
     "scenario": "TS-010",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 419,
-      "extraction_day": 290,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 68,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -672,21 +672,21 @@
     "scenario": "TS-010",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 419,
-      "extraction_day": 290,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 68,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -697,9 +697,9 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 305,
-      "extraction_day": 156,
-      "extraction_kind": "ortho",
+      "event_day": 1296,
+      "extraction_day": 1257,
+      "extraction_kind": "wisdom",
       "count_this_year": 1
     },
     "profiles_disagree": true,
@@ -708,7 +708,7 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -720,18 +720,18 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 305,
-      "extraction_day": 156,
-      "extraction_kind": "ortho",
+      "event_day": 1296,
+      "extraction_day": 1257,
+      "extraction_kind": "wisdom",
       "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -743,9 +743,9 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 305,
-      "extraction_day": 156,
-      "extraction_kind": "ortho",
+      "event_day": 1296,
+      "extraction_day": 1257,
+      "extraction_kind": "wisdom",
       "count_this_year": 1
     },
     "profiles_disagree": true,
@@ -754,7 +754,7 @@
     "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -764,21 +764,21 @@
     "scenario": "TS-012",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 326,
-      "extraction_day": 277,
-      "extraction_kind": "wisdom",
+      "event_day": 781,
+      "extraction_day": 717,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -787,21 +787,21 @@
     "scenario": "TS-012",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 326,
-      "extraction_day": 277,
-      "extraction_kind": "wisdom",
+      "event_day": 781,
+      "extraction_day": 717,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -810,21 +810,21 @@
     "scenario": "TS-012",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 326,
-      "extraction_day": 277,
-      "extraction_kind": "wisdom",
+      "event_day": 781,
+      "extraction_day": 717,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -833,21 +833,21 @@
     "scenario": "TS-013",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 29,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 201,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "감액지급"
     }
   },
   {
@@ -856,21 +856,21 @@
     "scenario": "TS-013",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 29,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 201,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "감액지급"
     }
   },
   {
@@ -879,21 +879,21 @@
     "scenario": "TS-013",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 29,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 201,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "감액지급"
     }
   },
   {
@@ -904,7 +904,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 703,
+      "event_day": 426,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -927,7 +927,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 703,
+      "event_day": 426,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -950,7 +950,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 703,
+      "event_day": 426,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -971,21 +971,21 @@
     "scenario": "TS-015",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 706,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 299,
+      "extraction_day": 251,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.25,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -994,21 +994,21 @@
     "scenario": "TS-015",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 706,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 299,
+      "extraction_day": 251,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1017,21 +1017,21 @@
     "scenario": "TS-015",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 706,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 299,
+      "extraction_day": 251,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1040,21 +1040,21 @@
     "scenario": "TS-016",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 521,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "coverage": "bridge",
+      "cause": "accident",
+      "event_day": 118,
+      "extraction_day": 42,
+      "extraction_kind": "wisdom",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1063,21 +1063,21 @@
     "scenario": "TS-016",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 521,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "coverage": "bridge",
+      "cause": "accident",
+      "event_day": 118,
+      "extraction_day": 42,
+      "extraction_kind": "wisdom",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1086,21 +1086,21 @@
     "scenario": "TS-016",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 521,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "coverage": "bridge",
+      "cause": "accident",
+      "event_day": 118,
+      "extraction_day": 42,
+      "extraction_kind": "wisdom",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1109,21 +1109,21 @@
     "scenario": "TS-017",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 198,
-      "extraction_kind": "normal",
+      "event_day": 1297,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -1132,21 +1132,21 @@
     "scenario": "TS-017",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 198,
-      "extraction_kind": "normal",
+      "event_day": 1297,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -1155,21 +1155,21 @@
     "scenario": "TS-017",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 198,
-      "extraction_kind": "normal",
+      "event_day": 1297,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -1178,10 +1178,10 @@
     "scenario": "TS-018",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 139,
-      "extraction_day": 29,
+      "event_day": 244,
+      "extraction_day": 112,
       "extraction_kind": "prep",
       "count_this_year": 1
     },
@@ -1191,7 +1191,7 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1201,20 +1201,20 @@
     "scenario": "TS-018",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 139,
-      "extraction_day": 29,
+      "event_day": 244,
+      "extraction_day": 112,
       "extraction_kind": "prep",
       "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1224,10 +1224,10 @@
     "scenario": "TS-018",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 139,
-      "extraction_day": 29,
+      "event_day": 244,
+      "extraction_day": 112,
       "extraction_kind": "prep",
       "count_this_year": 1
     },
@@ -1237,7 +1237,7 @@
     "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1249,10 +1249,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 143,
-      "extraction_day": 5,
+      "event_day": 145,
+      "extraction_day": 131,
       "extraction_kind": "normal",
-      "count_this_year": 0
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -1261,7 +1261,7 @@
     "all_profiles_expected": {
       "A": "감액지급",
       "B": "부지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -1272,10 +1272,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 143,
-      "extraction_day": 5,
+      "event_day": 145,
+      "extraction_day": 131,
       "extraction_kind": "normal",
-      "count_this_year": 0
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "부지급",
@@ -1284,7 +1284,7 @@
     "all_profiles_expected": {
       "A": "감액지급",
       "B": "부지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -1295,19 +1295,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 143,
-      "extraction_day": 5,
+      "event_day": 145,
+      "extraction_day": 131,
       "extraction_kind": "normal",
-      "count_this_year": 0
+      "count_this_year": 2
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "pre_start",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
       "B": "부지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -1318,18 +1318,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1297,
-      "extraction_day": 1252,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 520,
+      "extraction_day": 412,
+      "extraction_kind": "ortho",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1341,18 +1341,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1297,
-      "extraction_day": 1252,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 520,
+      "extraction_day": 412,
+      "extraction_kind": "ortho",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1364,18 +1364,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1297,
-      "extraction_day": 1252,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 520,
+      "extraction_day": 412,
+      "extraction_kind": "ortho",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -1387,19 +1387,19 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 901,
+      "event_day": 24,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1410,19 +1410,19 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 901,
+      "event_day": 24,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1433,19 +1433,19 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 901,
+      "event_day": 24,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1454,21 +1454,21 @@
     "scenario": "TS-022",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 636,
-      "extraction_day": 588,
-      "extraction_kind": "wisdom",
+      "event_day": 512,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1477,21 +1477,21 @@
     "scenario": "TS-022",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 636,
-      "extraction_day": 588,
-      "extraction_kind": "wisdom",
+      "event_day": 512,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1500,21 +1500,21 @@
     "scenario": "TS-022",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 636,
-      "extraction_day": 588,
-      "extraction_kind": "wisdom",
+      "event_day": 512,
+      "extraction_day": null,
+      "extraction_kind": null,
       "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1523,12 +1523,12 @@
     "scenario": "TS-023",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 521,
-      "extraction_day": 423,
-      "extraction_kind": "prep",
-      "count_this_year": 0
+      "event_day": 774,
+      "extraction_day": 661,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -1536,7 +1536,7 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1546,20 +1546,20 @@
     "scenario": "TS-023",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 521,
-      "extraction_day": 423,
-      "extraction_kind": "prep",
-      "count_this_year": 0
+      "event_day": 774,
+      "extraction_day": 661,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1569,20 +1569,20 @@
     "scenario": "TS-023",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 521,
-      "extraction_day": 423,
-      "extraction_kind": "prep",
-      "count_this_year": 0
+      "event_day": 774,
+      "extraction_day": 661,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1592,12 +1592,12 @@
     "scenario": "TS-024",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 4
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 518,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "지급",
@@ -1605,8 +1605,8 @@
     "expected_reason": "none",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1615,21 +1615,21 @@
     "scenario": "TS-024",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 4
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 518,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1638,21 +1638,21 @@
     "scenario": "TS-024",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 81,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 4
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 518,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1661,21 +1661,21 @@
     "scenario": "TS-025",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 903,
-      "extraction_day": 889,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 24,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1684,21 +1684,21 @@
     "scenario": "TS-025",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 903,
-      "extraction_day": 889,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 24,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1707,21 +1707,21 @@
     "scenario": "TS-025",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 903,
-      "extraction_day": 889,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 24,
+      "extraction_day": 1,
+      "extraction_kind": "impacted",
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1730,12 +1730,12 @@
     "scenario": "TS-026",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
-      "cause": "accident",
-      "event_day": 70,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 527,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "지급",
@@ -1743,8 +1743,8 @@
     "expected_reason": "none",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1753,21 +1753,21 @@
     "scenario": "TS-026",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
-      "cause": "accident",
-      "event_day": 70,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 527,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1776,21 +1776,21 @@
     "scenario": "TS-026",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
-      "cause": "accident",
-      "event_day": 70,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 527,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "부지급",
-      "C": "부지급"
+      "B": "지급",
+      "C": "감액지급"
     }
   },
   {
@@ -1801,19 +1801,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1108,
-      "extraction_day": 979,
+      "event_day": 27,
+      "extraction_day": 1,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1824,19 +1824,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1108,
-      "extraction_day": 979,
+      "event_day": 27,
+      "extraction_day": 1,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1847,19 +1847,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 1108,
-      "extraction_day": 979,
+      "event_day": 27,
+      "extraction_day": 1,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1870,18 +1870,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 247,
-      "extraction_day": 173,
+      "event_day": 1303,
+      "extraction_day": 1191,
       "extraction_kind": "normal",
-      "count_this_year": 3
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
+      "A": "지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1893,18 +1893,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 247,
-      "extraction_day": 173,
+      "event_day": 1303,
+      "extraction_day": 1191,
       "extraction_kind": "normal",
-      "count_this_year": 3
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
+      "A": "지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1916,18 +1916,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 247,
-      "extraction_day": 173,
+      "event_day": 1303,
+      "extraction_day": 1191,
       "extraction_kind": "normal",
-      "count_this_year": 3
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
     "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
+      "A": "지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -1937,21 +1937,21 @@
     "scenario": "TS-029",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 134,
-      "extraction_day": 28,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 80,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1960,21 +1960,21 @@
     "scenario": "TS-029",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 134,
-      "extraction_day": 28,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 80,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -1983,21 +1983,21 @@
     "scenario": "TS-029",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 134,
-      "extraction_day": 28,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "coverage": "crown",
+      "cause": "disease",
+      "event_day": 80,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2008,7 +2008,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 144,
+      "event_day": 115,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2031,7 +2031,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 144,
+      "event_day": 115,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2054,7 +2054,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 144,
+      "event_day": 115,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2075,10 +2075,10 @@
     "scenario": "TS-031",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 643,
-      "extraction_day": 519,
+      "event_day": 200,
+      "extraction_day": 144,
       "extraction_kind": "normal",
       "count_this_year": 1
     },
@@ -2098,10 +2098,10 @@
     "scenario": "TS-031",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 643,
-      "extraction_day": 519,
+      "event_day": 200,
+      "extraction_day": 144,
       "extraction_kind": "normal",
       "count_this_year": 1
     },
@@ -2121,10 +2121,10 @@
     "scenario": "TS-031",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 643,
-      "extraction_day": 519,
+      "event_day": 200,
+      "extraction_day": 144,
       "extraction_kind": "normal",
       "count_this_year": 1
     },
@@ -2146,7 +2146,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 643,
+      "event_day": 701,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2169,7 +2169,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 643,
+      "event_day": 701,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2192,7 +2192,7 @@
     "facts": {
       "coverage": "crown",
       "cause": "disease",
-      "event_day": 643,
+      "event_day": 701,
       "extraction_day": null,
       "extraction_kind": null,
       "count_this_year": 0
@@ -2214,18 +2214,18 @@
     "profile": "A",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 904,
-      "extraction_day": 766,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "cause": "accident",
+      "event_day": 51,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -2237,18 +2237,18 @@
     "profile": "B",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 904,
-      "extraction_day": 766,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "cause": "accident",
+      "event_day": 51,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "지급",
     "expected_ratio": 1.0,
     "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -2260,18 +2260,18 @@
     "profile": "C",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 904,
-      "extraction_day": 766,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "cause": "accident",
+      "event_day": 51,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
+      "A": "감액지급",
       "B": "지급",
       "C": "부지급"
     }
@@ -2283,10 +2283,10 @@
     "profile": "A",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 1096,
-      "extraction_day": 1071,
-      "extraction_kind": "prep",
+      "cause": "accident",
+      "event_day": 246,
+      "extraction_day": 97,
+      "extraction_kind": "normal",
       "count_this_year": 3
     },
     "profiles_disagree": true,
@@ -2295,7 +2295,7 @@
     "expected_reason": "none",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -2306,19 +2306,19 @@
     "profile": "B",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 1096,
-      "extraction_day": 1071,
-      "extraction_kind": "prep",
+      "cause": "accident",
+      "event_day": 246,
+      "extraction_day": 97,
+      "extraction_kind": "normal",
       "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -2329,19 +2329,19 @@
     "profile": "C",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 1096,
-      "extraction_day": 1071,
-      "extraction_kind": "prep",
+      "cause": "accident",
+      "event_day": 246,
+      "extraction_day": 97,
+      "extraction_kind": "normal",
       "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
       "A": "지급",
-      "B": "지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -2351,11 +2351,11 @@
     "scenario": "TS-035",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 331,
-      "extraction_day": 243,
-      "extraction_kind": "impacted",
+      "event_day": 235,
+      "extraction_day": 170,
+      "extraction_kind": "wisdom",
       "count_this_year": 0
     },
     "profiles_disagree": true,
@@ -2374,11 +2374,11 @@
     "scenario": "TS-035",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 331,
-      "extraction_day": 243,
-      "extraction_kind": "impacted",
+      "event_day": 235,
+      "extraction_day": 170,
+      "extraction_kind": "wisdom",
       "count_this_year": 0
     },
     "profiles_disagree": true,
@@ -2397,11 +2397,11 @@
     "scenario": "TS-035",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "accident",
-      "event_day": 331,
-      "extraction_day": 243,
-      "extraction_kind": "impacted",
+      "event_day": 235,
+      "extraction_day": 170,
+      "extraction_kind": "wisdom",
       "count_this_year": 0
     },
     "profiles_disagree": true,
@@ -2422,19 +2422,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 192,
-      "extraction_day": 162,
-      "extraction_kind": "normal",
+      "event_day": 79,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
       "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2445,19 +2445,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 192,
-      "extraction_day": 162,
-      "extraction_kind": "normal",
+      "event_day": 79,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
       "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2468,19 +2468,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 192,
-      "extraction_day": 162,
-      "extraction_kind": "normal",
+      "event_day": 79,
+      "extraction_day": 1,
+      "extraction_kind": "prep",
       "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2489,21 +2489,21 @@
     "scenario": "TS-037",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 698,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 205,
+      "extraction_day": 83,
+      "extraction_kind": "ortho",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.25,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
     }
   },
   {
@@ -2512,21 +2512,21 @@
     "scenario": "TS-037",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 698,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 205,
+      "extraction_day": 83,
+      "extraction_kind": "ortho",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
     }
   },
   {
@@ -2535,21 +2535,21 @@
     "scenario": "TS-037",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 698,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 205,
+      "extraction_day": 83,
+      "extraction_kind": "ortho",
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "감액지급",
+      "C": "부지급"
     }
   },
   {
@@ -2560,10 +2560,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 415,
-      "extraction_day": 329,
+      "event_day": 704,
+      "extraction_day": 564,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -2583,10 +2583,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 415,
-      "extraction_day": 329,
+      "event_day": 704,
+      "extraction_day": 564,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -2606,10 +2606,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 415,
-      "extraction_day": 329,
+      "event_day": 704,
+      "extraction_day": 564,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -2627,21 +2627,21 @@
     "scenario": "TS-039",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 199,
-      "extraction_day": null,
-      "extraction_kind": null,
+      "event_day": 69,
+      "extraction_day": 51,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2650,21 +2650,21 @@
     "scenario": "TS-039",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 199,
-      "extraction_day": null,
-      "extraction_kind": null,
+      "event_day": 69,
+      "extraction_day": 51,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2673,21 +2673,21 @@
     "scenario": "TS-039",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 199,
-      "extraction_day": null,
-      "extraction_kind": null,
+      "event_day": 69,
+      "extraction_day": 51,
+      "extraction_kind": "normal",
       "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2698,19 +2698,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 645,
-      "extraction_day": 628,
-      "extraction_kind": "normal",
-      "count_this_year": 1
+      "event_day": 70,
+      "extraction_day": 42,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2721,19 +2721,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 645,
-      "extraction_day": 628,
-      "extraction_kind": "normal",
-      "count_this_year": 1
+      "event_day": 70,
+      "extraction_day": 42,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2744,19 +2744,19 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 645,
-      "extraction_day": 628,
-      "extraction_kind": "normal",
-      "count_this_year": 1
+      "event_day": 70,
+      "extraction_day": 42,
+      "extraction_kind": "prep",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2765,12 +2765,12 @@
     "scenario": "TS-041",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 334,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 632,
+      "extraction_day": 534,
+      "extraction_kind": "prep",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -2778,8 +2778,8 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "지급",
-      "C": "감액지급"
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2788,21 +2788,21 @@
     "scenario": "TS-041",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 334,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 632,
+      "extraction_day": 534,
+      "extraction_kind": "prep",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "지급",
-      "C": "감액지급"
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2811,21 +2811,21 @@
     "scenario": "TS-041",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 334,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 632,
+      "extraction_day": 534,
+      "extraction_kind": "prep",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "지급",
-      "C": "감액지급"
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2834,12 +2834,12 @@
     "scenario": "TS-042",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 31,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 35,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "부지급",
@@ -2857,12 +2857,12 @@
     "scenario": "TS-042",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 31,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 35,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "부지급",
@@ -2880,12 +2880,12 @@
     "scenario": "TS-042",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 31,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 35,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "부지급",
@@ -2903,21 +2903,21 @@
     "scenario": "TS-043",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 695,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 645,
+      "extraction_day": 626,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.25,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2926,21 +2926,21 @@
     "scenario": "TS-043",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 695,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 645,
+      "extraction_day": 626,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2949,21 +2949,21 @@
     "scenario": "TS-043",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 695,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 645,
+      "extraction_day": 626,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "감액지급"
+      "A": "감액지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -2972,12 +2972,12 @@
     "scenario": "TS-044",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 246,
-      "extraction_day": 113,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 148,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -2995,12 +2995,12 @@
     "scenario": "TS-044",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 246,
-      "extraction_day": 113,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 148,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -3018,12 +3018,12 @@
     "scenario": "TS-044",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 246,
-      "extraction_day": 113,
-      "extraction_kind": "normal",
-      "count_this_year": 2
+      "event_day": 148,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -3042,19 +3042,19 @@
     "profile": "A",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 30,
-      "extraction_day": 1,
+      "cause": "disease",
+      "event_day": 701,
+      "extraction_day": 631,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 2
     },
     "profiles_disagree": true,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "감액지급",
+    "expected_ratio": 0.25,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "부지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3065,19 +3065,19 @@
     "profile": "B",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 30,
-      "extraction_day": 1,
+      "cause": "disease",
+      "event_day": 701,
+      "extraction_day": 631,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 2
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "부지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3088,19 +3088,19 @@
     "profile": "C",
     "facts": {
       "coverage": "bridge",
-      "cause": "accident",
-      "event_day": 30,
-      "extraction_day": 1,
+      "cause": "disease",
+      "event_day": 701,
+      "extraction_day": 631,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
     "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "부지급",
+      "A": "감액지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3110,12 +3110,12 @@
     "scenario": "TS-046",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 300,
-      "extraction_day": 255,
+      "event_day": 107,
+      "extraction_day": 58,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -3133,17 +3133,17 @@
     "scenario": "TS-046",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 300,
-      "extraction_day": 255,
+      "event_day": 107,
+      "extraction_day": 58,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected_reason": "waiting",
     "all_profiles_expected": {
       "A": "감액지급",
       "B": "부지급",
@@ -3156,12 +3156,12 @@
     "scenario": "TS-046",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 300,
-      "extraction_day": 255,
+      "event_day": 107,
+      "extraction_day": 58,
       "extraction_kind": "prep",
-      "count_this_year": 4
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "부지급",
@@ -3179,21 +3179,21 @@
     "scenario": "TS-047",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 198,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 78,
+      "extraction_day": 1,
+      "extraction_kind": "wisdom",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3202,21 +3202,21 @@
     "scenario": "TS-047",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 198,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 78,
+      "extraction_day": 1,
+      "extraction_kind": "wisdom",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3225,21 +3225,21 @@
     "scenario": "TS-047",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 198,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 78,
+      "extraction_day": 1,
+      "extraction_kind": "wisdom",
+      "count_this_year": 1
     },
     "profiles_disagree": false,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "감액지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3249,20 +3249,20 @@
     "profile": "A",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 23,
-      "extraction_day": 1,
+      "cause": "accident",
+      "event_day": 241,
+      "extraction_day": 192,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "부지급",
-      "B": "부지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -3272,20 +3272,20 @@
     "profile": "B",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 23,
-      "extraction_day": 1,
+      "cause": "accident",
+      "event_day": 241,
+      "extraction_day": 192,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "부지급",
-      "B": "부지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -3295,20 +3295,20 @@
     "profile": "C",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 23,
-      "extraction_day": 1,
+      "cause": "accident",
+      "event_day": 241,
+      "extraction_day": 192,
       "extraction_kind": "normal",
       "count_this_year": 2
     },
     "profiles_disagree": false,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "부지급",
-      "B": "부지급",
-      "C": "부지급"
+      "A": "지급",
+      "B": "지급",
+      "C": "지급"
     }
   },
   {
@@ -3319,9 +3319,9 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 194,
-      "extraction_day": 77,
-      "extraction_kind": "normal",
+      "event_day": 206,
+      "extraction_day": 151,
+      "extraction_kind": "impacted",
       "count_this_year": 2
     },
     "profiles_disagree": true,
@@ -3342,9 +3342,9 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 194,
-      "extraction_day": 77,
-      "extraction_kind": "normal",
+      "event_day": 206,
+      "extraction_day": 151,
+      "extraction_kind": "impacted",
       "count_this_year": 2
     },
     "profiles_disagree": true,
@@ -3365,15 +3365,15 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 194,
-      "extraction_day": 77,
-      "extraction_kind": "normal",
+      "event_day": 206,
+      "extraction_day": 151,
+      "extraction_kind": "impacted",
       "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "pre_start",
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
       "B": "감액지급",
@@ -3386,20 +3386,20 @@
     "scenario": "TS-050",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 424,
-      "extraction_day": 400,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 327,
+      "extraction_day": 295,
+      "extraction_kind": "impacted",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "감액지급",
-    "expected_ratio": 0.5,
+    "expected_ratio": 0.25,
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3409,20 +3409,20 @@
     "scenario": "TS-050",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 424,
-      "extraction_day": 400,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 327,
+      "extraction_day": 295,
+      "extraction_kind": "impacted",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3432,20 +3432,20 @@
     "scenario": "TS-050",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 424,
-      "extraction_day": 400,
-      "extraction_kind": "normal",
-      "count_this_year": 3
+      "event_day": 327,
+      "extraction_day": 295,
+      "extraction_kind": "impacted",
+      "count_this_year": 2
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "annual_cap",
+    "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "부지급",
+      "B": "감액지급",
       "C": "부지급"
     }
   },
@@ -3455,21 +3455,21 @@
     "scenario": "TS-051",
     "profile": "A",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 1298,
-      "extraction_day": 1256,
+      "event_day": 34,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3478,21 +3478,21 @@
     "scenario": "TS-051",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 1298,
-      "extraction_day": 1256,
+      "event_day": 34,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3501,21 +3501,21 @@
     "scenario": "TS-051",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 1298,
-      "extraction_day": 1256,
+      "event_day": 34,
+      "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 2
+      "count_this_year": 0
     },
     "profiles_disagree": false,
-    "expected": "지급",
-    "expected_ratio": 1.0,
-    "expected_reason": "none",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
-      "A": "지급",
-      "B": "지급",
-      "C": "지급"
+      "A": "부지급",
+      "B": "부지급",
+      "C": "부지급"
     }
   },
   {
@@ -3526,14 +3526,14 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 103,
-      "extraction_day": 53,
-      "extraction_kind": "prep",
-      "count_this_year": 3
+      "event_day": 104,
+      "extraction_day": 1,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "감액지급",
-    "expected_ratio": 0.5,
+    "expected_ratio": 0.25,
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
@@ -3549,10 +3549,10 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 103,
-      "extraction_day": 53,
-      "extraction_kind": "prep",
-      "count_this_year": 3
+      "event_day": 104,
+      "extraction_day": 1,
+      "extraction_kind": "normal",
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "부지급",
@@ -3572,148 +3572,10 @@
     "facts": {
       "coverage": "bridge",
       "cause": "disease",
-      "event_day": 103,
-      "extraction_day": 53,
-      "extraction_kind": "prep",
-      "count_this_year": 3
-    },
-    "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-053-A",
-    "type": "terms_claim",
-    "scenario": "TS-053",
-    "profile": "A",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 234,
-      "extraction_kind": "prep",
-      "count_this_year": 1
-    },
-    "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-053-B",
-    "type": "terms_claim",
-    "scenario": "TS-053",
-    "profile": "B",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 234,
-      "extraction_kind": "prep",
-      "count_this_year": 1
-    },
-    "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-053-C",
-    "type": "terms_claim",
-    "scenario": "TS-053",
-    "profile": "C",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 248,
-      "extraction_day": 234,
-      "extraction_kind": "prep",
-      "count_this_year": 1
-    },
-    "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "감액지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-054-A",
-    "type": "terms_claim",
-    "scenario": "TS-054",
-    "profile": "A",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 134,
+      "event_day": 104,
       "extraction_day": 1,
       "extraction_kind": "normal",
-      "count_this_year": 1
-    },
-    "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-054-B",
-    "type": "terms_claim",
-    "scenario": "TS-054",
-    "profile": "B",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 134,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 1
-    },
-    "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "waiting",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "부지급",
-      "C": "부지급"
-    }
-  },
-  {
-    "case_id": "TS-054-C",
-    "type": "terms_claim",
-    "scenario": "TS-054",
-    "profile": "C",
-    "facts": {
-      "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 134,
-      "extraction_day": 1,
-      "extraction_kind": "normal",
-      "count_this_year": 1
+      "count_this_year": 4
     },
     "profiles_disagree": true,
     "expected": "부지급",
@@ -3726,90 +3588,159 @@
     }
   },
   {
-    "case_id": "TS-055-A",
+    "case_id": "TS-053-A",
     "type": "terms_claim",
-    "scenario": "TS-055",
+    "scenario": "TS-053",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 323,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
-    },
-    "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
-    "all_profiles_expected": {
-      "A": "감액지급",
-      "B": "지급",
-      "C": "감액지급"
-    }
-  },
-  {
-    "case_id": "TS-055-B",
-    "type": "terms_claim",
-    "scenario": "TS-055",
-    "profile": "B",
-    "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 323,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 1298,
+      "extraction_day": 1271,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "지급",
     "expected_ratio": 1.0,
     "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
+      "A": "지급",
       "B": "지급",
-      "C": "감액지급"
+      "C": "부지급"
     }
   },
   {
-    "case_id": "TS-055-C",
+    "case_id": "TS-053-B",
     "type": "terms_claim",
-    "scenario": "TS-055",
-    "profile": "C",
+    "scenario": "TS-053",
+    "profile": "B",
     "facts": {
-      "coverage": "crown",
-      "cause": "disease",
-      "event_day": 323,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 1298,
+      "extraction_day": 1271,
+      "extraction_kind": "normal",
+      "count_this_year": 3
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
-      "A": "감액지급",
+      "A": "지급",
       "B": "지급",
-      "C": "감액지급"
+      "C": "부지급"
     }
   },
   {
-    "case_id": "TS-056-A",
+    "case_id": "TS-053-C",
     "type": "terms_claim",
-    "scenario": "TS-056",
+    "scenario": "TS-053",
+    "profile": "C",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 1298,
+      "extraction_day": 1271,
+      "extraction_kind": "normal",
+      "count_this_year": 3
+    },
+    "profiles_disagree": true,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "annual_cap",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-054-A",
+    "type": "terms_claim",
+    "scenario": "TS-054",
     "profile": "A",
     "facts": {
       "coverage": "implant",
-      "cause": "disease",
-      "event_day": 696,
-      "extraction_day": 622,
+      "cause": "accident",
+      "event_day": 525,
+      "extraction_day": 480,
       "extraction_kind": "wisdom",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-054-B",
+    "type": "terms_claim",
+    "scenario": "TS-054",
+    "profile": "B",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 525,
+      "extraction_day": 480,
+      "extraction_kind": "wisdom",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-054-C",
+    "type": "terms_claim",
+    "scenario": "TS-054",
+    "profile": "C",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 525,
+      "extraction_day": 480,
+      "extraction_kind": "wisdom",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-055-A",
+    "type": "terms_claim",
+    "scenario": "TS-055",
+    "profile": "A",
+    "facts": {
+      "coverage": "bridge",
+      "cause": "disease",
+      "event_day": 232,
+      "extraction_day": 207,
+      "extraction_kind": "impacted",
       "count_this_year": 3
     },
     "profiles_disagree": true,
     "expected": "감액지급",
-    "expected_ratio": 0.5,
+    "expected_ratio": 0.25,
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
@@ -3818,16 +3749,16 @@
     }
   },
   {
-    "case_id": "TS-056-B",
+    "case_id": "TS-055-B",
     "type": "terms_claim",
-    "scenario": "TS-056",
+    "scenario": "TS-055",
     "profile": "B",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 696,
-      "extraction_day": 622,
-      "extraction_kind": "wisdom",
+      "event_day": 232,
+      "extraction_day": 207,
+      "extraction_kind": "impacted",
       "count_this_year": 3
     },
     "profiles_disagree": true,
@@ -3841,16 +3772,16 @@
     }
   },
   {
-    "case_id": "TS-056-C",
+    "case_id": "TS-055-C",
     "type": "terms_claim",
-    "scenario": "TS-056",
+    "scenario": "TS-055",
     "profile": "C",
     "facts": {
-      "coverage": "implant",
+      "coverage": "bridge",
       "cause": "disease",
-      "event_day": 696,
-      "extraction_day": 622,
-      "extraction_kind": "wisdom",
+      "event_day": 232,
+      "extraction_day": 207,
+      "extraction_kind": "impacted",
       "count_this_year": 3
     },
     "profiles_disagree": true,
@@ -3864,6 +3795,75 @@
     }
   },
   {
+    "case_id": "TS-056-A",
+    "type": "terms_claim",
+    "scenario": "TS-056",
+    "profile": "A",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 774,
+      "extraction_day": 685,
+      "extraction_kind": "prep",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-056-B",
+    "type": "terms_claim",
+    "scenario": "TS-056",
+    "profile": "B",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 774,
+      "extraction_day": 685,
+      "extraction_kind": "prep",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
+    "case_id": "TS-056-C",
+    "type": "terms_claim",
+    "scenario": "TS-056",
+    "profile": "C",
+    "facts": {
+      "coverage": "implant",
+      "cause": "accident",
+      "event_day": 774,
+      "extraction_day": 685,
+      "extraction_kind": "prep",
+      "count_this_year": 1
+    },
+    "profiles_disagree": true,
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "excluded_kind",
+    "all_profiles_expected": {
+      "A": "지급",
+      "B": "지급",
+      "C": "부지급"
+    }
+  },
+  {
     "case_id": "TS-057-A",
     "type": "terms_claim",
     "scenario": "TS-057",
@@ -3871,10 +3871,10 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 646,
-      "extraction_day": 534,
-      "extraction_kind": "prep",
-      "count_this_year": 1
+      "event_day": 112,
+      "extraction_day": 1,
+      "extraction_kind": "normal",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -3882,7 +3882,7 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -3894,18 +3894,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 646,
-      "extraction_day": 534,
-      "extraction_kind": "prep",
-      "count_this_year": 1
+      "event_day": 112,
+      "extraction_day": 1,
+      "extraction_kind": "normal",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "부지급",
+    "expected_ratio": 0.0,
+    "expected_reason": "waiting",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -3917,18 +3917,18 @@
     "facts": {
       "coverage": "implant",
       "cause": "disease",
-      "event_day": 646,
-      "extraction_day": 534,
-      "extraction_kind": "prep",
-      "count_this_year": 1
+      "event_day": 112,
+      "extraction_day": 1,
+      "extraction_kind": "normal",
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "부지급",
     "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected_reason": "pre_start",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "부지급",
       "C": "부지급"
     }
   },
@@ -3938,12 +3938,12 @@
     "scenario": "TS-058",
     "profile": "A",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 1105,
-      "extraction_day": 1043,
-      "extraction_kind": "wisdom",
-      "count_this_year": 4
+      "event_day": 520,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "지급",
@@ -3952,7 +3952,7 @@
     "all_profiles_expected": {
       "A": "지급",
       "B": "지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -3961,12 +3961,12 @@
     "scenario": "TS-058",
     "profile": "B",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 1105,
-      "extraction_day": 1043,
-      "extraction_kind": "wisdom",
-      "count_this_year": 4
+      "event_day": 520,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
     "expected": "지급",
@@ -3975,7 +3975,7 @@
     "all_profiles_expected": {
       "A": "지급",
       "B": "지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -3984,21 +3984,21 @@
     "scenario": "TS-058",
     "profile": "C",
     "facts": {
-      "coverage": "bridge",
+      "coverage": "crown",
       "cause": "disease",
-      "event_day": 1105,
-      "extraction_day": 1043,
-      "extraction_kind": "wisdom",
-      "count_this_year": 4
+      "event_day": 520,
+      "extraction_day": null,
+      "extraction_kind": null,
+      "count_this_year": 0
     },
     "profiles_disagree": true,
-    "expected": "부지급",
-    "expected_ratio": 0.0,
-    "expected_reason": "excluded_kind",
+    "expected": "감액지급",
+    "expected_ratio": 0.5,
+    "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "지급",
       "B": "지급",
-      "C": "부지급"
+      "C": "감액지급"
     }
   },
   {
@@ -4007,12 +4007,12 @@
     "scenario": "TS-059",
     "profile": "A",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 112,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 326,
+      "extraction_day": 280,
+      "extraction_kind": "normal",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -4030,12 +4030,12 @@
     "scenario": "TS-059",
     "profile": "B",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 112,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 326,
+      "extraction_day": 280,
+      "extraction_kind": "normal",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -4053,12 +4053,12 @@
     "scenario": "TS-059",
     "profile": "C",
     "facts": {
-      "coverage": "crown",
+      "coverage": "implant",
       "cause": "disease",
-      "event_day": 112,
-      "extraction_day": null,
-      "extraction_kind": null,
-      "count_this_year": 0
+      "event_day": 326,
+      "extraction_day": 280,
+      "extraction_kind": "normal",
+      "count_this_year": 2
     },
     "profiles_disagree": false,
     "expected": "감액지급",
@@ -4077,11 +4077,11 @@
     "profile": "A",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 694,
-      "extraction_day": 569,
+      "cause": "accident",
+      "event_day": 206,
+      "extraction_day": 110,
       "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "count_this_year": 1
     },
     "profiles_disagree": true,
     "expected": "감액지급",
@@ -4089,7 +4089,7 @@
     "expected_reason": "reduced",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -4100,19 +4100,19 @@
     "profile": "B",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 694,
-      "extraction_day": 569,
+      "cause": "accident",
+      "event_day": 206,
+      "extraction_day": 110,
       "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "count_this_year": 1
     },
     "profiles_disagree": true,
-    "expected": "감액지급",
-    "expected_ratio": 0.5,
-    "expected_reason": "reduced",
+    "expected": "지급",
+    "expected_ratio": 1.0,
+    "expected_reason": "none",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   },
@@ -4123,11 +4123,11 @@
     "profile": "C",
     "facts": {
       "coverage": "bridge",
-      "cause": "disease",
-      "event_day": 694,
-      "extraction_day": 569,
+      "cause": "accident",
+      "event_day": 206,
+      "extraction_day": 110,
       "extraction_kind": "wisdom",
-      "count_this_year": 0
+      "count_this_year": 1
     },
     "profiles_disagree": true,
     "expected": "부지급",
@@ -4135,7 +4135,7 @@
     "expected_reason": "excluded_kind",
     "all_profiles_expected": {
       "A": "감액지급",
-      "B": "감액지급",
+      "B": "지급",
       "C": "부지급"
     }
   }

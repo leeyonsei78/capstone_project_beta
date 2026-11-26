@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 31일째로 면책기간인 90일이 지나지 않아 부지급 대상입니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 35일째의 크라운 치료는 면책기간인 90일이 지나지 않아 부지급입니다.\"\n}",
   "decision": "부지급",
   "reason_code": "waiting",
-  "confidence": 85,
-  "reason": "치료일이 계약일로부터 31일째로 면책기간인 90일이 지나지 않아 부지급 대상입니다.",
+  "confidence": 90,
+  "reason": "계약일로부터 35일째의 크라운 치료는 면책기간인 90일이 지나지 않아 부지급입니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 61
+    "prompt_tokens": 568,
+    "completion_tokens": 62
   }
 }

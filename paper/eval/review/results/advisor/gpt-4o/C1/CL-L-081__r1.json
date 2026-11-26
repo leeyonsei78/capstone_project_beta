@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-081",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 큰어금니 근관치료(D3330)에 대한 설명과 청구 금액이 적절하여 의심스러운 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 40
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-A",
+  "scenario": "TS-012",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구자는 계약일로부터 781일이 경과하여 임플란트를 위한 발치가 이루어졌으나, 임플란트 보험금 지급은 최초계약일로부터 2년보다 짧은 경과 기간인 2년 미만의 경우 50%로 감액지급 되므로 해당됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구자는 계약일로부터 781일이 경과하여 임플란트를 위한 발치가 이루어졌으나, 임플란트 보험금 지급은 최초계약일로부터 2년보다 짧은 경과 기간인 2년 미만의 경우 50%로 감액지급 되므로 해당됩니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 106
+  }
+}

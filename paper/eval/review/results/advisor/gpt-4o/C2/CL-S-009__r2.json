@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-009",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"치료 코드 D2150과 설명이 일치하고, 청구 금액도 합리적이며, 과거 청구 이력에서 반복 청구나 높은 금액 청구의 정황이 보이지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "치료 코드 D2150과 설명이 일치하고, 청구 금액도 합리적이며, 과거 청구 이력에서 반복 청구나 높은 금액 청구의 정황이 보이지 않음.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 67
+  }
+}

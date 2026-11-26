@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-009-B",
+  "scenario": "TS-009",
+  "profile": "B",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트 치료가 면책기간(180일)을 초과하지 않았습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "임플란트 치료가 면책기간(180일)을 초과하지 않았습니다.",
+  "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 59
+  }
+}

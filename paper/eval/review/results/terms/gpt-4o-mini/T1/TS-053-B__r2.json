@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"브릿지는 면책기간인 180일이 지나지 않아 보장받을 수 없습니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"계약 후 730일 미만에 해당하여 이미 지급된 3건의 임플란트 청구로 인해 부지급 결정됨.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 100,
-  "reason": "브릿지는 면책기간인 180일이 지나지 않아 보장받을 수 없습니다.",
+  "reason_code": "annual_cap",
+  "confidence": 90,
+  "reason": "계약 후 730일 미만에 해당하여 이미 지급된 3건의 임플란트 청구로 인해 부지급 결정됨.",
   "usage": {
-    "prompt_tokens": 570,
-    "completion_tokens": 53
+    "prompt_tokens": 579,
+    "completion_tokens": 64
   }
 }

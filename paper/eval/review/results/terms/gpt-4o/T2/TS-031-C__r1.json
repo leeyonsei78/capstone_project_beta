@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-031-C",
+  "scenario": "TS-031",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"발치는 재해로 인한 것이기 때문에 감액하지 않고 100% 지급 대상입니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "발치는 재해로 인한 것이기 때문에 감액하지 않고 100% 지급 대상입니다.",
+  "usage": {
+    "prompt_tokens": 1070,
+    "completion_tokens": 51
+  }
+}

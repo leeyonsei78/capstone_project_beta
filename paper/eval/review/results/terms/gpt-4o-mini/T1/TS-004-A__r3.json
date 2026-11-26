@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지 치료가 계약일로부터 730일 미만이므로 50%만 지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 90일이 지나야 질병에 대한 보장이 이루어지므로, 본 청구는 부지급으로 판단됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 90,
-  "reason": "브릿지 치료가 계약일로부터 730일 미만이므로 50%만 지급됩니다.",
+  "reason": "계약일로부터 90일이 지나야 질병에 대한 보장이 이루어지므로, 본 청구는 부지급으로 판단됩니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 56
+    "prompt_tokens": 621,
+    "completion_tokens": 64
   }
 }

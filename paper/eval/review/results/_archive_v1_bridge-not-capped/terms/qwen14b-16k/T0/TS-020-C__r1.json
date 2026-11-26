@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-020-C",
+  "scenario": "TS-020",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 3건의 임플란트 치료가 지급된 상태로, 보험 약관에 따라 같은 담보의 건수 한도가 초과되어 부지급이 필요합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 3건의 임플란트 치료가 지급된 상태로, 보험 약관에 따라 같은 담보의 건수 한도가 초과되어 부지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 89
+  }
+}

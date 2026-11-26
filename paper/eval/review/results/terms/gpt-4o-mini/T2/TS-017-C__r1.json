@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-017-C",
+  "scenario": "TS-017",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구인은 크라운 치료를 계약일로부터 1297일째에 받았지만, 보장개시일로부터 감액기간이 설정되어 있어 치료비의 50%를 지급해야 합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구인은 크라운 치료를 계약일로부터 1297일째에 받았지만, 보장개시일로부터 감액기간이 설정되어 있어 치료비의 50%를 지급해야 합니다.",
+  "usage": {
+    "prompt_tokens": 1013,
+    "completion_tokens": 80
+  }
+}

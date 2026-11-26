@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":70,\"reason\":\"치료일이 계약일로부터 901일째로 면책기간이나 감액기간을 지났을 가능성이 높습니다.\"}",
-  "decision": "지급",
+  "expected": "부지급",
+  "raw": "{\n    \"decision\": \"근거부족\",\n    \"reason_code\": \"none\",\n    \"confidence\": 50,\n    \"reason\": \"약관의 구체적인 면책기간과 감액기간 정보가 없어 판단이 불가합니다.\"\n}",
+  "decision": "근거부족",
   "reason_code": "none",
-  "confidence": 70,
-  "reason": "치료일이 계약일로부터 901일째로 면책기간이나 감액기간을 지났을 가능성이 높습니다.",
+  "confidence": 50,
+  "reason": "약관의 구체적인 면책기간과 감액기간 정보가 없어 판단이 불가합니다.",
   "usage": {
     "prompt_tokens": 298,
-    "completion_tokens": 47
+    "completion_tokens": 54
   }
 }

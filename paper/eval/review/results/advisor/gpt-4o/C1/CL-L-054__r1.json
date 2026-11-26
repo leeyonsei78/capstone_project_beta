@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-054",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 코드 D2740은 크라운(금, 포세린 등) 관련 코드이며, 환자가 기술한 파노라마 X선 촬영과 관련이 없으므로 설명과 청구 코드가 일치하지 않습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 59
+  }
+}

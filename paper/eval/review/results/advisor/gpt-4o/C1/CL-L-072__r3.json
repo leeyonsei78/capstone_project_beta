@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-072",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 초기 응급 진료 청구로 보이며, 환자의 과거 이력이 적고 설명이 치료 코드와 일치합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 36
+  }
+}

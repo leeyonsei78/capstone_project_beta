@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-043",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A3\",\"reason\":\"청구 금액이 D0120 치료 코드의 통상 상한을 초과한 것으로 보임.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A3",
+  "reason": "청구 금액이 D0120 치료 코드의 통상 상한을 초과한 것으로 보임.",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 42
+  }
+}

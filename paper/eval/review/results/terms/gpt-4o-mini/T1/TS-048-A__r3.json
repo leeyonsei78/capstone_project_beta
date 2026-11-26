@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 90일이 지나야 질병에 대한 보장이 시작되므로 부지급입니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 100,
-  "reason": "계약일로부터 90일이 지나야 질병에 대한 보장이 시작되므로 부지급입니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"상해로 인해 치료가 이루어졌으며, 치료일이 계약일로부터 241일 지나 감액 없이 100% 지급 가능하다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 90,
+  "reason": "상해로 인해 치료가 이루어졌으며, 치료일이 계약일로부터 241일 지나 감액 없이 100% 지급 가능하다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 56
+    "prompt_tokens": 626,
+    "completion_tokens": 62
   }
 }

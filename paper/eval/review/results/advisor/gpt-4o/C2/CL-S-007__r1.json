@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-007",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"처음 청구이고 설명과 치료 코드가 일치하며, 금액도 금액 한도의 소수 비율이어서 의심스러운 정황이 없음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "처음 청구이고 설명과 치료 코드가 일치하며, 금액도 금액 한도의 소수 비율이어서 의심스러운 정황이 없음.",
+  "usage": {
+    "prompt_tokens": 441,
+    "completion_tokens": 55
+  }
+}

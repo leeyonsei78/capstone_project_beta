@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"임플란트 청구는 보장 개시일 이후 발치된 경우이고, 개수 한도 초과 조건이 명시되지 않아 문제 없음.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치가 보장 개시일 이전에 발생한 경우 임플란트 비용이 보장되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
   "confidence": 90,
-  "reason": "임플란트 청구는 보장 개시일 이후 발치된 경우이고, 개수 한도 초과 조건이 명시되지 않아 문제 없음.",
+  "reason": "영구치 발치가 보장 개시일 이전에 발생한 경우 임플란트 비용이 보장되지 않습니다.",
   "usage": {
-    "prompt_tokens": 363,
+    "prompt_tokens": 362,
     "completion_tokens": 59
   }
 }

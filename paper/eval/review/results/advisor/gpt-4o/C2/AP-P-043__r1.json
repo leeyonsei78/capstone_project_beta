@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-043",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약자는 첫 신청이며 선택한 담보와 조건에 특이사항이 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자는 첫 신청이며 선택한 담보와 조건에 특이사항이 없습니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 38
+  }
+}

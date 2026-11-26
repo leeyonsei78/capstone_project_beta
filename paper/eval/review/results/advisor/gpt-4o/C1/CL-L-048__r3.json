@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-048",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 설명된 치료와 청구된 치료 코드 D2740(크라운) 간의 불일치가 있습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 375,
+    "completion_tokens": 33
+  }
+}

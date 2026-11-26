@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 90, \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 3건으로, 개수 한도를 초과하였습니다.\" }",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 3건으로, 개수 한도를 초과하였습니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 80,\n  \"reason\": \"치료가 감액기간 중에 이루어졌습니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 80,
+  "reason": "치료가 감액기간 중에 이루어졌습니다.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 55
+    "prompt_tokens": 343,
+    "completion_tokens": 46
   }
 }

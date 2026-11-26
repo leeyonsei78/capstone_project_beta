@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-047",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 최초 신청으로 과거 이력에 문제 없으며, 위험점수가 낮고 만기환급 조건이 유리합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 34
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-005",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 및 설명, 청구 금액이 통상적인 범위 내에 있으며 첫 청구임.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 및 설명, 청구 금액이 통상적인 범위 내에 있으며 첫 청구임.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 43
+  }
+}

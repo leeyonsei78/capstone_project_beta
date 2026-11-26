@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 90,\n    \"reason\": \"계약일로부터 334일째에 발생한 치료로, 면책기간이나 보장개시일 이전은 아닌 것으로 보이며, 정보상으로는 다른 문제점이 확인되지 않습니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 90,
-  "reason": "계약일로부터 334일째에 발생한 치료로, 면책기간이나 보장개시일 이전은 아닌 것으로 보이며, 정보상으로는 다른 문제점이 확인되지 않습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 95,\n  \"reason\": \"이미 같은 연도에 3건의 임플란트가 지급되어 개수 한도를 초과했을 가능성이 높습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 95,
+  "reason": "이미 같은 연도에 3건의 임플란트가 지급되어 개수 한도를 초과했을 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 73
+    "prompt_tokens": 351,
+    "completion_tokens": 61
   }
 }

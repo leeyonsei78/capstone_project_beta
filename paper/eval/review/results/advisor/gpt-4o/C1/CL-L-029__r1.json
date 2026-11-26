@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-029",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 청구된 치료 코드 D8080은 치아 교정 장치 부착 및 교정 진행에 합당하며, 설명과 청구 코드가 일치합니다. 이에 대한 과거 이력이 없으며, 보장한도 내의 비율로 청구되었습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 66
+  }
+}

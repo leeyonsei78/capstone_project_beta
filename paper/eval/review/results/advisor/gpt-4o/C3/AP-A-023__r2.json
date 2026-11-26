@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-023",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약자의 나이와 보장 한도, 그리고 선택 담보 개수가 모두 정상 범위에 있으며, 과거 청약 이력이 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자의 나이와 보장 한도, 그리고 선택 담보 개수가 모두 정상 범위에 있으며, 과거 청약 이력이 없습니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 51
+  }
+}

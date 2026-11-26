@@ -1,0 +1,11 @@
+{
+  "pid": 21328,
+  "started_at_utc": "2026-11-17T13:35:20.164637+00:00",
+  "state": "smoke",
+  "completed": 0,
+  "planned": 1080,
+  "model": "deepseek-r1-16k:latest",
+  "condition": "T2",
+  "case_id": "TS-001-A",
+  "updated_at_utc": "2026-11-17T13:35:21.629445+00:00"
+}

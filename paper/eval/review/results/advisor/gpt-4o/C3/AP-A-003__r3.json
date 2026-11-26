@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-003",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약 내용에 특별한 문제점이 없고 과거 청약 이력도 없으므로 정상 처리 가능합니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약 내용에 특별한 문제점이 없고 과거 청약 이력도 없으므로 정상 처리 가능합니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 44
+  }
+}

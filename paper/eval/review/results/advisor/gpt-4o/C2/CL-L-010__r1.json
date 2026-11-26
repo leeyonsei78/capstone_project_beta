@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-010",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치주 소파술에 대한 설명과 치료 코드가 일치하며 청구 금액도 적절하여 문제 없어 보입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치주 소파술에 대한 설명과 치료 코드가 일치하며 청구 금액도 적절하여 문제 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 47
+  }
+}

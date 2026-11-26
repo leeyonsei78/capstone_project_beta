@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-027",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청구 금액과 잇몸 치료에 대한 설명이 일치하며, 과거 청구 이력과도 문제 없이 연결됩니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청구 금액과 잇몸 치료에 대한 설명이 일치하며, 과거 청구 이력과도 문제 없이 연결됩니다.",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 49
+  }
+}

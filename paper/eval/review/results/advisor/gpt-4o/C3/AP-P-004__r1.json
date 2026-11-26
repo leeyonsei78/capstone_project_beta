@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-004",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약자가 과거 청약 이력이 없고 일반적인 수준의 보험료 및 보장 한도를 설정했습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자가 과거 청약 이력이 없고 일반적인 수준의 보험료 및 보장 한도를 설정했습니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 44
+  }
+}

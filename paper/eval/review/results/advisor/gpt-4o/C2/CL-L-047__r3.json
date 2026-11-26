@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-047",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D7240은 사랑니 발치 코드를 의미하나 설명은 근관치료와 일치하지 않음.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7240은 사랑니 발치 코드를 의미하나 설명은 근관치료와 일치하지 않음.",
+  "usage": {
+    "prompt_tokens": 443,
+    "completion_tokens": 60
+  }
+}

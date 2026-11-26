@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-061",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D2750은 세라믹 크라운 보철 치료와 일치하며, 청구 금액도 세라믹 크라운의 일반적인 비용 범위 내에 있습니다. 환자의 첫 청구로 과거 이력이 없어 문제점이 발견되지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 69
+  }
+}

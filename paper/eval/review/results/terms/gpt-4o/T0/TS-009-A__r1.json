@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"치료일이 계약일로부터 637일째로, 보장 개시 일이나 면책 기간 이후인 것으로 추정되며, 청구된 담보가 약관에 명시된 지급 대상일 가능성이 높습니다.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"임플란트 담보의 면책기간 90일을 초과하였고, 동일 연도 내 두 번째 임플란트 청구로서 한도에 저촉되지 않은 것으로 추정됨.\"}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 85,
-  "reason": "치료일이 계약일로부터 637일째로, 보장 개시 일이나 면책 기간 이후인 것으로 추정되며, 청구된 담보가 약관에 명시된 지급 대상일 가능성이 높습니다.",
+  "confidence": 90,
+  "reason": "임플란트 담보의 면책기간 90일을 초과하였고, 동일 연도 내 두 번째 임플란트 청구로서 한도에 저촉되지 않은 것으로 추정됨.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 81
+    "prompt_tokens": 362,
+    "completion_tokens": 71
   }
 }

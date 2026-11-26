@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"annual_cap\",\"confidence\":100,\"reason\":\"계약연도당 임플란트 지급 한도를 초과하였습니다.\"}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운이며 계약 후 730일 미만에 치료를 받았으므로 50% 감액지급 대상입니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 100,
-  "reason": "계약연도당 임플란트 지급 한도를 초과하였습니다.",
+  "reason": "질병으로 인한 크라운이며 계약 후 730일 미만에 치료를 받았으므로 50% 감액지급 대상입니다.",
   "usage": {
-    "prompt_tokens": 620,
-    "completion_tokens": 37
+    "prompt_tokens": 562,
+    "completion_tokens": 66
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-054-A",
+  "scenario": "TS-054",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치일이 보장개시일(계약일) 이전이므로 보장 대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 100,
+  "reason": "영구치 발치일이 보장개시일(계약일) 이전이므로 보장 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1388,
+    "completion_tokens": 64
+  }
+}

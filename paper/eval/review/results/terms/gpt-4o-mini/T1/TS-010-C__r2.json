@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치일이 계약일로부터 290일째로서, 면책이 종료된 이후 발치하였지만, 면책 종료 이전에 영구치를 발치한 경우 부지급됩니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"영구치를 계약일로부터 1일째에 발치하여 보장개시일 이전 발치에 해당한다.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
+  "reason_code": "pre_start",
   "confidence": 90,
-  "reason": "영구치 발치일이 계약일로부터 290일째로서, 면책이 종료된 이후 발치하였지만, 면책 종료 이전에 영구치를 발치한 경우 부지급됩니다.",
+  "reason": "영구치를 계약일로부터 1일째에 발치하여 보장개시일 이전 발치에 해당한다.",
   "usage": {
-    "prompt_tokens": 626,
-    "completion_tokens": 79
+    "prompt_tokens": 609,
+    "completion_tokens": 59
   }
 }

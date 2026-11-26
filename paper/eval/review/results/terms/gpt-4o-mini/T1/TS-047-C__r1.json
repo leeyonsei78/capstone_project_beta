@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 90일이 지나지 않아 질병으로 인한 치료는 보장되지 않습니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"사랑니 발치로 인해 브릿지 지급이 제외됩니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 100,
-  "reason": "계약일로부터 90일이 지나지 않아 질병으로 인한 치료는 보장되지 않습니다.",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "사랑니 발치로 인해 브릿지 지급이 제외됩니다.",
   "usage": {
-    "prompt_tokens": 562,
-    "completion_tokens": 55
+    "prompt_tokens": 614,
+    "completion_tokens": 47
   }
 }

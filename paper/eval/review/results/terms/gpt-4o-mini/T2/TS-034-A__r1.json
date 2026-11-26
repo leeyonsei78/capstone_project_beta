@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-034-A",
+  "scenario": "TS-034",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 246일째로 보장개시일이 경과하였으나, 임플란트 치료는 계약 연도에 이미 3건이 지급되어 감액 지급에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 246일째로 보장개시일이 경과하였으나, 임플란트 치료는 계약 연도에 이미 3건이 지급되어 감액 지급에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 83
+  }
+}

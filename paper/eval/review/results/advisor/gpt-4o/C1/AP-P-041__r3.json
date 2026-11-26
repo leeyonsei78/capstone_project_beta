@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-041",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 과거 청약 이력이 없고, 선택 담보 개수도 적절하며 현재 심사 기준에서 벗어나지 않기 때문입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 359,
+    "completion_tokens": 39
+  }
+}

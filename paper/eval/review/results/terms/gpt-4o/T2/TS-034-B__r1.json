@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-034-B",
+  "scenario": "TS-034",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 95,\n  \"reason\": \"동일한 계약연도에 이미 임플란트 보장 한도인 3건이 지급되었음.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 95,
+  "reason": "동일한 계약연도에 이미 임플란트 보장 한도인 3건이 지급되었음.",
+  "usage": {
+    "prompt_tokens": 991,
+    "completion_tokens": 58
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-035",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 설명이 치료 코드 D2160에 부합하며, 청구 금액도 비정상적으로 높지 않습니다. 과거 청구 이력 또한 문제 없이 처리된 기록이 있습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 46
+  }
+}

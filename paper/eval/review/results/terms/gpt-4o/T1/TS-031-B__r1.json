@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 730일 미만이라 연도당 3개 한도가 있으며, 2개째 청구라서 한도에 문제가 없고, 상해로 인한 브릿지 시술에는 감액이 적용되지 않습니다.\"\n}",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"상해로 인한 임플란트 청구이며 면책기간이나 감액조건에 해당되지 않고, 이번 계약연도 개수 한도를 초과하지 않았습니다.\"}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 100,
-  "reason": "계약일로부터 730일 미만이라 연도당 3개 한도가 있으며, 2개째 청구라서 한도에 문제가 없고, 상해로 인한 브릿지 시술에는 감액이 적용되지 않습니다.",
+  "reason": "상해로 인한 임플란트 청구이며 면책기간이나 감액조건에 해당되지 않고, 이번 계약연도 개수 한도를 초과하지 않았습니다.",
   "usage": {
-    "prompt_tokens": 575,
-    "completion_tokens": 84
+    "prompt_tokens": 577,
+    "completion_tokens": 56
   }
 }

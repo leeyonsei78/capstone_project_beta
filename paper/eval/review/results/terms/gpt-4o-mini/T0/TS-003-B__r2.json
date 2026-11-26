@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"청구인은 계약 연도에 이미 지급된 같은 담보 건수가 4건으로, 상한선을 초과하여 감액지급이 필요합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "청구인은 계약 연도에 이미 지급된 같은 담보 건수가 4건으로, 상한선을 초과하여 감액지급이 필요합니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"청구된 임플란트 치료가 교정 목적의 발치 후 이루어졌으므로 보장되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 80,
+  "reason": "청구된 임플란트 치료가 교정 목적의 발치 후 이루어졌으므로 보장되지 않습니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 67
+    "prompt_tokens": 351,
+    "completion_tokens": 58
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-008",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"U3\",\"reason\":\"단기 만기와 고환급의 선택 담보 이용.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "U3",
+  "reason": "단기 만기와 고환급의 선택 담보 이용.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 33
+  }
+}

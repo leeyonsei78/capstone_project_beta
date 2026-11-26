@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-048",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 코드 D2740은 단일 크라운과 관련 있으나 환자 설명은 치과 스케일링과 구강 위생 교육에 관한 것으로 코드와 설명이 일치하지 않습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 375,
+    "completion_tokens": 53
+  }
+}

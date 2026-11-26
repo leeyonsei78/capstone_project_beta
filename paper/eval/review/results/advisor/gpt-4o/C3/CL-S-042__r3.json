@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-042",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D7210은 발치와 관련된 코드인데 설명은 충치 치료를 나타내어 불일치함.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7210은 발치와 관련된 코드인데 설명은 충치 치료를 나타내어 불일치함.",
+  "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 59
+  }
+}

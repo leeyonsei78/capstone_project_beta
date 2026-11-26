@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-008",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약이 첫 신청이고 특이사항이 없으며 보장 한도나 선택 담보 수가 과다하지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약이 첫 신청이고 특이사항이 없으며 보장 한도나 선택 담보 수가 과다하지 않음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 47
+  }
+}

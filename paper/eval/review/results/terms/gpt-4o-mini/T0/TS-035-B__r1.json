@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"제공된 정보만으로는 청구의 적합성을 판단할 근거가 부족합니다.\"\n}",
-  "decision": "근거부족",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"사랑니 발치 후 임플란트 치료가 계약일로부터 충분한 시간 경과 후 이루어졌으며, 이번 계약연도에 지급된 같은 담보 건수가 없으므로 지급이 가능하다.\"\n}",
+  "decision": "지급",
   "reason_code": "none",
-  "confidence": 50,
-  "reason": "제공된 정보만으로는 청구의 적합성을 판단할 근거가 부족합니다.",
+  "confidence": 85,
+  "reason": "사랑니 발치 후 임플란트 치료가 계약일로부터 충분한 시간 경과 후 이루어졌으며, 이번 계약연도에 지급된 같은 담보 건수가 없으므로 지급이 가능하다.",
   "usage": {
-    "prompt_tokens": 339,
-    "completion_tokens": 53
+    "prompt_tokens": 346,
+    "completion_tokens": 77
   }
 }

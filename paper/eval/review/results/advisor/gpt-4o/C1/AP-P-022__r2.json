@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-022",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 청약자가 첫 신청이며, 리스크 점수가 0으로 양호하고 선택 담보 개수도 과도하지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 35
+  }
+}

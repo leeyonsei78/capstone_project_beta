@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"excluded_kind\",\"confidence\":100,\"reason\":\"사랑니 발치는 지급 제외 사유입니다.\"}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 4건의 임플란트 지급이 이루어져 개수 한도를 초과합니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "사랑니 발치는 지급 제외 사유입니다.",
+  "reason": "이번 계약연도에 이미 4건의 임플란트 지급이 이루어져 개수 한도를 초과합니다.",
   "usage": {
-    "prompt_tokens": 610,
-    "completion_tokens": 31
+    "prompt_tokens": 626,
+    "completion_tokens": 59
   }
 }

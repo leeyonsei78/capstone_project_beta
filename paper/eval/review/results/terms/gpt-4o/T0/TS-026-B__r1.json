@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 95, \"reason\": \"영구치 발치가 계약일로부터 1일째로 보장개시일 이전에 발생하여 부지급 대상입니다.\"}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 95,
-  "reason": "영구치 발치가 계약일로부터 1일째로 보장개시일 이전에 발생하여 부지급 대상입니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 527일째로 충분히 경과하여 면책기간과 보장개시일의 영향을 받지 않으며, 약관의 구체적인 제한 내용이 없어 문제가 없다고 판단됩니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 527일째로 충분히 경과하여 면책기간과 보장개시일의 영향을 받지 않으며, 약관의 구체적인 제한 내용이 없어 문제가 없다고 판단됩니다.",
   "usage": {
-    "prompt_tokens": 356,
-    "completion_tokens": 57
+    "prompt_tokens": 298,
+    "completion_tokens": 80
   }
 }

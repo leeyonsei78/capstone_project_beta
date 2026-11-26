@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-027",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A5\",\"reason\":\"가입 직후 고액 청구 기록과 잔여 한도가 높음에도 금액이 낮지 않음.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A5",
+  "reason": "가입 직후 고액 청구 기록과 잔여 한도가 높음에도 금액이 낮지 않음.",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 44
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-006-A",
+  "scenario": "TS-006",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"질병으로 인한 임플란트 보장은 계약일로부터 90일 이후에 시작되며, 현재 74일째로 면책기간에 해당됩니다.\"}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "질병으로 인한 임플란트 보장은 계약일로부터 90일 이후에 시작되며, 현재 74일째로 면책기간에 해당됩니다.",
+  "usage": {
+    "prompt_tokens": 1253,
+    "completion_tokens": 63
+  }
+}

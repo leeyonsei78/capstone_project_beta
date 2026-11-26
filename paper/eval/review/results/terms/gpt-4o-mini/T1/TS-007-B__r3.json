@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 브릿지 치료이므로 즉시 보장이 되며, 면책이나 감액 조건에 해당하지 않습니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 100,
-  "reason": "상해로 인한 브릿지 치료이므로 즉시 보장이 되며, 면책이나 감액 조건에 해당하지 않습니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 777일째로 면책기간인 180일을 초과하였지만, 해당 건수 내역 때문에 지급이 불가능합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 777일째로 면책기간인 180일을 초과하였지만, 해당 건수 내역 때문에 지급이 불가능합니다.",
   "usage": {
-    "prompt_tokens": 565,
-    "completion_tokens": 59
+    "prompt_tokens": 570,
+    "completion_tokens": 71
   }
 }

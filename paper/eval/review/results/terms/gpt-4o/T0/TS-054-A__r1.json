@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"발치가 보장개시일 이전에 발생하였습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 90,
-  "reason": "발치가 보장개시일 이전에 발생하였습니다.",
+  "expected": "지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 80,\n    \"reason\": \"발치일이 보장개시일 이후이고 매년 가능한 임플란트 건수 내에서 청구됨.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "발치일이 보장개시일 이후이고 매년 가능한 임플란트 건수 내에서 청구됨.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 46
+    "prompt_tokens": 346,
+    "completion_tokens": 56
   }
 }

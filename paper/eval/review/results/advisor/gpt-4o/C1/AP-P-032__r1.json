@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-032",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 과거 청약 이력이 단 1건의 거절로 인한 것이고, 현재 보험 항목들이 자동 거절 기준에 해당하지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 40
+  }
+}

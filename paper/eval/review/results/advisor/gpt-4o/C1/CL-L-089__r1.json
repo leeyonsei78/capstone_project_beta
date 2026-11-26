@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-089",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 코드 D4341은 치은판막 소파술로, 도재 크라운과 관련이 없어 설명과 코드가 불일치합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 371,
+    "completion_tokens": 43
+  }
+}

@@ -28,7 +28,7 @@ BOOT = 400
 def load_rows(model, cases):
     out = defaultdict(list)           # cond -> rows
     for cond in ("C1", "C2", "C3"):
-        d = RESULTS / "advisor" / model.replace("/", "-") / f"{cond}_cx"
+        d = RESULTS / "advisor" / model.replace("/", "-").replace(":", "-") / f"{cond}_cx"
         if not d.is_dir():
             continue
         for f in sorted(d.glob("*.json")):

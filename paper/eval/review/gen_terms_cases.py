@@ -65,7 +65,13 @@ def generate(seed=SEED, n=60):
     for _ in range(3000):
         s = draw_scenario(rng)
         o = outcomes(s)
-        pool.append((s, o, len({r for r, _ in o.values()}) > 1))
+        # Disagreement must be on the DECISION LABEL (what the model is actually asked for: 지급/감액지급/
+        # 부지급), not the raw ratio -- profile A's bridge ceiling introduces a .25 ratio that maps to the
+        # same "감액지급" label as everyone else's .5, so two profiles can have different ratios but the
+        # same label (not a real test of clause-reading) or vice versa is not possible here, but comparing
+        # ratios directly would wrongly flag the .25-vs-.5 case as "disagree" when the model cannot express
+        # that distinction anyway.
+        pool.append((s, o, len({TP.DECISION_OF_RATIO[r] for r, _ in o.values()}) > 1))
     dis = [x for x in pool if x[2]]
     agree = [x for x in pool if not x[2]]
     rng.shuffle(dis)

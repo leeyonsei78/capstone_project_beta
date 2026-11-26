@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-056",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 70,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D2160은 주로 봉합에 해당하는 코드로 파노라마 사진 촬영 설명과 일치하지 않습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 70,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2160은 주로 봉합에 해당하는 코드로 파노라마 사진 촬영 설명과 일치하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 60
+  }
+}

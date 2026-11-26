@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-024",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 첫 신청이고 특별한 리스크 요소가 없어 보입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 18
+  }
+}

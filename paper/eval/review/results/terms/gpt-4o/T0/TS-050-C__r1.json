@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"보장 개시일을 이미 지나갔고 발치시기도 적법하며, 같은 연도 내 지급 건수 제한에 도달하지 않았습니다.\"\n}",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 80,\n    \"reason\": \"치료일이 계약일로부터 327일째로 면책기간이 지났고, 연간 브릿지 한도 초과로 제시된 정보가 없습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 80,
-  "reason": "보장 개시일을 이미 지나갔고 발치시기도 적법하며, 같은 연도 내 지급 건수 제한에 도달하지 않았습니다.",
+  "reason": "치료일이 계약일로부터 327일째로 면책기간이 지났고, 연간 브릿지 한도 초과로 제시된 정보가 없습니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 64
+    "prompt_tokens": 345,
+    "completion_tokens": 68
   }
 }

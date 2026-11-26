@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 144일째로 면책기간인 90일이 지나지 않아 부지급됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 115일째인 상태에서 질병으로 인한 크라운 치료는 면책기간인 90일이 지나지 않아 부지급입니다.\"\n}",
   "decision": "부지급",
   "reason_code": "waiting",
-  "confidence": 90,
-  "reason": "치료일이 계약일로부터 144일째로 면책기간인 90일이 지나지 않아 부지급됩니다.",
+  "confidence": 100,
+  "reason": "치료일이 계약일로부터 115일째인 상태에서 질병으로 인한 크라운 치료는 면책기간인 90일이 지나지 않아 부지급입니다.",
   "usage": {
     "prompt_tokens": 519,
-    "completion_tokens": 60
+    "completion_tokens": 72
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-031-A",
+  "scenario": "TS-031",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구가 계약일로부터 200일째로 보장개시일이 지난 후이지만, 올바른 지급률은 50%입니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구가 계약일로부터 200일째로 보장개시일이 지난 후이지만, 올바른 지급률은 50%입니다.",
+  "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 67
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"계약일로부터 326일째 치료로 면책기간이 이미 지나지 않았으나, 영구치 발치일이 계약일로부터 277일째로 교합이 아직 완료되지 않아 감액 지급이 필요합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "waiting",
-  "confidence": 80,
-  "reason": "계약일로부터 326일째 치료로 면책기간이 이미 지나지 않았으나, 영구치 발치일이 계약일로부터 277일째로 교합이 아직 완료되지 않아 감액 지급이 필요합니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 781일째로 면책기간이 지났고, 영구치 발치 사유도 충치·잇몸질환으로 보험 약관에 적합하다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 781일째로 면책기간이 지났고, 영구치 발치 사유도 충치·잇몸질환으로 보험 약관에 적합하다.",
   "usage": {
-    "prompt_tokens": 350,
-    "completion_tokens": 84
+    "prompt_tokens": 362,
+    "completion_tokens": 76
   }
 }

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 80,\n  \"reason\": \"치료가 계약일로부터 23일째에 이루어졌으므로 감액기간에 해당될 가능성이 높습니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
-  "confidence": 80,
-  "reason": "치료가 계약일로부터 23일째에 이루어졌으므로 감액기간에 해당될 가능성이 높습니다.",
+  "expected": "지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"치료일이 보장개시일을 넘었고, 발치일이 면책기간 이후며, 동일 계약연도 내 임플란트 지급 건수 한도를 초과하지 않았습니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "치료일이 보장개시일을 넘었고, 발치일이 면책기간 이후며, 동일 계약연도 내 임플란트 지급 건수 한도를 초과하지 않았습니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 61
+    "prompt_tokens": 356,
+    "completion_tokens": 74
   }
 }

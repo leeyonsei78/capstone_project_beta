@@ -1,0 +1,169 @@
+{
+  "created_at_utc": "2026-11-17T12:35:20.675161+00:00",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "spec": {
+    "protocol": "terms-v2-categorical-20261117",
+    "models": {
+      "deepseek-r1-16k:latest": {
+        "digest": "1e1875dac3d816b9658f0e03947127f194cc229417a02b22e7b5e814e15484d0",
+        "details": {
+          "parent_model": "deepseek-r1:8b",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "parameters": "top_p                          0.95\nnum_ctx                        16384\nstop                           \"<｜begin▁of▁sentence｜>\"\nstop                           \"<｜end▁of▁sentence｜>\"\nstop                           \"<｜User｜>\"\nstop                           \"<｜Assistant｜>\"\ntemperature                    0.6",
+        "model_info": {
+          "general.architecture": "qwen3",
+          "general.basename": "DeepSeek-R1-0528-Qwen3",
+          "general.file_type": 15,
+          "general.license": "mit",
+          "general.parameter_count": 8190735360,
+          "general.quantization_version": 2,
+          "general.size_label": "8B",
+          "general.type": "model",
+          "qwen3.attention.head_count": 32,
+          "qwen3.attention.head_count_kv": 8,
+          "qwen3.attention.key_length": 128,
+          "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+          "qwen3.attention.value_length": 128,
+          "qwen3.block_count": 36,
+          "qwen3.context_length": 131072,
+          "qwen3.embedding_length": 4096,
+          "qwen3.feed_forward_length": 12288,
+          "qwen3.rope.freq_base": 1000000,
+          "qwen3.rope.scaling.factor": 4,
+          "qwen3.rope.scaling.original_context_length": 32768,
+          "qwen3.rope.scaling.type": "yarn",
+          "tokenizer.ggml.add_bos_token": false,
+          "tokenizer.ggml.add_eos_token": false,
+          "tokenizer.ggml.bos_token_id": 151643,
+          "tokenizer.ggml.eos_token_id": 151645,
+          "tokenizer.ggml.merges": [],
+          "tokenizer.ggml.model": "gpt2",
+          "tokenizer.ggml.padding_token_id": 151645,
+          "tokenizer.ggml.pre": "qwen2",
+          "tokenizer.ggml.token_type": [],
+          "tokenizer.ggml.tokens": []
+        },
+        "template": "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% set ns = namespace(is_first=false, is_tool=false, is_output_first=true, system_prompt='', is_first_sp=true, is_last_user=false) %}{%- for message in messages %}{%- if message['role'] == 'system' %}{%- if ns.is_first_sp %}{% set ns.system_prompt = ns.system_prompt + message['content'] %}{% set ns.is_first_sp = false %}{%- else %}{% set ns.system_prompt = ns.system_prompt + '\n\n' + message['content'] %}{%- endif %}{%- endif %}{%- endfor %}{{ bos_token }}{{ ns.system_prompt }}{%- for message in messages %}{% set content = message['content'] %}{%- if message['role'] == 'user' %}{%- set ns.is_tool = false -%}{%- set ns.is_first = false -%}{%- set ns.is_last_user = true -%}{{'<｜User｜>' + content + '<｜Assistant｜>'}}{%- endif %}{%- if message['role'] == 'assistant' %}{% if '</think>' in content %}{% set content = content.split('</think>')[-1] %}{% endif %}{% endif %}{%- if message['role'] == 'assistant' and message['tool_calls'] is defined and message['tool_calls'] is not none %}{%- set ns.is_last_user = false -%}{%- if ns.is_tool %}{{'<｜tool▁outputs▁end｜>'}}{%- endif %}{%- set ns.is_first = false %}{%- set ns.is_tool = false -%}{%- set ns.is_output_first = true %}{%- for tool in message['tool_calls'] %}{%- if not ns.is_first %}{%- if content is none %}{{'<｜tool▁calls▁begin｜><｜tool▁call▁begin｜>' + tool['type'] + '<｜tool▁sep｜>' + tool['function']['name'] + '\n' + '```json' + '\n' + tool['function']['arguments'] + '\n' + '```' + '<｜tool▁call▁end｜>'}}{%- else %}{{content + '<｜tool▁calls▁begin｜><｜tool▁call▁begin｜>' + tool['type'] + '<｜tool▁sep｜>' + tool['function']['name'] + '\n' + '```json' + '\n' + tool['function']['arguments'] + '\n' + '```' + '<｜tool▁call▁end｜>'}}{%- endif %}{%- set ns.is_first = true -%}{%- else %}{{'\n' + '<｜tool▁call▁begin｜>' + tool['type'] + '<｜tool▁sep｜>' + tool['function']['name'] + '\n' + '```json' + '\n' + tool['function']['arguments'] + '\n' + '```' + '<｜tool▁call▁end｜>'}}{%- endif %}{%- endfor %}{{'<｜tool▁calls▁end｜><｜end▁of▁sentence｜>'}}{%- endif %}{%- if message['role'] == 'assistant' and (message['tool_calls'] is not defined or message['tool_calls'] is none)%}{%- set ns.is_last_user = false -%}{%- if ns.is_tool %}{{'<｜tool▁outputs▁end｜>' + content + '<｜end▁of▁sentence｜>'}}{%- set ns.is_tool = false -%}{%- else %}{{content + '<｜end▁of▁sentence｜>'}}{%- endif %}{%- endif %}{%- if message['role'] == 'tool' %}{%- set ns.is_last_user = false -%}{%- set ns.is_tool = true -%}{%- if ns.is_output_first %}{{'<｜tool▁outputs▁begin｜><｜tool▁output▁begin｜>' + content + '<｜tool▁output▁end｜>'}}{%- set ns.is_output_first = false %}{%- else %}{{'\n<｜tool▁output▁begin｜>' + content + '<｜tool▁output▁end｜>'}}{%- endif %}{%- endif %}{%- endfor -%}{% if ns.is_tool %}{{'<｜tool▁outputs▁end｜>'}}{% endif %}{% if add_generation_prompt and not ns.is_last_user and not ns.is_tool %}{{'<｜Assistant｜>'}}{% endif %}",
+        "capabilities": [
+          "tools",
+          "thinking",
+          "completion"
+        ]
+      },
+      "qwen14b-16k:latest": {
+        "digest": "d1e7c6ba5057c4e0105f35eaf2e867c96f0d02cd1e8c8e1d19e1e50b39d5e56c",
+        "details": {
+          "parent_model": "qwen2.5-coder:14b",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "14.8B",
+          "quantization_level": "Q4_K_M",
+          "runner": "llamacpp"
+        },
+        "parameters": "num_ctx                        16384\ntemperature                    0.1",
+        "model_info": {
+          "general.architecture": "qwen2",
+          "general.base_model.0.name": "Qwen2.5 Coder 14B",
+          "general.base_model.0.organization": "Qwen",
+          "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B",
+          "general.base_model.count": 1,
+          "general.basename": "Qwen2.5-Coder",
+          "general.file_type": 15,
+          "general.finetune": "Instruct",
+          "general.languages": [
+            "en"
+          ],
+          "general.license": "apache-2.0",
+          "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/main/LICENSE",
+          "general.parameter_count": 14770033664,
+          "general.quantization_version": 2,
+          "general.size_label": "14B",
+          "general.tags": [
+            "code",
+            "codeqwen",
+            "chat",
+            "qwen",
+            "qwen-coder",
+            "text-generation"
+          ],
+          "general.type": "model",
+          "qwen2.attention.head_count": 40,
+          "qwen2.attention.head_count_kv": 8,
+          "qwen2.attention.layer_norm_rms_epsilon": 1e-06,
+          "qwen2.block_count": 48,
+          "qwen2.context_length": 32768,
+          "qwen2.embedding_length": 5120,
+          "qwen2.feed_forward_length": 13824,
+          "qwen2.rope.freq_base": 1000000,
+          "tokenizer.ggml.add_bos_token": false,
+          "tokenizer.ggml.bos_token_id": 151643,
+          "tokenizer.ggml.eos_token_id": 151645,
+          "tokenizer.ggml.merges": [],
+          "tokenizer.ggml.model": "gpt2",
+          "tokenizer.ggml.padding_token_id": 151643,
+          "tokenizer.ggml.pre": "qwen2",
+          "tokenizer.ggml.token_type": [],
+          "tokenizer.ggml.tokens": []
+        },
+        "template": "{{- if .Suffix }}<|fim_prefix|>{{ .Prompt }}<|fim_suffix|>{{ .Suffix }}<|fim_middle|>\n{{- else if .Messages }}\n{{- if or .System .Tools }}<|im_start|>system\n{{- if .System }}\n{{ .System }}\n{{- end }}\n{{- if .Tools }}\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools>:\n<tools>\n{{- range .Tools }}\n{\"type\": \"function\", \"function\": {{ .Function }}}\n{{- end }}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> with NO other text. Do not include any backticks or ```json.\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>\n{{- end }}<|im_end|>\n{{ end }}\n{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 -}}\n{{- if eq .Role \"user\" }}<|im_start|>user\n{{ .Content }}<|im_end|>\n{{ else if eq .Role \"assistant\" }}<|im_start|>assistant\n{{ if .Content }}{{ .Content }}\n{{- else if .ToolCalls }}<tool_call>\n{{ range .ToolCalls }}{\"name\": \"{{ .Function.Name }}\", \"arguments\": {{ .Function.Arguments }}}\n{{ end }}</tool_call>\n{{- end }}{{ if not $last }}<|im_end|>\n{{ end }}\n{{- else if eq .Role \"tool\" }}<|im_start|>user\n<tool_response>\n{{ .Content }}\n</tool_response><|im_end|>\n{{ end }}\n{{- if and (ne .Role \"assistant\") $last }}<|im_start|>assistant\n{{ end }}\n{{- end }}\n{{- else }}\n{{- if .System }}<|im_start|>system\n{{ .System }}<|im_end|>\n{{ end }}{{ if .Prompt }}<|im_start|>user\n{{ .Prompt }}<|im_end|>\n{{ end }}<|im_start|>assistant\n{{ end }}{{ .Response }}{{ if .Response }}<|im_end|>{{ end }}",
+        "capabilities": [
+          "completion",
+          "tools",
+          "insert"
+        ]
+      }
+    },
+    "settings": {
+      "max_tokens": 4096,
+      "temperature": 0,
+      "seed": 20261117
+    },
+    "base_url": "http://127.0.0.1:11434/v1",
+    "conditions": [
+      "T0",
+      "T1",
+      "T2"
+    ],
+    "reps": 1,
+    "cases": 180,
+    "source_sha256": {
+      "advisor_metrics.py": "ac452997440b9575f5e60983a8b433db688733456e489590d461866500f214a0",
+      "counterfactual.py": "8d956c801e3cf9e003b37f513ca248726957e50e7ac604bbf9bd3f914dc22e81",
+      "deferral.py": "9149b26367ad75ca535f367f1c1a8784b62192464353c1d973ef65b11a834ee7",
+      "gen_cases.py": "0fa9325a277029feaab79321b5a7d5ced7c75b0bd361813b79fdfc5e4c4bce58",
+      "gen_complex_cases.py": "d3de2a92af7e85220ff4837483a2321da2cd370d08e35036b3890f36e19884df",
+      "gen_terms_cases.py": "b7e1f4c1afa3aec3a9d39915a1e9e22397d7dfc674f923e4bebf185040fbdf94",
+      "import_expert_labels.py": "d89773c9b830643238ad3c1a2cb9763f2c310ee92610578053aa2aaebf7b318e",
+      "import_rater_results.py": "f9e3581018021499fe8a9b6369bb78ae06b6c625233a4da208a9407f6e72f900",
+      "make_expert_template.py": "3376ab39ef50846b1ceeca785b6d55dd95766cfc5c16ba5f3136b3c2b5fa16ca",
+      "make_review_html.py": "2ea77d4df89b3aa19ae48cae770cc9689a44a93c8840c1687cddde2600315170",
+      "reliance.py": "5156f6bae0e99147241d2d8ffa0066c87c4aa902e0769d12e671d14897874831",
+      "rules_baseline.py": "f4285432e3a128f7ece03bf7595bf469be85ebf19d9921a23f67ecae9b09d69c",
+      "run_advisor.py": "66f7720adc42ef3a7630d3004b3baf51e29799989c05beef6aea2de13f6b6c8b",
+      "run_local_terms_batch.py": "107aa2ec445785f245bb2669d64d4d18712f49b5934d3813fa102f0e73cf403d",
+      "run_terms.py": "6cf1f04bf730c9f6e49af5bc6cdbd877585e2545513fa30b957324edb32653b1",
+      "score_advisor.py": "9d0b1dbabb8c5f43784edd4d115485dbaacd78012231aef07e3f557f867c84b5",
+      "score_complexity.py": "46a9958f92eb8978461ff1584b81394c684acd44004923f2e7d4ed3b4b648bea",
+      "score_terms.py": "cd3fd8113840c6ca39582e09d71d79bdef042ba6f93a3c681530a3271cf910d4",
+      "terms_profiles.py": "f1ac42b7e12a6c6b62cc34bef34d4ad2968300a2a90684e4cf0df7438d3e7806",
+      "terms_verbatim.py": "5ea07b50f0a45532628260726e4228646bf38c9db2014f1da290a683fd30c8c0",
+      "cases\\cases_terms.json": "4020ece3292a763ebd9557d566236f60f667ca0b43321f3ce61ac84f63084f52",
+      "Modelfile.deepseek-r1-16k": "155af8591390bdb5e9235c271969b7b65976fd339ef4454c59f4d21cb349fdb2"
+    },
+    "ollama_version": {
+      "version": "0.40.16"
+    }
+  }
+}

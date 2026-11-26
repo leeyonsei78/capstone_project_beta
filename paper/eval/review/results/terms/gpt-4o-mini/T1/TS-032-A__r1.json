@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"질병에 대한 면책 기간이 경과하였고, 크라운 치료일이 계약 후 365일을 초과하여 지급이 가능하다.\"\n}",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 701일이 지나서 면책기간과 감액조건을 모두 초과하므로 전액 지급됩니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 100,
-  "reason": "질병에 대한 면책 기간이 경과하였고, 크라운 치료일이 계약 후 365일을 초과하여 지급이 가능하다.",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 701일이 지나서 면책기간과 감액조건을 모두 초과하므로 전액 지급됩니다.",
   "usage": {
-    "prompt_tokens": 473,
-    "completion_tokens": 64
+    "prompt_tokens": 568,
+    "completion_tokens": 62
   }
 }

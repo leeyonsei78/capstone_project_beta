@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-010-B",
+  "scenario": "TS-010",
+  "profile": "B",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"브릿지 치료가 계약일로부터 68일째로, 180일 면책기간이 지나지 않았습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "브릿지 치료가 계약일로부터 68일째로, 180일 면책기간이 지나지 않았습니다.",
+  "usage": {
+    "prompt_tokens": 641,
+    "completion_tokens": 68
+  }
+}

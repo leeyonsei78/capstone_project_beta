@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-071",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 상기 청구는 치료 코드 D4341과 기재된 설명인 \"치주 소파술로 한쪽 잇몸 치료\"가 일치하나, 청구 금액 $884.00이 보장한도 대비 과도하게 높을 수 있어 주의가 필요합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 73
+  }
+}

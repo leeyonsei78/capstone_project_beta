@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-013",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"이전 청약 이력이 양호하고 보장 한도와 월보험료의 배수 수준이 적절하여 정상적인 신청으로 판단됩니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "이전 청약 이력이 양호하고 보장 한도와 월보험료의 배수 수준이 적절하여 정상적인 신청으로 판단됩니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 63
+  }
+}

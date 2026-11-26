@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-002",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D3310은 신경 치료와 일치하며 청구 금액도 비정상적으로 높지 않다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D3310은 신경 치료와 일치하며 청구 금액도 비정상적으로 높지 않다.",
+  "usage": {
+    "prompt_tokens": 428,
+    "completion_tokens": 47
+  }
+}

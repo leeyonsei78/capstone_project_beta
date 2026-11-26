@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-054-A",
+  "scenario": "TS-054",
+  "profile": "A",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 임플란트 치료가 면책기간을 벗어났으며, 치료일이 계약 후 730일 이상이므로 100% 지급이 가능합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "상해로 인한 임플란트 치료가 면책기간을 벗어났으며, 치료일이 계약 후 730일 이상이므로 100% 지급이 가능합니다.",
+  "usage": {
+    "prompt_tokens": 722,
+    "completion_tokens": 85
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 한도를 초과하였으므로 부지급 처리됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 70,\n  \"reason\": \"발치가 교정 및 위치 이상 목적이므로 임플란트 치료에 적용되지 않습니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 한도를 초과하였으므로 부지급 처리됩니다.",
+  "reason_code": "excluded_kind",
+  "confidence": 70,
+  "reason": "발치가 교정 및 위치 이상 목적이므로 임플란트 치료에 적용되지 않습니다.",
   "usage": {
-    "prompt_tokens": 364,
-    "completion_tokens": 59
+    "prompt_tokens": 351,
+    "completion_tokens": 53
   }
 }

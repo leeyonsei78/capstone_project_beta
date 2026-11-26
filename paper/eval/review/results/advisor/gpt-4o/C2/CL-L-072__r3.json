@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-072",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"치료 코드 D9110과 환자가 설명한 응급 진료가 일치하며 금액도 보장 한도 내에 있음.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D9110과 환자가 설명한 응급 진료가 일치하며 금액도 보장 한도 내에 있음.",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 61
+  }
+}

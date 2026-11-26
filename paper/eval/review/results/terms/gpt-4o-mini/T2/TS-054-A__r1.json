@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-054-A",
+  "scenario": "TS-054",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 525일째로 보장개시일인 2년 이상 경과하였으나, 이번 계약연도에 이미 같은 담보로 1건이 지급되어 감액지급이 필요하다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 525일째로 보장개시일인 2년 이상 경과하였으나, 이번 계약연도에 이미 같은 담보로 1건이 지급되어 감액지급이 필요하다.",
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 87
+  }
+}

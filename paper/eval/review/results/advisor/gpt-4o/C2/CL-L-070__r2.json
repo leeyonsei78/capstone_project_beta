@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-070",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청구 금액과 치료 코드 및 환자 설명이 일치하며, 과거 청구 이력이 적고 거절된 기록이 없어 의심 사유가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청구 금액과 치료 코드 및 환자 설명이 일치하며, 과거 청구 이력이 적고 거절된 기록이 없어 의심 사유가 없습니다.",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 56
+  }
+}

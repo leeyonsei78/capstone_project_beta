@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-028-B",
+  "scenario": "TS-028",
+  "profile": "B",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 4건의 임플란트가 지급되어, 계약 후 730일 미만의 임플란트 개수 한도를 초과했습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 4건의 임플란트가 지급되어, 계약 후 730일 미만의 임플란트 개수 한도를 초과했습니다.",
+  "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 82
+  }
+}

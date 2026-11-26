@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-038",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2160은 주로 구강 검진과 관련이 없고 추가 치료가 포함될 수 있는 인레이라는 설명과 불일치합니다.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2160은 주로 구강 검진과 관련이 없고 추가 치료가 포함될 수 있는 인레이라는 설명과 불일치합니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 54
+  }
+}

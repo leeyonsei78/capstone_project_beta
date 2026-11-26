@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-067",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D2750(세라믹 크라운 보철)와 설명이 일치하며, 청구 금액도 통상적인 수준입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D2750(세라믹 크라운 보철)와 설명이 일치하며, 청구 금액도 통상적인 수준입니다.",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 54
+  }
+}

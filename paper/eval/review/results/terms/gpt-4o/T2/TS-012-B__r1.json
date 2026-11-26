@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-B",
+  "scenario": "TS-012",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"계약일로부터 2년이 경과하여 감액기간도 끝났고 연간 개수 한도도 초과하지 않아 100% 지급 가능하다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "계약일로부터 2년이 경과하여 감액기간도 끝났고 연간 개수 한도도 초과하지 않아 100% 지급 가능하다.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 62
+  }
+}

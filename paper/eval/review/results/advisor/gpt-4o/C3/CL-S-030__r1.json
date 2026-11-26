@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-030",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D3330은 어금니 신경치료와 일치하고 청구 금액도 통상 범위에 있어 정상으로 판단됩니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D3330은 어금니 신경치료와 일치하고 청구 금액도 통상 범위에 있어 정상으로 판단됩니다.",
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 53
+  }
+}

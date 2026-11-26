@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-059",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 첫 청약 신청으로 과거 이력에 문제가 없으며, 위험 점수와 담보 개수도 특별히 문제가 될 요소는 아닙니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 40
+  }
+}

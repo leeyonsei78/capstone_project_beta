@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 112일째인 경우 면책기간이 발생하여 부지급 결정됩니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 2건의 임플란트 청구가 지급되어 개수 한도를 초과하였기 때문에 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
   "confidence": 85,
-  "reason": "치료일이 계약일로부터 112일째인 경우 면책기간이 발생하여 부지급 결정됩니다.",
+  "reason": "이번 계약연도에 이미 2건의 임플란트 청구가 지급되어 개수 한도를 초과하였기 때문에 감액지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 57
+    "prompt_tokens": 362,
+    "completion_tokens": 70
   }
 }

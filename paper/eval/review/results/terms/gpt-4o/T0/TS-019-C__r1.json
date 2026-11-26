@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 90, \"reason\": \"임플란트를 위한 발치가 보장개시일 이전에 이루어졌습니다.\" }",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 연간 개수 한도를 초과했습니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "pre_start",
+  "reason_code": "annual_cap",
   "confidence": 90,
-  "reason": "임플란트를 위한 발치가 보장개시일 이전에 이루어졌습니다.",
+  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 연간 개수 한도를 초과했습니다.",
   "usage": {
     "prompt_tokens": 362,
-    "completion_tokens": 48
+    "completion_tokens": 66
   }
 }

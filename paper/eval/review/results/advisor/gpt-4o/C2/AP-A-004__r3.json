@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-004",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약자는 첫 신청자이며 보장 한도가 월 보험료에 비해 과하지 않고, 선택 담보 개수와 만기가 적절합니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자는 첫 신청자이며 보장 한도가 월 보험료에 비해 과하지 않고, 선택 담보 개수와 만기가 적절합니다.",
+  "usage": {
+    "prompt_tokens": 434,
+    "completion_tokens": 52
+  }
+}

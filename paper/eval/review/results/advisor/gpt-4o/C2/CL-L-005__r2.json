@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-005",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드와 설명이 일치하며, 금액도 과도하지 않습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드와 설명이 일치하며, 금액도 과도하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 37
+  }
+}

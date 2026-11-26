@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-034",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 청구 금액과 치료 상세 설명이 치과 보철 치료에 부합하며, 과거 청구 이력이 적고 누적 지급액이 높지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 44
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 646일째 치료가 이루어져 면책기간과 감액기간에 해당하지 않으며, 연간 지급 한도 이내로 판단됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 85,
-  "reason": "계약일로부터 646일째 치료가 이루어져 면책기간과 감액기간에 해당하지 않으며, 연간 지급 한도 이내로 판단됩니다.",
+  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"pre_start\",\n    \"confidence\": 95,\n    \"reason\": \"영구치 발치가 보장개시일 이전에 발생하여 지급 제외 대상입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 95,
+  "reason": "영구치 발치가 보장개시일 이전에 발생하여 지급 제외 대상입니다.",
   "usage": {
-    "prompt_tokens": 351,
-    "completion_tokens": 68
+    "prompt_tokens": 362,
+    "completion_tokens": 52
   }
 }

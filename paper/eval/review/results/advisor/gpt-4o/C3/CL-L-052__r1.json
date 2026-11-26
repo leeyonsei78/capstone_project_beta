@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-052",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드와 설명이 불일치합니다. D8080은 교정 관련 코드입니다.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드와 설명이 불일치합니다. D8080은 교정 관련 코드입니다.",
+  "usage": {
+    "prompt_tokens": 434,
+    "completion_tokens": 40
+  }
+}

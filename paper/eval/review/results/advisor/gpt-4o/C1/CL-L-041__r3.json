@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-041",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 청구 금액은 보장 한도 내이며, 치료 코드 D4342는 깊은 치주 소파술과 일치하여 설명과 부합합니다. 과거 청구 이력도 문제가 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 51
+  }
+}

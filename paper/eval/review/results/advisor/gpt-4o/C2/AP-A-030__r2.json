@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-030",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"U4\",\"reason\":\"고령의 신청자가 월 보험료 대비 높은 보장한도로 인해 주의가 필요함.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U4",
+  "reason": "고령의 신청자가 월 보험료 대비 높은 보장한도로 인해 주의가 필요함.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 40
+  }
+}

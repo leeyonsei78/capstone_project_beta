@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 90, \"reason\": \"해당 계약연도에 이미 브릿지 2건이 지급되어 연간 한도를 초과했습니다.\" }",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"임플란트 치료가 면책 기간을 경과하였고 연간 한도 초과가 아님.\"}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 90,
-  "reason": "해당 계약연도에 이미 브릿지 2건이 지급되어 연간 한도를 초과했습니다.",
+  "reason": "임플란트 치료가 면책 기간을 경과하였고 연간 한도 초과가 아님.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 52
+    "prompt_tokens": 351,
+    "completion_tokens": 50
   }
 }

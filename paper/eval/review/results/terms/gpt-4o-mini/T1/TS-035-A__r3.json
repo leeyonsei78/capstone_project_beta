@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인해 보장 시작일 이후에 치료받았으며, 같은 담보의 청구가 없기 때문에 지급 가능.\"\n}",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"상해로 인해 발치한 후 235일째에 임플란트를 시술받았고, 면책과 감액 규정에 해당하지 않으므로 전액 지급 가능합니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 100,
-  "reason": "상해로 인해 보장 시작일 이후에 치료받았으며, 같은 담보의 청구가 없기 때문에 지급 가능.",
+  "confidence": 90,
+  "reason": "상해로 인해 발치한 후 235일째에 임플란트를 시술받았고, 면책과 감액 규정에 해당하지 않으므로 전액 지급 가능합니다.",
   "usage": {
-    "prompt_tokens": 514,
-    "completion_tokens": 58
+    "prompt_tokens": 616,
+    "completion_tokens": 71
   }
 }

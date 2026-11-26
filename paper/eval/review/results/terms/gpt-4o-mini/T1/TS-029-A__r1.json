@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"상해에 해당하여 면책이 없고, 연간 개수 한도도 초과하지 않아 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 90,
-  "reason": "상해에 해당하여 면책이 없고, 연간 개수 한도도 초과하지 않아 지급됩니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 90일 이내에 질병으로 치료를 받았기 때문에 보장이 되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "계약일로부터 90일 이내에 질병으로 치료를 받았기 때문에 보장이 되지 않습니다.",
   "usage": {
-    "prompt_tokens": 529,
-    "completion_tokens": 55
+    "prompt_tokens": 568,
+    "completion_tokens": 57
   }
 }

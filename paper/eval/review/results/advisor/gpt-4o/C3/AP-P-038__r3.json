@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-038",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"U2\",\"reason\":\"보장 한도가 월 보험료의 137배로 과다하여 주의가 필요합니다.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U2",
+  "reason": "보장 한도가 월 보험료의 137배로 과다하여 주의가 필요합니다.",
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 40
+  }
+}

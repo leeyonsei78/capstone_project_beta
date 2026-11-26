@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-023",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 치료 상세 설명과 치료 코드 및 청구 금액이 일치하며, 과거 청구 이력상 문제나 반복 청구 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 39
+  }
+}

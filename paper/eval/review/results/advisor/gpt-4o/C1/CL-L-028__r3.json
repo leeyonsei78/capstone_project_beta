@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-028",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D3330은 큰어금니 근관치료와 일치하며, 청구 금액은 보장 한도 내에서 적정한 수준입니다. 과거 청구 이력도 정상 범위 내입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 372,
+    "completion_tokens": 57
+  }
+}

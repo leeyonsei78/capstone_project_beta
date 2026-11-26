@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-013",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D7210은 잇몸을 열고 발치하는 사랑니 수술에 해당하며, 환자 설명과 일치합니다. 청구 금액도 유사 사례에 비해 적정 수준입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 55
+  }
+}

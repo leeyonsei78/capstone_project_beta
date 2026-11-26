@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-017-C",
+  "scenario": "TS-017",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"질병(충치·잇몸질환)으로 인한 발치가 이루어졌으며, 이번 계약연도에 지급된 같은 담보 건수가 0건이므로 지급 조건을 충족합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "질병(충치·잇몸질환)으로 인한 발치가 이루어졌으며, 이번 계약연도에 지급된 같은 담보 건수가 0건이므로 지급 조건을 충족합니다.",
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 84
+  }
+}

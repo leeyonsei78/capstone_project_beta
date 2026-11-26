@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-057-B",
+  "scenario": "TS-057",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 112일째에 발치가 이루어졌고 가입 2년 미만이므로 임플란트 치료에 대해 50% 감액 지급된다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 112일째에 발치가 이루어졌고 가입 2년 미만이므로 임플란트 치료에 대해 50% 감액 지급된다.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 73
+  }
+}

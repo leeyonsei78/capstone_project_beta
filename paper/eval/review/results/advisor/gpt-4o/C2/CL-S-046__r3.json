@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-046",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드와 설명의 불일치 가능성 있음; D9930은 일반적으로 교합 문제 맞춤과 직접 관련되지 않을 수 있음.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드와 설명의 불일치 가능성 있음; D9930은 일반적으로 교합 문제 맞춤과 직접 관련되지 않을 수 있음.",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 51
+  }
+}

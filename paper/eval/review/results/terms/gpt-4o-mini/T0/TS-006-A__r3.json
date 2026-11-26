@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"교정·위치이상 목적의 발치는 보장되지 않기 때문에 지급이 불가능합니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 80,
-  "reason": "교정·위치이상 목적의 발치는 보장되지 않기 때문에 지급이 불가능합니다.",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 해당 계약의 개수 한도를 초과하기 때문에 감액지급이 적합합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 해당 계약의 개수 한도를 초과하기 때문에 감액지급이 적합합니다.",
   "usage": {
-    "prompt_tokens": 349,
-    "completion_tokens": 55
+    "prompt_tokens": 347,
+    "completion_tokens": 71
   }
 }

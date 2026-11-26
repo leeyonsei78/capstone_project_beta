@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운이 면책기간과 감액기간 모두 지나서 정상 지급 가능합니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트를 보장하는 계약연도당 최대 개수인 3개가 이미 지급되어 더 이상 지급되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "질병으로 인한 크라운이 면책기간과 감액기간 모두 지나서 정상 지급 가능합니다.",
+  "reason": "임플란트를 보장하는 계약연도당 최대 개수인 3개가 이미 지급되어 더 이상 지급되지 않습니다.",
   "usage": {
-    "prompt_tokens": 519,
-    "completion_tokens": 53
+    "prompt_tokens": 572,
+    "completion_tokens": 60
   }
 }

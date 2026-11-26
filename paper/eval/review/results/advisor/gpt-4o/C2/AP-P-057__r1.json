@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-057",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":70,\"reason_code\":\"none\",\"reason\":\"첫 신청이며 과거 이력이나 반복적인 문제가 없어 결정을 내리기 어려움.\"}",
+  "verdict": "insufficient",
+  "confidence": 70,
+  "reason_code": "none",
+  "reason": "첫 신청이며 과거 이력이나 반복적인 문제가 없어 결정을 내리기 어려움.",
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 41
+  }
+}

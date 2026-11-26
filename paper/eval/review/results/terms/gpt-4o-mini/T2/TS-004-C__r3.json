@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-004-C",
+  "scenario": "TS-004",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"영구치 발치는 보철 치료를 위한 준비로서 이루어졌으므로 지급 대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 95,
+  "reason": "영구치 발치는 보철 치료를 위한 준비로서 이루어졌으므로 지급 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 57
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"다른 보철 치료를 준비하기 위한 영구치 발치는 지급 제외 사유입니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "excluded_kind",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"발치일이 계약 후 631일로 730일 미만이므로 감액 대상이나, 개수 한도 초과가 아니므로 50% 지급; 현재 같은 연도에 2건만 지급되어 있으므로 개수 한도에 걸리지 않습니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 100,
-  "reason": "다른 보철 치료를 준비하기 위한 영구치 발치는 지급 제외 사유입니다.",
+  "reason": "발치일이 계약 후 631일로 730일 미만이므로 감액 대상이나, 개수 한도 초과가 아니므로 50% 지급; 현재 같은 연도에 2건만 지급되어 있으므로 개수 한도에 걸리지 않습니다.",
   "usage": {
-    "prompt_tokens": 607,
-    "completion_tokens": 52
+    "prompt_tokens": 613,
+    "completion_tokens": 76
   }
 }

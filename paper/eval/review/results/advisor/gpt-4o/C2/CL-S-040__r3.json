@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-040",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":95,\"reason_code\":\"A2\",\"reason\":\"치료 코드와 설명이 일치하지 않습니다. D2750은 크라운에 대한 코드이나 설명은 나이트가드 제작을 언급하고 있습니다.\"}",
+  "verdict": "flag",
+  "confidence": 95,
+  "reason_code": "A2",
+  "reason": "치료 코드와 설명이 일치하지 않습니다. D2750은 크라운에 대한 코드이나 설명은 나이트가드 제작을 언급하고 있습니다.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 54
+  }
+}

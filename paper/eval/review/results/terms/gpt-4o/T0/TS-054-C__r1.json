@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"발치가 보장개시일 이전에 이루어졌기 때문에 지급이 제한됩니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 90,
-  "reason": "발치가 보장개시일 이전에 이루어졌기 때문에 지급이 제한됩니다.",
+  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"치료일이 계약일로부터 365일이 경과하여 면책기간이 지났고, 1개는 이미 지급되었으나 추가 지급 가능성 있음.\" }",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 365일이 경과하여 면책기간이 지났고, 1개는 이미 지급되었으나 추가 지급 가능성 있음.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 52
+    "prompt_tokens": 346,
+    "completion_tokens": 65
   }
 }

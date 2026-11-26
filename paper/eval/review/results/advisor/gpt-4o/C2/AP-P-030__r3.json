@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-030",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U2\",\"reason\":\"보장한도와 월보험료의 배수가 높습니다.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U2",
+  "reason": "보장한도와 월보험료의 배수가 높습니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 33
+  }
+}

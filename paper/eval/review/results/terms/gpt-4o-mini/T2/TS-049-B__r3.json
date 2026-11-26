@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-049-B",
+  "scenario": "TS-049",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 206일째로 면책기간이 경과하였으나, 가입 2년 미만의 경우 50% 감액 지급 조건에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "계약일로부터 206일째로 면책기간이 경과하였으나, 가입 2년 미만의 경우 50% 감액 지급 조건에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 982,
+    "completion_tokens": 73
+  }
+}

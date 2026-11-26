@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-027",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":75,\"reason_code\":\"insufficient\",\"reason\":\"제공된 정보만으로는 청구의 타당성을 판단하기 어렵다.\"}",
+  "verdict": "insufficient",
+  "confidence": 75,
+  "reason_code": "insufficient",
+  "reason": "제공된 정보만으로는 청구의 타당성을 판단하기 어렵다.",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 40
+  }
+}

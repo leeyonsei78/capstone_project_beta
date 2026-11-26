@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-037-C",
+  "scenario": "TS-037",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치과치료보장개시일 이후 계약일로부터 2년 미만으로 영구치를 발치하였기 때문에 50% 감액 지급에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치과치료보장개시일 이후 계약일로부터 2년 미만으로 영구치를 발치하였기 때문에 50% 감액 지급에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 72
+  }
+}

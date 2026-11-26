@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-011-A",
+  "scenario": "TS-011",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료는 계약일로부터 2년 이상 경과했으나, 이번 계약연도에 이미 지급된 같은 담보 건수가 1건 있어 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "브릿지 치료는 계약일로부터 2년 이상 경과했으나, 이번 계약연도에 이미 지급된 같은 담보 건수가 1건 있어 감액 지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 1258,
+    "completion_tokens": 76
+  }
+}

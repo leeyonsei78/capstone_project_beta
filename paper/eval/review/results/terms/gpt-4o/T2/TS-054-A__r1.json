@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-054-A",
+  "scenario": "TS-054",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"발치된 치아가 사랑니로, 임플란트 보험금 지급 사유에 해당되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "발치된 치아가 사랑니로, 임플란트 보험금 지급 사유에 해당되지 않습니다.",
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 56
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-017",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"none\",\n    \"reason\": \"조건 변경 없이 적절한 수준의 담보와 보험료로 재신청되었습니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "조건 변경 없이 적절한 수준의 담보와 보험료로 재신청되었습니다.",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 50
+  }
+}

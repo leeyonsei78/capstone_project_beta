@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-042",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U2\",\"reason\":\"보장 한도가 월 보험료 대비 과다(113.0배)함.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U2",
+  "reason": "보장 한도가 월 보험료 대비 과다(113.0배)함.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 37
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-A",
+  "scenario": "TS-035",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"사고로 인한 상해에 대한 임플란트 치료로, 보험계약일로부터 235일 경과하였으나 적용 약관에 따라 2년 미만이므로 50% 지급이 적절합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "사고로 인한 상해에 대한 임플란트 치료로, 보험계약일로부터 235일 경과하였으나 적용 약관에 따라 2년 미만이므로 50% 지급이 적절합니다.",
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 84
+  }
+}

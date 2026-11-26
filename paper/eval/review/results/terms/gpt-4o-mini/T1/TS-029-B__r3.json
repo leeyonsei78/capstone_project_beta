@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 같은 담보로 2건이 지급된 상태에서 브릿지 치료일이 계약 후 134일로, 개수 한도의 초과로 인해 지급이 불가능합니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"크라운 치료가 계약일로부터 90일이 지나야 보장이 되는데, 치료일이 계약일로부터 80일째로 면책 기간에 해당하여 부지급으로 판정됩니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이번 계약연도에 이미 같은 담보로 2건이 지급된 상태에서 브릿지 치료일이 계약 후 134일로, 개수 한도의 초과로 인해 지급이 불가능합니다.",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "크라운 치료가 계약일로부터 90일이 지나야 보장이 되는데, 치료일이 계약일로부터 80일째로 면책 기간에 해당하여 부지급으로 판정됩니다.",
   "usage": {
-    "prompt_tokens": 575,
+    "prompt_tokens": 519,
     "completion_tokens": 77
   }
 }

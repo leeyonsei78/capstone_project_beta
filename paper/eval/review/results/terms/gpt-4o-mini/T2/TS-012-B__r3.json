@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-B",
+  "scenario": "TS-012",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 781일째로 가입 2년이 지났으나, 임플란트 치료는 계약일로부터 2년 미만의 보험사고 발생 시 50% 감액 지급이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 781일째로 가입 2년이 지났으나, 임플란트 치료는 계약일로부터 2년 미만의 보험사고 발생 시 50% 감액 지급이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 84
+  }
+}

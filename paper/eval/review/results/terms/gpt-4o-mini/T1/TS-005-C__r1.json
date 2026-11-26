@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"사랑니 발치로 인해 임플란트 보험금을 지급할 수 없습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치가 계약일로부터 681일째에 이루어졌으나, 보장개시일 이전 발치로 확인되어 부지급됩니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
   "confidence": 100,
-  "reason": "사랑니 발치로 인해 임플란트 보험금을 지급할 수 없습니다.",
+  "reason": "영구치 발치가 계약일로부터 681일째에 이루어졌으나, 보장개시일 이전 발치로 확인되어 부지급됩니다.",
   "usage": {
-    "prompt_tokens": 610,
-    "completion_tokens": 50
+    "prompt_tokens": 626,
+    "completion_tokens": 69
   }
 }

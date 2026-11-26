@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 75,\n  \"reason\": \"같은 담보(브릿지)에 대해 이번 계약연도에 이미 지급된 건수가 있어 개수 한도를 초과하였으므로 감액지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 75,
-  "reason": "같은 담보(브릿지)에 대해 이번 계약연도에 이미 지급된 건수가 있어 개수 한도를 초과하였으므로 감액지급됩니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"사랑니 발치는 대부분 치아보험 계약에서 보장하지 않기 때문에 지급 대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 80,
+  "reason": "사랑니 발치는 대부분 치아보험 계약에서 보장하지 않기 때문에 지급 대상이 아닙니다.",
   "usage": {
-    "prompt_tokens": 349,
-    "completion_tokens": 70
+    "prompt_tokens": 352,
+    "completion_tokens": 56
   }
 }

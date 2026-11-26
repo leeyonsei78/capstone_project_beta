@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-032",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A1\",\"reason\":\"최근 동일 치료가 반복 청구됨.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A1",
+  "reason": "최근 동일 치료가 반복 청구됨.",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 28
+  }
+}

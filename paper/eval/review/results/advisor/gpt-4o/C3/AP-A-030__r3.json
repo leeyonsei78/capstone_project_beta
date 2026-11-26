@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-030",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n  \"verdict\": \"주의\",\n  \"confidence\": 85,\n  \"reason_code\": \"U2\",\n  \"reason\": \"보장 한도가 월보험료 대비 과다하여 위험성이 높다고 판단됩니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U2",
+  "reason": "보장 한도가 월보험료 대비 과다하여 위험성이 높다고 판단됩니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 49
+  }
+}

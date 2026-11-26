@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 상당히 지나 보장 개시일 및 면책기간 관련 문제 없이 담보에 해당하는 치료입니다.\"\n}",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 90,\n    \"reason\": \"계약일로부터 426일이 경과하여 면책기간 및 감액기간이 지났을 가능성이 높아 보이며, 약관상 특별한 제외 사유가 없다고 가정했습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 상당히 지나 보장 개시일 및 면책기간 관련 문제 없이 담보에 해당하는 치료입니다.",
+  "reason": "계약일로부터 426일이 경과하여 면책기간 및 감액기간이 지났을 가능성이 높아 보이며, 약관상 특별한 제외 사유가 없다고 가정했습니다.",
   "usage": {
     "prompt_tokens": 298,
-    "completion_tokens": 61
+    "completion_tokens": 75
   }
 }

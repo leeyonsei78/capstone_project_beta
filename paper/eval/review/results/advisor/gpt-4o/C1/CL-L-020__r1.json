@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-020",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D6010은 임플란트 시술에 맞으며, 청구 금액도 보통 수준입니다.상세 설명과 치료 코드가 일치합니다. 과거 이력에도 비정상적인 정황이 보이지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 61
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-048-C",
+  "scenario": "TS-048",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 보장개시일로부터 241일째로 감액기간 만료 후 재해로 인한 발치로 100% 지급 대상이나 이미 같은 담보로 2건 지급되어 연간 한도 초과로 감액지급에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치료일이 보장개시일로부터 241일째로 감액기간 만료 후 재해로 인한 발치로 100% 지급 대상이나 이미 같은 담보로 2건 지급되어 연간 한도 초과로 감액지급에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1070,
+    "completion_tokens": 94
+  }
+}

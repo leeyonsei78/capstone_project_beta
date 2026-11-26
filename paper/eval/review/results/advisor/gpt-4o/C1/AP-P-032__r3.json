@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-032",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 과거 거절 이력이 1회에 불과하여 큰 문제로 판단되지 않으며, 현재 신청 조건이 과도하지 않음.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 38
+  }
+}

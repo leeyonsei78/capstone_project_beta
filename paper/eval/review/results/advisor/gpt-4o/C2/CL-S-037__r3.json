@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-037",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드와 설명이 불일치함. D0330은 방사선 검사 코드인데 '교정 치료 시작과 장치 조정'이라고 기술함.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드와 설명이 불일치함. D0330은 방사선 검사 코드인데 '교정 치료 시작과 장치 조정'이라고 기술함.",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 55
+  }
+}

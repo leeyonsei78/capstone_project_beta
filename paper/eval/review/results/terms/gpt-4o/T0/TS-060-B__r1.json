@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"치료일이 보장개시일 이후이고, 연간 개수 한도를 초과하지 않았습니다.\"}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 면책기간과 감액기간을 초과하며, 연간 개수 한도를 초과하지 않았고, 상해로 인한 것이므로 지급 가능성이 높습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 85,
-  "reason": "치료일이 보장개시일 이후이고, 연간 개수 한도를 초과하지 않았습니다.",
+  "confidence": 80,
+  "reason": "치료일이 면책기간과 감액기간을 초과하며, 연간 개수 한도를 초과하지 않았고, 상해로 인한 것이므로 지급 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 350,
-    "completion_tokens": 49
+    "prompt_tokens": 344,
+    "completion_tokens": 71
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-046",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D9110은 응급처치에 해당하는데, 설명은 치석 제거와 잇몸 관리로 불일치함.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D9110은 응급처치에 해당하는데, 설명은 치석 제거와 잇몸 관리로 불일치함.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 51
+  }
+}

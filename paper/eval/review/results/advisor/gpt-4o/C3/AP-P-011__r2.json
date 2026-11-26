@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-011",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"청약자의 월 보험료 대비 보장 한도, 선택 담보 개수, 만기 및 만기환급율이 특별한 문제 없이 과거 승인된 조건과 유사합니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자의 월 보험료 대비 보장 한도, 선택 담보 개수, 만기 및 만기환급율이 특별한 문제 없이 과거 승인된 조건과 유사합니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 72
+  }
+}

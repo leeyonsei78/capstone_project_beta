@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-053-A",
+  "scenario": "TS-053",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"none\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 임플란트 담보 건수가 3건 지급되어 연간 개수 한도를 초과했습니다.\"\n}",
+  "decision": "unparsed",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 임플란트 담보 건수가 3건 지급되어 연간 개수 한도를 초과했습니다.",
+  "usage": {
+    "prompt_tokens": 1264,
+    "completion_tokens": 59
+  }
+}

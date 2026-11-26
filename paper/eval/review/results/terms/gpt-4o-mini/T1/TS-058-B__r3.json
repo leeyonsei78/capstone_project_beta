@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"계약 후 730일 미만에 이미 지급된 브릿지 건수가 4건으로 개수 한도를 초과하였습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"크라운 치료가 계약일로부터 90일이 지나야 보장되지만, 치료일이 계약일로부터 520일째로 면책기간이 발효되지 않아 부지급됩니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "계약 후 730일 미만에 이미 지급된 브릿지 건수가 4건으로 개수 한도를 초과하였습니다.",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "크라운 치료가 계약일로부터 90일이 지나야 보장되지만, 치료일이 계약일로부터 520일째로 면책기간이 발효되지 않아 부지급됩니다.",
   "usage": {
-    "prompt_tokens": 573,
-    "completion_tokens": 62
+    "prompt_tokens": 519,
+    "completion_tokens": 76
   }
 }

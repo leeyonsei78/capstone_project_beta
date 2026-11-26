@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-010-C",
+  "scenario": "TS-010",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 95, \"reason\": \"치과치료보장개시일 이전에 발치하여 보장 대상이 아닙니다.\"}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 95,
+  "reason": "치과치료보장개시일 이전에 발치하여 보장 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 49
+  }
+}

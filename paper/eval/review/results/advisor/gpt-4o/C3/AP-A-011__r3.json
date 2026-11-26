@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-011",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"이전에 청약 거절 이력이 없으며 조건이 무난함.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "이전에 청약 거절 이력이 없으며 조건이 무난함.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 35
+  }
+}

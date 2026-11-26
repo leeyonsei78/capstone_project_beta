@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-053-A",
+  "scenario": "TS-053",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트 치료는 계약일로부터 1298일 후 진행되어 보장개시일 이후가 아니므로 지급이 불가합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 90,
+  "reason": "임플란트 치료는 계약일로부터 1298일 후 진행되어 보장개시일 이후가 아니므로 지급이 불가합니다.",
+  "usage": {
+    "prompt_tokens": 1264,
+    "completion_tokens": 64
+  }
+}

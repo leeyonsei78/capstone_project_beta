@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-049-C",
+  "scenario": "TS-049",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약에서 임플란트 보철치료에 대해 감액기간이 적용되어 50% 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "이번 계약에서 임플란트 보철치료에 대해 감액기간이 적용되어 50% 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 58
+  }
+}

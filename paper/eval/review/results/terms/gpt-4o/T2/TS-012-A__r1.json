@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-A",
+  "scenario": "TS-012",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{}",
+  "decision": "unparsed",
+  "reason_code": null,
+  "confidence": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 1
+  }
+}

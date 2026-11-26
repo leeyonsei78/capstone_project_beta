@@ -3,7 +3,8 @@ Score the clause-conditioned review, models side by side.
 
   python paper/eval/review/score_terms.py --models gpt-4o gpt-4o-mini qwen2.5-7b
 
-Reads results/terms/<model>/<T0|T1>/*.json and cases/cases_terms.json; truth is re-joined from the case file.
+Reads results/terms/<model>/<T0|T1|T2>/*.json and cases/cases_terms.json; truth is re-joined from the case file.
+Use --terms-dir for a separate, versioned experiment and --output for a separate report.
 Writes results/terms_report.md.
 
 Metrics (per model and condition; 95% CI by bootstrap over scenarios, so the three profile versions of one scenario
@@ -30,10 +31,13 @@ RANK = {"부지급": 0, "감액지급": 1, "지급": 2}
 BOOT = 400
 
 
-def load(model, cases):
+CONDS = ("T0", "T1", "T2")
+
+
+def load(model, cases, terms_dir=None):
     out = defaultdict(list)
-    for cond in ("T0", "T1"):
-        d = RESULTS / "terms" / model.replace("/", "-") / cond
+    for cond in CONDS:
+        d = (Path(terms_dir) if terms_dir is not None else RESULTS / "terms") / model.replace("/", "-").replace(":", "-") / cond
         if not d.is_dir():
             continue
         for f in sorted(d.glob("*.json")):
@@ -67,13 +71,20 @@ def metrics(rows):
             "by_profile": by_profile}
 
 
+def cluster_sample(by, ids, rng):
+    # A cluster drawn twice must count twice, not merge into a six-profile group
+    # that metrics() discards. Repeated model runs stay inside the same draw.
+    return [dict(row, scenario=draw) for draw in range(len(ids))
+            for row in by[ids[rng.randrange(len(ids))]]]
+
+
 def ci(rows, key, seed=0):
     by = defaultdict(list)
     for r in rows:
         by[r["scenario"]].append(r)
     ids, rng, vals = list(by), random.Random(seed), []
     for _ in range(BOOT if len(ids) > 1 else 0):
-        sample = [x for _ in ids for x in by[ids[rng.randrange(len(ids))]]]
+        sample = cluster_sample(by, ids, rng)
         m = metrics(sample)
         if m and m[key] is not None:
             vals.append(m[key])
@@ -92,20 +103,21 @@ def pct(v, lohi=None):
     return s
 
 
-def build(models):
+def build(models, terms_dir=None):
     cases = {c["case_id"]: c for c in json.loads(CASES.read_text(encoding="utf-8"))}
     n_scn = len({c["scenario"] for c in cases.values()})
     lines = [f"# Clause-conditioned review report (synthetic, {n_scn} scenarios x 3 profiles)", "",
-             "T0 = facts only, T1 = facts + the profile's clause excerpt. CI over scenarios. See the metric definitions in "
-             "score_terms.py. Profiles come from public product summaries and are simplified (terms_profiles.py).", "",
+             "T0 = facts only, T1 = facts + a clean synthetic clause excerpt, T2 = facts + a verbatim excerpt from the real "
+             "약관/상품요약서 (terms_verbatim.py). CI over scenarios. See the metric definitions in score_terms.py. "
+             "Profiles come from public product summaries and are simplified (terms_profiles.py).", "",
              "| model | cond | n | accuracy | on-disagree | adaptation | overpay | underpay | abstain | A / B / C |",
              "|---|---|---|---|---|---|---|---|---|---|"]
     for model in models:
-        runs = load(model, cases)
+        runs = load(model, cases, terms_dir)
         if not runs:
             lines.append(f"| {model} | - | 0 | no results | | | | | | |")
             continue
-        for cond in ("T0", "T1"):
+        for cond in CONDS:
             rows = runs.get(cond)
             if not rows:
                 continue
@@ -120,10 +132,12 @@ def build(models):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", nargs="+", required=True)
+    ap.add_argument("--terms-dir", type=Path, default=None)
+    ap.add_argument("--output", type=Path, default=RESULTS / "terms_report.md")
     a = ap.parse_args()
-    md = build(a.models)
-    RESULTS.mkdir(exist_ok=True)
-    (RESULTS / "terms_report.md").write_text(md, encoding="utf-8")
+    md = build(a.models, a.terms_dir)
+    a.output.parent.mkdir(parents=True, exist_ok=True)
+    a.output.write_text(md, encoding="utf-8")
     print(md)
 
 

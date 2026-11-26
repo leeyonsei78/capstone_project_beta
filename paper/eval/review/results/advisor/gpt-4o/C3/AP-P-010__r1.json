@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-010",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U3\",\n    \"reason\": \"단기 만기와 환급 옵션 및 다담보 선택이 리스크 요인입니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U3",
+  "reason": "단기 만기와 환급 옵션 및 다담보 선택이 리스크 요인입니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 51
+  }
+}

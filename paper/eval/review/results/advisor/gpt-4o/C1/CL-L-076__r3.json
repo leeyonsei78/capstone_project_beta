@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-076",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 도재 크라운 코드(D2740)와 금이 간 치아에 대한 설명이 일치하며, 청구 금액도 비슷한 치료에 대한 통상적인 범위 내에 있습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 52
+  }
+}

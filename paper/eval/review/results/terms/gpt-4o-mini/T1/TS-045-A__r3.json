@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"상해로 인한 치료로 면책이 없으며, 브릿지에 대한 연간 개수 한도가 없으므로 전액 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 95,
-  "reason": "상해로 인한 치료로 면책이 없으며, 브릿지에 대한 연간 개수 한도가 없으므로 전액 지급됩니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료가 계약 후 730일 이상 수행되어 50% 감액 지급 대상에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "브릿지 치료가 계약 후 730일 이상 수행되어 50% 감액 지급 대상에 해당합니다.",
   "usage": {
-    "prompt_tokens": 518,
-    "completion_tokens": 62
+    "prompt_tokens": 619,
+    "completion_tokens": 57
   }
 }

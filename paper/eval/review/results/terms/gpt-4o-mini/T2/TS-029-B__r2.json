@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-029-B",
+  "scenario": "TS-029",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구일이 계약일로부터 80일째이며, 크라운 관련 보장은 계약일로부터 90일이 지난 다음 날부터 적용되므로 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구일이 계약일로부터 80일째이며, 크라운 관련 보장은 계약일로부터 90일이 지난 다음 날부터 적용되므로 감액지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 76
+  }
+}

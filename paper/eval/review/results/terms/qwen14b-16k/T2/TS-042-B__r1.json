@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-042-B",
+  "scenario": "TS-042",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 35일째로, 이는 크라운 수리·복구치료보장의 감액기간인 270일 이내에 해당하므로 50% 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "치료일이 계약일로부터 35일째로, 이는 크라운 수리·복구치료보장의 감액기간인 270일 이내에 해당하므로 50% 감액 지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 1042,
+    "completion_tokens": 91
+  }
+}

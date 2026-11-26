@@ -365,7 +365,7 @@ def main():
     args = ap.parse_args()
 
     claims, apps, by_id = load_cases(args.cases_dir)
-    model_dir = Path(args.results_dir) / "advisor" / args.model.replace("/", "-")
+    model_dir = Path(args.results_dir) / "advisor" / args.model.replace("/", "-").replace(":", "-")
     if not model_dir.exists():
         raise SystemExit(f"no results at {model_dir}; run run_advisor.py first")
     runs = load_runs(model_dir, by_id)

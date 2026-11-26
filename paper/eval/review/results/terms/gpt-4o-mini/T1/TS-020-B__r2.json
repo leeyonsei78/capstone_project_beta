@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"계약 후 730일 미만 기간에 이미 3건의 임플란트가 지급되었으므로 이번 청구는 부지급입니다.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트 치료일이 계약일로부터 520일째로 면책기간인 180일을 초과했지만, 발치가 교정·위치이상 목적에 해당하여 보장되지 않음.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
+  "reason_code": "excluded_kind",
   "confidence": 90,
-  "reason": "계약 후 730일 미만 기간에 이미 3건의 임플란트가 지급되었으므로 이번 청구는 부지급입니다.",
+  "reason": "임플란트 치료일이 계약일로부터 520일째로 면책기간인 180일을 초과했지만, 발치가 교정·위치이상 목적에 해당하여 보장되지 않음.",
   "usage": {
-    "prompt_tokens": 585,
-    "completion_tokens": 66
+    "prompt_tokens": 572,
+    "completion_tokens": 81
   }
 }

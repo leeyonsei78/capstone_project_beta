@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 326일째로, 약관의 면책기간이 지나지 않았을 가능성이 있으나, 정확한 약관 내용이 없어 확실하지 않다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "waiting",
-  "confidence": 80,
-  "reason": "치료일이 계약일로부터 326일째로, 약관의 면책기간이 지나지 않았을 가능성이 있으나, 정확한 약관 내용이 없어 확실하지 않다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"임플란트\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"청구가 임플란트 보험 담보를 포함하고 있으며, 해당 조건에 부합하므로 지급이 가능하다.\"\n}",
+  "decision": "unparsed",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "청구가 임플란트 보험 담보를 포함하고 있으며, 해당 조건에 부합하므로 지급이 가능하다.",
   "usage": {
-    "prompt_tokens": 350,
-    "completion_tokens": 75
+    "prompt_tokens": 362,
+    "completion_tokens": 59
   }
 }

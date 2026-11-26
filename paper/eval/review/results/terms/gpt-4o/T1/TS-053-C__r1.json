@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"발치일이 계약 후 730일 미만이므로 감액지급 대상입니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"계약연도당 지급 한도인 3건을 이미 초과하여 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "발치일이 계약 후 730일 미만이므로 감액지급 대상입니다.",
+  "reason": "계약연도당 지급 한도인 3건을 이미 초과하여 부지급입니다.",
   "usage": {
-    "prompt_tokens": 613,
-    "completion_tokens": 53
+    "prompt_tokens": 622,
+    "completion_tokens": 54
   }
 }

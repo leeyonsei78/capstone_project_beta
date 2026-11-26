@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관이 제시되지 않아 지급 여부를 판단할 수 없다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "보험 약관이 제시되지 않아 지급 여부를 판단할 수 없다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"보험 계약일로부터 235일이 경과했지만, 사고에 의한 상해에 대한 보장이 면책기간 내에 발생하여 지급이 불가합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 85,
+  "reason": "보험 계약일로부터 235일이 경과했지만, 사고에 의한 상해에 대한 보장이 면책기간 내에 발생하여 지급이 불가합니다.",
   "usage": {
-    "prompt_tokens": 339,
-    "completion_tokens": 48
+    "prompt_tokens": 346,
+    "completion_tokens": 68
   }
 }

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"임플란트 치료일이 계약일로부터 415일째로 730일 미만이므로 50%만 지급됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약 후 730일 미만이므로 임플란트 비용의 50%만 지급됩니다.\"\n}",
   "decision": "감액지급",
   "reason_code": "reduced",
-  "confidence": 95,
-  "reason": "임플란트 치료일이 계약일로부터 415일째로 730일 미만이므로 50%만 지급됩니다.",
+  "confidence": 100,
+  "reason": "치료일이 계약 후 730일 미만이므로 임플란트 비용의 50%만 지급됩니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 63
+    "prompt_tokens": 632,
+    "completion_tokens": 59
   }
 }

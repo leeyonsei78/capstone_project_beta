@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-026",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치아 교정 장치 부착 설명은 치료 코드와 청구 금액에 부합하며, 과거 청구 이력과 중복되지 않습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치아 교정 장치 부착 설명은 치료 코드와 청구 금액에 부합하며, 과거 청구 이력과 중복되지 않습니다.",
+  "usage": {
+    "prompt_tokens": 455,
+    "completion_tokens": 53
+  }
+}

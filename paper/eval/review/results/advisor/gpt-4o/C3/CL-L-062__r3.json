@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-062",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n  \"verdict\": \"정상\",\n  \"confidence\": 95,\n  \"reason_code\": \"none\",\n  \"reason\": \"치료 코드와 설명이 일치하고 금액이 보장 한도를 넘지 않음.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드와 설명이 일치하고 금액이 보장 한도를 넘지 않음.",
+  "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 52
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"임플란트는 질병에 의해 1256일째 발치되었으며 모든 면책 기간과 감액 기간이 지났고, 연간 개수 한도도 적용되지 않습니다.\" }",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"질병으로 인한 치료의 경우, 계약 후 90일이 지나야 보장되므로 34일째 받은 이 치료는 부지급 대상입니다.\" }",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "임플란트는 질병에 의해 1256일째 발치되었으며 모든 면책 기간과 감액 기간이 지났고, 연간 개수 한도도 적용되지 않습니다.",
+  "reason": "질병으로 인한 치료의 경우, 계약 후 90일이 지나야 보장되므로 34일째 받은 이 치료는 부지급 대상입니다.",
   "usage": {
-    "prompt_tokens": 539,
-    "completion_tokens": 69
+    "prompt_tokens": 630,
+    "completion_tokens": 62
   }
 }

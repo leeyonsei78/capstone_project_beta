@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-045-B",
+  "scenario": "TS-045",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 701일째에 청구하였으나 발치일이 계약일로부터 631일째로, 2년 미만의 계약이기 때문에 50% 감액 지급 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 701일째에 청구하였으나 발치일이 계약일로부터 631일째로, 2년 미만의 계약이기 때문에 50% 감액 지급 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 984,
+    "completion_tokens": 82
+  }
+}

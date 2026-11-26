@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-047",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청구 금액과 치료 설명이 코드 D2140에 부합하며 이력상 반복 청구 의심 정황 없음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청구 금액과 치료 설명이 코드 D2140에 부합하며 이력상 반복 청구 의심 정황 없음.",
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 47
+  }
+}

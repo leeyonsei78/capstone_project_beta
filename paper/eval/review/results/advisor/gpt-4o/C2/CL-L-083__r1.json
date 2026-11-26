@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-083",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D9940은 교합 장치 제작에 해당하며, 설명과 코드가 일치하고 청구 금액도 일반적인 범위 내에 있습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D9940은 교합 장치 제작에 해당하며, 설명과 코드가 일치하고 청구 금액도 일반적인 범위 내에 있습니다.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 55
+  }
+}

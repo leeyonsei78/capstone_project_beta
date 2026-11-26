@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-040-B",
+  "scenario": "TS-040",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"waiting\",\n    \"confidence\": 100,\n    \"reason\": \"계약일로부터 180일 내 임플란트 치료는 면책대상입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "계약일로부터 180일 내 임플란트 치료는 면책대상입니다.",
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 52
+  }
+}

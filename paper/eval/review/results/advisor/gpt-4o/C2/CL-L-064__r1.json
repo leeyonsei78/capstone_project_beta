@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-064",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D3310은 일반적으로 신경치료를 위한 코드이며, 설명과 일치하고 금액도 비정상적으로 높지 않다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D3310은 일반적으로 신경치료를 위한 코드이며, 설명과 일치하고 금액도 비정상적으로 높지 않다.",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 54
+  }
+}

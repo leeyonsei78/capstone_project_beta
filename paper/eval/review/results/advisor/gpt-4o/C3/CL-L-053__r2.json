@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-053",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드가 복잡한 발치(D7240)와 관련이 있지만, 설명은 잇몸 치료로 불일치함.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드가 복잡한 발치(D7240)와 관련이 있지만, 설명은 잇몸 치료로 불일치함.",
+  "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 49
+  }
+}

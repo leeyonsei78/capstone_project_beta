@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-054",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 설명에 언급된 파노라마 X선은 D2740의 도재관 코드와 관련이 없으며, 치료 코드와 설명이 불일치합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 350,
+    "completion_tokens": 43
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지를 치료받기 위한 면책기간이 아직 지나지 않아 부지급.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트가 1건으로, 계약 후 730일 미만의 기간에 최대 3건까지만 지급되므로, 총 지급 가능 건수에 도달하지 않았다.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 90,
-  "reason": "브릿지를 치료받기 위한 면책기간이 아직 지나지 않아 부지급.",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 지급된 임플란트가 1건으로, 계약 후 730일 미만의 기간에 최대 3건까지만 지급되므로, 총 지급 가능 건수에 도달하지 않았다.",
   "usage": {
-    "prompt_tokens": 581,
-    "completion_tokens": 51
+    "prompt_tokens": 567,
+    "completion_tokens": 81
   }
 }

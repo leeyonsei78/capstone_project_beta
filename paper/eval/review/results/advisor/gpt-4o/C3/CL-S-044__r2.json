@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-044",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A3\",\"reason\":\"청구된 금액이 D2330 코드의 통상 상한을 초과할 수 있음.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A3",
+  "reason": "청구된 금액이 D2330 코드의 통상 상한을 초과할 수 있음.",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 41
+  }
+}

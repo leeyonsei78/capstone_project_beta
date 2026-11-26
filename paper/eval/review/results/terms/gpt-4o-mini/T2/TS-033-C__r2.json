@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-033-C",
+  "scenario": "TS-033",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치가 보철 치료를 위한 준비로 이루어진 경우로 보장되지 않기 때문에 부지급이 적절합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "영구치 발치가 보철 치료를 위한 준비로 이루어진 경우로 보장되지 않기 때문에 부지급이 적절합니다.",
+  "usage": {
+    "prompt_tokens": 1057,
+    "completion_tokens": 63
+  }
+}

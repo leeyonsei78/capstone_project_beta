@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-019",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약자는 과거 청약 이력이 없으며, 보장 한도 및 선택 담보 개수도 과다하지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약자는 과거 청약 이력이 없으며, 보장 한도 및 선택 담보 개수도 과다하지 않음.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 48
+  }
+}

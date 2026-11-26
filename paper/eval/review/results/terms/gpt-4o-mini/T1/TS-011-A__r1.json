@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 305일째로 365일 미만이므로 감액 지급됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료가 계약 후 730일 이상이므로 50% 지급 조건에 해당합니다.\"\n}",
   "decision": "감액지급",
   "reason_code": "reduced",
-  "confidence": 90,
-  "reason": "치료일이 계약일로부터 305일째로 365일 미만이므로 감액 지급됩니다.",
+  "confidence": 85,
+  "reason": "브릿지 치료가 계약 후 730일 이상이므로 50% 지급 조건에 해당합니다.",
   "usage": {
-    "prompt_tokens": 524,
-    "completion_tokens": 58
+    "prompt_tokens": 622,
+    "completion_tokens": 55
   }
 }

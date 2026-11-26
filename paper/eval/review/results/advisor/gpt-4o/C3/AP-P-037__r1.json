@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-037",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"U3\",\n    \"reason\": \"단기 만기와 만기 환급율이 높으며, 선택 담보 개수가 많아 주의가 필요합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U3",
+  "reason": "단기 만기와 만기 환급율이 높으며, 선택 담보 개수가 많아 주의가 필요합니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 58
+  }
+}

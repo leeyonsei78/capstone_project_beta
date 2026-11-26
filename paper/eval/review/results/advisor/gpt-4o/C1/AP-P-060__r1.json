@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-060",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 첫 신청이며 예외적인 위험 요소가 없고, 담보 개수도 적절합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 381,
+    "completion_tokens": 26
+  }
+}

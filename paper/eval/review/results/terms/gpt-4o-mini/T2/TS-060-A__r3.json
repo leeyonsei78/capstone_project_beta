@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-060-A",
+  "scenario": "TS-060",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구일이 계약일로부터 206일 차로 상해 발치 후 110일 경과했으므로 브릿지 치료에 대해 50% 감액 지급이 적합합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구일이 계약일로부터 206일 차로 상해 발치 후 110일 경과했으므로 브릿지 치료에 대해 50% 감액 지급이 적합합니다.",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 76
+  }
+}

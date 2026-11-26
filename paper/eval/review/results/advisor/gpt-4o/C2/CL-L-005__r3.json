@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-005",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D3310은 근관치료로 적합하나, 설명에 '앞니' 명시가 코드와 명확히 일치하지 않음.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D3310은 근관치료로 적합하나, 설명에 '앞니' 명시가 코드와 명확히 일치하지 않음.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 56
+  }
+}

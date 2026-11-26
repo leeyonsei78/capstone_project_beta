@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-017-B",
+  "scenario": "TS-017",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"신크라운치료보장의 면책기간과 감액기간이 모두 경과하여 정상 지급 대상입니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "신크라운치료보장의 면책기간과 감액기간이 모두 경과하여 정상 지급 대상입니다.",
+  "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 55
+  }
+}

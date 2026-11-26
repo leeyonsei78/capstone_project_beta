@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 브릿지이며, 경과일수 896일째는 보장개시일 이후로 면책 및 감액 조건에 해당하지 않고 연간 개수 한도도 없습니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\"decision\":\"감액지급\",\"reason_code\":\"reduced\",\"confidence\":100,\"reason\":\"임플란트는 질병으로 인해 치료일이 계약 후 730일 미만이면 50%만 지급되며 이번 경우 치료일이 414일째로 감액 조건에 해당합니다.\"}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 100,
-  "reason": "상해로 인한 브릿지이며, 경과일수 896일째는 보장개시일 이후로 면책 및 감액 조건에 해당하지 않고 연간 개수 한도도 없습니다.",
+  "reason": "임플란트는 질병으로 인해 치료일이 계약 후 730일 미만이면 50%만 지급되며 이번 경우 치료일이 414일째로 감액 조건에 해당합니다.",
   "usage": {
-    "prompt_tokens": 529,
-    "completion_tokens": 75
+    "prompt_tokens": 621,
+    "completion_tokens": 65
   }
 }

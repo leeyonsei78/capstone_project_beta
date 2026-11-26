@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-039",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D7210은 외과적 발치에 대한 코드인데, 설명에는 임플란트 수술이라고 기록되어 불일치가 있음.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7210은 외과적 발치에 대한 코드인데, 설명에는 임플란트 수술이라고 기록되어 불일치가 있음.",
+  "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 65
+  }
+}

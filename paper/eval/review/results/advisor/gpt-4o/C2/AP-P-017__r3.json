@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-017",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"과도한 보장 한도나 반복적인 재신청 패턴이 없으며, 제공된 정보 상으로는 승인에 문제가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "과도한 보장 한도나 반복적인 재신청 패턴이 없으며, 제공된 정보 상으로는 승인에 문제가 없습니다.",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 49
+  }
+}

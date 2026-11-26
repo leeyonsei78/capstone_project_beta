@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-059",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"임플란트 수술에 대한 적절한 설명과 금액입니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "임플란트 수술에 대한 적절한 설명과 금액입니다.",
+  "usage": {
+    "prompt_tokens": 456,
+    "completion_tokens": 36
+  }
+}

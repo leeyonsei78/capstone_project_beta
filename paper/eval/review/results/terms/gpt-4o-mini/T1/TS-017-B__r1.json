@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지 치료는 계약일로부터 180일이 경과해야 보장되므로 면책 기간 내의 청구로 부지급됩니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"크라운 치료일이 계약일로부터 1297일째로 면책기간인 90일을 초과하여도 부지급 사유에 해당됩니다.\"\n}",
   "decision": "부지급",
   "reason_code": "waiting",
   "confidence": 90,
-  "reason": "브릿지 치료는 계약일로부터 180일이 경과해야 보장되므로 면책 기간 내의 청구로 부지급됩니다.",
+  "reason": "크라운 치료일이 계약일로부터 1297일째로 면책기간인 90일을 초과하여도 부지급 사유에 해당됩니다.",
   "usage": {
-    "prompt_tokens": 581,
-    "completion_tokens": 64
+    "prompt_tokens": 520,
+    "completion_tokens": 68
   }
 }

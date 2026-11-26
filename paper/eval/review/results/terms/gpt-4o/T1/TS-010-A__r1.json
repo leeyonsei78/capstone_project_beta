@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약 후 419일로 730일 미만이므로 임플란트는 50% 지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 브릿지는 계약일로부터 90일 이후에만 보장되며, 현재 치료일은 계약일로부터 68일째로 면책기간에 해당합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "치료일이 계약 후 419일로 730일 미만이므로 임플란트는 50% 지급됩니다.",
+  "reason": "질병으로 인한 브릿지는 계약일로부터 90일 이후에만 보장되며, 현재 치료일은 계약일로부터 68일째로 면책기간에 해당합니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 61
+    "prompt_tokens": 615,
+    "completion_tokens": 74
   }
 }

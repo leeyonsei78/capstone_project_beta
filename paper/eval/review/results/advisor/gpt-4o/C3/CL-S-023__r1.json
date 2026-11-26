@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-023",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D0150은 초진 검사와 일치하며 청구 금액도 적정 범위 내에 있음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D0150은 초진 검사와 일치하며 청구 금액도 적정 범위 내에 있음.",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 46
+  }
+}

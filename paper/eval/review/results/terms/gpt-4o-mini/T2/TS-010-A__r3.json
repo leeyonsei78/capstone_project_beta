@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-010-A",
+  "scenario": "TS-010",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 68일째이므로, 브릿지 치료의 보험금은 할증된 비율로 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 68일째이므로, 브릿지 치료의 보험금은 할증된 비율로 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 65
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-009",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 청약자의 위험 점수가 낮고 과거 청약 이력이 없어 첫 신청에 문제가 없어 보이며, 선택 담보 개수도 기준을 충족합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 42
+  }
+}

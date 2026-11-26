@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-020",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"none\",\n    \"reason\": \"청약자 정보와 청약 내용에 특이사항이 없어 신청을 승인할 만 합니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자 정보와 청약 내용에 특이사항이 없어 신청을 승인할 만 합니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 52
+  }
+}

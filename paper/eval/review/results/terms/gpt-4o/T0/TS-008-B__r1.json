@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"치료일이 계약일로부터 충분히 지났으며, 같은 담보로 이번 연도에 청구한 건수가 지급 한도를 초과하지 않았습니다.\"}",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"충치와 잇몸질환은 통상적으로 치아보험 약관의 보장 범위에 포함되며, 계약일로부터 상당한 기간이 지난 후 발생한 치료이므로 지급에 문제 없음.\"}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 충분히 지났으며, 같은 담보로 이번 연도에 청구한 건수가 지급 한도를 초과하지 않았습니다.",
+  "reason": "충치와 잇몸질환은 통상적으로 치아보험 약관의 보장 범위에 포함되며, 계약일로부터 상당한 기간이 지난 후 발생한 치료이므로 지급에 문제 없음.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 61
+    "prompt_tokens": 299,
+    "completion_tokens": 72
   }
 }

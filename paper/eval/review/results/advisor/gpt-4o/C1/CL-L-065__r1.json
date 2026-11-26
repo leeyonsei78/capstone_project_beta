@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-065",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: '교정 치료 시작과 장치 조정'에 대한 설명이 치료 코드 D8080(교정 치료)와 일치하며, 치료 금액도 비정상적으로 보이지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 50
+  }
+}

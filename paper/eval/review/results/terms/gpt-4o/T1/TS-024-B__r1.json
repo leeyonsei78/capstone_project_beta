@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"annual_cap\",\n    \"confidence\": 100,\n    \"reason\": \"계약 후 730일 미만이고 이미 같은 계약연도에 4건이 지급되어 개수 한도를 초과했습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운 치료는 면책기간인 90일이 지났으며, 감액기간인 270일도 경과하였으므로 정상 지급합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 100,
-  "reason": "계약 후 730일 미만이고 이미 같은 계약연도에 4건이 지급되어 개수 한도를 초과했습니다.",
+  "reason": "질병으로 인한 크라운 치료는 면책기간인 90일이 지났으며, 감액기간인 270일도 경과하였으므로 정상 지급합니다.",
   "usage": {
-    "prompt_tokens": 575,
-    "completion_tokens": 61
+    "prompt_tokens": 519,
+    "completion_tokens": 70
   }
 }

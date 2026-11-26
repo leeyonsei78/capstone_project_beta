@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 지급 한도를 초과했습니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 34일째에 발생한 청구는 면책기간이 지난 이후의 사건이지만, 발치일이 계약일로부터 1일째로 면책기간 내에 있었기에 부지급으로 판단합니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 지급 한도를 초과했습니다.",
+  "reason_code": "waiting",
+  "confidence": 85,
+  "reason": "계약일로부터 34일째에 발생한 청구는 면책기간이 지난 이후의 사건이지만, 발치일이 계약일로부터 1일째로 면책기간 내에 있었기에 부지급으로 판단합니다.",
   "usage": {
-    "prompt_tokens": 364,
-    "completion_tokens": 63
+    "prompt_tokens": 360,
+    "completion_tokens": 84
   }
 }

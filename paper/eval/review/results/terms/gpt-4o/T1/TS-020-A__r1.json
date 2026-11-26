@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"모든 조건을 충족하여 임플란트 보험금이 전액 지급 가능합니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트는 질병으로 치료일이 계약 후 730일 미만일 경우 50%만 지급합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 100,
-  "reason": "모든 조건을 충족하여 임플란트 보험금이 전액 지급 가능합니다.",
+  "reason": "임플란트는 질병으로 치료일이 계약 후 730일 미만일 경우 50%만 지급합니다.",
   "usage": {
-    "prompt_tokens": 539,
-    "completion_tokens": 37
+    "prompt_tokens": 621,
+    "completion_tokens": 60
   }
 }

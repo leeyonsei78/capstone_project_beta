@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-018",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{ \"verdict\": \"정상\", \"confidence\": 90, \"reason_code\": \"none\", \"reason\": \"치료 코드 D8080과 청구 내역이 치아 교정 장치 부착 설명과 일치하며, 금액도 합리적인 수준으로 보입니다.\" }",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D8080과 청구 내역이 치아 교정 장치 부착 설명과 일치하며, 금액도 합리적인 수준으로 보입니다.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 64
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-048",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U3\",\"reason\":\"단기 만기와 100% 만기환급율, 다수 담보 선택으로 인해 고위험 조합이 의심됩니다.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U3",
+  "reason": "단기 만기와 100% 만기환급율, 다수 담보 선택으로 인해 고위험 조합이 의심됩니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 50
+  }
+}

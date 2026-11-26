@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-038-A",
+  "scenario": "TS-038",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"임플란트는 치아우식증에 의한 발치 후 2년 이상 경과하였으므로 보험금이 100% 지급됩니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 95,
+  "reason": "임플란트는 치아우식증에 의한 발치 후 2년 이상 경과하였으므로 보험금이 100% 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 65
+  }
+}

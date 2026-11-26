@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-009",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 첫 청약 신청으로 과거 이력이 없어 거절 사유가 없으며, 담보 개수와 만기 조건이 적절하여 리스크가 비교적 낮다고 판단됩니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 47
+  }
+}

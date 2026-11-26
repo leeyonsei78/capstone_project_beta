@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 85,\n  \"reason\": \"영구치 발치일이 계약일로부터 569일차로 보장개시일 이전에 해당하여 지급되지 않습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 85,
-  "reason": "영구치 발치일이 계약일로부터 569일차로 보장개시일 이전에 해당하여 지급되지 않습니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수로 인해 일부 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 80,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수로 인해 일부 감액 지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 350,
+    "prompt_tokens": 344,
     "completion_tokens": 61
   }
 }

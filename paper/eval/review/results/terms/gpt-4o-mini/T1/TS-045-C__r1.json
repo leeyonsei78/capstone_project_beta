@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"영구치 발치가 다른 보철 치료를 위한 준비 목적이라는 이유로 지급 제외됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"발치가 다른 보철 치료를 준비하기 위한 목적이므로 지급 제외됩니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
-  "confidence": 95,
-  "reason": "영구치 발치가 다른 보철 치료를 위한 준비 목적이라는 이유로 지급 제외됩니다.",
+  "confidence": 100,
+  "reason": "발치가 다른 보철 치료를 준비하기 위한 목적이므로 지급 제외됩니다.",
   "usage": {
-    "prompt_tokens": 607,
-    "completion_tokens": 53
+    "prompt_tokens": 613,
+    "completion_tokens": 50
   }
 }

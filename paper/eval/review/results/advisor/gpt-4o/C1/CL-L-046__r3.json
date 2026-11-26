@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-046",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 치료 코드 D9110은 응급처치용 코드로, 명시된 치석 제거 및 잇몸 관리와 직접적인 관련이 없습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 40
+  }
+}

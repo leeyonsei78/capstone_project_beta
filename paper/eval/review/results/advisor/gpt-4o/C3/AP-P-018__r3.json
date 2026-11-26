@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-018",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"청약 이력이 없으며 보장 한도와 월 보험료 배수, 담보 선택 수, 만기 조건이 기준 내에 있어 정상으로 판단됩니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약 이력이 없으며 보장 한도와 월 보험료 배수, 담보 선택 수, 만기 조건이 기준 내에 있어 정상으로 판단됩니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 66
+  }
+}

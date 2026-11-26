@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"영구치를 계약일로부터 90일 이전에 발치하여 보장되지 않습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"영구치는 면책 기간 종료 이전에 발치되어 부지급입니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
-  "confidence": 95,
-  "reason": "영구치를 계약일로부터 90일 이전에 발치하여 보장되지 않습니다.",
+  "confidence": 100,
+  "reason": "영구치는 면책 기간 종료 이전에 발치되어 부지급입니다.",
   "usage": {
     "prompt_tokens": 626,
-    "completion_tokens": 52
+    "completion_tokens": 49
   }
 }

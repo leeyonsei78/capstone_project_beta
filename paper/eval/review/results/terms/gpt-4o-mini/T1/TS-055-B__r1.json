@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"치료일이 계약일로부터 323일이며, 크라운은 계약 후 270일 미만에 해당하여 50%만 지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"계약연도에 이미 지급된 브릿지 건수가 3건으로, 개수 한도를 초과했습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
   "confidence": 95,
-  "reason": "치료일이 계약일로부터 323일이며, 크라운은 계약 후 270일 미만에 해당하여 50%만 지급됩니다.",
+  "reason": "계약연도에 이미 지급된 브릿지 건수가 3건으로, 개수 한도를 초과했습니다.",
   "usage": {
-    "prompt_tokens": 519,
-    "completion_tokens": 67
+    "prompt_tokens": 566,
+    "completion_tokens": 58
   }
 }

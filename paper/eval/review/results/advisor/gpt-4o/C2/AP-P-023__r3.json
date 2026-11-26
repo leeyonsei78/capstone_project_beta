@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-023",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"none\",\n    \"reason\": \"첫 신청으로 과거 이력 문제 및 주요 리스크 요인이 확인되지 않음.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "첫 신청으로 과거 이력 문제 및 주요 리스크 요인이 확인되지 않음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 50
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-019-A",
+  "scenario": "TS-019",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 145일 후의 청구로 질병에 의한 임플란트 치료가 보장개시일 기준으로 2년 미만이므로 50% 지급이 맞다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 145일 후의 청구로 질병에 의한 임플란트 치료가 보장개시일 기준으로 2년 미만이므로 50% 지급이 맞다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 79
+  }
+}

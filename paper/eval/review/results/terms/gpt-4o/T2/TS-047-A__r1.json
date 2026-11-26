@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-047-A",
+  "scenario": "TS-047",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\":\"감액지급\",\"reason_code\":\"waiting\",\"confidence\":100,\"reason\":\"질병으로 인한 브릿지 치료에 대해 면책기간 90일이 적용되어 보장되지 않으므로 감액지급합니다.\"}",
+  "decision": "감액지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "질병으로 인한 브릿지 치료에 대해 면책기간 90일이 적용되어 보장되지 않으므로 감액지급합니다.",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 52
+  }
+}

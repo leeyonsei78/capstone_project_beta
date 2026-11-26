@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-033-A",
+  "scenario": "TS-033",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 동일 담보 건수가 2건으로, 브릿지 치료의 보험금 지급 건수 한도를 초과하여 50% 감액지급이 적절합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 80,
+  "reason": "이번 계약연도에 이미 지급된 동일 담보 건수가 2건으로, 브릿지 치료의 보험금 지급 건수 한도를 초과하여 50% 감액지급이 적절합니다.",
+  "usage": {
+    "prompt_tokens": 1249,
+    "completion_tokens": 78
+  }
+}

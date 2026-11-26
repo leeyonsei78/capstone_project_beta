@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-016-A",
+  "scenario": "TS-016",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"상해로 인한 브릿지 치료는 보장개시일 이후에 해당하며, 연한도가 없습니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "상해로 인한 브릿지 치료는 보장개시일 이후에 해당하며, 연한도가 없습니다.",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 50
+  }
+}

@@ -1,0 +1,2 @@
+SMOKE deepseek-r1-16k:latest T2 TS-001-A status=ok seconds=594.7
+SMOKE deepseek-r1-16k:latest T2 TS-001-B status=ok seconds=1094.4

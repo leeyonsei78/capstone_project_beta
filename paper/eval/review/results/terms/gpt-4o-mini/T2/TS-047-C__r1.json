@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-047-C",
+  "scenario": "TS-047",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치가 사랑니 발치로, 보장 제외 사유에 해당하여 지급되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "영구치 발치가 사랑니 발치로, 보장 제외 사유에 해당하여 지급되지 않습니다.",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 56
+  }
+}

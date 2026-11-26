@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수(2건)가 한도를 초과하여 50% 감액지급을 결정했습니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 80,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수(2건)가 한도를 초과하여 50% 감액지급을 결정했습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"보험 가입 후 면책기간 동안 치료가 이루어져 부지급 처리됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 90,
+  "reason": "보험 가입 후 면책기간 동안 치료가 이루어져 부지급 처리됩니다.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 66
+    "prompt_tokens": 347,
+    "completion_tokens": 49
   }
 }

@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 이미 같은 담보로 2건이 지급되었으므로 최대 개수인 3건을 초과하여 부지급입니다.\"}",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"질병에 의한 치료는 계약일로부터 90일 이후에 보장되며, 치료일이 면책기간 내입니다.\"}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "이번 계약연도에 이미 같은 담보로 2건이 지급되었으므로 최대 개수인 3건을 초과하여 부지급입니다.",
+  "reason": "질병에 의한 치료는 계약일로부터 90일 이후에 보장되며, 치료일이 면책기간 내입니다.",
   "usage": {
-    "prompt_tokens": 627,
-    "completion_tokens": 62
+    "prompt_tokens": 626,
+    "completion_tokens": 56
   }
 }

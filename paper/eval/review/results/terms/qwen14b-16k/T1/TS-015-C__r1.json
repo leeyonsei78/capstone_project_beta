@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-015-C",
+  "scenario": "TS-015",
+  "profile": "C",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치일이 보장개시일(면책 종료일) 이전에 이루어졌기 때문입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 100,
+  "reason": "영구치 발치일이 보장개시일(면책 종료일) 이전에 이루어졌기 때문입니다.",
+  "usage": {
+    "prompt_tokens": 701,
+    "completion_tokens": 63
+  }
+}

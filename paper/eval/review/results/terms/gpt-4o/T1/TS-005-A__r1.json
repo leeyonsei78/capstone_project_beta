@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"상해로 인한 임플란트는 감액되지 않으며, 연간 개수 한도가 없습니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트 치료일이 계약일로부터 730일 미만이므로 50%만 지급합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 100,
-  "reason": "상해로 인한 임플란트는 감액되지 않으며, 연간 개수 한도가 없습니다.",
+  "reason": "임플란트 치료일이 계약일로부터 730일 미만이므로 50%만 지급합니다.",
   "usage": {
-    "prompt_tokens": 521,
-    "completion_tokens": 49
+    "prompt_tokens": 632,
+    "completion_tokens": 58
   }
 }

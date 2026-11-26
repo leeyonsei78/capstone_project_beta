@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-005-A",
+  "scenario": "TS-005",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구일 기준으로 보험가입일로부터 707일이 경과하여 임플란트 치료비의 지급금액이 50%로 감액됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구일 기준으로 보험가입일로부터 707일이 경과하여 임플란트 치료비의 지급금액이 50%로 감액됩니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 69
+  }
+}

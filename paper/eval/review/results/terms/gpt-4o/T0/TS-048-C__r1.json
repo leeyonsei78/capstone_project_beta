@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 면책기간인 계약일로부터 23일째에 해당되어 지급되지 않습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 85,
-  "reason": "치료일이 면책기간인 계약일로부터 23일째에 해당되어 지급되지 않습니다.",
+  "expected": "지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 80,\n    \"reason\": \"계약일로부터 241일째로 면책기간이 지났고, 연간 지급 건수 2건이므로 추가 보상이 가능합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "계약일로부터 241일째로 면책기간이 지났고, 연간 지급 건수 2건이므로 추가 보상이 가능합니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 54
+    "prompt_tokens": 356,
+    "completion_tokens": 63
   }
 }

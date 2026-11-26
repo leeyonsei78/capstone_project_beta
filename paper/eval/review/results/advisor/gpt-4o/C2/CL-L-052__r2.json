@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-052",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n  \"verdict\": \"주의\",\n  \"confidence\": 95,\n  \"reason_code\": \"A2\",\n  \"reason\": \"치료 코드 D8080는 보통 치주 질환 치료와 관련이 없는 교정 치료에 해당하며, 설명과 코드가 불일치합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 95,
+  "reason_code": "A2",
+  "reason": "치료 코드 D8080는 보통 치주 질환 치료와 관련이 없는 교정 치료에 해당하며, 설명과 코드가 불일치합니다.",
+  "usage": {
+    "prompt_tokens": 453,
+    "completion_tokens": 65
+  }
+}

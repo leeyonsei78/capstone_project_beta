@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-037",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"응급 처치에 대한 청구로 설명과 치료 코드가 일치하며, 금액도 과도하지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "응급 처치에 대한 청구로 설명과 치료 코드가 일치하며, 금액도 과도하지 않음.",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 46
+  }
+}

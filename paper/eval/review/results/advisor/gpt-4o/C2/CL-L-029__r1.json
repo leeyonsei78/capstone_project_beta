@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-029",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D8080은 치아 교정을 위한 코드이며, 청구 금액도 적절하여 설명과 일치합니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D8080은 치아 교정을 위한 코드이며, 청구 금액도 적절하여 설명과 일치합니다.",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 48
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 636일째로 면책 기간이 경과했으나, 발치일로부터 일정 기간이 경과하지 않아 지급이 제한됩니다.\"\n}",
-  "decision": "감액지급",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 512일째로, 면책기간이 지났을 것으로 보이나 추가적인 약관 정보가 필요합니다.\"\n}",
+  "decision": "부지급",
   "reason_code": "waiting",
   "confidence": 80,
-  "reason": "치료일이 계약일로부터 636일째로 면책 기간이 경과했으나, 발치일로부터 일정 기간이 경과하지 않아 지급이 제한됩니다.",
+  "reason": "치료일이 계약일로부터 512일째로, 면책기간이 지났을 것으로 보이나 추가적인 약관 정보가 필요합니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 72
+    "prompt_tokens": 298,
+    "completion_tokens": 64
   }
 }

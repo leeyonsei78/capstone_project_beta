@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-028-B",
+  "scenario": "TS-028",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"계약일로부터 2년이 지나 개수 제한이 없으며, 올해 이미 4건이 지급되었지만 연간 한도 초과가 없으므로 지급 가능합니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "계약일로부터 2년이 지나 개수 제한이 없으며, 올해 이미 4건이 지급되었지만 연간 한도 초과가 없으므로 지급 가능합니다.",
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 65
+  }
+}

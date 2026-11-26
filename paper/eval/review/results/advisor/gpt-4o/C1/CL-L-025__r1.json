@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-025",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 환자가 설명한 치료 내역이 치료 코드와 일치하며, 청구 금액도 비정상적으로 높지 않고 과거 다른 문제나 거절 이력도 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 45
+  }
+}

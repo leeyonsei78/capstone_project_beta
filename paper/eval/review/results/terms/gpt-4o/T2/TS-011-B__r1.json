@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-011-B",
+  "scenario": "TS-011",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 100,\n    \"reason\": \"계약일로부터 2년 이상 경과한 후 발생한 사고이며, 연간 개수 제한을 초과하지 않았습니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "계약일로부터 2년 이상 경과한 후 발생한 사고이며, 연간 개수 제한을 초과하지 않았습니다.",
+  "usage": {
+    "prompt_tokens": 987,
+    "completion_tokens": 60
+  }
+}

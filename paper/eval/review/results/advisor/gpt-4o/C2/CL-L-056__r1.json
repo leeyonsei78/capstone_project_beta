@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-056",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2160은 파노라마 사진 촬영에 해당하지 않음.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2160은 파노라마 사진 촬영에 해당하지 않음.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 38
+  }
+}

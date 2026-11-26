@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-084",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 첫 청구이며 설명과 치료 코드가 일치하고 청구 금액도 보장한도의 적절한 비율이며, 교정 치료 시작과 장치 조정은 일반적으로 D8080 코드에 관련됩니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 56
+  }
+}

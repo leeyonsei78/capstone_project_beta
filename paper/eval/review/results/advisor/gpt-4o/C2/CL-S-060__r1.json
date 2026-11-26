@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-060",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D3310은 보통 어금니 신경치료에 사용되므로 앞니 신경치료와 설명 불일치.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D3310은 보통 어금니 신경치료에 사용되므로 앞니 신경치료와 설명 불일치.",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 51
+  }
+}

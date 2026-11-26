@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-029-B",
+  "scenario": "TS-029",
+  "profile": "B",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운 치료가 면책기간(90일) 이내에 이루어졌습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "질병으로 인한 크라운 치료가 면책기간(90일) 이내에 이루어졌습니다.",
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 62
+  }
+}

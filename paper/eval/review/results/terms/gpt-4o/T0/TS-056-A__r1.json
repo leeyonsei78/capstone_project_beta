@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 같은 담보로 3건이 지급되어 개수 한도를 초과했습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
+  "expected": "지급",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":90,\"reason\":\"치료일이 계약일로부터 774일째로 보장개시일 및 감액기간을 벗어났으며, 이번 계약연도 내 이미 지급된 임플란트 건수가 1건으로 보철치료 개수 한도를 초과하지 않은 것으로 보입니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 90,
-  "reason": "이번 계약연도에 이미 같은 담보로 3건이 지급되어 개수 한도를 초과했습니다.",
+  "reason": "치료일이 계약일로부터 774일째로 보장개시일 및 감액기간을 벗어났으며, 이번 계약연도 내 이미 지급된 임플란트 건수가 1건으로 보철치료 개수 한도를 초과하지 않은 것으로 보입니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 56
+    "prompt_tokens": 345,
+    "completion_tokens": 81
   }
 }

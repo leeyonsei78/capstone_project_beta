@@ -38,6 +38,12 @@ We call this a **terms-grounded cascade**: deterministic rules first, LLM for th
 
 We deliberately exclude **amount adequacy** from scope: in a fixed-benefit product the payout is set by the terms, so "is the claimed amount excessive?" does not arise (Section 3.3). We also scope our claims to the *quality of the recommendation*; we do not measure its effect on human reviewers, which needs a reader study.
 
+**Research questions.** We make the design concrete as four questions, each answered by one part of the study:
+- **RQ1 (division of labor).** What review scope does a deterministic rule engine settle objectively, and what residual can rules *not* encode? (Section 5.)
+- **RQ2 (free-text residual).** On that residual, how accurately and *in which error direction* does an LLM recommend, and how does this depend on model capability? (Experiment 1, Section 6.1.)
+- **RQ3 (terms application).** Can an LLM apply natural-language policy terms, and how sensitive is this to the clause's presentation form (none / clean paraphrase / verbatim) and to model size? (Experiment 2, Section 6.2.)
+- **RQ4 (evaluation validity).** How much does a non-blind evaluation protocol overstate a capable model's accuracy? (Reproducibility finding, Section 6.1.)
+
 ---
 
 ## 2. Related Work
@@ -174,14 +180,14 @@ Insurance eligibility review in a fixed-benefit product is objectively determine
 
 ## References
 
-*(Verify against primary text and current indexing before submission; unverifiable entries will be removed.)*
+*(All six verified against primary sources on 2026-11-27. Remaining to confirm at camera-ready: [1] exact volume/article number and DOI on the Nature publisher page; [4]/[5] full author lists.)*
 
-1. Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain-Based Health Insurance Claims. *Scientific Reports* **2025**, *15*, 11542.
-2. Mo, Z.; Quan, Z.; O'Donohue, E.; Zhong, K. Claim Automation using Large Language Model. *arXiv* **2026**, arXiv:2602.16836. (Preprint — verify status.)
-3. Roy, S.; Singh, A. Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique. *arXiv* **2026**, arXiv:2602.13213. (Abstract only — verify.)
-4. (Learning-to-defer / cost-sensitive triage — insert verified reference after reading.)
-5. (Automation bias in AI-assisted decisions — insert verified reference after reading.)
-6. (Prompt injection against tool-grounded LLM agents — insert verified reference after reading.)
+1. Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain-Based Health Insurance Claims. *Scientific Reports* **2025**, *15* (published 2025-08-01). PMCID: PMC12350640. (Confirm volume/article no. and DOI on the Nature Portfolio page.)
+2. Mo, Z.; Quan, Z.; O'Donohue, E.; Zhong, K. Claim Automation using Large Language Model. *arXiv* preprint **2026**, arXiv:2602.16836 [cs.CL] (submitted 2026-02-18).
+3. Roy, J.; Singh, S.K. Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique. *arXiv* preprint **2026**, arXiv:2602.13213 [cs.AI] (submitted 2026-01-21).
+4. Alves, J.V.; et al. Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints. *Transactions on Machine Learning Research (TMLR)* **2024**. arXiv:2403.06906. (DeCCaF; Feedzai / IST-ULisboa.)
+5. Bansal, G.; et al. Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance. In *Proc. 2021 CHI Conference on Human Factors in Computing Systems (CHI '21)*; ACM, 2021. DOI: 10.1145/3411764.3445717. arXiv:2006.14779.
+6. Debenedetti, E.; Zhang, J.; Balunović, M.; Beurer-Kellner, L.; Fischer, M.; Tramèr, F. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. In *Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track*; 2024. arXiv:2406.13352.
 
 ---
 

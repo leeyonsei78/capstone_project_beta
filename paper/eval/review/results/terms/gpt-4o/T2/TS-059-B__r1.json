@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-059-B",
+  "scenario": "TS-059",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"보장 개시일 이후이며, 연간 한도 내의 세 번째 임플란트이므로 정상 지급대상입니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "보장 개시일 이후이며, 연간 한도 내의 세 번째 임플란트이므로 정상 지급대상입니다.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 53
+  }
+}

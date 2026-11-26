@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-016-A",
+  "scenario": "TS-016",
+  "profile": "A",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 브릿지 치료는 감액 대상이며, 치료일이 계약 후 118일로 730일 미만이므로 50% 지급이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "상해로 인한 브릿지 치료는 감액 대상이며, 치료일이 계약 후 118일로 730일 미만이므로 50% 지급이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 720,
+    "completion_tokens": 89
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-024",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{ \"verdict\": \"근거부족\", \"confidence\": 70, \"reason_code\": \"none\", \"reason\": \"제공된 정보만으로는 승인 또는 거절을 결정하기에 충분하지 않음.\" }",
+  "verdict": "insufficient",
+  "confidence": 70,
+  "reason_code": "none",
+  "reason": "제공된 정보만으로는 승인 또는 거절을 결정하기에 충분하지 않음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 49
+  }
+}

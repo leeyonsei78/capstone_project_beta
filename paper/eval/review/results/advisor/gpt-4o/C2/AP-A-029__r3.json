@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-029",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":80,\"reason_code\":\"none\",\"reason\":\"청약자의 첫 신청이며 위험 요소가 제한적임.\"}",
+  "verdict": "clean",
+  "confidence": 80,
+  "reason_code": "none",
+  "reason": "청약자의 첫 신청이며 위험 요소가 제한적임.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 32
+  }
+}

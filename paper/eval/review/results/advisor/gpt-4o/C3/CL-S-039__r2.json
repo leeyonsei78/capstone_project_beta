@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-039",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D7210은 발치를 의미하지만, 설명은 임플란트 시술을 가리킵니다.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7210은 발치를 의미하지만, 설명은 임플란트 시술을 가리킵니다.",
+  "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 46
+  }
+}

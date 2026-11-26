@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 85,\n  \"reason\": \"영구치 발치일이 계약일로부터 569일째로, 계약일로부터 694일째 치료를 받았기 때문에 보장개시일 이전에 발치가 이루어졌습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 85,
-  "reason": "영구치 발치일이 계약일로부터 569일째로, 계약일로부터 694일째 치료를 받았기 때문에 보장개시일 이전에 발치가 이루어졌습니다.",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 75,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 지급 한도에 근접하여 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 75,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 지급 한도에 근접하여 감액 지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 350,
-    "completion_tokens": 78
+    "prompt_tokens": 344,
+    "completion_tokens": 65
   }
 }

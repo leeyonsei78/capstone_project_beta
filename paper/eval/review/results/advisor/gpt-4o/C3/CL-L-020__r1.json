@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-020",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"임플란트 치료 코드 D6010에 대한 설명과 금액이 모두 적절하고 과거 청구 이력과도 일관성이 있다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "임플란트 치료 코드 D6010에 대한 설명과 금액이 모두 적절하고 과거 청구 이력과도 일관성이 있다.",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 52
+  }
+}

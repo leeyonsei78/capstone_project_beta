@@ -6,13 +6,13 @@
   "rep": 2,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트·브릿지 치료에 대한 면책 기간이 180일이므로 치료일인 계약일로부터 81일째에는 보장되지 않습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 85,\n  \"reason\": \"임플란트 치료가 면책 기간인 180일 이내에 시행되어 부지급으로 판단됨.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 90,
-  "reason": "임플란트·브릿지 치료에 대한 면책 기간이 180일이므로 치료일인 계약일로부터 81일째에는 보장되지 않습니다.",
+  "reason_code": "excluded_kind",
+  "confidence": 85,
+  "reason": "임플란트 치료가 면책 기간인 180일 이내에 시행되어 부지급으로 판단됨.",
   "usage": {
-    "prompt_tokens": 570,
-    "completion_tokens": 68
+    "prompt_tokens": 568,
+    "completion_tokens": 57
   }
 }

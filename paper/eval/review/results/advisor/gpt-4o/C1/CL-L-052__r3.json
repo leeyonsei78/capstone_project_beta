@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-052",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 코드 D8080은 일반적으로 교정 치료에 사용되며, 환자가 설명한 잇몸 치료와 맞지 않습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 39
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-013-A",
+  "scenario": "TS-013",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"청구일이 계약일로부터 201일째로, 크라운 치료는 1년 미만 시 50% 지급이므로 감액지급으로 판단됨.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "청구일이 계약일로부터 201일째로, 크라운 치료는 1년 미만 시 50% 지급이므로 감액지급으로 판단됨.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 72
+  }
+}

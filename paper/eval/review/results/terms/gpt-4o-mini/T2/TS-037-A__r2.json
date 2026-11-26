@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-037-A",
+  "scenario": "TS-037",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"브릿지 치료가 질병으로 인해 이루어졌고, 계약일로부터 205일 경과하여 보장개시일이 만료되어 감액지급 비율에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "브릿지 치료가 질병으로 인해 이루어졌고, 계약일로부터 205일 경과하여 보장개시일이 만료되어 감액지급 비율에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 75
+  }
+}

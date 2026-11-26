@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-049",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":95,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2750는 크라운 시술에 해당하지만 설명에는 정기검진만 언급되어 불일치가 있음.\"}",
+  "verdict": "flag",
+  "confidence": 95,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2750는 크라운 시술에 해당하지만 설명에는 정기검진만 언급되어 불일치가 있음.",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 50
+  }
+}

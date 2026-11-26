@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-008-A",
+  "scenario": "TS-008",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 1100일이 경과하여 2년 이상이므로 크라운 치료에 대해 보험가입금액의 100% 지급이 가능하지만, 청구는 질병으로 인한 치료로 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "계약일로부터 1100일이 경과하여 2년 이상이므로 크라운 치료에 대해 보험가입금액의 100% 지급이 가능하지만, 청구는 질병으로 인한 치료로 감액지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 1205,
+    "completion_tokens": 89
+  }
+}

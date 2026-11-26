@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-037",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D0330은 파노라마 방사선 검사에 해당하는데, 교정 치료와 장치 조정과는 설명이 일치하지 않음.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D0330은 파노라마 방사선 검사에 해당하는데, 교정 치료와 장치 조정과는 설명이 일치하지 않음.",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 56
+  }
+}

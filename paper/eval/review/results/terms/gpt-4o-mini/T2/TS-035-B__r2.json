@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-B",
+  "scenario": "TS-035",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"보험 가입 2년 미만으로 인해 임플란트 치료 비용의 50%가 감액 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "보험 가입 2년 미만으로 인해 임플란트 치료 비용의 50%가 감액 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 58
+  }
+}

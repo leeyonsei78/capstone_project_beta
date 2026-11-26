@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 개수 한도에 도달하여 감액지급 처리됨.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 704일째로, 발치일 564일째로 보장개시일 이전에 수행된 발치로 인정되어 지급이 불가합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
   "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 개수 한도에 도달하여 감액지급 처리됨.",
+  "reason": "치료일이 계약일로부터 704일째로, 발치일 564일째로 보장개시일 이전에 수행된 발치로 인정되어 지급이 불가합니다.",
   "usage": {
     "prompt_tokens": 362,
-    "completion_tokens": 72
+    "completion_tokens": 74
   }
 }

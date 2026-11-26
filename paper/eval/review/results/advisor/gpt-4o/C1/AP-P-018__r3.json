@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-018",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 청약자의 첫 신청이며, 선택 담보 개수가 과도하지 않아 보험 리스크가 적습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 30
+  }
+}

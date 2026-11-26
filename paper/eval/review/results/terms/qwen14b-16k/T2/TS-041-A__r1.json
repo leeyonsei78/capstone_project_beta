@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-041-A",
+  "scenario": "TS-041",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"치료가 질병(충치·잇몸질환)으로 이루어졌지만, 보장개시일로부터 632일이 경과하여 2년이상 경과한 경우입니다. 따라서 임플란트 치료의 지급금액은 100%에서 50%로 감액되어야 합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "치료가 질병(충치·잇몸질환)으로 이루어졌지만, 보장개시일로부터 632일이 경과하여 2년이상 경과한 경우입니다. 따라서 임플란트 치료의 지급금액은 100%에서 50%로 감액되어야 합니다.",
+  "usage": {
+    "prompt_tokens": 1394,
+    "completion_tokens": 111
+  }
+}

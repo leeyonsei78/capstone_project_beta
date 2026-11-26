@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-084",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 치료 코드 D8080은 일반적으로 교정 치료에 사용되며, 청구 금액도 적절해 보입니다. 환자의 첫 청구로 과거 거절 이력이나 반복 청구의 문제가 없습니다. 치료 설명과 코드가 일치하고 금액도 적절하므로 문제가 없어 보입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 73
+  }
+}

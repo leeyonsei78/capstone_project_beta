@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-C",
+  "scenario": "TS-035",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치가 보장개시일 이후 2년 이내에 이루어졌으며, 재해로 인한 발치이므로 감액기간에 해당하므로 50% 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "영구치 발치가 보장개시일 이후 2년 이내에 이루어졌으며, 재해로 인한 발치이므로 감액기간에 해당하므로 50% 지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 1137,
+    "completion_tokens": 84
+  }
+}

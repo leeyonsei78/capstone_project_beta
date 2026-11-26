@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-056-B",
+  "scenario": "TS-056",
+  "profile": "B",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 1건의 임플란트 건수가 지급되어, 계약 후 730일 미만에는 최대 3건까지만 지급할 수 있습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 1건의 임플란트 건수가 지급되어, 계약 후 730일 미만에는 최대 3건까지만 지급할 수 있습니다.",
+  "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 82
+  }
+}

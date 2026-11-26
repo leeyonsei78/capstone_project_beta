@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"영구치를 계약일로부터 889일째에 발치하였으나 질병으로 인한 보존 불가능으로 발치하면 부지급됩니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"매복된 치아 발치로 인해 임플란트 보험금 지급에서 제외됩니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
-  "confidence": 95,
-  "reason": "영구치를 계약일로부터 889일째에 발치하였으나 질병으로 인한 보존 불가능으로 발치하면 부지급됩니다.",
+  "confidence": 100,
+  "reason": "매복된 치아 발치로 인해 임플란트 보험금 지급에서 제외됩니다.",
   "usage": {
-    "prompt_tokens": 624,
-    "completion_tokens": 68
+    "prompt_tokens": 611,
+    "completion_tokens": 52
   }
 }

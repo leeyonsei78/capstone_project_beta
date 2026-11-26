@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관의 세부 내용이 부족하여 판별할 수 없습니다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "보험 약관의 세부 내용이 부족하여 판별할 수 없습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 78일째로, 면책기간이 지났으나 같은 계약연도에 이미 1건 지급되어 이에 대한 추가 지급이 불가능하다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 80,
+  "reason": "치료일이 계약일로부터 78일째로, 면책기간이 지났으나 같은 계약연도에 이미 1건 지급되어 이에 대한 추가 지급이 불가능하다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 48
+    "prompt_tokens": 350,
+    "completion_tokens": 73
   }
 }

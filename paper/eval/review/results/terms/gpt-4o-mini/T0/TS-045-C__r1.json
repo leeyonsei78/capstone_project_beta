@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 4건으로 한도를 초과하였습니다.\"\n}",
-  "decision": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"해당 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 3건 이상일 경우 한도 초과로 감액지급됩니다.\"\n}",
+  "decision": "감액지급",
   "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 4건으로 한도를 초과하였습니다.",
+  "confidence": 85,
+  "reason": "해당 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 3건 이상일 경우 한도 초과로 감액지급됩니다.",
   "usage": {
-    "prompt_tokens": 343,
-    "completion_tokens": 56
+    "prompt_tokens": 349,
+    "completion_tokens": 69
   }
 }

@@ -25,10 +25,12 @@ the JavaScript source so the replica cannot silently drift.
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlparse
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
@@ -153,6 +155,10 @@ def select_cases(scope, claims, apps):
 def get_client(base_url=None, key_env="OPENAI_API_KEY"):
     """OpenAI-compatible client. --base-url lets the same harness call a local open-weight server
     (Ollama / vLLM / llama.cpp expose /v1) or another vendor's compatible endpoint."""
+    # Never read or forward a paid-provider key to a loopback inference server.
+    if base_url and urlparse(base_url).hostname in {"localhost", "127.0.0.1", "::1"}:
+        from openai import OpenAI
+        return OpenAI(api_key="local", base_url=base_url, timeout=600, max_retries=0)
     if not os.environ.get(key_env) and ENV_FILE.exists():
         try:
             from dotenv import load_dotenv
@@ -169,9 +175,14 @@ def get_client(base_url=None, key_env="OPENAI_API_KEY"):
     return OpenAI(api_key=key, base_url=base_url) if base_url else OpenAI(api_key=key)
 
 
-def call_model(client, model, system, user, structured, retries=3):
-    kw = {"model": model, "max_tokens": 400 if structured else 300,
+def call_model(client, model, system, user, structured, retries=3, *, max_tokens=None,
+               temperature=None, seed=None):
+    kw = {"model": model, "max_tokens": max_tokens if max_tokens is not None else (400 if structured else 300),
           "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    if temperature is not None:
+        kw["temperature"] = temperature
+    if seed is not None:
+        kw["seed"] = seed
     if structured:
         kw["response_format"] = {"type": "json_object"}
     for attempt in range(retries):
@@ -190,21 +201,37 @@ def call_model(client, model, system, user, structured, retries=3):
                     raise
                 r = client.chat.completions.create(**kw)
             u = getattr(r, "usage", None)
-            return (r.choices[0].message.content or "",
+            choice = r.choices[0]
+            raw = choice.message.content or ""
+            # Keep the original output for audit; never score JSON inside reasoning.
+            answer = re.sub(r"(?s)<think>.*?</think>", "", raw).strip()
+            if "<think>" in answer:  # reasoning was cut off before a final answer
+                answer = answer.split("<think>", 1)[0].strip()
+            return (answer,
                     {"prompt_tokens": getattr(u, "prompt_tokens", None),
-                     "completion_tokens": getattr(u, "completion_tokens", None)})
+                     "completion_tokens": getattr(u, "completion_tokens", None),
+                     "finish_reason": getattr(choice, "finish_reason", None),
+                     "raw_content": raw,
+                     "reasoning_content": getattr(choice.message, "reasoning", None) or
+                                          getattr(choice.message, "reasoning_content", None),
+                     "response_model": getattr(r, "model", model),
+                     "requested_max_tokens": max_tokens if max_tokens is not None else (400 if structured else 300),
+                     "attempts": attempt + 1})
         except Exception as e:   # noqa: BLE001
             if attempt == retries - 1:
-                return f"ERROR: {e}", {}
+                return f"ERROR: {e}", {"finish_reason": "error", "attempts": attempt + 1}
             time.sleep(2 ** attempt)
 
 
-def run_one(client, model, case, cond, rep, out_dir, force):
+def run_one(client, model, case, cond, rep, out_dir, force, *, max_tokens=None):
     f = out_dir / f"{case['case_id']}__r{rep}.json"
     if f.exists() and not force:
         return "skipped"
     system, user, structured = build_prompt(case, cond)
-    text, usage = call_model(client, model, system, user, structured)
+    # Reasoning models (e.g. deepseek-r1) spend the budget inside <think>; the 400-token structured
+    # default leaves no room for the final JSON. A larger budget is harmless for non-reasoning models,
+    # which stop early. call_model strips <think> before parsing.
+    text, usage = call_model(client, model, system, user, structured, max_tokens=max_tokens)
     parsed = parse(case, cond, text)
     rec = {"case_id": case["case_id"], "cond": cond, "rep": rep, "model": model,
            "type": case["type"], "group": case["group"], "anomaly": case["anomaly"],
@@ -226,6 +253,8 @@ def main():
                     help="env var holding the key for --base-url vendors")
     ap.add_argument("--reps", type=int, default=1)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--max-tokens", type=int, default=None,
+                    help="completion budget; raise for reasoning models (e.g. 4096 for deepseek-r1)")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
@@ -255,11 +284,12 @@ def main():
     done = 0
     t0 = time.time()
     for cond in conds:
-        out_dir = RESULTS / args.model.replace("/", "-") / (cond + {"cf": "_cf", "complex": "_cx"}.get(args.scope, ""))
+        out_dir = RESULTS / args.model.replace("/", "-").replace(":", "-") / (cond + {"cf": "_cf", "complex": "_cx"}.get(args.scope, ""))
         out_dir.mkdir(parents=True, exist_ok=True)
         sub = [(c, rep) for cd, c, rep in jobs if cd == cond]
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
-            for status in ex.map(lambda a: run_one(client, args.model, a[0], cond, a[1], out_dir, args.force), sub):
+            for status in ex.map(lambda a: run_one(client, args.model, a[0], cond, a[1], out_dir, args.force,
+                                                   max_tokens=args.max_tokens), sub):
                 done += status == "done"
         print(f"{cond}: {len(sub)} jobs -> {out_dir}")
     print(f"finished {done} new calls in {time.time() - t0:.0f}s")

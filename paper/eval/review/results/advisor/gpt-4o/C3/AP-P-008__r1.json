@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-008",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U3\",\"reason\":\"단기 만기와 고환급율, 다담보 선택으로 인한 보험 설계의 복잡성.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U3",
+  "reason": "단기 만기와 고환급율, 다담보 선택으로 인한 보험 설계의 복잡성.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 44
+  }
+}

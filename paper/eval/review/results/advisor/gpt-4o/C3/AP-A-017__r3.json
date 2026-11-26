@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-017",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"none\",\n    \"reason\": \"청약자는 이전 거절 후 보장한도를 낮추고 선택 담보 개수를 줄여 위험 부담을 완화하여 재신청하였으므로, 승인 가능성이 높습니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자는 이전 거절 후 보장한도를 낮추고 선택 담보 개수를 줄여 위험 부담을 완화하여 재신청하였으므로, 승인 가능성이 높습니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 72
+  }
+}

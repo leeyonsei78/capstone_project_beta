@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-016-A",
+  "scenario": "TS-016",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"치료가 상해로 이루어졌지만, 계약일로부터 118일째로 2년이 지나지 않았습니다. 따라서 브릿지 치료의 지급금액은 보험가입금액의 25%로 감액되어야 합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "치료가 상해로 이루어졌지만, 계약일로부터 118일째로 2년이 지나지 않았습니다. 따라서 브릿지 치료의 지급금액은 보험가입금액의 25%로 감액되어야 합니다.",
+  "usage": {
+    "prompt_tokens": 1386,
+    "completion_tokens": 97
+  }
+}

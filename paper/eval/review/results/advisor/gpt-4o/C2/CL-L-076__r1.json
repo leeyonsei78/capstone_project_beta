@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-076",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D2740은 도재 크라운 시술에 해당하며, 설명 및 금액이 모두 상호 일치하고 합리적입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D2740은 도재 크라운 시술에 해당하며, 설명 및 금액이 모두 상호 일치하고 합리적입니다.",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 53
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-019-A",
+  "scenario": "TS-019",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\"decision\":\"감액지급\",\"reason_code\":\"reduced\",\"confidence\":100,\"reason\":\"임플란트 치료는 보장개시일 이후 145일째인 제시된 시점에 해당하며, 보장개시일이 경과했지만 2년 미만이므로 보험금액의 50%를 지급합니다.\"}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "임플란트 치료는 보장개시일 이후 145일째인 제시된 시점에 해당하며, 보장개시일이 경과했지만 2년 미만이므로 보험금액의 50%를 지급합니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 75
+  }
+}

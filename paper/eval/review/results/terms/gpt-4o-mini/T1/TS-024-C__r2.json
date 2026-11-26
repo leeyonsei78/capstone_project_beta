@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 95,\n  \"reason\": \"영구치 발치일이 계약일로부터 1일째로 보장개시일 이전에 발치되어 부지급입니다.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 90일이 지나야 질병 치료에 대해 보장이 시작되며, 치료일이 계약일로부터 518일째로 면책 기간에 해당하므로 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 95,
-  "reason": "영구치 발치일이 계약일로부터 1일째로 보장개시일 이전에 발치되어 부지급입니다.",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "계약일로부터 90일이 지나야 질병 치료에 대해 보장이 시작되며, 치료일이 계약일로부터 518일째로 면책 기간에 해당하므로 부지급입니다.",
   "usage": {
-    "prompt_tokens": 618,
-    "completion_tokens": 63
+    "prompt_tokens": 562,
+    "completion_tokens": 77
   }
 }

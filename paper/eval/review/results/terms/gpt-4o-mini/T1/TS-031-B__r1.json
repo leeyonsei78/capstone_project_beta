@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 발생한 치료는 면책 기간에 해당하지 않으며, 감액이나 개수 한도에도 해당하지 않기 때문에 전액 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 1건으로, 계약 후 730일 미만이어서 임플란트는 계약연도당 3개까지만 지급되므로 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "상해로 발생한 치료는 면책 기간에 해당하지 않으며, 감액이나 개수 한도에도 해당하지 않기 때문에 전액 지급됩니다.",
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 1건으로, 계약 후 730일 미만이어서 임플란트는 계약연도당 3개까지만 지급되므로 부지급입니다.",
   "usage": {
-    "prompt_tokens": 575,
-    "completion_tokens": 64
+    "prompt_tokens": 577,
+    "completion_tokens": 82
   }
 }

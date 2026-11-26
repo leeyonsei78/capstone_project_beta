@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-048",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":95,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2740는 크라운과 관련되며, 설명은 스케일링과 구강 위생 교육과 관련있어 불일치.\"}",
+  "verdict": "flag",
+  "confidence": 95,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2740는 크라운과 관련되며, 설명은 스케일링과 구강 위생 교육과 관련있어 불일치.",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 54
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-036-A",
+  "scenario": "TS-036",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"waiting\",\n    \"confidence\": 100,\n    \"reason\": \"치아우식증 및 치주질환에 의한 발치는 보장개시일로부터 90일 이후에 보장되며, 계약일로부터 79일째 발생한 denture-related 치료는 보장대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "치아우식증 및 치주질환에 의한 발치는 보장개시일로부터 90일 이후에 보장되며, 계약일로부터 79일째 발생한 denture-related 치료는 보장대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 86
+  }
+}

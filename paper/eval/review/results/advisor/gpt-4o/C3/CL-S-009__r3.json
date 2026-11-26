@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-009",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D2150과 환자 설명이 일치하고, 청구 금액이 비정상적으로 높지 않으며, 과거 유사한 거절 이력이 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D2150과 환자 설명이 일치하고, 청구 금액이 비정상적으로 높지 않으며, 과거 유사한 거절 이력이 없습니다.",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 59
+  }
+}

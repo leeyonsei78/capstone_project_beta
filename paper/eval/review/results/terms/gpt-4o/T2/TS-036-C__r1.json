@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-036-C",
+  "scenario": "TS-036",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"보철 치료를 위한 준비로 발치한 경우는 발치 원인에서 제외되므로 지급 대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "보철 치료를 위한 준비로 발치한 경우는 발치 원인에서 제외되므로 지급 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 59
+  }
+}

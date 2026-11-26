@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-007-C",
+  "scenario": "TS-007",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"발치는 보철 치료 준비를 위한 것으로 발치의 직접적인 원인이 충치나 잇몸질환이 아닌 경우 보험금 지급 대상에서 제외됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "발치는 보철 치료 준비를 위한 것으로 발치의 직접적인 원인이 충치나 잇몸질환이 아닌 경우 보험금 지급 대상에서 제외됩니다.",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 67
+  }
+}

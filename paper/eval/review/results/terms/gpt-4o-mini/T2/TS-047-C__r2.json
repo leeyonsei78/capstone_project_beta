@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-047-C",
+  "scenario": "TS-047",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구자는 계약일로부터 78일째에 치료를 받았으며, 계약일로부터 90일이 지나지 않아 감액지급(50%) 대상입니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구자는 계약일로부터 78일째에 치료를 받았으며, 계약일로부터 90일이 지나지 않아 감액지급(50%) 대상입니다.",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 72
+  }
+}

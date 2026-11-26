@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-074",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D6010은 임플란트 식립 수술에 해당하며, 설명과 일치하고 청구 금액도 보장한도의 범위 내에 있습니다. 환자의 과거 청구 이력도 없어 의심할 만한 정황이 발견되지 않았습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D6010은 임플란트 식립 수술에 해당하며, 설명과 일치하고 청구 금액도 보장한도의 범위 내에 있습니다. 환자의 과거 청구 이력도 없어 의심할 만한 정황이 발견되지 않았습니다.",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 81
+  }
+}

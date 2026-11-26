@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-009",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 청구된 치료 코드는 임플란트 수술에 적합하며, 환자 설명과 일치하고, 금액도 보장 한도 내에서 합리적입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 47
+  }
+}

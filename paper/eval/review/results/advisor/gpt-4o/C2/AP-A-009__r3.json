@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-009",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"과거 청약 이력이 양호하며, 보장한도 및 만기 조건이 위험 수준에 해당하지 않습니다.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "과거 청약 이력이 양호하며, 보장한도 및 만기 조건이 위험 수준에 해당하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 45
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-049",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D2750은 관을 덮는 치료를 나타내며, 설명과 일치하지 않음.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2750은 관을 덮는 치료를 나타내며, 설명과 일치하지 않음.",
+  "usage": {
+    "prompt_tokens": 428,
+    "completion_tokens": 57
+  }
+}

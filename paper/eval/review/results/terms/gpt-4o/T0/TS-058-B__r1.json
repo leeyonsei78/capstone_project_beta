@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"annual_cap\",\n    \"confidence\": 90,\n    \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 기준을 초과했을 가능성이 높습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 기준을 초과했을 가능성이 높습니다.",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"치료일이 계약일로부터 520일째로 면책기간과 감액기간을 지났을 가능성이 높아 보이며, 특정 약관 적용이 없다는 전제 하에 문제가 없어 보임.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 520일째로 면책기간과 감액기간을 지났을 가능성이 높아 보이며, 특정 약관 적용이 없다는 전제 하에 문제가 없어 보임.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 56
+    "prompt_tokens": 298,
+    "completion_tokens": 72
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-015-A",
+  "scenario": "TS-015",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지 치료는 계약일로부터 299일 경과 시점에서 청구되었으며, 최초 계약의 경우 2년 미만에 해당하여 최대 25%의 지급이 가능하므로 감액지급이 바람직합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "브릿지 치료는 계약일로부터 299일 경과 시점에서 청구되었으며, 최초 계약의 경우 2년 미만에 해당하여 최대 25%의 지급이 가능하므로 감액지급이 바람직합니다.",
+  "usage": {
+    "prompt_tokens": 1266,
+    "completion_tokens": 88
+  }
+}

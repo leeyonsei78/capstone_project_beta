@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-070",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D7240은 완전히 묻힌 사랑니 발치에 해당하며, 환자의 설명과 일치합니다. 청구 금액도 보장한도 내에 있으며 과거 거절 이력이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 381,
+    "completion_tokens": 55
+  }
+}

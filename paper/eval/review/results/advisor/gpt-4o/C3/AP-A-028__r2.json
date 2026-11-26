@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-028",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약자가 고령이지만 월 보험료 대비 보장한도 배수가 높지 않고 선택 담보나 만기 조건도 과도하지 않습니다.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약자가 고령이지만 월 보험료 대비 보장한도 배수가 높지 않고 선택 담보나 만기 조건도 과도하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 52
+  }
+}

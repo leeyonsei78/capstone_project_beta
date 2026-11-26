@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 90일이 지나기 전에 치료를 받았으므로 부지급입니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 90,
-  "reason": "계약일로부터 90일이 지나기 전에 치료를 받았으므로 부지급입니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인해 임플란트를 치료한 경우이며, 계약일로부터 730일 이상이므로 100% 지급됩니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "상해로 인해 임플란트를 치료한 경우이며, 계약일로부터 730일 이상이므로 100% 지급됩니다.",
   "usage": {
-    "prompt_tokens": 535,
-    "completion_tokens": 54
+    "prompt_tokens": 616,
+    "completion_tokens": 59
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-008-C",
+  "scenario": "TS-008",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 1100일째로 보장개시일인 계약일로부터 90일이 지난 후이고, 감액기간인 2년이 지난 후의 청구로 50% 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 1100일째로 보장개시일인 계약일로부터 90일이 지난 후이고, 감액기간인 2년이 지난 후의 청구로 50% 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1013,
+    "completion_tokens": 85
+  }
+}

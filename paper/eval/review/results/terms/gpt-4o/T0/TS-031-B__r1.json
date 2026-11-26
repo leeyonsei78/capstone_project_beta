@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 보장개시일 이후이며, 연간 지급 한도 내의 두 번째 청구로 문제 없음.\"\n}",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 200일로 감액기간이 적용되지 않으며, 이번 계약연도 임플란트 건수 한도를 초과하지 않았으므로 지급 가능성이 높음.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 보장개시일 이후이며, 연간 지급 한도 내의 두 번째 청구로 문제 없음.",
+  "reason": "치료일이 200일로 감액기간이 적용되지 않으며, 이번 계약연도 임플란트 건수 한도를 초과하지 않았으므로 지급 가능성이 높음.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 57
+    "prompt_tokens": 356,
+    "completion_tokens": 71
   }
 }

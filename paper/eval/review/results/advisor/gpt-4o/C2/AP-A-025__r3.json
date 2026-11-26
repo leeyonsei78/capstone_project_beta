@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-025",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"신청자가 첫 청약자이며, 월 보험료 및 보장 한도가 적절한 수준입니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "신청자가 첫 청약자이며, 월 보험료 및 보장 한도가 적절한 수준입니다.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 42
+  }
+}

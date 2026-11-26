@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-001-A",
+  "scenario": "TS-001",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"보장개시일 90일 이전에 발생한 질병 원인 영구치 발치 및 임플란트 시술로 면책기간 미경과로 인해 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "보장개시일 90일 이전에 발생한 질병 원인 영구치 발치 및 임플란트 시술로 면책기간 미경과로 인해 부지급입니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 73
+  }
+}

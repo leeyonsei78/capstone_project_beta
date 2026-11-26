@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-035",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A1\",\"reason\":\"최근 동일 치료의 중복 청구로 의심됩니다.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A1",
+  "reason": "최근 동일 치료의 중복 청구로 의심됩니다.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 32
+  }
+}

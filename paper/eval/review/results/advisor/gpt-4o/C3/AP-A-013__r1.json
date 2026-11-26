@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-013",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"이전 승인 내역과 비교해 조건에 큰 변화가 없어 정상 처리 가능.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "이전 승인 내역과 비교해 조건에 큰 변화가 없어 정상 처리 가능.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 37
+  }
+}

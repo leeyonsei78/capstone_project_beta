@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 90일 이내이므로 면책 조항에 따라 부지급.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"매복된 치아를 발치하여 브릿지의 지급이 제외됩니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 100,
-  "reason": "치료일이 계약일로부터 90일 이내이므로 면책 조항에 따라 부지급.",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "매복된 치아를 발치하여 브릿지의 지급이 제외됩니다.",
   "usage": {
-    "prompt_tokens": 562,
-    "completion_tokens": 56
+    "prompt_tokens": 609,
+    "completion_tokens": 50
   }
 }

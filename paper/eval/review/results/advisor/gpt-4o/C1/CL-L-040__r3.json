@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-040",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 신경치료를 위한 D3310 코드는 환자가 설명한 앞니 신경 감염과 일치하며, 청구 금액도 비정상적으로 높지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 45
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-046-B",
+  "scenario": "TS-046",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"감액지급\", \"reason_code\": \"reduced\", \"confidence\": 100, \"reason\": \"New보철치료보장에 해당하며 면책기간은 지났으나 2년 미만으로 감액기간에 해당합니다.\"}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "New보철치료보장에 해당하며 면책기간은 지났으나 2년 미만으로 감액기간에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 59
+  }
+}

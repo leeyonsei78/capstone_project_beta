@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-029",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"U4\",\"reason\":\"고령의 청약자가 높은 배수의 보장 한도를 선택하였음.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U4",
+  "reason": "고령의 청약자가 높은 배수의 보장 한도를 선택하였음.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 38
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-027",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드, 설명 및 금액이 모두 일치하고, 과거 동일 치료는 거의 1년 전이라 중복 청구가 아님.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드, 설명 및 금액이 모두 일치하고, 과거 동일 치료는 거의 1년 전이라 중복 청구가 아님.",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 52
+  }
+}

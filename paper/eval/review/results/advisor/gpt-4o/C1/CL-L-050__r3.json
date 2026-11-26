@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-050",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 설명 내용인 '6개월 정기검진'과 치료 코드 D9940(구강장치) 간에 불일치가 있어 추가 확인이 필요합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 44
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 한도 초과로 인한 감액지급 사유에 해당합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 한도 초과로 인한 감액지급 사유에 해당합니다.",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험약관의 내용을 알 수 없어 정확한 판정을 내리기 어렵습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "보험약관의 내용을 알 수 없어 정확한 판정을 내리기 어렵습니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 74
+    "prompt_tokens": 298,
+    "completion_tokens": 50
   }
 }

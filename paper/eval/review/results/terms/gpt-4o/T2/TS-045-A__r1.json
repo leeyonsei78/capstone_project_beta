@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-045-A",
+  "scenario": "TS-045",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"브릿지 치료는 질병으로 인한 경우 2년 이상 경과 시 보험가입금액의 50%가 지급되며, 연간 한도가 없으므로 지급 조건에 부합합니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "브릿지 치료는 질병으로 인한 경우 2년 이상 경과 시 보험가입금액의 50%가 지급되며, 연간 한도가 없으므로 지급 조건에 부합합니다.",
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 63
+  }
+}

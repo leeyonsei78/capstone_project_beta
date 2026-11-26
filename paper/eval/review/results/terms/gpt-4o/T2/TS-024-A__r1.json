@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-024-A",
+  "scenario": "TS-024",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"크라운 치료는 1년 이상 경과 후 100% 지급 대상이며, 연간 3개 한도 내로 지급 조건이 충족됩니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "크라운 치료는 1년 이상 경과 후 100% 지급 대상이며, 연간 3개 한도 내로 지급 조건이 충족됩니다.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 65
+  }
+}

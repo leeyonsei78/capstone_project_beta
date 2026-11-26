@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"치료일이 보장개시일 2년 후이며, 연간 한도 외 다른 거부 사유 없음.\" }",
+  "expected": "지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 90,\n    \"reason\": \"계약일로부터 512일이 경과하여 대기기간 및 감액기간 문제가 없을 가능성이 높습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 85,
-  "reason": "치료일이 보장개시일 2년 후이며, 연간 한도 외 다른 거부 사유 없음.",
+  "confidence": 90,
+  "reason": "계약일로부터 512일이 경과하여 대기기간 및 감액기간 문제가 없을 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 53
+    "prompt_tokens": 298,
+    "completion_tokens": 57
   }
 }

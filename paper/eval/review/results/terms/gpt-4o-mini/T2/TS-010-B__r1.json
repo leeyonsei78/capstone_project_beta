@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-010-B",
+  "scenario": "TS-010",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 68일째로 면책기간은 지났으나, 가입 2년 미만으로 인해 50% 감액 지급이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 68일째로 면책기간은 지났으나, 가입 2년 미만으로 인해 50% 감액 지급이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 980,
+    "completion_tokens": 70
+  }
+}

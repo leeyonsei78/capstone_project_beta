@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-012",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: D4341은 치주 소파술 코드로 상세 설명과 일치하며, 금액도 합리적인 수준입니다. 과거 청구 이력도 문제없는 수준입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 375,
+    "completion_tokens": 47
+  }
+}

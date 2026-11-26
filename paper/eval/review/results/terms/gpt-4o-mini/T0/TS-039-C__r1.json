@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"제공된 정보만으로는 청구의 적합성을 판단할 수 있는 충분한 근거가 부족합니다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "제공된 정보만으로는 청구의 적합성을 판단할 수 있는 충분한 근거가 부족합니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 75,\n  \"reason\": \"치료일이 계약일로부터 69일째로, 면책기간(60일)이 지나지 않아 감액지급으로 판단됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "waiting",
+  "confidence": 75,
+  "reason": "치료일이 계약일로부터 69일째로, 면책기간(60일)이 지나지 않아 감액지급으로 판단됩니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 57
+    "prompt_tokens": 362,
+    "completion_tokens": 64
   }
 }

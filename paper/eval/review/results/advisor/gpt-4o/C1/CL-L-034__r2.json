@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-034",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D2750은 크라운 보철에 해당하며, 환자가 설명한 \"깨진 어금니 세라믹 크라운 보철\"과 일치합니다. 청구 금액도 일반적인 선에서 크게 벗어나지 않으며, 과거 청구 이력이 많지 않아 의심스러운 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 83
+  }
+}

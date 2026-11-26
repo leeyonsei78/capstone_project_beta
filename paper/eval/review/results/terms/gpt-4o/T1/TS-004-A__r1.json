@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"계약일로부터 1292일째의 치료로 브릿지 치료에 대한 감액 및 면책 사유가 적용되지 않으며, 개수 한도도 적용되지 않습니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"waiting\",\n    \"confidence\": 100,\n    \"reason\": \"질병으로 인한 임플란트는 계약일로부터 90일 이내의 치료는 보장하지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "계약일로부터 1292일째의 치료로 브릿지 치료에 대한 감액 및 면책 사유가 적용되지 않으며, 개수 한도도 적용되지 않습니다.",
+  "reason": "질병으로 인한 임플란트는 계약일로부터 90일 이내의 치료는 보장하지 않습니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 59
+    "prompt_tokens": 621,
+    "completion_tokens": 58
   }
 }

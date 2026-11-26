@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-035",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U4\",\n    \"reason\": \"청약자가 39세로 고령은 아니지만 보장 한도 대비 월보험료 비율이 높고, 단기 만기에 고환급 옵션이 선택되었습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U4",
+  "reason": "청약자가 39세로 고령은 아니지만 보장 한도 대비 월보험료 비율이 높고, 단기 만기에 고환급 옵션이 선택되었습니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 69
+  }
+}

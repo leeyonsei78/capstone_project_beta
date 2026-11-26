@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-073",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - \"임플란트 식립 수술 받음\" 설명이 치료 코드 D6010과 일치하며, 첫 청구로 특별한 정황 없음. 금액도 보편적 범위 내에 있음.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 52
+  }
+}

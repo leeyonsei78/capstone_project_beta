@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-042-A",
+  "scenario": "TS-042",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"질병으로 인한 크라운 치료의 경우 보장개시일은 계약일로부터 90일 이후로, 면책기간 내에 치료가 이루어졌습니다.\"}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "질병으로 인한 크라운 치료의 경우 보장개시일은 계약일로부터 90일 이후로, 면책기간 내에 치료가 이루어졌습니다.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 65
+  }
+}

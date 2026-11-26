@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-003",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 청약자가 첫 신청자이며, 자동거절 조건에 해당하지 않고 전반적인 조건이 양호합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 32
+  }
+}

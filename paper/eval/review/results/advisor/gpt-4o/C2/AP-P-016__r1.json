@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-016",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"최초 신청이며 청약 조건이 일반적인 범위 내에 있음.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "최초 신청이며 청약 조건이 일반적인 범위 내에 있음.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 35
+  }
+}

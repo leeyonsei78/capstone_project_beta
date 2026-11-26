@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-055",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U3\",\n    \"reason\": \"단기 만기와 고환급율, 다담보 선택이 확인됨.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U3",
+  "reason": "단기 만기와 고환급율, 다담보 선택이 확인됨.",
+  "usage": {
+    "prompt_tokens": 471,
+    "completion_tokens": 49
+  }
+}

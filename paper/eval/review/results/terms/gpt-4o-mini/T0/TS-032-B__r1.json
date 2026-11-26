@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 643일째로 면책기간이 만료되지 않았습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 80,
-  "reason": "치료일이 계약일로부터 643일째로 면책기간이 만료되지 않았습니다.",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"주어진 정보만으로는 청구의 적합성을 충분히 판별할 수 없음.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "주어진 정보만으로는 청구의 적합성을 충분히 판별할 수 없음.",
   "usage": {
     "prompt_tokens": 298,
-    "completion_tokens": 54
+    "completion_tokens": 52
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-039",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D4342는 특정 부분의 잇몸 치료에 해당하며, 설명과 일치하고 청구 금액도 비정상적으로 높지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 43
+  }
+}

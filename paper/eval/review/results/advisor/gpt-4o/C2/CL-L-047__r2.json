@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-047",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D7240은 발치 수술과 관련되지만 설명은 근관치료로 되어 있어 불일치가 의심됩니다.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7240은 발치 수술과 관련되지만 설명은 근관치료로 되어 있어 불일치가 의심됩니다.",
+  "usage": {
+    "prompt_tokens": 443,
+    "completion_tokens": 51
+  }
+}

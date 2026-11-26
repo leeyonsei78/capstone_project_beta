@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-052-B",
+  "scenario": "TS-052",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"waiting\",\"confidence\":100,\"reason\":\"브릿지 치료에는 180일 면책 기간이 적용되며, 계약일로부터 104일째에 치료가 이루어졌으므로 면책 기간 중에 해당하여 부지급 사유입니다.\"}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "브릿지 치료에는 180일 면책 기간이 적용되며, 계약일로부터 104일째에 치료가 이루어졌으므로 면책 기간 중에 해당하여 부지급 사유입니다.",
+  "usage": {
+    "prompt_tokens": 995,
+    "completion_tokens": 65
+  }
+}

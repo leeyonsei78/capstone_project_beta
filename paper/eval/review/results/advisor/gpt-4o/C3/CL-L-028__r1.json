@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-028",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"과거 청구 이력 없이 근관치료 비용이 통상적인 범위 내에 있으며 반복 청구도 아님.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "과거 청구 이력 없이 근관치료 비용이 통상적인 범위 내에 있으며 반복 청구도 아님.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 47
+  }
+}

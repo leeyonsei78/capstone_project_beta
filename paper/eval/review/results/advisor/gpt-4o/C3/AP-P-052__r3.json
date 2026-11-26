@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-052",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U4\",\n    \"reason\": \"고령인 70세에 보장한도가 높은 기준을 초과함.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U4",
+  "reason": "고령인 70세에 보장한도가 높은 기준을 초과함.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 49
+  }
+}

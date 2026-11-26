@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-056-C",
+  "scenario": "TS-056",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"excluded_kind\", \"confidence\": 100, \"reason\": \"발치의 원인이 보철 준비로 인한 것으로, 약관에 의하여 보장 제외 사유에 해당됩니다.\"}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "발치의 원인이 보철 준비로 인한 것으로, 약관에 의하여 보장 제외 사유에 해당됩니다.",
+  "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 54
+  }
+}

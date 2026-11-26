@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"크라운 치료가 계약일로부터 90일이 지나기 전에 이루어져 면책 적용으로 인해 부지급입니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"계약 후 730일 미만에 이미 지급된 임플란트 건수가 3개로 개수 한도를 초과하여 지급 불가합니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
+  "reason_code": "excluded_kind",
   "confidence": 100,
-  "reason": "크라운 치료가 계약일로부터 90일이 지나기 전에 이루어져 면책 적용으로 인해 부지급입니다.",
+  "reason": "계약 후 730일 미만에 이미 지급된 임플란트 건수가 3개로 개수 한도를 초과하여 지급 불가합니다.",
   "usage": {
-    "prompt_tokens": 519,
-    "completion_tokens": 60
+    "prompt_tokens": 572,
+    "completion_tokens": 66
   }
 }

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"브릿지 담보 청구는 각 계약연도 당 2건까지 허용되며 면책기간 90일이 지나 지급대상입니다.\"\n}",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"치료와 발치 모두 보험 계약일 이후 발생하였고, 같은 연도에 한 건만 지급되어 개수 한도를 초과하지 않았습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 80,
-  "reason": "브릿지 담보 청구는 각 계약연도 당 2건까지 허용되며 면책기간 90일이 지나 지급대상입니다.",
+  "confidence": 85,
+  "reason": "치료와 발치 모두 보험 계약일 이후 발생하였고, 같은 연도에 한 건만 지급되어 개수 한도를 초과하지 않았습니다.",
   "usage": {
-    "prompt_tokens": 349,
+    "prompt_tokens": 352,
     "completion_tokens": 64
   }
 }

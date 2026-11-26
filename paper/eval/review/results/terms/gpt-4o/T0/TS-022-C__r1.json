@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"사랑니(제3대구치) 발치는 일반적으로 임플란트 담보 지급에서 제외됩니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 90,
-  "reason": "사랑니(제3대구치) 발치는 일반적으로 임플란트 담보 지급에서 제외됩니다.",
+  "expected": "감액지급",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"치료일이 보장개시일 이후로, 면책기간이나 감액기간의 대상이 될 가능성이 낮고 다른 명시된 문제도 없습니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "치료일이 보장개시일 이후로, 면책기간이나 감액기간의 대상이 될 가능성이 낮고 다른 명시된 문제도 없습니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 57
+    "prompt_tokens": 298,
+    "completion_tokens": 65
   }
 }

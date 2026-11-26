@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-025",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":70,\"reason_code\":\"U2\",\"reason\":\"보장 한도가 월 보험료의 49.0배로 과도하게 높음.\"}",
+  "verdict": "flag",
+  "confidence": 70,
+  "reason_code": "U2",
+  "reason": "보장 한도가 월 보험료의 49.0배로 과도하게 높음.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 39
+  }
+}

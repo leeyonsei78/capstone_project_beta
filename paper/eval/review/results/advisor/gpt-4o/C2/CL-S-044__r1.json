@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-044",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"치료 코드와 설명 일치하며, 비정상적으로 높은 금액이나 반복 청구 정황이 없습니다.\"}",
+  "verdict": "insufficient",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "치료 코드와 설명 일치하며, 비정상적으로 높은 금액이나 반복 청구 정황이 없습니다.",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 46
+  }
+}

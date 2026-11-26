@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-080",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 청구 금액이 보장한도의 적정 비율이며, 설명과 치료 코드가 일치하고 과거 청구 이력이 없어 의심스럽지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 42
+  }
+}

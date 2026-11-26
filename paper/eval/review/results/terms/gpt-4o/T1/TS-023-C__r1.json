@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"발치일이 계약 후 730일 미만이므로 감액지급 대상입니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"annual_cap\",\"confidence\":100,\"reason\":\"이번 계약연도에 임플란트·브릿지 같은 담보의 지급 건수가 이미 3건이므로 개수 한도를 초과하여 부지급입니다.\"}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "발치일이 계약 후 730일 미만이므로 감액지급 대상입니다.",
+  "reason": "이번 계약연도에 임플란트·브릿지 같은 담보의 지급 건수가 이미 3건이므로 개수 한도를 초과하여 부지급입니다.",
   "usage": {
-    "prompt_tokens": 615,
-    "completion_tokens": 53
+    "prompt_tokens": 624,
+    "completion_tokens": 58
   }
 }

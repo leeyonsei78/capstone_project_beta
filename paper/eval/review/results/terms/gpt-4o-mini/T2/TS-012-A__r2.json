@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-012-A",
+  "scenario": "TS-012",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트 치료는 계약일로부터 781일 경과하여 2년 이상이므로 100% 지급 가능하지만, 질병으로 인한 경우 계약일로부터 2년미만이기 때문에 50% 감액지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "임플란트 치료는 계약일로부터 781일 경과하여 2년 이상이므로 100% 지급 가능하지만, 질병으로 인한 경우 계약일로부터 2년미만이기 때문에 50% 감액지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 89
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-045",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 첫 신청이며, 자동심사 기준에 크게 벗어나지 않음. 추가적인 위험 요소 없이 적정한 보험료와 보장 한도를 가지고 있습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 42
+  }
+}

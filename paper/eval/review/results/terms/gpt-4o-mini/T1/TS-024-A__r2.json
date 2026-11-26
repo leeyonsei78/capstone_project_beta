@@ -6,13 +6,13 @@
   "rep": 2,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"상해로 인한 브릿지 치료이므로 면책 및 감액 조건에 해당하지 않아 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 95,
-  "reason": "상해로 인한 브릿지 치료이므로 면책 및 감액 조건에 해당하지 않아 지급됩니다.",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 518일째로 365일 이상 경과하여 크라운의 감액 지급 기준에 따라 50% 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "치료일이 계약일로부터 518일째로 365일 이상 경과하여 크라운의 감액 지급 기준에 따라 50% 지급됩니다.",
   "usage": {
-    "prompt_tokens": 529,
-    "completion_tokens": 54
+    "prompt_tokens": 568,
+    "completion_tokens": 69
   }
 }

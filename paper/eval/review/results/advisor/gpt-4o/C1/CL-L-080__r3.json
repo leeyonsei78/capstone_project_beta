@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-080",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 세라믹 크라운 치료로 $714.00 청구는 치료 코드 D2750과 일치하며, 과거 청구 이력이 없어 의심 사유 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 45
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"발치일이 계약일로부터 423일째이므로 면책기간이 지나고, 이미 지급된 임플란트 건수가 0건으로 해당 계약연도 내에서 보장 가능합니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 브릿지 건수가 3건으로 개수 한도를 초과하여 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
   "confidence": 85,
-  "reason": "발치일이 계약일로부터 423일째이므로 면책기간이 지나고, 이미 지급된 임플란트 건수가 0건으로 해당 계약연도 내에서 보장 가능합니다.",
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 브릿지 건수가 3건으로 개수 한도를 초과하여 감액 지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 351,
-    "completion_tokens": 74
+    "prompt_tokens": 360,
+    "completion_tokens": 67
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-046-C",
+  "scenario": "TS-046",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{ \"decision\": \"감액지급\", \"reason_code\": \"reduced\", \"confidence\": 90, \"reason\": \"보장 개시일 이후 2년 미만인 감액기간으로 인해 50%만 지급합니다.\" }",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "보장 개시일 이후 2년 미만인 감액기간으로 인해 50%만 지급합니다.",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 53
+  }
+}

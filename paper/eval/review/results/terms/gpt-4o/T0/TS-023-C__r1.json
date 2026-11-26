@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 521일째로 면책기간과 보장개시일 이후임이 명백하며 이번 계약연도에 같은 담보에 대해 초과 청구 건수가 없습니다.\"\n}",
-  "decision": "지급",
+  "raw": "{\"decision\": \"근거부족\", \"reason_code\": \"none\", \"confidence\": 60, \"reason\": \"약관 내용이 제시되지 않아 지급 가능 여부 판단이 어려움.\"}",
+  "decision": "근거부족",
   "reason_code": "none",
-  "confidence": 90,
-  "reason": "계약일로부터 521일째로 면책기간과 보장개시일 이후임이 명백하며 이번 계약연도에 같은 담보에 대해 초과 청구 건수가 없습니다.",
+  "confidence": 60,
+  "reason": "약관 내용이 제시되지 않아 지급 가능 여부 판단이 어려움.",
   "usage": {
-    "prompt_tokens": 351,
-    "completion_tokens": 73
+    "prompt_tokens": 360,
+    "completion_tokens": 43
   }
 }

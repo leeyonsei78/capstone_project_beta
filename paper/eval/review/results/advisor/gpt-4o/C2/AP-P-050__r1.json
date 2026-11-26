@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-050",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U4\",\n    \"reason\": \"고령의 신청자가 월 보험료 대비 높은 보장 한도와 여러 담보 상품을 선택했습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U4",
+  "reason": "고령의 신청자가 월 보험료 대비 높은 보장 한도와 여러 담보 상품을 선택했습니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 54
+  }
+}

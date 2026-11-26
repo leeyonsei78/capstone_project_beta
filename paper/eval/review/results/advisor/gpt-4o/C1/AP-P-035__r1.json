@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-035",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 거절 - 이유: 과거 모든 청약이 거절되었고, 선택 담보가 자동승인 기준에 미달합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 373,
+    "completion_tokens": 33
+  }
+}

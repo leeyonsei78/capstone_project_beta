@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-017",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 과거 거절 이력이 있으며, 보장한도의 20%를 초과하여 수동 심사가 필요합니다. 또한, 설명이 일반적이며 구체적인 문제나 추가적인 치료 이유가 제시되지 않았습니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 59
+  }
+}

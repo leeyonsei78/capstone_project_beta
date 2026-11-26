@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"브릿지 치료일이 계약일로부터 694일째로 면책 기간(180일)이 지나지 않아 부지급입니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 브릿지 건수가 1건으로, 조건을 충족하더라도 면책 기간 중이기 때문에 지급이 불가하다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 100,
-  "reason": "브릿지 치료일이 계약일로부터 694일째로 면책 기간(180일)이 지나지 않아 부지급입니다.",
+  "reason_code": "annual_cap",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 브릿지 건수가 1건으로, 조건을 충족하더라도 면책 기간 중이기 때문에 지급이 불가하다.",
   "usage": {
-    "prompt_tokens": 571,
-    "completion_tokens": 61
+    "prompt_tokens": 565,
+    "completion_tokens": 70
   }
 }

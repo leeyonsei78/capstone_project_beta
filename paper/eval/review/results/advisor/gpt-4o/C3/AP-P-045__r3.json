@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-045",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"U3\",\n    \"reason\": \"단기 만기와 고환급 및 다담보 선택으로 인한 높은 리스크.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "U3",
+  "reason": "단기 만기와 고환급 및 다담보 선택으로 인한 높은 리스크.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 51
+  }
+}

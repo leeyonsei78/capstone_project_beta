@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"발치일이 보장 개시 후이며 연간 개수 한도에 도달하지 않았습니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 90,
-  "reason": "발치일이 보장 개시 후이며 연간 개수 한도에 도달하지 않았습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 70일째로 감액 기간에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 80,
+  "reason": "치료일이 계약일로부터 70일째로 감액 기간에 해당합니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 48
+    "prompt_tokens": 351,
+    "completion_tokens": 53
   }
 }

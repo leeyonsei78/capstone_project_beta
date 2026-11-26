@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-028-A",
+  "scenario": "TS-028",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 4건으로 연간 지급 한도를 초과하였습니다.\" }",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 4건으로 연간 지급 한도를 초과하였습니다.",
+  "usage": {
+    "prompt_tokens": 1270,
+    "completion_tokens": 56
+  }
+}

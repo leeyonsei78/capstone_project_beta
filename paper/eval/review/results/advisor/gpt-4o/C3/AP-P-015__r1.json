@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-015",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":75,\"reason_code\":\"none\",\"reason\":\"청약 정보에 특이사항이 없으며, 보장 한도가 월 보험료 대비 과도하지 않고 과거 청약 이력도 없음.\"}",
+  "verdict": "clean",
+  "confidence": 75,
+  "reason_code": "none",
+  "reason": "청약 정보에 특이사항이 없으며, 보장 한도가 월 보험료 대비 과도하지 않고 과거 청약 이력도 없음.",
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 51
+  }
+}

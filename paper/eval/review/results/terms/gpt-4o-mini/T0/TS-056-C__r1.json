@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 청구가 3건으로 개수 한도를 초과하였기 때문에 감액지급이 됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 임플란트 청구가 3건으로 개수 한도를 초과하였기 때문에 감액지급이 됩니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"청구가 발치일로부터 계약일로부터 685일이 지나야 하는 조건을 충족하지 않아 부지급으로 판단됨.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 80,
+  "reason": "청구가 발치일로부터 계약일로부터 685일이 지나야 하는 조건을 충족하지 않아 부지급으로 판단됨.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 69
+    "prompt_tokens": 345,
+    "completion_tokens": 64
   }
 }

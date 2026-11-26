@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지 치료는 면책기간 180일이 지나야 보장되나, 치료일이 계약일로부터 694일째로 면책기간을 지나지 않았음.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 브릿지 건수가 1건으로 계약 후 730일 미만에 한도인 3개를 초과하지 않지만, 상해로 인한 보장일이 지나서도 지급 요청이므로 부지급 처리됩니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
+  "reason_code": "annual_cap",
   "confidence": 90,
-  "reason": "브릿지 치료는 면책기간 180일이 지나야 보장되나, 치료일이 계약일로부터 694일째로 면책기간을 지나지 않았음.",
+  "reason": "이번 계약연도에 이미 지급된 브릿지 건수가 1건으로 계약 후 730일 미만에 한도인 3개를 초과하지 않지만, 상해로 인한 보장일이 지나서도 지급 요청이므로 부지급 처리됩니다.",
   "usage": {
-    "prompt_tokens": 571,
-    "completion_tokens": 71
+    "prompt_tokens": 565,
+    "completion_tokens": 92
   }
 }

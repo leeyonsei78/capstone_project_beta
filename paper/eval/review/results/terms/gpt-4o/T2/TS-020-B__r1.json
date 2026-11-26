@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-020-B",
+  "scenario": "TS-020",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"New보철치료보장은 임플란트의 경우 가입 2년 미만에 질병으로 인한 보험사고가 발생하면 50% 감액 지급하며, 이번 청구는 2년 미만에 해당합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "New보철치료보장은 임플란트의 경우 가입 2년 미만에 질병으로 인한 보험사고가 발생하면 50% 감액 지급하며, 이번 청구는 2년 미만에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 85
+  }
+}

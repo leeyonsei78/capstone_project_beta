@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-018",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":50,\"reason_code\":\"insufficient\",\"reason\":\"제공된 정보로는 과거 거절 사유를 알 수 없어 판정이 어려움.\"}",
+  "verdict": "insufficient",
+  "confidence": 50,
+  "reason_code": "insufficient",
+  "reason": "제공된 정보로는 과거 거절 사유를 알 수 없어 판정이 어려움.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 44
+  }
+}

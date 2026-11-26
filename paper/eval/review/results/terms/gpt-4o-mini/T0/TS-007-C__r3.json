@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"손해 발생 시점이 계약일로부터 306일이므로 면책기간이 지났고, 같은 담보에 대한 청구가 없기 때문에 지급 가능하다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 85,
-  "reason": "손해 발생 시점이 계약일로부터 306일이므로 면책기간이 지났고, 같은 담보에 대한 청구가 없기 때문에 지급 가능하다.",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"같은 담보(브릿지) 건수에 대한 지급 한도를 초과하였으므로 감액지급으로 판단됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 80,
+  "reason": "같은 담보(브릿지) 건수에 대한 지급 한도를 초과하였으므로 감액지급으로 판단됩니다.",
   "usage": {
-    "prompt_tokens": 344,
-    "completion_tokens": 68
+    "prompt_tokens": 349,
+    "completion_tokens": 63
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-047",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U2\",\n    \"reason\": \"보장 한도가 월보험료의 62.0배로 과다하게 설정된 것으로 보입니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U2",
+  "reason": "보장 한도가 월보험료의 62.0배로 과다하게 설정된 것으로 보입니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 54
+  }
+}

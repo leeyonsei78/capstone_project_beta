@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"계약 후 730일 미만에 이미 같은 담보(임플란트)로 3건이 지급됐기 때문에 추가 지급이 불가능합니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 3건으로, 계약연도당 3개 한도를 초과했습니다.\"\n}",
   "decision": "부지급",
   "reason_code": "annual_cap",
   "confidence": 90,
-  "reason": "계약 후 730일 미만에 이미 같은 담보(임플란트)로 3건이 지급됐기 때문에 추가 지급이 불가능합니다.",
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 3건으로, 계약연도당 3개 한도를 초과했습니다.",
   "usage": {
-    "prompt_tokens": 574,
-    "completion_tokens": 67
+    "prompt_tokens": 577,
+    "completion_tokens": 64
   }
 }

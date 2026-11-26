@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"사랑니(제3대구치) 발치로 인해 지급이 제외됩니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 100,
-  "reason": "사랑니(제3대구치) 발치로 인해 지급이 제외됩니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"임플란트 발치는 계약일로부터 730일이 지나지 않아 50%만 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "임플란트 발치는 계약일로부터 730일이 지나지 않아 50%만 지급됩니다.",
   "usage": {
-    "prompt_tokens": 614,
-    "completion_tokens": 51
+    "prompt_tokens": 626,
+    "completion_tokens": 57
   }
 }

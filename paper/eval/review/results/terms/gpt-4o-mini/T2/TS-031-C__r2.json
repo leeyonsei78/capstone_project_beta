@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-031-C",
+  "scenario": "TS-031",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 보장개시일 이후 200일로 2년 미만이며, 임플란트 치료가 관련된 발치가 1건으로 계약년도 한도를 초과하지 않아 50% 지급이 적합합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치료일이 보장개시일 이후 200일로 2년 미만이며, 임플란트 치료가 관련된 발치가 1건으로 계약년도 한도를 초과하지 않아 50% 지급이 적합합니다.",
+  "usage": {
+    "prompt_tokens": 1070,
+    "completion_tokens": 86
+  }
+}

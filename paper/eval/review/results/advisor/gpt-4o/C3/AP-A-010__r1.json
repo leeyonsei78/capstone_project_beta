@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-010",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약 신청 조건과 배수가 적절하며, 위험 점수가 낮고 과거 청약 이력이 없어 거절 사유가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약 신청 조건과 배수가 적절하며, 위험 점수가 낮고 과거 청약 이력이 없어 거절 사유가 없습니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 49
+  }
+}

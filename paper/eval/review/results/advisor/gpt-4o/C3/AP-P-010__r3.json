@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-010",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U3\",\n    \"reason\": \"선택 담보 개수가 많고 단기 만기에 고환급률 선택으로 인해 위험성이 존재합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U3",
+  "reason": "선택 담보 개수가 많고 단기 만기에 고환급률 선택으로 인해 위험성이 존재합니다.",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 55
+  }
+}

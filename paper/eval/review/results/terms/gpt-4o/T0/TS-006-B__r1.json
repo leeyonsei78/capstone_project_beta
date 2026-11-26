@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"계약일로부터 81일째 치료로 면책기간을 지났으며, 동일 담보 건수 제한에도 위배되지 않습니다.\"}",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"임플란트 치료는 면책기간 이후에 이루어졌고, 연간 지급 한도에 도달하지 않았습니다.\"}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 85,
-  "reason": "계약일로부터 81일째 치료로 면책기간을 지났으며, 동일 담보 건수 제한에도 위배되지 않습니다.",
+  "confidence": 90,
+  "reason": "임플란트 치료는 면책기간 이후에 이루어졌고, 연간 지급 한도에 도달하지 않았습니다.",
   "usage": {
-    "prompt_tokens": 349,
-    "completion_tokens": 56
+    "prompt_tokens": 347,
+    "completion_tokens": 53
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-036",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 과거 거절 이력이 1건뿐이고 선택 담보 개수가 1개로 과도하지 않습니다. 월 보험료 대비 보장 한도가 적절하며, 위험점수도 낮은 편입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 372,
+    "completion_tokens": 53
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-058",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D8080은 교정 치료에 해당하나 설명은 충치 치료로 되어 있음.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D8080은 교정 치료에 해당하나 설명은 충치 치료로 되어 있음.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 42
+  }
+}

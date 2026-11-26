@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-058",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 설명과 코드가 일치하며, 금액이 비정상적으로 높지 않고 과거 청구 이력이 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 설명과 코드가 일치하며, 금액이 비정상적으로 높지 않고 과거 청구 이력이 없습니다.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 47
+  }
+}

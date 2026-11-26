@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-014-A",
+  "scenario": "TS-014",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 426일째로, 크라운 치료는 1년 이상 경과 후 100% 지급되지만, 현재 요청한 치료에 대해서는 1년 미만이므로 50% 감액 지급.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "치료일이 계약일로부터 426일째로, 크라운 치료는 1년 이상 경과 후 100% 지급되지만, 현재 요청한 치료에 대해서는 1년 미만이므로 50% 감액 지급.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 87
+  }
+}

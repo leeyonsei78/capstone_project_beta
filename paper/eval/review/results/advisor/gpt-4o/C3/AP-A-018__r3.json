@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-018",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"U1\",\n    \"reason\": \"거절된 지 3일 만에 조건을 변경하여 재신청한 패턴이 관찰됨.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "U1",
+  "reason": "거절된 지 3일 만에 조건을 변경하여 재신청한 패턴이 관찰됨.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 55
+  }
+}

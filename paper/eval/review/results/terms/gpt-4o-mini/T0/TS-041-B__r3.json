@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"제공된 정보만으로는 지급 여부를 판단할 수 있는 충분한 근거가 부족합니다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "제공된 정보만으로는 지급 여부를 판단할 수 있는 충분한 근거가 부족합니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 청구 건수가 3건으로, 개수 한도 초과로 감액지급을 결정합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 임플란트 청구 건수가 3건으로, 개수 한도 초과로 감액지급을 결정합니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 54
+    "prompt_tokens": 351,
+    "completion_tokens": 69
   }
 }

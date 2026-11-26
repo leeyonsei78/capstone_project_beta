@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 4건으로, 개수 한도를 초과하였습니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 80,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 4건으로, 개수 한도를 초과하였습니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료는 영구치 발치 631일 이후에 청구되었지만, 동일 담보에 대한 지급 건수가 계약 연도에 이미 2건 존재하여 지급이 불가능합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 85,
+  "reason": "브릿지 치료는 영구치 발치 631일 이후에 청구되었지만, 동일 담보에 대한 지급 건수가 계약 연도에 이미 2건 존재하여 지급이 불가능합니다.",
   "usage": {
-    "prompt_tokens": 343,
-    "completion_tokens": 65
+    "prompt_tokens": 349,
+    "completion_tokens": 77
   }
 }

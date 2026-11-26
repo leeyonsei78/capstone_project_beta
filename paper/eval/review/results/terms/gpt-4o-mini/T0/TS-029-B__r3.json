@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"동일 담보에 대해 이미 지급된 건수가 계약 연도 내 제한 수를 초과하였기 때문입니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "동일 담보에 대해 이미 지급된 건수가 계약 연도 내 제한 수를 초과하였기 때문입니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"제공된 정보만으로는 보험 약관의 자세한 내용을 파악할 수 없어 판단이 어렵습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "제공된 정보만으로는 보험 약관의 자세한 내용을 파악할 수 없어 판단이 어렵습니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 59
+    "prompt_tokens": 298,
+    "completion_tokens": 56
   }
 }

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"청구된 임플란트 치료는 발치일로부터 12개월 이내에 발생해야 하지만, 청구자는 이미 발치일로부터 696일이 경과하여 부지급됩니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 1건이므로 지급 한도 초과로 인한 부지급.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 80,
-  "reason": "청구된 임플란트 치료는 발치일로부터 12개월 이내에 발생해야 하지만, 청구자는 이미 발치일로부터 696일이 경과하여 부지급됩니다.",
+  "reason_code": "annual_cap",
+  "confidence": 90,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 1건이므로 지급 한도 초과로 인한 부지급.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 77
+    "prompt_tokens": 345,
+    "completion_tokens": 68
   }
 }

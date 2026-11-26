@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 4건으로 개수 한도를 초과하였습니다.\" }",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 100,\n  \"reason\": \"보장개시일 이전에 영구치를 발치한 경우에 해당하여 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
+  "reason_code": "pre_start",
   "confidence": 100,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 4건으로 개수 한도를 초과하였습니다.",
+  "reason": "보장개시일 이전에 영구치를 발치한 경우에 해당하여 부지급입니다.",
   "usage": {
-    "prompt_tokens": 613,
-    "completion_tokens": 59
+    "prompt_tokens": 615,
+    "completion_tokens": 54
   }
 }

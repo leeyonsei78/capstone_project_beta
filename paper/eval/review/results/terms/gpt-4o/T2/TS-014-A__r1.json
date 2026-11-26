@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-014-A",
+  "scenario": "TS-014",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"계약일로부터 426일 경과하여 1년 이상 조건 충족하였고, 연간 3개 한도 내의 크라운 치료 청구로 지급 가능합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "계약일로부터 426일 경과하여 1년 이상 조건 충족하였고, 연간 3개 한도 내의 크라운 치료 청구로 지급 가능합니다.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 71
+  }
+}

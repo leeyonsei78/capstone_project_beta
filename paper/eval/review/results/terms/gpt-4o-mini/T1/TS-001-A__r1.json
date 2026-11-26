@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료일이 계약일로부터 428일째로 보장 개시일로부터 365일 이상 경과하였지만, 여전히 감액 기준인 730일 미만에 해당하므로 50% 감액 지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 31일째여서 면책 기간인 90일이 지나지 않아 보장이 부지급됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 85,
-  "reason": "브릿지 치료일이 계약일로부터 428일째로 보장 개시일로부터 365일 이상 경과하였지만, 여전히 감액 기준인 730일 미만에 해당하므로 50% 감액 지급됩니다.",
+  "reason": "치료일이 계약일로부터 31일째여서 면책 기간인 90일이 지나지 않아 보장이 부지급됩니다.",
   "usage": {
-    "prompt_tokens": 535,
-    "completion_tokens": 88
+    "prompt_tokens": 632,
+    "completion_tokens": 63
   }
 }

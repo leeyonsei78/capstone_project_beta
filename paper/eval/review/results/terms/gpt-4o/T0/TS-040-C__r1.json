@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 85, \"reason\": \"면책기간 및 보장개시일 이후에 발치되었으며 연간 지급 건수에도 문제가 없습니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"감액지급\", \"reason_code\": \"reduced\", \"confidence\": 85, \"reason\": \"치료일이 감액기간인 계약일로부터 180일 내에 해당합니다.\"}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 85,
-  "reason": "면책기간 및 보장개시일 이후에 발치되었으며 연간 지급 건수에도 문제가 없습니다.",
+  "reason": "치료일이 감액기간인 계약일로부터 180일 내에 해당합니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 50
+    "prompt_tokens": 351,
+    "completion_tokens": 48
   }
 }

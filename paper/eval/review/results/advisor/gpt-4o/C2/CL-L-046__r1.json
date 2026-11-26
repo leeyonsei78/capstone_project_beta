@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-046",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D9110(응급 방문)과 설명이 불일치함.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D9110(응급 방문)과 설명이 불일치함.",
+  "usage": {
+    "prompt_tokens": 443,
+    "completion_tokens": 38
+  }
+}

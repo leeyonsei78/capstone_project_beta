@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 143일째로 면책기간을 초과했으나 발치일이 계약일로부터 5일째로 보장개시일 이전에 시행되어 감액지급이 필요함.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 정해진 개수를 초과했기 때문입니다.\"\n}",
   "decision": "감액지급",
-  "reason_code": "waiting",
+  "reason_code": "annual_cap",
   "confidence": 80,
-  "reason": "치료일이 계약일로부터 143일째로 면책기간을 초과했으나 발치일이 계약일로부터 5일째로 보장개시일 이전에 시행되어 감액지급이 필요함.",
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 정해진 개수를 초과했기 때문입니다.",
   "usage": {
     "prompt_tokens": 362,
-    "completion_tokens": 84
+    "completion_tokens": 63
   }
 }

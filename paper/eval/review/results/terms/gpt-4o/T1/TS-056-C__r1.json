@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"excluded_kind\",\n    \"confidence\": 100,\n    \"reason\": \"사랑니 발치로 인한 임플란트는 지급 제외 사유입니다.\"\n}",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"excluded_kind\", \"confidence\": 100, \"reason\": \"다른 보철 치료를 준비하기 위한 발치이므로 지급 제외 사유에 해당합니다.\"}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
   "confidence": 100,
-  "reason": "사랑니 발치로 인한 임플란트는 지급 제외 사유입니다.",
+  "reason": "다른 보철 치료를 준비하기 위한 발치이므로 지급 제외 사유에 해당합니다.",
   "usage": {
-    "prompt_tokens": 616,
-    "completion_tokens": 51
+    "prompt_tokens": 609,
+    "completion_tokens": 48
   }
 }

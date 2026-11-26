@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\"decision\": \"감액지급\", \"reason_code\": \"reduced\", \"confidence\": 90, \"reason\": \"치료일이 계약일로부터 248일째로, 감액기간 내에 해당하므로 감액지급이 적절합니다.\"}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 보장 개시일 이후 충분한 기간이 경과한 후이며, 특별한 지급 제외 사유가 제공되지 않았습니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 248일째로, 감액기간 내에 해당하므로 감액지급이 적절합니다.",
+  "reason": "치료일이 보장 개시일 이후 충분한 기간이 경과한 후이며, 특별한 지급 제외 사유가 제공되지 않았습니다.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 59
+    "prompt_tokens": 299,
+    "completion_tokens": 62
   }
 }

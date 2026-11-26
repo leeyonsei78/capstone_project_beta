@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-013",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 첫 청약이며, 자동 거절 조건을 충족하지 않음. 추가 담보가 최소 기준보다 적지만 수동 심사를 통해 리스크 평가 가능.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 42
+  }
+}

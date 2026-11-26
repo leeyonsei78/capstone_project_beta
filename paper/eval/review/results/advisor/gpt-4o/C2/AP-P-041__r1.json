@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-041",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약자의 첫 신청이며 보장 한도와 월 보험료 배수, 만기환급율 등이 기준 이내로 보입니다.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약자의 첫 신청이며 보장 한도와 월 보험료 배수, 만기환급율 등이 기준 이내로 보입니다.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 49
+  }
+}

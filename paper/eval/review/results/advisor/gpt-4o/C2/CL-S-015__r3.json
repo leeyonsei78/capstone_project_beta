@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-015",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"설명과 치료 코드가 일치하며 청구 금액도 비정상적이지 않습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "설명과 치료 코드가 일치하며 청구 금액도 비정상적이지 않습니다.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 40
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-013-A",
+  "scenario": "TS-013",
+  "profile": "A",
+  "cond": "T1",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약 후 201일로, 질병으로 인한 크라운의 경우 365일 미만이므로 50% 감액이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 100,
+  "reason": "치료일이 계약 후 201일로, 질병으로 인한 크라운의 경우 365일 미만이므로 50% 감액이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 666,
+    "completion_tokens": 78
+  }
+}

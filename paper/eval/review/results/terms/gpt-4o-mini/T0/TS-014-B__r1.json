@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"제공된 정보만으로는 청구가 지급 가능한지 여부를 판단할 수 없습니다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "제공된 정보만으로는 청구가 지급 가능한지 여부를 판단할 수 없습니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 426일째로 보장 개시일이 지난 후 청구된 것으로 보이지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 426일째로 보장 개시일이 지난 후 청구된 것으로 보이지 않습니다.",
   "usage": {
     "prompt_tokens": 298,
-    "completion_tokens": 52
+    "completion_tokens": 60
   }
 }

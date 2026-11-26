@@ -34,6 +34,12 @@
 
 **범위 제외**: **금액적정성**은 정액 상품에서 성립하지 않으므로 제외한다(3.3절). 또한 권고의 품질만 다루며, 사람 심사자에 대한 효과(리더 스터디 필요)는 범위 밖이다.
 
+**연구 질문(RQ).** 위 설계를 네 질문으로 구체화하며, 각 질문은 연구의 한 부분이 답한다:
+- **RQ1(분업).** 결정론적 규칙엔진이 객관적으로 처리하는 심사 범위와, 규칙이 인코딩할 수 *없는* 잔여는 무엇인가? (5장)
+- **RQ2(자유텍스트 잔여).** 그 잔여에서 LLM 권고는 얼마나 정확하며 *어느 방향으로* 틀리는가, 그리고 모델 역량에 어떻게 의존하는가? (실험1, 6.1절)
+- **RQ3(약관 적용).** LLM이 자연어 약관을 적용할 수 있는가, 그리고 조항 제시형식(미제공/깔끔한 요약/원문)과 모델 크기에 얼마나 민감한가? (실험2, 6.2절)
+- **RQ4(평가 타당성).** 완전 블라인드가 아닌 평가 프로토콜은 역량 모델의 정확도를 얼마나 과대추정하는가? (6.1절 재현성 발견)
+
 ---
 
 ## 2. 관련 연구
@@ -44,7 +50,7 @@
 
 **프롬프트 인젝션.** 도구·문서 그라운딩 LLM 에이전트는 입력에 심긴 지시를 수행한다[6]. 인젝션 사례를 포함해 강건성을 정확도와 같은 척도에서 측정한다.
 
-> *인용 원칙:* [1]만 원문 정독. [2–6]은 초록/요약 기반이며 투고 전 원문·등재 확인 필요, 확인 불가 시 삭제.
+> *인용 현황(2026-11-27):* [1]은 원문 정독 완료. [2]–[6]은 2026-11-27 출처(arXiv/ACM/NeurIPS/TMLR 공식 페이지) 대조로 저자·제목·게재처를 확정함(상세 서지정보는 참고문헌 절). [2]·[3]은 프리프린트이므로 정식 게재 시 서지 갱신.
 
 ---
 
@@ -170,7 +176,14 @@
 
 ## 참고문헌
 
-*(투고 전 원문·등재 확인; 확인 불가 항목 삭제.)* — 영문본 References와 동일(1–6).
+*(6건 모두 2026-11-27 원문 대조 검증 완료. 카메라레디 시 추가 확인: [1] Nature 게재면 권·논문번호·DOI, [4]/[5] 전체 저자 목록.)*
+
+1. Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain-Based Health Insurance Claims. *Scientific Reports* **2025**, *15* (2025-08-01 게재). PMCID: PMC12350640.
+2. Mo, Z.; Quan, Z.; O'Donohue, E.; Zhong, K. Claim Automation using Large Language Model. *arXiv* 프리프린트 **2026**, arXiv:2602.16836 [cs.CL] (2026-02-18 제출).
+3. Roy, J.; Singh, S.K. Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique. *arXiv* 프리프린트 **2026**, arXiv:2602.13213 [cs.AI] (2026-01-21 제출).
+4. Alves, J.V.; et al. Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints. *Transactions on Machine Learning Research (TMLR)* **2024**. arXiv:2403.06906. (DeCCaF)
+5. Bansal, G.; et al. Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance. In *Proc. 2021 CHI Conference on Human Factors in Computing Systems (CHI '21)*; ACM, 2021. DOI: 10.1145/3411764.3445717. arXiv:2006.14779.
+6. Debenedetti, E.; Zhang, J.; Balunović, M.; Beurer-Kellner, L.; Fischer, M.; Tramèr, F. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. In *Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track*; 2024. arXiv:2406.13352.
 
 ## 부록 A: 데이터·재현성
 

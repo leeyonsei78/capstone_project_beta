@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-005-C",
+  "scenario": "TS-005",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관에 대한 정보가 제공되지 않아 청구의 유효성을 판단하기 어려움\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "보험 약관에 대한 정보가 제공되지 않아 청구의 유효성을 판단하기 어려움",
+  "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 61
+  }
+}

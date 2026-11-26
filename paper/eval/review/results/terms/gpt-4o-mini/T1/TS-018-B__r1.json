@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"브릿지 치료는 면책 기간인 180일 이내에 이루어져 부지급입니다.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"계약연도에 이미 지급된 임플란트 건수가 1건이므로, 추가 지급은 가능하나 면책기간이 지나지 않았기 때문에 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "브릿지 치료는 면책 기간인 180일 이내에 이루어져 부지급입니다.",
+  "reason": "계약연도에 이미 지급된 임플란트 건수가 1건이므로, 추가 지급은 가능하나 면책기간이 지나지 않았기 때문에 부지급입니다.",
   "usage": {
-    "prompt_tokens": 570,
-    "completion_tokens": 54
+    "prompt_tokens": 572,
+    "completion_tokens": 72
   }
 }

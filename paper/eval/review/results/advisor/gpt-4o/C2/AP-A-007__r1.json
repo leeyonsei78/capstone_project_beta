@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-007",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"보장 한도와 월 보험료의 배수가 허용 범위 내에서 안정적이고 과거 청약 이력에서도 문제가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "보장 한도와 월 보험료의 배수가 허용 범위 내에서 안정적이고 과거 청약 이력에서도 문제가 없습니다.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 49
+  }
+}

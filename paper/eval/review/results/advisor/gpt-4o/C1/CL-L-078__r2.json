@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-078",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D9110은 응급 치료를 의미하며, '치아 외상으로 응급 진료 받음'이라는 설명과 일치합니다. 금액 또한 보장 한도 내에 있으며 과거 청구 이력도 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 60
+  }
+}

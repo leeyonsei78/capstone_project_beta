@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-074",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 임플란트 식립 수술 관련 치료 코드와 금액 모두 설명과 일치하며, 과거 청구 이력이 없어 의심스러운 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 43
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-029",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":70,\"reason_code\":\"none\",\"reason\":\"치료 코드는 설명과 일치하나, 청구 금액은 통상 상한 내에 있으므로 정황상 의심스러운 점을 찾기 어렵습니다.\"}",
+  "verdict": "insufficient",
+  "confidence": 70,
+  "reason_code": "none",
+  "reason": "치료 코드는 설명과 일치하나, 청구 금액은 통상 상한 내에 있으므로 정황상 의심스러운 점을 찾기 어렵습니다.",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 59
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-030-C",
+  "scenario": "TS-030",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"계약일로부터 115일째인 경우 치과치료보장 감액기간에 해당하므로 치료비의 50%를 지급합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "계약일로부터 115일째인 경우 치과치료보장 감액기간에 해당하므로 치료비의 50%를 지급합니다.",
+  "usage": {
+    "prompt_tokens": 1012,
+    "completion_tokens": 67
+  }
+}

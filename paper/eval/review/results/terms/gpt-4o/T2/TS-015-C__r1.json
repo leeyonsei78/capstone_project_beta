@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-015-C",
+  "scenario": "TS-015",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 브릿지 건수 한도인 3건이 지급되었으므로 추가 지급은 불가합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 브릿지 건수 한도인 3건이 지급되었으므로 추가 지급은 불가합니다.",
+  "usage": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 62
+  }
+}

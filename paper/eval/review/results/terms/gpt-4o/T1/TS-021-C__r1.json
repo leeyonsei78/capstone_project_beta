@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"none\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"기준들에 해당하는 문제 없이 정상적으로 지급 가능합니다.\"\n}",
-  "decision": "unparsed",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"질병은 계약일로부터 90일이 지나야 보장되며, 치료일이 24일째로 면책 기간 내입니다.\"}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "기준들에 해당하는 문제 없이 정상적으로 지급 가능합니다.",
+  "reason": "질병은 계약일로부터 90일이 지나야 보장되며, 치료일이 24일째로 면책 기간 내입니다.",
   "usage": {
     "prompt_tokens": 562,
-    "completion_tokens": 42
+    "completion_tokens": 58
   }
 }

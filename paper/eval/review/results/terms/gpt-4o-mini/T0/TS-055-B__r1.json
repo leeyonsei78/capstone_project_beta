@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 70,\n  \"reason\": \"계약일로부터 323일째에 치료가 이루어져 면책기간이 지났지만, 보험 약관에 따라 감액지급이 적용될 가능성이 있어 판단하였습니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "waiting",
-  "confidence": 70,
-  "reason": "계약일로부터 323일째에 치료가 이루어져 면책기간이 지났지만, 보험 약관에 따라 감액지급이 적용될 가능성이 있어 판단하였습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수인 3건이 한도 초과로 인해 부지급됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 90,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수인 3건이 한도 초과로 인해 부지급됩니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 74
+    "prompt_tokens": 345,
+    "completion_tokens": 66
   }
 }

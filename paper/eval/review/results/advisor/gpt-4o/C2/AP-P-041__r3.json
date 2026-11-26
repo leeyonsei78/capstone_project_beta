@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-041",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약 정보에 특별한 이상 징후가 없어 승인 권고합니다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약 정보에 특별한 이상 징후가 없어 승인 권고합니다.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 36
+  }
+}

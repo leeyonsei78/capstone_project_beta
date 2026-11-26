@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-052",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"U4\",\n    \"reason\": \"고령의 청약자로서 보험료 대비 보장 한도 배수가 높습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U4",
+  "reason": "고령의 청약자로서 보험료 대비 보장 한도 배수가 높습니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 50
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"상해로 인한 치료는 계약일부터 보장되고, 연간 개수 한도가 없어 이번 청구는 정상적으로 지급됩니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운 치료는 계약일부터 90일 미만에서는 보장하지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "상해로 인한 치료는 계약일부터 보장되고, 연간 개수 한도가 없어 이번 청구는 정상적으로 지급됩니다.",
+  "reason": "질병으로 인한 크라운 치료는 계약일부터 90일 미만에서는 보장하지 않습니다.",
   "usage": {
-    "prompt_tokens": 529,
+    "prompt_tokens": 568,
     "completion_tokens": 54
   }
 }

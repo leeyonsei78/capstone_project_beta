@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-008-C",
+  "scenario": "TS-008",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"치과치료보장개시일 이후 2년 경과 후 치료이므로 감액기간이 적용되지 않아 100% 지급 대상입니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "치과치료보장개시일 이후 2년 경과 후 치료이므로 감액기간이 적용되지 않아 100% 지급 대상입니다.",
+  "usage": {
+    "prompt_tokens": 1013,
+    "completion_tokens": 58
+  }
+}

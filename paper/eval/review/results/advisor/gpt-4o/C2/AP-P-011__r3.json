@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-011",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"과거 청약 이력이 양호하고 현재 보험료와 보장 한도의 배수도 적절하여 승인에 문제가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "과거 청약 이력이 양호하고 현재 보험료와 보장 한도의 배수도 적절하여 승인에 문제가 없습니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 47
+  }
+}

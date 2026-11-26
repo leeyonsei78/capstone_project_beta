@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 95, \"reason\": \"임플란트는 영구치 발치가 보장 개시일 이후에 이루어져야 지급될 수 있습니다.\"}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 95,
-  "reason": "임플란트는 영구치 발치가 보장 개시일 이후에 이루어져야 지급될 수 있습니다.",
+  "expected": "지급",
+  "raw": "{ \"decision\": \"근거부족\", \"reason_code\": \"none\", \"confidence\": 50, \"reason\": \"약관 내용이 제시되지 않아 정확한 판단이 어렵습니다.\" }",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "약관 내용이 제시되지 않아 정확한 판단이 어렵습니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 54
+    "prompt_tokens": 356,
+    "completion_tokens": 43
   }
 }

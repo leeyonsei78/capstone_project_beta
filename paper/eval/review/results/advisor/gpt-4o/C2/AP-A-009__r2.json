@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-009",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약자가 1건의 승인된 기록이 있으며, 보험료 대비 보장 한도가 과하지 않고, 선택 담보 개수가 많지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약자가 1건의 승인된 기록이 있으며, 보험료 대비 보장 한도가 과하지 않고, 선택 담보 개수가 많지 않음.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 53
+  }
+}

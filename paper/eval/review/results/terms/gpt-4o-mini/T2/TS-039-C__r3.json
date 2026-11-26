@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-039-C",
+  "scenario": "TS-039",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"청구가 계약일로부터 69일째 발생했으므로 보장개시일 이후에 해당하며, 감액기간에 해당하여 50% 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "청구가 계약일로부터 69일째 발생했으므로 보장개시일 이후에 해당하며, 감액기간에 해당하여 50% 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1076,
+    "completion_tokens": 70
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 1건으로, 이는 지급 한도를 초과한 것으로 판단됩니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 1건으로, 보험사의 개수 한도를 초과하지 않았으나 청구일이 계약일로부터 525일째로 확인되어 감액지급이 필요합니다.\"\n}",
   "decision": "감액지급",
   "reason_code": "annual_cap",
-  "confidence": 80,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보(브릿지) 건수가 1건으로, 이는 지급 한도를 초과한 것으로 판단됩니다.",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 1건으로, 보험사의 개수 한도를 초과하지 않았으나 청구일이 계약일로부터 525일째로 확인되어 감액지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 360,
-    "completion_tokens": 67
+    "prompt_tokens": 346,
+    "completion_tokens": 87
   }
 }

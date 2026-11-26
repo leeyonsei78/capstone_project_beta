@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-032",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":85,\"reason_code\":\"insufficient\",\"reason\":\"제공된 정보만으로는 비정상적인 정황을 찾기 부족합니다.\"}",
+  "verdict": "insufficient",
+  "confidence": 85,
+  "reason_code": "insufficient",
+  "reason": "제공된 정보만으로는 비정상적인 정황을 찾기 부족합니다.",
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 41
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-020-A",
+  "scenario": "TS-020",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"보험계약일로부터 520일째에 청구된 임플란트 치료는 질병으로 인한 경우이며, 보장개시일 기준 2년 미만으로 지급금액이 50%로 감액됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "보험계약일로부터 520일째에 청구된 임플란트 치료는 질병으로 인한 경우이며, 보장개시일 기준 2년 미만으로 지급금액이 50%로 감액됩니다.",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 85
+  }
+}

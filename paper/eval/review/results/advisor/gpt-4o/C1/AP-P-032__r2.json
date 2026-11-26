@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-032",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 선택 담보 개수가 적절하고 자동심사 위험점수가 낮으며, 과거 청약 거절 이력이 단 1건에 불과하여 리스크 부담이 비교적 낮습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 49
+  }
+}

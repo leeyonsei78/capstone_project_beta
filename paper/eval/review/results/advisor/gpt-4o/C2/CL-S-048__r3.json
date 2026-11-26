@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-048",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":80,\"reason_code\":\"A3\",\"reason\":\"청구 금액이 일반적인 한 면 충전의 통상 상한을 초과할 가능성이 있음.\"}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "A3",
+  "reason": "청구 금액이 일반적인 한 면 충전의 통상 상한을 초과할 가능성이 있음.",
+  "usage": {
+    "prompt_tokens": 471,
+    "completion_tokens": 43
+  }
+}

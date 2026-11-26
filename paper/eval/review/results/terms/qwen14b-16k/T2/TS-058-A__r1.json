@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-058-A",
+  "scenario": "TS-058",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"크라운 치료는 '치아보존치료비Ⅱ' 특별약관에 해당하며, 보험계약일로부터 520일이 경과하여 1년이상이 되었음에도 불구하고, 보장한도가 연간 3개로 제한되어 있으므로 추가적인 치료는 보장되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "크라운 치료는 '치아보존치료비Ⅱ' 특별약관에 해당하며, 보험계약일로부터 520일이 경과하여 1년이상이 되었음에도 불구하고, 보장한도가 연간 3개로 제한되어 있으므로 추가적인 치료는 보장되지 않습니다.",
+  "usage": {
+    "prompt_tokens": 1332,
+    "completion_tokens": 114
+  }
+}

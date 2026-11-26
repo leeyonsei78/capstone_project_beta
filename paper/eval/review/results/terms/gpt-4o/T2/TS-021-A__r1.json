@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-021-A",
+  "scenario": "TS-021",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치아보존치료 특별약관에 따르면 질병으로 인한 크라운 치료는 보험계약일 기준 90일의 면책기간이 지나지 않았으므로 감액 지급 대상입니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "치아보존치료 특별약관에 따르면 질병으로 인한 크라운 치료는 보험계약일 기준 90일의 면책기간이 지나지 않았으므로 감액 지급 대상입니다.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 77
+  }
+}

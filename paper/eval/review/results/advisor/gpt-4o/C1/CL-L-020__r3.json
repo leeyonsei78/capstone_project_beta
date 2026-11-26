@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-020",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 청구된 치료 코드 D6010은 임플란트 시술에 해당하며, 환자의 설명과 일치합니다. 청구 금액이 보장한도의 59.9%로 적절하며, 동일한 치료 코드의 반복 청구나 비정상적 금액이 확인되지 않았습니다. 과거 거절 이력은 있으나 임플란트와 관련이 없어 보입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 95
+  }
+}

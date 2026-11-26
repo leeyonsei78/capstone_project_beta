@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 80, \"reason\": \"계약일로부터 326일이 경과하였고, 연간 지급 한도에 도달하지 않았습니다.\" }",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트는 영구치 발치 후 781일째에 시술되었고, 동일 연도의 임플란트 지급 건수가 없어 한도 초과에 해당하지 않습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
-  "confidence": 80,
-  "reason": "계약일로부터 326일이 경과하였고, 연간 지급 한도에 도달하지 않았습니다.",
+  "confidence": 90,
+  "reason": "임플란트는 영구치 발치 후 781일째에 시술되었고, 동일 연도의 임플란트 지급 건수가 없어 한도 초과에 해당하지 않습니다.",
   "usage": {
-    "prompt_tokens": 350,
-    "completion_tokens": 53
+    "prompt_tokens": 362,
+    "completion_tokens": 72
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-013",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 환자가 작성한 설명은 치료 코드 D7210(부분 매복된 발치)와 일치하며, 청구 금액도 비슷한 절차의 평균 비용과 일치합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 48
+  }
+}

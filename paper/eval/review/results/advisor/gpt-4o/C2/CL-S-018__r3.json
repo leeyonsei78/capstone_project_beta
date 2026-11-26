@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-018",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"치료 코드 D8080은 치아 교정에 사용되며, 청구 금액은 한도 내에서 적절하고 설명과 일치합니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D8080은 치아 교정에 사용되며, 청구 금액은 한도 내에서 적절하고 설명과 일치합니다.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 65
+  }
+}

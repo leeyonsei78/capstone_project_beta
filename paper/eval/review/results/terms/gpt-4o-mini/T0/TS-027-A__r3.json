@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 연간 지급 한도를 초과하였습니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"청구자가 이미 올해 계약 연도에 동일 담보에 대해 2건 지급을 받았기 때문에 추가 지급이 불가능합니다.\"\n}",
   "decision": "부지급",
   "reason_code": "annual_cap",
   "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로, 연간 지급 한도를 초과하였습니다.",
+  "reason": "청구자가 이미 올해 계약 연도에 동일 담보에 대해 2건 지급을 받았기 때문에 추가 지급이 불가능합니다.",
   "usage": {
-    "prompt_tokens": 363,
-    "completion_tokens": 60
+    "prompt_tokens": 362,
+    "completion_tokens": 62
   }
 }

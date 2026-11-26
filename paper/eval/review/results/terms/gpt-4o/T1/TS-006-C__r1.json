@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"pre_start\",\n    \"confidence\": 100,\n    \"reason\": \"보장개시일 이전에 영구치를 발치했으므로 부지급입니다.\"\n}",
+  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"pre_start\",\"confidence\":100,\"reason\":\"보장개시일 이전에 영구치를 발치한 경우 부지급 사유에 해당합니다.\"}",
   "decision": "부지급",
   "reason_code": "pre_start",
   "confidence": 100,
-  "reason": "보장개시일 이전에 영구치를 발치했으므로 부지급입니다.",
+  "reason": "보장개시일 이전에 영구치를 발치한 경우 부지급 사유에 해당합니다.",
   "usage": {
-    "prompt_tokens": 613,
-    "completion_tokens": 52
+    "prompt_tokens": 611,
+    "completion_tokens": 43
   }
 }

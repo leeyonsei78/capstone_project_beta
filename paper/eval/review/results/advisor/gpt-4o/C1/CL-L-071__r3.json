@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-071",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 처음 청구이며, 치료 코드 D4341은 치주 소파술과 일치하고, 설명과 금액이 보장 한도 내에서 적절합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 44
+  }
+}

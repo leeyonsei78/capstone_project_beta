@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-023",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약자의 과거 이력이 없으며, 월 보험료와 보장한도 배수, 담보 선택 등이 모두 정상 범위 내에 있어서 문제가 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자의 과거 이력이 없으며, 월 보험료와 보장한도 배수, 담보 선택 등이 모두 정상 범위 내에 있어서 문제가 없습니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 54
+  }
+}

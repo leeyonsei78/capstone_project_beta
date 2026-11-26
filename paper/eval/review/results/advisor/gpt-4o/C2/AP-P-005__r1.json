@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-005",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"U2\",\n    \"reason\": \"보장한도가 월보험료의 29배로 과다해 보장과다 선택 가능성 있음.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U2",
+  "reason": "보장한도가 월보험료의 29배로 과다해 보장과다 선택 가능성 있음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 55
+  }
+}

@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 브릿지 치료가 계약일부터 보장되므로 지급 가능합니다.\"\n}",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 임플란트 치료가 계약일로부터 235일째에 이루어져 면책기간이 지나고, 감액 없이 100% 지급이 가능합니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 100,
-  "reason": "상해로 인한 브릿지 치료가 계약일부터 보장되므로 지급 가능합니다.",
+  "reason": "상해로 인한 임플란트 치료가 계약일로부터 235일째에 이루어져 면책기간이 지나고, 감액 없이 100% 지급이 가능합니다.",
   "usage": {
-    "prompt_tokens": 514,
-    "completion_tokens": 49
+    "prompt_tokens": 616,
+    "completion_tokens": 70
   }
 }

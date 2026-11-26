@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-007-A",
+  "scenario": "TS-007",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"청구자는 계약일로부터 777일이 경과하여 보장개시일이 지난 후 브릿지 치료를 받았으나, 치료가 질병 원인으로 인해 이뤄졌기 때문에 지급금이 50%로 감액됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "청구자는 계약일로부터 777일이 경과하여 보장개시일이 지난 후 브릿지 치료를 받았으나, 치료가 질병 원인으로 인해 이뤄졌기 때문에 지급금이 50%로 감액됩니다.",
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 90
+  }
+}

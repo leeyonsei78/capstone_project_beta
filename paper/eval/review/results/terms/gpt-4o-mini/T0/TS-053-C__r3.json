@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 248일째에 치료가 이루어졌으며, 같은 계약연도에 이미 지급된 브릿지 건수가 1건으로 확인되어 감액지급으로 판단됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 3건으로 개수 한도에 도달하였기 때문에 감액지급이 필요합니다.\"\n}",
   "decision": "감액지급",
-  "reason_code": "reduced",
+  "reason_code": "annual_cap",
   "confidence": 85,
-  "reason": "계약일로부터 248일째에 치료가 이루어졌으며, 같은 계약연도에 이미 지급된 브릿지 건수가 1건으로 확인되어 감액지급으로 판단됩니다.",
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 3건으로 개수 한도에 도달하였기 때문에 감액지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 349,
-    "completion_tokens": 77
+    "prompt_tokens": 358,
+    "completion_tokens": 70
   }
 }

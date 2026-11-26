@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-058-A",
+  "scenario": "TS-058",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 계약일로부터 520일째로 보장개시일이 지난 상태지만 첫 계약 1년 미만에 따른 감액 기준이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "치료일이 계약일로부터 520일째로 보장개시일이 지난 상태지만 첫 계약 1년 미만에 따른 감액 기준이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 71
+  }
+}

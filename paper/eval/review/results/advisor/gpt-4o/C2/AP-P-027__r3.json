@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-027",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"첫 신청이며, 월보험료 대비 보장한도 배수와 선택 담보 개수 등 조건이 적절합니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "첫 신청이며, 월보험료 대비 보장한도 배수와 선택 담보 개수 등 조건이 적절합니다.",
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 46
+  }
+}

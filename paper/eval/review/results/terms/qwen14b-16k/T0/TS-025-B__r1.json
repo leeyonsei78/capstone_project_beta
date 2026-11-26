@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-025-B",
+  "scenario": "TS-025",
+  "profile": "B",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 0,\n  \"reason\": \"보험 약관 내용이 제공되지 않았습니다. 약관에 따라 임플란트 치료가 보장되는지, 매복된 치아 발치가 포함되는지, 계약일로부터 24일째의 치료가 정상적인지 판단하기 어렵습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 0,
+  "reason": "보험 약관 내용이 제공되지 않았습니다. 약관에 따라 임플란트 치료가 보장되는지, 매복된 치아 발치가 포함되는지, 계약일로부터 24일째의 치료가 정상적인지 판단하기 어렵습니다.",
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 99
+  }
+}

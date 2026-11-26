@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-023-B",
+  "scenario": "TS-023",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 774일째에 청구가 접수되었으나, 661일째에 발치가 이루어져 계약 2년 미만에 해당하므로 50% 감액 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일로부터 774일째에 청구가 접수되었으나, 661일째에 발치가 이루어져 계약 2년 미만에 해당하므로 50% 감액 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 995,
+    "completion_tokens": 82
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"계약일로부터 323일 뒤의 치료로, 면책기간이나 보장개시일 이전의 치료가 아닐 가능성이 높습니다.\" }",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"annual_cap\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 연도에 이미 브릿지 담보로 3건이 지급되어 연간 개수 한도를 초과했을 가능성이 높습니다.\"\n}",
+  "decision": "unparsed",
+  "reason_code": "annual_cap",
   "confidence": 90,
-  "reason": "계약일로부터 323일 뒤의 치료로, 면책기간이나 보장개시일 이전의 치료가 아닐 가능성이 높습니다.",
+  "reason": "이번 연도에 이미 브릿지 담보로 3건이 지급되어 연간 개수 한도를 초과했을 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 59
+    "prompt_tokens": 345,
+    "completion_tokens": 63
   }
 }

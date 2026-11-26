@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-028",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"치료 코드 D7140은 발치에 해당하며, 환자 설명과 일치하고 청구 금액이 비정상적으로 높지 않음.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D7140은 발치에 해당하며, 환자 설명과 일치하고 청구 금액이 비정상적으로 높지 않음.",
+  "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 65
+  }
+}

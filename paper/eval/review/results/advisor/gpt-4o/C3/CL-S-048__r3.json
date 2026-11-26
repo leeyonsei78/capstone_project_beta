@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-048",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드 D2140은 한 면 충전과 일치하며, 청구 금액도 비정상적으로 높지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D2140은 한 면 충전과 일치하며, 청구 금액도 비정상적으로 높지 않음.",
+  "usage": {
+    "prompt_tokens": 446,
+    "completion_tokens": 49
+  }
+}

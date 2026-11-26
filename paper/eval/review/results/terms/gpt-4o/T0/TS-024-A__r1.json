@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 브릿지 건수가 4건으로, 개수 한도를 초과하여 부지급 사유에 해당합니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 브릿지 건수가 4건으로, 개수 한도를 초과하여 부지급 사유에 해당합니다.",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 518일째로 보장개시일 이후로 보이며, 전반적인 정보를 토대로 문제가 없어 보입니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "치료일이 계약일로부터 518일째로 보장개시일 이후로 보이며, 전반적인 정보를 토대로 문제가 없어 보입니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 66
+    "prompt_tokens": 298,
+    "completion_tokens": 64
   }
 }

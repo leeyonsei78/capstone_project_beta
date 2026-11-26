@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"annual_cap\",\n    \"confidence\": 90,\n    \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 2건으로, 일반적으로 연간 지급 한도를 초과했습니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n    \"decision\": \"부지급\",\n    \"reason_code\": \"pre_start\",\n    \"confidence\": 90,\n    \"reason\": \"브릿지를 위해 발치된 치아가 보장개시일 이전에 발치되었기 때문에 보장대상이 아닙니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
+  "reason_code": "pre_start",
   "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 2건으로, 일반적으로 연간 지급 한도를 초과했습니다.",
+  "reason": "브릿지를 위해 발치된 치아가 보장개시일 이전에 발치되었기 때문에 보장대상이 아닙니다.",
   "usage": {
-    "prompt_tokens": 364,
-    "completion_tokens": 62
+    "prompt_tokens": 360,
+    "completion_tokens": 63
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-020",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치료 코드와 설명이 일치하며 과거 청구 이력도 없어 의심할 만한 부분이 없습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드와 설명이 일치하며 과거 청구 이력도 없어 의심할 만한 부분이 없습니다.",
+  "usage": {
+    "prompt_tokens": 446,
+    "completion_tokens": 45
+  }
+}

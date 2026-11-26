@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-060",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"치료 코드 D3310은 신경 치료(근관 치료)에 해당하며 설명과 일치하고, 금액도 비정상적으로 높지 않음.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D3310은 신경 치료(근관 치료)에 해당하며 설명과 일치하고, 금액도 비정상적으로 높지 않음.",
+  "usage": {
+    "prompt_tokens": 428,
+    "completion_tokens": 66
+  }
+}

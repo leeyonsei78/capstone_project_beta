@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 698일째로, 감액 대상인 질병으로 인한 크라운 치료이기 때문에 50%만 지급됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"청구가 질병으로 인한 것이므로, 면책 기간인 90일이 지나기 전 치료를 받아 부지급으로 판정됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 698일째로, 감액 대상인 질병으로 인한 크라운 치료이기 때문에 50%만 지급됩니다.",
+  "reason": "청구가 질병으로 인한 것이므로, 면책 기간인 90일이 지나기 전 치료를 받아 부지급으로 판정됩니다.",
   "usage": {
-    "prompt_tokens": 473,
-    "completion_tokens": 70
+    "prompt_tokens": 619,
+    "completion_tokens": 64
   }
 }

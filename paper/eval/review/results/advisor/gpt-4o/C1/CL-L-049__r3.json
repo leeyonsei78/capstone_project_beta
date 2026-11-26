@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-049",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 상세 설명이 '6개월 정기검진'이라고 되어 있는데, 이는 주로 크라운을 의미하는 D2750 코드와 일치하지 않습니다. 이로 인해 설명과 치료 코드 간 불일치가 의심됩니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 61
+  }
+}

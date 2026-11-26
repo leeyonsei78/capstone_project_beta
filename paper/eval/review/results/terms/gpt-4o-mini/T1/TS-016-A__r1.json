@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 521일째로 면책 기간을 지나 치료가 이루어졌기 때문에 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"브릿지는 상해로 치료하더라도 50%만 지급되므로 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 521일째로 면책 기간을 지나 치료가 이루어졌기 때문에 지급됩니다.",
+  "reason": "브릿지는 상해로 치료하더라도 50%만 지급되므로 감액지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 473,
+    "prompt_tokens": 614,
     "completion_tokens": 58
   }
 }

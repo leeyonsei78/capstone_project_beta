@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-024",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약자의 첫 신청이며 선택된 보장 조건이 특별히 과도하지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약자의 첫 신청이며 선택된 보장 조건이 특별히 과도하지 않음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 39
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-027",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"과거 청약 이력이 없고, 보험료 및 보장 한도가 무난한 범위 내에 있습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "과거 청약 이력이 없고, 보험료 및 보장 한도가 무난한 범위 내에 있습니다.",
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 44
+  }
+}

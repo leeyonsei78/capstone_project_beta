@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-051",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"치료 코드와 청구 금액이 통상 범위 내에 있고 과거 청구 이력이 많지 않으며, 설명이 불명확하지 않아 의심 정황을 찾기 어려움.\"}",
+  "verdict": "insufficient",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "치료 코드와 청구 금액이 통상 범위 내에 있고 과거 청구 이력이 많지 않으며, 설명이 불명확하지 않아 의심 정황을 찾기 어려움.",
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 65
+  }
+}

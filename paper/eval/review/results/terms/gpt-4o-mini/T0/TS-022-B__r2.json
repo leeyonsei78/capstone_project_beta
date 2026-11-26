@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 70,\n  \"reason\": \"발치일로부터 1년이 경과했으므로 임플란트 치료비에 대해 감액 지급이 가능합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "none",
-  "confidence": 70,
-  "reason": "발치일로부터 1년이 경과했으므로 임플란트 치료비에 대해 감액 지급이 가능합니다.",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 512일째에 치료가 이루어져 면책기간으로 인해 지급이 불가합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 85,
+  "reason": "계약일로부터 512일째에 치료가 이루어져 면책기간으로 인해 지급이 불가합니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 60
+    "prompt_tokens": 298,
+    "completion_tokens": 57
   }
 }

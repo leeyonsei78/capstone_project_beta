@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-031",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 과거 청약 거절 이력이 있으나, 청약 이력이 적어 위험성이 낮고 자동 심사 위험점수도 낮습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 373,
+    "completion_tokens": 36
+  }
+}

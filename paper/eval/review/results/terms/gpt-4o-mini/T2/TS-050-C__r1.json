@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-050-C",
+  "scenario": "TS-050",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"계약일부터 327일 후에 치료를 받았고, 영구치 발치가 계약일부터 295일째 되어 보장개시일 이전에 해당하여 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "계약일부터 327일 후에 치료를 받았고, 영구치 발치가 계약일부터 295일째 되어 보장개시일 이전에 해당하여 감액지급이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 77
+  }
+}

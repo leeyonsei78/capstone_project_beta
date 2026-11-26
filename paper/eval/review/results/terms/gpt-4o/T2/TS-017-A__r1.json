@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-017-A",
+  "scenario": "TS-017",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 1297일째로 1년 이상 지났으며, 크라운 치료는 연간 3개 한도 내에서 보장된다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "치료일이 계약일로부터 1297일째로 1년 이상 지났으며, 크라운 치료는 연간 3개 한도 내에서 보장된다.",
+  "usage": {
+    "prompt_tokens": 1205,
+    "completion_tokens": 70
+  }
+}

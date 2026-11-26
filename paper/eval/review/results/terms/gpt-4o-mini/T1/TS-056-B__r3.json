@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이미 계약연도에 지급된 임플란트 건수가 3건 이상이어서 부지급입니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 1건으로 계약 후 730일 미만에 3개까지만 지급 가능하나, 발치가 계약일로부터 685일째인 상황에서 지급이 불가능하다.\"\n}",
   "decision": "부지급",
   "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이미 계약연도에 지급된 임플란트 건수가 3건 이상이어서 부지급입니다.",
+  "confidence": 90,
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 1건으로 계약 후 730일 미만에 3개까지만 지급 가능하나, 발치가 계약일로부터 685일째인 상황에서 지급이 불가능하다.",
   "usage": {
-    "prompt_tokens": 573,
-    "completion_tokens": 56
+    "prompt_tokens": 566,
+    "completion_tokens": 88
   }
 }

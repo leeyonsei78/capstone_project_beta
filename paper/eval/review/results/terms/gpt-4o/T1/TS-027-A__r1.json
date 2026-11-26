@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"계약일로부터 1108일 경과하여 감액기간을 초과했으며, 이번 연도에는 개수 한도가 적용되지 않습니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 경우 계약일로부터 90일 이내에는 보장하지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "계약일로부터 1108일 경과하여 감액기간을 초과했으며, 이번 연도에는 개수 한도가 적용되지 않습니다.",
+  "reason": "질병으로 인한 경우 계약일로부터 90일 이내에는 보장하지 않습니다.",
   "usage": {
-    "prompt_tokens": 538,
-    "completion_tokens": 51
+    "prompt_tokens": 632,
+    "completion_tokens": 52
   }
 }

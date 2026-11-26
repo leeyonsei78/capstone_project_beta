@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-020",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n  \"verdict\": \"정상\",\n  \"confidence\": 95,\n  \"reason_code\": \"none\",\n  \"reason\": \"치료 코드 D4341과 치주 소파술이라는 설명이 일치하고 청구 금액은 통상적인 범위 내에 있습니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치료 코드 D4341과 치주 소파술이라는 설명이 일치하고 청구 금액은 통상적인 범위 내에 있습니다.",
+  "usage": {
+    "prompt_tokens": 427,
+    "completion_tokens": 63
+  }
+}

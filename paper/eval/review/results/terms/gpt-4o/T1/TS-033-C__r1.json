@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "부지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 이미 지급된 브릿지가 3건이므로 개수 한도를 초과하여 부지급입니다.\"}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"상해로 인한 브릿지 청구이며, 발치일에 따른 감액이나 개수 한도 초과 없이 지급 가능합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 100,
-  "reason": "이번 계약연도에 이미 지급된 브릿지가 3건이므로 개수 한도를 초과하여 부지급입니다.",
+  "reason": "상해로 인한 브릿지 청구이며, 발치일에 따른 감액이나 개수 한도 초과 없이 지급 가능합니다.",
   "usage": {
-    "prompt_tokens": 624,
-    "completion_tokens": 55
+    "prompt_tokens": 607,
+    "completion_tokens": 60
   }
 }

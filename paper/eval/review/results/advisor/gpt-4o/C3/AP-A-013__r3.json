@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-013",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 95,\n    \"reason_code\": \"none\",\n    \"reason\": \"과거 청약 기록이 양호하며, 현재 청약 조건이 이전 승인 조건과 일치하여 문제가 없다고 판단됩니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "과거 청약 기록이 양호하며, 현재 청약 조건이 이전 승인 조건과 일치하여 문제가 없다고 판단됩니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 59
+  }
+}

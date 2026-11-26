@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-066",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D9940은 나이트가드 장치와 관련되어 있으며, 환자 설명과 일치합니다. 청구 금액도 비정상적으로 높지 않은 수준으로 보이며, 과거 청구 이력이 없어 중복 청구에 대한 의심이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 68
+  }
+}

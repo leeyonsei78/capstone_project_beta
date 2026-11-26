@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"치료일이 감액기간을 초과하고 연간 한도 내에서 청구됨.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 95,
-  "reason": "치료일이 감액기간을 초과하고 연간 한도 내에서 청구됨.",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"excluded_kind\", \"confidence\": 90, \"reason\": \"사랑니 발치는 일반적으로 보험 적용 제외 항목입니다.\" }",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "사랑니 발치는 일반적으로 보험 적용 제외 항목입니다.",
   "usage": {
-    "prompt_tokens": 339,
-    "completion_tokens": 51
+    "prompt_tokens": 346,
+    "completion_tokens": 42
   }
 }

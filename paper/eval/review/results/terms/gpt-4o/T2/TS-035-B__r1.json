@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-B",
+  "scenario": "TS-035",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":100,\"reason\":\"임플란트 보장은 상해로 인한 것이며, 면책기간이 경과하였고 감액기간은 질병에만 적용되므로 정상 지급 가능합니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "임플란트 보장은 상해로 인한 것이며, 면책기간이 경과하였고 감액기간은 질병에만 적용되므로 정상 지급 가능합니다.",
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 56
+  }
+}

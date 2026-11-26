@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-006",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약 건은 29세의 비교적 젊은 청약자가 보장 한도와 보험료 간 비율이 적절하며 특별한 위험 요소가 없어 보입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약 건은 29세의 비교적 젊은 청약자가 보장 한도와 보험료 간 비율이 적절하며 특별한 위험 요소가 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 58
+  }
+}

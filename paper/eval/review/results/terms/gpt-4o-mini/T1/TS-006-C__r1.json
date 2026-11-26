@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"교정·위치이상 목적의 발치로 인해 브릿지 치료가 지급 제외됩니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"매복된 치아 발치로 인한 임플란트는 지급 제외 대상입니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
   "confidence": 100,
-  "reason": "교정·위치이상 목적의 발치로 인해 브릿지 치료가 지급 제외됩니다.",
+  "reason": "매복된 치아 발치로 인한 임플란트는 지급 제외 대상입니다.",
   "usage": {
-    "prompt_tokens": 613,
-    "completion_tokens": 54
+    "prompt_tokens": 611,
+    "completion_tokens": 52
   }
 }

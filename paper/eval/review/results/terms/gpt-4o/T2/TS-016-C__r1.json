@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-016-C",
+  "scenario": "TS-016",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 해당 보장으로 이미 3건 지급되어 연간 한도를 초과하였습니다.\"}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 해당 보장으로 이미 3건 지급되어 연간 한도를 초과하였습니다.",
+  "usage": {
+    "prompt_tokens": 1058,
+    "completion_tokens": 51
+  }
+}

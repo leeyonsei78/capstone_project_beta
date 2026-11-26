@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-072",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A3\",\"reason\":\"청구 금액이 응급 진료로는 비정상적으로 높을 수 있음.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A3",
+  "reason": "청구 금액이 응급 진료로는 비정상적으로 높을 수 있음.",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 39
+  }
+}

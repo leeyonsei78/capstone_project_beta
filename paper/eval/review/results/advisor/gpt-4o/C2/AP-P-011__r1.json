@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-011",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약자의 보장 한도와 월보험료 배수, 만기 기간 및 환급율이 특별히 높은 상태가 아니며 과거 거절 이력도 없어 승인에 문제가 없어 보입니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자의 보장 한도와 월보험료 배수, 만기 기간 및 환급율이 특별히 높은 상태가 아니며 과거 거절 이력도 없어 승인에 문제가 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 63
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인한 크라운 시술이며, 치료일이 계약일로부터 730일 미만이므로 50%만 지급합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"질병으로 인해 발치된 경우 계약일로부터 90일 이전 치료는 보장하지 않는 면책 기간에 해당합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "질병으로 인한 크라운 시술이며, 치료일이 계약일로부터 730일 미만이므로 50%만 지급합니다.",
+  "reason": "질병으로 인해 발치된 경우 계약일로부터 90일 이전 치료는 보장하지 않는 면책 기간에 해당합니다.",
   "usage": {
-    "prompt_tokens": 562,
-    "completion_tokens": 66
+    "prompt_tokens": 626,
+    "completion_tokens": 60
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-039",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드가 발치(D7210)인 반면 설명은 임플란트 수술을 언급해 불일치함.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드가 발치(D7210)인 반면 설명은 임플란트 수술을 언급해 불일치함.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 49
+  }
+}

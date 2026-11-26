@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-010",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 설명과 치료 코드가 일치하며, 금액이 비정상적으로 높지 않고 첫 청구로 특별한 의심 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 38
+  }
+}

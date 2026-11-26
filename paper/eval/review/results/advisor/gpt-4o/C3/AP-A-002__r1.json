@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-002",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"근거부족\",\"confidence\":80,\"reason_code\":\"none\",\"reason\":\"제공된 정보를 바탕으로 특정 문제나 요인을 식별하기 어렵습니다.\"}",
+  "verdict": "insufficient",
+  "confidence": 80,
+  "reason_code": "none",
+  "reason": "제공된 정보를 바탕으로 특정 문제나 요인을 식별하기 어렵습니다.",
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 39
+  }
+}

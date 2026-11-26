@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 904일이므로 면책기간인 90일이 지나야 보장되나, 발치는 계약일로부터 766일째로 이미 보장개시일 경과 후 발생하여도 질병으로 인해 치료받은 것이므로 부지급.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 90,
-  "reason": "치료일이 계약일로부터 904일이므로 면책기간인 90일이 지나야 보장되나, 발치는 계약일로부터 766일째로 이미 보장개시일 경과 후 발생하여도 질병으로 인해 치료받은 것이므로 부지급.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"브릿지 치료는 상해로 인해 발생하였으나 계약 후 51일째이므로 50%만 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "브릿지 치료는 상해로 인해 발생하였으나 계약 후 51일째이므로 50%만 지급됩니다.",
   "usage": {
-    "prompt_tokens": 535,
-    "completion_tokens": 95
+    "prompt_tokens": 613,
+    "completion_tokens": 62
   }
 }

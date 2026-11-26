@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":90,\"reason\":\"치료일이 계약일로부터 695일째로 감액기간이나 면책기간이 아닙니다.\"}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 최대 지급 한도인 4건의 브릿지 치료가 지급되었습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 695일째로 감액기간이나 면책기간이 아닙니다.",
+  "reason": "이번 계약연도에 이미 최대 지급 한도인 4건의 브릿지 치료가 지급되었습니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 43
+    "prompt_tokens": 360,
+    "completion_tokens": 55
   }
 }

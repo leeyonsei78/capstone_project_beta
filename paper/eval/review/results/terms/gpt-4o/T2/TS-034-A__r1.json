@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-034-A",
+  "scenario": "TS-034",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"상해로 인한 임플란트 보철 치료는 보장한도가 없어 지급됩니다.\" }",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 90,
+  "reason": "상해로 인한 임플란트 보철 치료는 보장한도가 없어 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 47
+  }
+}

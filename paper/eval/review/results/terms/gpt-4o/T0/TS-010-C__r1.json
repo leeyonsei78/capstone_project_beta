@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 90, \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로 개수 한도를 초과했습니다.\"}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 90,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 2건으로 개수 한도를 초과했습니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 85,\n  \"reason\": \"치료일이 면책기간 이후이며, 보장개시일 이전 발치가 아닌 매복된 치아 발치로, 연간 지급 건수 한도에도 도달하지 않았습니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 85,
+  "reason": "치료일이 면책기간 이후이며, 보장개시일 이전 발치가 아닌 매복된 치아 발치로, 연간 지급 건수 한도에도 도달하지 않았습니다.",
   "usage": {
-    "prompt_tokens": 362,
-    "completion_tokens": 52
+    "prompt_tokens": 345,
+    "completion_tokens": 73
   }
 }

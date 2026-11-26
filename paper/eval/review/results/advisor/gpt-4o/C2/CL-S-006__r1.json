@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-006",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"응급 처치에 대한 적절한 청구로 보이며, 설명과 치료 코드가 일치하고 금액도 통상적인 범위 내에 있음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "응급 처치에 대한 적절한 청구로 보이며, 설명과 치료 코드가 일치하고 금액도 통상적인 범위 내에 있음.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 54
+  }
+}

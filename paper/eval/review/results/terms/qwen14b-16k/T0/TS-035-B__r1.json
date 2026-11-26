@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-B",
+  "scenario": "TS-035",
+  "profile": "B",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 0,\n  \"reason\": \"보험 약관 내용이 제공되지 않아 청구에 대한 정확한 판정을 할 수 없습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 0,
+  "reason": "보험 약관 내용이 제공되지 않아 청구에 대한 정확한 판정을 할 수 없습니다.",
+  "usage": {
+    "prompt_tokens": 384,
+    "completion_tokens": 58
+  }
+}

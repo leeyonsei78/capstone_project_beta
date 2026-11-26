@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-035",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"조건 변경 없이 재신청, 보장한도 및 담보 선택이 과도하지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "조건 변경 없이 재신청, 보장한도 및 담보 선택이 과도하지 않음.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 41
+  }
+}

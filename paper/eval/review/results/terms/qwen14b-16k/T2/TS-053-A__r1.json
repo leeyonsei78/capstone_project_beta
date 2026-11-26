@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-053-A",
+  "scenario": "TS-053",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"보험약관에 따르면, 상해로 인한 임플란트 치료는 보장개시일 이후에 받을 경우 보험금의 100%를 지급합니다. 청구자의 경우, 계약일로부터 1298일째 치료를 받았으며, 이는 보장개시일 이후에 해당하므로 지급이 적절합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "보험약관에 따르면, 상해로 인한 임플란트 치료는 보장개시일 이후에 받을 경우 보험금의 100%를 지급합니다. 청구자의 경우, 계약일로부터 1298일째 치료를 받았으며, 이는 보장개시일 이후에 해당하므로 지급이 적절합니다.",
+  "usage": {
+    "prompt_tokens": 1400,
+    "completion_tokens": 123
+  }
+}

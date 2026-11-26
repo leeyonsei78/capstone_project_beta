@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"계약 후 698일째로 질병으로 인한 크라운 치료에 대해 감액기간이므로 50%만 지급합니다.\"\n}",
+  "expected": "감액지급",
+  "raw": "{\"decision\":\"감액지급\",\"reason_code\":\"reduced\",\"confidence\":100,\"reason\":\"브릿지는 면책기간(180일)을 지났으나 감액기간(730일) 내에 있어서 50%만 지급됩니다.\"}",
   "decision": "감액지급",
   "reason_code": "reduced",
   "confidence": 100,
-  "reason": "계약 후 698일째로 질병으로 인한 크라운 치료에 대해 감액기간이므로 50%만 지급합니다.",
+  "reason": "브릿지는 면책기간(180일)을 지났으나 감액기간(730일) 내에 있어서 50%만 지급됩니다.",
   "usage": {
-    "prompt_tokens": 519,
-    "completion_tokens": 64
+    "prompt_tokens": 570,
+    "completion_tokens": 52
   }
 }

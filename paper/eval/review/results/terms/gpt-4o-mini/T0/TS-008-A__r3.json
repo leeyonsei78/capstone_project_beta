@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 80,\n  \"reason\": \"같은 담보(브릿지) 건수가 이미 2건 지급되어 개수 한도를 초과하였기 때문에 감액지급으로 판단됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 80,
-  "reason": "같은 담보(브릿지) 건수가 이미 2건 지급되어 개수 한도를 초과하였기 때문에 감액지급으로 판단됩니다.",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"약관 내용이 제공되지 않아 청구의 유효성을 판단할 수 없음.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "약관 내용이 제공되지 않아 청구의 유효성을 판단할 수 없음.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 68
+    "prompt_tokens": 299,
+    "completion_tokens": 50
   }
 }

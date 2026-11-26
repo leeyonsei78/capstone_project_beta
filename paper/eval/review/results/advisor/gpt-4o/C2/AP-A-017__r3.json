@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-017",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":85,\"reason_code\":\"none\",\"reason\":\"청약 이력 1건 거절 이후 정상적 조건으로 재신청.\"}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "none",
+  "reason": "청약 이력 1건 거절 이후 정상적 조건으로 재신청.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 37
+  }
+}

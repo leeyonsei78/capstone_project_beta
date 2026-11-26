@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-052",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드가 교정장치 관련(D8080)인데, 설명은 잇몸 치료로 관련이 없어 보입니다.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드가 교정장치 관련(D8080)인데, 설명은 잇몸 치료로 관련이 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 453,
+    "completion_tokens": 47
+  }
+}

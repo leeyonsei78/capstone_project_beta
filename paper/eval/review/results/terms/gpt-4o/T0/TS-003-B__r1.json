@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 95, \"reason\": \"같은 담보의 지급 건수가 연간 한도를 초과했습니다.\"}",
-  "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 95,
-  "reason": "같은 담보의 지급 건수가 연간 한도를 초과했습니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 414일 이후로 면책기간 외이며, 같은 연도 내 지급 건수가 2건 이하일 것으로 판단됩니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "치료일이 계약일로부터 414일 이후로 면책기간 외이며, 같은 연도 내 지급 건수가 2건 이하일 것으로 판단됩니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 43
+    "prompt_tokens": 351,
+    "completion_tokens": 65
   }
 }

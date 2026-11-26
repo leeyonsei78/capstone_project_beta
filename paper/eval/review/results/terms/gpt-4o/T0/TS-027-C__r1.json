@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"계약연도 내 지급된 임플란트 건수가 2건이지만 구체적인 연간 지급 한도에 대한 정보가 없으므로, 추가 제한 사유 없이 지정된 결함소인(충치·잇몸질환)에 속하므로 지급이 적절합니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 90, \"reason\": \"영구치 발치일이 보장개시일 이전이므로 보상 대상이 아닙니다.\" }",
+  "decision": "부지급",
+  "reason_code": "pre_start",
   "confidence": 90,
-  "reason": "계약연도 내 지급된 임플란트 건수가 2건이지만 구체적인 연간 지급 한도에 대한 정보가 없으므로, 추가 제한 사유 없이 지정된 결함소인(충치·잇몸질환)에 속하므로 지급이 적절합니다.",
+  "reason": "영구치 발치일이 보장개시일 이전이므로 보상 대상이 아닙니다.",
   "usage": {
-    "prompt_tokens": 363,
-    "completion_tokens": 94
+    "prompt_tokens": 362,
+    "completion_tokens": 51
   }
 }

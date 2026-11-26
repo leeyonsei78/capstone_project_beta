@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-B",
+  "scenario": "TS-035",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 235일째 치료를 받았지만, 임플란트 자격 요건의 면책기간인 180일을 초과하지 않아 50% 감액 지급 사유에 해당함.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "계약일로부터 235일째 치료를 받았지만, 임플란트 자격 요건의 면책기간인 180일을 초과하지 않아 50% 감액 지급 사유에 해당함.",
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 81
+  }
+}

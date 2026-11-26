@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 80,\n  \"reason\": \"사랑니에 대한 브릿지 치료는 보험 약관에서 제외될 가능성이 높습니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 80,
-  "reason": "사랑니에 대한 브릿지 치료는 보험 약관에서 제외될 가능성이 높습니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 연 한도에 근접해 감액지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 연 한도에 근접해 감액지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 344,
-    "completion_tokens": 53
+    "prompt_tokens": 349,
+    "completion_tokens": 66
   }
 }

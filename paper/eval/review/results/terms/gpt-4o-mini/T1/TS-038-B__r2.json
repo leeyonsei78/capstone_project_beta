@@ -6,13 +6,13 @@
   "rep": 2,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"계약연도에 이미 지급된 임플란트 건수가 2건으로, 추가 지급이 불가하여 부지급입니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"치료일이 계약일로부터 704일째로 면책 여유기간 180일을 초과하였으나, 임플란트 수가 계약연도당 3개 이하로 지급되고 있어서 지급이 불가능합니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
-  "confidence": 100,
-  "reason": "계약연도에 이미 지급된 임플란트 건수가 2건으로, 추가 지급이 불가하여 부지급입니다.",
+  "reason_code": "none",
+  "confidence": 95,
+  "reason": "치료일이 계약일로부터 704일째로 면책 여유기간 180일을 초과하였으나, 임플란트 수가 계약연도당 3개 이하로 지급되고 있어서 지급이 불가능합니다.",
   "usage": {
     "prompt_tokens": 583,
-    "completion_tokens": 62
+    "completion_tokens": 84
   }
 }

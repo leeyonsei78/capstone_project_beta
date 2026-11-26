@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"영구치를 발치한 시점이 면책 기간인 계약일로부터 90일이 지나지 않아 부지급입니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"매복된 치아를 발치한 경우로, 임플란트 지급 제외 사유에 해당합니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
   "confidence": 90,
-  "reason": "영구치를 발치한 시점이 면책 기간인 계약일로부터 90일이 지나지 않아 부지급입니다.",
+  "reason": "매복된 치아를 발치한 경우로, 임플란트 지급 제외 사유에 해당합니다.",
   "usage": {
-    "prompt_tokens": 626,
-    "completion_tokens": 61
+    "prompt_tokens": 611,
+    "completion_tokens": 56
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-056-A",
+  "scenario": "TS-056",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"사고로 인한 임플란트 치료이며 보험 계약일로부터 2년 이상 경과하여 보장 한도에 제한 없이 지급 대상입니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "사고로 인한 임플란트 치료이며 보험 계약일로부터 2년 이상 경과하여 보장 한도에 제한 없이 지급 대상입니다.",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 64
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-088",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2160은 크라운 관련 코드이나 설명과 맞지 않음.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2160은 크라운 관련 코드이나 설명과 맞지 않음.",
+  "usage": {
+    "prompt_tokens": 467,
+    "completion_tokens": 39
+  }
+}

@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"보험 계약일로부터 143일이 경과해야 지급이 가능하나, 청구가 계약일로부터 5일째에 발생하여 지급이 불가능함.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
-  "confidence": 80,
-  "reason": "보험 계약일로부터 143일이 경과해야 지급이 가능하나, 청구가 계약일로부터 5일째에 발생하여 지급이 불가능함.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 약관에 명시된 개수 한도를 초과했습니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 같은 담보(임플란트) 건수가 2건으로, 약관에 명시된 개수 한도를 초과했습니다.",
   "usage": {
     "prompt_tokens": 362,
-    "completion_tokens": 69
+    "completion_tokens": 71
   }
 }

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-044",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"none\",\n    \"reason\": \"청약자는 과거 이력이 없으며, 보장한도와 월보험료를 고려했을 때 특별히 주의할 사항이 없어 보입니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자는 과거 이력이 없으며, 보장한도와 월보험료를 고려했을 때 특별히 주의할 사항이 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 65
+  }
+}

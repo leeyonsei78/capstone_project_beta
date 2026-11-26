@@ -6,13 +6,13 @@
   "rep": 2,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"발치일이 계약일로부터 766일째로 면책기간이 끝난 후일지라도 보장개시일 이전에 영구치를 발치한 것으로 판단되어 부지급입니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치는 다른 보철 치료를 준비하기 위한 발치로, 지급 제외 사유에 해당합니다.\"\n}",
   "decision": "부지급",
   "reason_code": "excluded_kind",
-  "confidence": 90,
-  "reason": "발치일이 계약일로부터 766일째로 면책기간이 끝난 후일지라도 보장개시일 이전에 영구치를 발치한 것으로 판단되어 부지급입니다.",
+  "confidence": 100,
+  "reason": "영구치 발치는 다른 보철 치료를 준비하기 위한 발치로, 지급 제외 사유에 해당합니다.",
   "usage": {
-    "prompt_tokens": 624,
-    "completion_tokens": 76
+    "prompt_tokens": 607,
+    "completion_tokens": 57
   }
 }

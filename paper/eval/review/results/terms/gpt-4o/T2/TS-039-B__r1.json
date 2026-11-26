@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-039-B",
+  "scenario": "TS-039",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"waiting\", \"confidence\": 100, \"reason\": \"임플란트 보장은 계약일로부터 180일 동안 면책기간이므로, 69일째 발생한 발치는 보장 대상이 아닙니다.\"}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "임플란트 보장은 계약일로부터 180일 동안 면책기간이므로, 69일째 발생한 발치는 보장 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 62
+  }
+}

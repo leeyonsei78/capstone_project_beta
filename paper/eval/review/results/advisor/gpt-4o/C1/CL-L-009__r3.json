@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-009",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 이유: 치료 코드 D6010은 임플란트 식립에 사용되며, 환자의 설명과 일치합니다. 청구 금액이 비정상적으로 높지 않고 과거 거절 이력이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 53
+  }
+}

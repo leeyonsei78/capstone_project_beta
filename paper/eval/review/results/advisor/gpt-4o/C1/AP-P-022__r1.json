@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-022",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 승인 - 이유: 청약자의 과거 이력이 없으며, 선택 담보 개수도 자동 심사 기준을 충족하여 별다른 위험 요소가 보이지 않습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 358,
+    "completion_tokens": 41
+  }
+}

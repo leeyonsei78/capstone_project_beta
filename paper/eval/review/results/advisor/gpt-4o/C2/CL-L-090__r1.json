@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-090",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D2740은 크라운 관련 코드로, 잇몸 치료와 설명이 일치하지 않습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2740은 크라운 관련 코드로, 잇몸 치료와 설명이 일치하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 57
+  }
+}

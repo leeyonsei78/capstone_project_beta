@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-053",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D7240은 일반적으로 '매복의 치석 제거'를 나타내며 환자 설명과 불일치.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7240은 일반적으로 '매복의 치석 제거'를 나타내며 환자 설명과 불일치.",
+  "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 48
+  }
+}

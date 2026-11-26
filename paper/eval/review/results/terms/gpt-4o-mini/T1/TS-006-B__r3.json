@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 81일째로, 브릿지 보장 개시일(180일)을 만족하지 않아 부지급입니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 지급된 임플란트 건수가 1건이지만, 계약 후 730일 미만에 지급 가능한 개수는 3개로 제한되어 있고, 발치가 계약일로부터 39일째에 이루어졌으므로 면책조건에 해당하지 않아서 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
+  "reason_code": "annual_cap",
   "confidence": 100,
-  "reason": "치료일이 계약일로부터 81일째로, 브릿지 보장 개시일(180일)을 만족하지 않아 부지급입니다.",
+  "reason": "이번 계약연도에 이미 지급된 임플란트 건수가 1건이지만, 계약 후 730일 미만에 지급 가능한 개수는 3개로 제한되어 있고, 발치가 계약일로부터 39일째에 이루어졌으므로 면책조건에 해당하지 않아서 부지급입니다.",
   "usage": {
-    "prompt_tokens": 570,
-    "completion_tokens": 65
+    "prompt_tokens": 568,
+    "completion_tokens": 103
   }
 }

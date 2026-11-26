@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-060-B",
+  "scenario": "TS-060",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 95, \"reason\": \"브릿지 치료는 206일째로 면책기간(180일)을 초과하였고, 상해로 인한 경우이므로 감액기간(질병 시 2년 미만) 적용 대상이 아닙니다.\" }",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 95,
+  "reason": "브릿지 치료는 206일째로 면책기간(180일)을 초과하였고, 상해로 인한 경우이므로 감액기간(질병 시 2년 미만) 적용 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 979,
+    "completion_tokens": 77
+  }
+}

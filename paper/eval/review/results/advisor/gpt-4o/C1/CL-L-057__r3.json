@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-057",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 주의 필요 - 이유: 치료 상세 설명은 근관치료를 받았다고 기록되어 있으나, 청구된 치료 코드는 발치 코드(D7240)로 설명과 불일치합니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 48
+  }
+}

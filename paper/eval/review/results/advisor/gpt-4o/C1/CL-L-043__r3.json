@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-043",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 치료 코드 D2750은 세라믹 크라운과 일치하며 청구 금액 또한 평균 범위 내에 있습니다. 과거 이력도 문제 없고, 보장한도 내라 의심 정황이 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 57
+  }
+}

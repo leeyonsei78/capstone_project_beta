@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-036",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":85,\"reason_code\":\"U1\",\"reason\":\"거절 직후 조건을 일부 변경하여 재신청함.\"}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U1",
+  "reason": "거절 직후 조건을 일부 변경하여 재신청함.",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 33
+  }
+}

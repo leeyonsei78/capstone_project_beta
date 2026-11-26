@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-083",
+  "cond": "C1",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 치료 코드 D9940은 교합 장치와 관련되며 설명과 일치하고, 청구 금액은 보장 한도 내 비율로 적절합니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 43
+  }
+}

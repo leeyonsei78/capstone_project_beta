@@ -6,13 +6,13 @@
   "rep": 3,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수(2건)가 한도를 초과하였으므로 감액지급해야 합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 85,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수(2건)가 한도를 초과하였으므로 감액지급해야 합니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 70,\n  \"reason\": \"치료일이 계약일로부터 1100일째로, 면책기간이 만료되지 않았을 가능성이 있습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 70,
+  "reason": "치료일이 계약일로부터 1100일째로, 면책기간이 만료되지 않았을 가능성이 있습니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 65
+    "prompt_tokens": 299,
+    "completion_tokens": 59
   }
 }

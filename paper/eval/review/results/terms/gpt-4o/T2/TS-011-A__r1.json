@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-011-A",
+  "scenario": "TS-011",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "감액지급",
+  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 100, \"reason\": \"치료는 보장개시일 이후에 발생한 질병으로 인한 것이며, 연간 브릿지 치료 건수 한도에 도달하지 않았으므로 문제가 없습니다.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 100,
+  "reason": "치료는 보장개시일 이후에 발생한 질병으로 인한 것이며, 연간 브릿지 치료 건수 한도에 도달하지 않았으므로 문제가 없습니다.",
+  "usage": {
+    "prompt_tokens": 1258,
+    "completion_tokens": 65
+  }
+}

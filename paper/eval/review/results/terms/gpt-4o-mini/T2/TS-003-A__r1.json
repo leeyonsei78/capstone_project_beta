@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-003-A",
+  "scenario": "TS-003",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"청구는 계약일로부터 414일 후로, 질병으로 인한 치료에 대한 지급이 가능하나 2년 미만이므로 50% 지급된다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "청구는 계약일로부터 414일 후로, 질병으로 인한 치료에 대한 지급이 가능하나 2년 미만이므로 50% 지급된다.",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 72
+  }
+}

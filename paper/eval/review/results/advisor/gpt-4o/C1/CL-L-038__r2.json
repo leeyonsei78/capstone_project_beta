@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-038",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 설명이 치료 코드 D7240(매복치 수술 발치)와 일치하고, 청구 금액도 비정상적으로 높지 않으며, 과거 청구 이력이 문제없이 지급 완료된 사례입니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 55
+  }
+}

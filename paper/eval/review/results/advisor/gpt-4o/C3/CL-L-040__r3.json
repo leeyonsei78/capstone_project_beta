@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-040",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A1\",\"reason\":\"최근 동일 치료에 대한 중복 청구가 있는 것으로 보임.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A1",
+  "reason": "최근 동일 치료에 대한 중복 청구가 있는 것으로 보임.",
+  "usage": {
+    "prompt_tokens": 453,
+    "completion_tokens": 34
+  }
+}

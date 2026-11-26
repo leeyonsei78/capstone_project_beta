@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"annual_cap\", \"confidence\": 100, \"reason\": \"이번 계약연도에 이미 지급된 브릿지 건수가 2건이며, 이로 인해 개수 한도를 초과합니다.\"}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 질병으로 인한 크라운의 90일 면책기간 이내여서 부지급 대상입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "annual_cap",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "이번 계약연도에 이미 지급된 브릿지 건수가 2건이며, 이로 인해 개수 한도를 초과합니다.",
+  "reason": "치료일이 질병으로 인한 크라운의 90일 면책기간 이내여서 부지급 대상입니다.",
   "usage": {
-    "prompt_tokens": 575,
-    "completion_tokens": 56
+    "prompt_tokens": 519,
+    "completion_tokens": 60
   }
 }

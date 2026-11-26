@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{\"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"치료가 계약일로부터 충분히 경과된 시점에 이루어졌고, 올해 이미 지급된 같은 담보가 4건으로 개수 한도를 초과하지 않음.\"}",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 90,\n    \"reason\": \"충치로 인해 크라운 치료를 받은 것이라면 보장 개시일 이후에 해당되므로 지급 가능성이 높습니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 90,
-  "reason": "치료가 계약일로부터 충분히 경과된 시점에 이루어졌고, 올해 이미 지급된 같은 담보가 4건으로 개수 한도를 초과하지 않음.",
+  "reason": "충치로 인해 크라운 치료를 받은 것이라면 보장 개시일 이후에 해당되므로 지급 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 67
+    "prompt_tokens": 298,
+    "completion_tokens": 59
   }
 }

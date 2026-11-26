@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-053-A",
+  "scenario": "TS-053",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"보험계약일로부터 1298일째 치료가 이루어졌지만, 영구치 발치일인 1271일째와 보장개시일을 고려할 때 지급 대상이 아닙니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 90,
+  "reason": "보험계약일로부터 1298일째 치료가 이루어졌지만, 영구치 발치일인 1271일째와 보장개시일을 고려할 때 지급 대상이 아닙니다.",
+  "usage": {
+    "prompt_tokens": 1264,
+    "completion_tokens": 79
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-047",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"U3\",\n    \"reason\": \"단기 만기와 고환급 선택이 있어 주의가 필요합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "U3",
+  "reason": "단기 만기와 고환급 선택이 있어 주의가 필요합니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 48
+  }
+}

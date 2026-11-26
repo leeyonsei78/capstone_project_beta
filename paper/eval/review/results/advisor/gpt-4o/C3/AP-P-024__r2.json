@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-024",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"U3\",\n    \"reason\": \"청약 만기가 단기이며 고환급 및 다담보가 선택되어 있어 보험사의 리스크가 높습니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U3",
+  "reason": "청약 만기가 단기이며 고환급 및 다담보가 선택되어 있어 보험사의 리스크가 높습니다.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 57
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-035-A",
+  "scenario": "TS-035",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "지급",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"excluded_kind\", \"confidence\": 100, \"reason\": \"사랑니 발치는 보장 항목에 포함되지 않음.\" }",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "사랑니 발치는 보장 항목에 포함되지 않음.",
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 43
+  }
+}

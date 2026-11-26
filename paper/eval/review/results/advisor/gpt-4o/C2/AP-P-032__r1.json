@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-032",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 80,\n    \"reason_code\": \"none\",\n    \"reason\": \"과거 거절 기록 외에는 문제가 없어 보입니다.\"\n}",
+  "verdict": "clean",
+  "confidence": 80,
+  "reason_code": "none",
+  "reason": "과거 거절 기록 외에는 문제가 없어 보입니다.",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 43
+  }
+}

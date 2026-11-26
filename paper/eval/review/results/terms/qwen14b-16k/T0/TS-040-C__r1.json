@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-040-C",
+  "scenario": "TS-040",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관에 대한 정보가 제공되지 않았습니다. 임플란트 치료에 대한 보장 여부, 개수 한도, 면책기간 등에 대한 구체적인 내용이 필요합니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "보험 약관에 대한 정보가 제공되지 않았습니다. 임플란트 치료에 대한 보장 여부, 개수 한도, 면책기간 등에 대한 구체적인 내용이 필요합니다.",
+  "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 82
+  }
+}

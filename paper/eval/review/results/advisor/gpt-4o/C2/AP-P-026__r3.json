@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-026",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"청약자의 나이와 보장한도, 월 보험료의 비율 및 선택 담보 개수가 특별한 위험 요소를 나타내지 않으며, 과거 청약 이력이 없어 정상적으로 승인 가능합니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "청약자의 나이와 보장한도, 월 보험료의 비율 및 선택 담보 개수가 특별한 위험 요소를 나타내지 않으며, 과거 청약 이력이 없어 정상적으로 승인 가능합니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 65
+  }
+}

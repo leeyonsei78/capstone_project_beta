@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 75,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보의 건수가 4건으로, 보험 약관에 따라 지급 한도에 다다랐기 때문에 감액지급이 필요합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "annual_cap",
-  "confidence": 75,
-  "reason": "이번 계약연도에 이미 지급된 같은 담보의 건수가 4건으로, 보험 약관에 따라 지급 한도에 다다랐기 때문에 감액지급이 필요합니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"청구일이 계약일로부터 518일째로 보장 개시일 이전의 치료가 아닌지 확인이 필요하지만 면책기간으로 추정됩니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 80,
+  "reason": "청구일이 계약일로부터 518일째로 보장 개시일 이전의 치료가 아닌지 확인이 필요하지만 면책기간으로 추정됩니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 75
+    "prompt_tokens": 298,
+    "completion_tokens": 67
   }
 }

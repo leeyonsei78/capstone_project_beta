@@ -6,13 +6,13 @@
   "rep": 2,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"주어진 정보만으로는 지급 여부를 판단하기에 충분한 근거가 부족합니다.\"\n}",
-  "decision": "근거부족",
-  "reason_code": "none",
-  "confidence": 50,
-  "reason": "주어진 정보만으로는 지급 여부를 판단하기에 충분한 근거가 부족합니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 80,\n  \"reason\": \"치료일이 계약일로부터 520일째로 면책기간을 초과하지 않았으므로 보험금 지급이 불가능합니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 80,
+  "reason": "치료일이 계약일로부터 520일째로 면책기간을 초과하지 않았으므로 보험금 지급이 불가능합니다.",
   "usage": {
-    "prompt_tokens": 352,
-    "completion_tokens": 52
+    "prompt_tokens": 298,
+    "completion_tokens": 62
   }
 }

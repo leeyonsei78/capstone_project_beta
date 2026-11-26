@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 95,\n  \"reason\": \"이번 계약연도에 이미 지급된 브릿지 건수가 3건으로, 개수 한도를 초과하였습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 브릿지가 2건으로, 계약 후 730일 미만이므로 3개까지만 지급 가능하여 현재 청구는 부지급입니다.\"\n}",
   "decision": "부지급",
   "reason_code": "annual_cap",
-  "confidence": 95,
-  "reason": "이번 계약연도에 이미 지급된 브릿지 건수가 3건으로, 개수 한도를 초과하였습니다.",
+  "confidence": 85,
+  "reason": "이번 계약연도에 이미 지급된 브릿지가 2건으로, 계약 후 730일 미만이므로 3개까지만 지급 가능하여 현재 청구는 부지급입니다.",
   "usage": {
-    "prompt_tokens": 581,
-    "completion_tokens": 59
+    "prompt_tokens": 564,
+    "completion_tokens": 74
   }
 }

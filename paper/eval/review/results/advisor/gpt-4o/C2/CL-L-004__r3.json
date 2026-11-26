@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-004",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"환자가 치아 외상으로 응급 진료를 받은 설명은 해당 치료 코드와 청구 금액과 잘 맞습니다.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "환자가 치아 외상으로 응급 진료를 받은 설명은 해당 치료 코드와 청구 금액과 잘 맞습니다.",
+  "usage": {
+    "prompt_tokens": 444,
+    "completion_tokens": 47
+  }
+}

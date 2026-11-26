@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-003",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"청약자의 첫 신청이며, 보장 한도와 선택 담보 기준이 적정 수준임.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "청약자의 첫 신청이며, 보장 한도와 선택 담보 기준이 적정 수준임.",
+  "usage": {
+    "prompt_tokens": 434,
+    "completion_tokens": 41
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-050-C",
+  "scenario": "TS-050",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\": \"부지급\", \"reason_code\": \"excluded_kind\", \"confidence\": 95, \"reason\": \"매복된 치아 발치는 보장 제외 사유에 해당합니다.\"}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 95,
+  "reason": "매복된 치아 발치는 보장 제외 사유에 해당합니다.",
+  "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 43
+  }
+}

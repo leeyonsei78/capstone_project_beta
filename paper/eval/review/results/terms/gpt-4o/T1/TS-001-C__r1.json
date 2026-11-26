@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 100,\n  \"reason\": \"발치일이 계약일로부터 293일째로 감액기간 내에 해당하므로 50% 지급합니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "부지급",
+  "raw": "{ \"decision\": \"부지급\", \"reason_code\": \"pre_start\", \"confidence\": 100, \"reason\": \"보장개시일 이전에 발치한 경우로 부지급됩니다.\" }",
+  "decision": "부지급",
+  "reason_code": "pre_start",
   "confidence": 100,
-  "reason": "발치일이 계약일로부터 293일째로 감액기간 내에 해당하므로 50% 지급합니다.",
+  "reason": "보장개시일 이전에 발치한 경우로 부지급됩니다.",
   "usage": {
-    "prompt_tokens": 624,
-    "completion_tokens": 60
+    "prompt_tokens": 626,
+    "completion_tokens": 45
   }
 }

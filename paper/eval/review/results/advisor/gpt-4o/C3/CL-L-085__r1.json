@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-085",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D4341은 치주 소파술에 해당하며, 설명과 금액이 일치함.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D4341은 치주 소파술에 해당하며, 설명과 금액이 일치함.",
+  "usage": {
+    "prompt_tokens": 427,
+    "completion_tokens": 44
+  }
+}

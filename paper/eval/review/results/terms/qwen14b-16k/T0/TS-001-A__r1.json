@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-001-A",
+  "scenario": "TS-001",
+  "profile": "A",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관에 대한 정보가 제공되지 않아 정확한 판정을 내릴 수 없습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "보험 약관에 대한 정보가 제공되지 않아 정확한 판정을 내릴 수 없습니다.",
+  "usage": {
+    "prompt_tokens": 396,
+    "completion_tokens": 57
+  }
+}

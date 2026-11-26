@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "부지급",
-  "raw": "{\n    \"decision\": \"감액지급\",\n    \"reason_code\": \"reduced\",\n    \"confidence\": 90,\n    \"reason\": \"치료일이 계약일로부터 81일째로 보장개시 후 90일 이전이므로 감액기간에 해당됩니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
+  "expected": "지급",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":90,\"reason\":\"보장 개시일 이후 충분히 경과한 시점에서 질병으로 인한 크라운 시술 청구로, 면책 기간 및 감액 기간에 해당하지 않음.\"}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 계약일로부터 81일째로 보장개시 후 90일 이전이므로 감액기간에 해당됩니다.",
+  "reason": "보장 개시일 이후 충분히 경과한 시점에서 질병으로 인한 크라운 시술 청구로, 면책 기간 및 감액 기간에 해당하지 않음.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 64
+    "prompt_tokens": 298,
+    "completion_tokens": 59
   }
 }

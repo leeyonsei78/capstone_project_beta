@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-042",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 90,\n    \"reason_code\": \"A2\",\n    \"reason\": \"치료 코드 D7210은 치아 발치에 사용되나, 환자 설명은 충전 치료에 대한 것임.\"\n}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D7210은 치아 발치에 사용되나, 환자 설명은 충전 치료에 대한 것임.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 59
+  }
+}

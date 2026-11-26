@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-011",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드와 설명이 일치하며, 과거 청구 내역과 비교했을 때 비정상적인 반복 청구나 고액 청구가 없다.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드와 설명이 일치하며, 과거 청구 내역과 비교했을 때 비정상적인 반복 청구나 고액 청구가 없다.",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 55
+  }
+}

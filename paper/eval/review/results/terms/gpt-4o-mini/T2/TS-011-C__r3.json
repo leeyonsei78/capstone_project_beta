@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-011-C",
+  "scenario": "TS-011",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 90,\n  \"reason\": \"청구된 영구치 발치는 사랑니로, 보험 약관에 따라 발치가 보장되지 않아 해당 청구는 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 90,
+  "reason": "청구된 영구치 발치는 사랑니로, 보험 약관에 따라 발치가 보장되지 않아 해당 청구는 부지급입니다.",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 65
+  }
+}

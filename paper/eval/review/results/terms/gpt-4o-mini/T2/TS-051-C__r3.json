@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-051-C",
+  "scenario": "TS-051",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 95,\n  \"reason\": \"보장개시일이 계약일로부터 90일이 지나지 않아 감액 지급 결정됨.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 95,
+  "reason": "보장개시일이 계약일로부터 90일이 지나지 않아 감액 지급 결정됨.",
+  "usage": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 56
+  }
+}

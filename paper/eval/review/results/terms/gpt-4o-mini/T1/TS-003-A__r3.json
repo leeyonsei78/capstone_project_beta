@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"상해로 인해 발치된 영구치를 바탕으로 브릿지 치료가 계약일로부터 896일이 지난 후 이루어졌으므로 지급됩니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 95,
-  "reason": "상해로 인해 발치된 영구치를 바탕으로 브릿지 치료가 계약일로부터 896일이 지난 후 이루어졌으므로 지급됩니다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트 치료일이 계약 후 730일 미만으로 50%만 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "임플란트 치료일이 계약 후 730일 미만으로 50%만 지급됩니다.",
   "usage": {
-    "prompt_tokens": 529,
-    "completion_tokens": 66
+    "prompt_tokens": 621,
+    "completion_tokens": 55
   }
 }

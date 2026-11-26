@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 2,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 100,\n  \"reason\": \"영구치 발치가 계약일로부터 90일이 지나기 전에 이루어져 부지급에 해당합니다.\"\n}",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"계약일로부터 90일이 지나야 질병으로 인한 치료가 보장되므로, 치료일이 면책 기간 내에 해당하여 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 100,
-  "reason": "영구치 발치가 계약일로부터 90일이 지나기 전에 이루어져 부지급에 해당합니다.",
+  "reason_code": "waiting",
+  "confidence": 90,
+  "reason": "계약일로부터 90일이 지나야 질병으로 인한 치료가 보장되므로, 치료일이 면책 기간 내에 해당하여 부지급입니다.",
   "usage": {
-    "prompt_tokens": 628,
-    "completion_tokens": 59
+    "prompt_tokens": 624,
+    "completion_tokens": 69
   }
 }

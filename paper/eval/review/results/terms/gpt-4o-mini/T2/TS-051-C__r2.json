@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-051-C",
+  "scenario": "TS-051",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 2,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치가 계약일로부터 34일째에 이루어졌으나, 보장개시일이 계약일부터 90일 후이므로 감액지급(50%)이 적용됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 90,
+  "reason": "영구치 발치가 계약일로부터 34일째에 이루어졌으나, 보장개시일이 계약일부터 90일 후이므로 감액지급(50%)이 적용됩니다.",
+  "usage": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 79
+  }
+}

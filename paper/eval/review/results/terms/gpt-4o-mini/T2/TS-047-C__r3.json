@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-047-C",
+  "scenario": "TS-047",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 3,
+  "model": "gpt-4o-mini",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"브릿지 치료의 보장개시일이 계약일로부터 90일 후이며, 해당 치료는 계약일로부터 78일째에 이루어져서 감액기간에 해당되어 50% 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "브릿지 치료의 보장개시일이 계약일로부터 90일 후이며, 해당 치료는 계약일로부터 78일째에 이루어져서 감액기간에 해당되어 50% 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 82
+  }
+}

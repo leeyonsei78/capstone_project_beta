@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-058",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": true,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U2\",\n    \"reason\": \"보장한도/월보험료 배수가 과다합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U2",
+  "reason": "보장한도/월보험료 배수가 과다합니다.",
+  "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 45
+  }
+}

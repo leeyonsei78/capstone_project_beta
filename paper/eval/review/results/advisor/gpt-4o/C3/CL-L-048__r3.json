@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-048",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"치료 코드 D2740는 도재관 수복을 의미하는데, 설명된 스케일링 및 구강 위생 교육과 불일치합니다.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "치료 코드 D2740는 도재관 수복을 의미하는데, 설명된 스케일링 및 구강 위생 교육과 불일치합니다.",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 54
+  }
+}

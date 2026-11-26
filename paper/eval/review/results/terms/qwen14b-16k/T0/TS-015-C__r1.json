@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-015-C",
+  "scenario": "TS-015",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"이번 계약연도에 이미 3건의 같은 담보(브릿지)가 지급되었으며, 보험 약관에 따라 같은 담보의 지급 건수 한도가 초과되었습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "이번 계약연도에 이미 3건의 같은 담보(브릿지)가 지급되었으며, 보험 약관에 따라 같은 담보의 지급 건수 한도가 초과되었습니다.",
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 85
+  }
+}

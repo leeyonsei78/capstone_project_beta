@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 90,\n  \"reason\": \"상해는 계약일로부터 보장하지만, 발치일이 계약일로부터 750일째로 면책 기간을 초과하므로 부지급.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
+  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 90,\n  \"reason\": \"치료일이 계약일로부터 1100일 경과하여 면책 기간이 지나므로 크라운 치료에 대한 지급이 가능합니다.\"\n}",
+  "decision": "지급",
+  "reason_code": "none",
   "confidence": 90,
-  "reason": "상해는 계약일로부터 보장하지만, 발치일이 계약일로부터 750일째로 면책 기간을 초과하므로 부지급.",
+  "reason": "치료일이 계약일로부터 1100일 경과하여 면책 기간이 지나므로 크라운 치료에 대한 지급이 가능합니다.",
   "usage": {
-    "prompt_tokens": 529,
-    "completion_tokens": 67
+    "prompt_tokens": 569,
+    "completion_tokens": 61
   }
 }

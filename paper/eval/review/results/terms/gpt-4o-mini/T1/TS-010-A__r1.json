@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 90,\n  \"reason\": \"임플란트 지급은 치료일이 계약일로부터 730일 미만인 경우 50%만 지급되기 때문입니다.\"\n}",
-  "decision": "감액지급",
-  "reason_code": "reduced",
-  "confidence": 90,
-  "reason": "임플란트 지급은 치료일이 계약일로부터 730일 미만인 경우 50%만 지급되기 때문입니다.",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"면책 기간 동안 치료를 받았기 때문에 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "면책 기간 동안 치료를 받았기 때문에 부지급입니다.",
   "usage": {
-    "prompt_tokens": 537,
-    "completion_tokens": 63
+    "prompt_tokens": 615,
+    "completion_tokens": 46
   }
 }

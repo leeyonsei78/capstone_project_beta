@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-043",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":75,\"reason_code\":\"A3\",\"reason\":\"청구 금액이 정기검진(D0120) 코드에 비해 비정상적으로 높음.\"}",
+  "verdict": "flag",
+  "confidence": 75,
+  "reason_code": "A3",
+  "reason": "청구 금액이 정기검진(D0120) 코드에 비해 비정상적으로 높음.",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 43
+  }
+}

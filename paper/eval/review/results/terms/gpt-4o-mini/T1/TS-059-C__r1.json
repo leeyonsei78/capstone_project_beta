@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o-mini",
   "expected": "감액지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"치료일이 계약일로부터 112일째로, 면책기간인 90일을 초과하지 않았습니다.\"\n}",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트 발치를 위해 영구치를 계약일로부터 280일째에 발치한 것으로, 보장개시일 이전이므로 부지급입니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "waiting",
+  "reason_code": "pre_start",
   "confidence": 100,
-  "reason": "치료일이 계약일로부터 112일째로, 면책기간인 90일을 초과하지 않았습니다.",
+  "reason": "임플란트 발치를 위해 영구치를 계약일로부터 280일째에 발치한 것으로, 보장개시일 이전이므로 부지급입니다.",
   "usage": {
-    "prompt_tokens": 562,
-    "completion_tokens": 59
+    "prompt_tokens": 626,
+    "completion_tokens": 69
   }
 }

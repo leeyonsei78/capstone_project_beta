@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-042",
+  "cond": "C2",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "A2",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"주의\",\"confidence\":90,\"reason_code\":\"A2\",\"reason\":\"설명은 충치 치료와 관련 있지만, 코드 D7210은 주로 발치에 사용됨.\"}",
+  "verdict": "flag",
+  "confidence": 90,
+  "reason_code": "A2",
+  "reason": "설명은 충치 치료와 관련 있지만, 코드 D7210은 주로 발치에 사용됨.",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 42
+  }
+}

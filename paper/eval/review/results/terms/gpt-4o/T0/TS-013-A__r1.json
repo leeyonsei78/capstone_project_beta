@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"pre_start\",\n  \"confidence\": 90,\n  \"reason\": \"영구치 발치일이 계약일로부터 1일째로 보장개시일 이전에 발치가 이루어져 보상 대상이 아닙니다.\"\n}",
-  "decision": "부지급",
-  "reason_code": "pre_start",
-  "confidence": 90,
-  "reason": "영구치 발치일이 계약일로부터 1일째로 보장개시일 이전에 발치가 이루어져 보상 대상이 아닙니다.",
+  "expected": "감액지급",
+  "raw": "{\"decision\":\"지급\",\"reason_code\":\"none\",\"confidence\":80,\"reason\":\"크라운 치료는 질병(충치·잇몸질환)로 인한 것이며, 보통 면책기간 180일을 초과한 시점에 치료받았기 때문에 문제없음.\"}",
+  "decision": "지급",
+  "reason_code": "none",
+  "confidence": 80,
+  "reason": "크라운 치료는 질병(충치·잇몸질환)로 인한 것이며, 보통 면책기간 180일을 초과한 시점에 치료받았기 때문에 문제없음.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 69
+    "prompt_tokens": 298,
+    "completion_tokens": 65
   }
 }

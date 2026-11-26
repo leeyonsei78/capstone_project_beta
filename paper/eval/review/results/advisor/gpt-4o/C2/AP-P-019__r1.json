@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-019",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"첫 신청이고 위험 요인 없음.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "첫 신청이고 위험 요인 없음.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 27
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-074",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A5",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 임플란트 식립 수술 코드는 D6010이며, 청구 금액과 설명이 일치하고, 과거 이력이 없어 의심 정황은 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 44
+  }
+}

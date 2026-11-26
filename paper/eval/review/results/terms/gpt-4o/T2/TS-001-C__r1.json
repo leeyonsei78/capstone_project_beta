@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-001-C",
+  "scenario": "TS-001",
+  "profile": "C",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\"decision\":\"부지급\",\"reason_code\":\"pre_start\",\"confidence\":95,\"reason\":\"영구치 발치가 보장개시일 이전에 발생하여 보장 대상에 해당하지 않습니다.\"}",
+  "decision": "부지급",
+  "reason_code": "pre_start",
+  "confidence": 95,
+  "reason": "영구치 발치가 보장개시일 이전에 발생하여 보장 대상에 해당하지 않습니다.",
+  "usage": {
+    "prompt_tokens": 1076,
+    "completion_tokens": 43
+  }
+}

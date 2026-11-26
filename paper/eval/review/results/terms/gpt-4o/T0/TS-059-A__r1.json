@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "감액지급",
-  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 85,\n    \"reason\": \"치료일이 계약일로부터 112일째로 면책기간을 지났고, 특별한 문제점이 정보에 나타나지 않았습니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 85,
-  "reason": "치료일이 계약일로부터 112일째로 면책기간을 지났고, 특별한 문제점이 정보에 나타나지 않았습니다.",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 90,\n  \"reason\": \"이번 계약연도에 이미 동일 담보인 임플란트에 대해 2건이 지급되었으므로, 통상적인 치아보험의 연간 지급 한도를 초과했을 가능성이 높습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "annual_cap",
+  "confidence": 90,
+  "reason": "이번 계약연도에 이미 동일 담보인 임플란트에 대해 2건이 지급되었으므로, 통상적인 치아보험의 연간 지급 한도를 초과했을 가능성이 높습니다.",
   "usage": {
-    "prompt_tokens": 298,
-    "completion_tokens": 64
+    "prompt_tokens": 362,
+    "completion_tokens": 79
   }
 }

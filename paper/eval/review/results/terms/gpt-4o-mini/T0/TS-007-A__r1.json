@@ -5,14 +5,14 @@
   "cond": "T0",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 306일째 치료를 받았으나 계약일로부터 187일째에 사랑니 발치가 이루어져 면책기간 중 이행된 치료로 확인됨.\"\n}",
-  "decision": "부지급",
-  "reason_code": "waiting",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 85,\n  \"reason\": \"이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 보장 개수 한도를 초과하기 때문에 감액 지급이 필요합니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "annual_cap",
   "confidence": 85,
-  "reason": "계약일로부터 306일째 치료를 받았으나 계약일로부터 187일째에 사랑니 발치가 이루어져 면책기간 중 이행된 치료로 확인됨.",
+  "reason": "이번 계약연도에 이미 지급된 같은 담보 건수가 1건으로, 보장 개수 한도를 초과하기 때문에 감액 지급이 필요합니다.",
   "usage": {
-    "prompt_tokens": 344,
-    "completion_tokens": 75
+    "prompt_tokens": 349,
+    "completion_tokens": 68
   }
 }

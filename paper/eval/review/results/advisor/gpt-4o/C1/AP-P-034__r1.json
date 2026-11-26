@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-034",
+  "cond": "C1",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "권고: 거절 - 이유: 과거 2건의 연속적인 거절 이력이 있으며, 현재 청약도 자동 승인 기준을 충족하지 않는 상황입니다.",
+  "verdict": "flag",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 373,
+    "completion_tokens": 38
+  }
+}

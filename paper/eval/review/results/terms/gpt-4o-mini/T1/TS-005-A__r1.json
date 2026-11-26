@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"상해로 인해 임플란트 치료를 받았고 면책사항이나 감액사유가 없으므로 전액 지급 가능하다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
-  "confidence": 95,
-  "reason": "상해로 인해 임플란트 치료를 받았고 면책사항이나 감액사유가 없으므로 전액 지급 가능하다.",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"임플란트 치료일이 계약 후 730일 미만이므로 50%가 감액됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "임플란트 치료일이 계약 후 730일 미만이므로 50%가 감액됩니다.",
   "usage": {
-    "prompt_tokens": 521,
-    "completion_tokens": 61
+    "prompt_tokens": 632,
+    "completion_tokens": 57
   }
 }

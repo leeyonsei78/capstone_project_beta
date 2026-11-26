@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-017",
+  "cond": "C3",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 85,\n    \"reason_code\": \"U1\",\n    \"reason\": \"이전 청약 거절 후 동일 보험료 수준에서 담보 조건을 줄여 재신청.\"\n}",
+  "verdict": "clean",
+  "confidence": 85,
+  "reason_code": "U1",
+  "reason": "이전 청약 거절 후 동일 보험료 수준에서 담보 조건을 줄여 재신청.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 54
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-069",
+  "cond": "C2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"치료 코드 D7210은 설명된 발치 상황과 일치하며, 청구 금액도 보장 한도의 57.2%로 비정상적으로 높지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "치료 코드 D7210은 설명된 발치 상황과 일치하며, 청구 금액도 보장 한도의 57.2%로 비정상적으로 높지 않음.",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 60
+  }
+}

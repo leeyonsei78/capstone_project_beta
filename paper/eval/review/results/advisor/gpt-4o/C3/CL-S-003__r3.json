@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-S-003",
+  "cond": "C3",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "small",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":95,\"reason_code\":\"none\",\"reason\":\"치석 제거(D1110)에 대한 설명과 청구 금액이 적절하며, 최근 중복 청구나 비정상적인 금액이 관찰되지 않음.\"}",
+  "verdict": "clean",
+  "confidence": 95,
+  "reason_code": "none",
+  "reason": "치석 제거(D1110)에 대한 설명과 청구 금액이 적절하며, 최근 중복 청구나 비정상적인 금액이 관찰되지 않음.",
+  "usage": {
+    "prompt_tokens": 501,
+    "completion_tokens": 57
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CL-L-061",
+  "cond": "C1",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "claim",
+  "group": "large",
+  "anomaly": "A3",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "검토 의견: 정상 - 청구 금액은 보장 한도 내 합리적이며, 치료 코드와 상세 설명이 일치하고 과거 청구 이력도 없습니다.",
+  "verdict": "clean",
+  "confidence": null,
+  "reason_code": null,
+  "reason": null,
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 39
+  }
+}

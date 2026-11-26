@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-039-A",
+  "scenario": "TS-039",
+  "profile": "A",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"근거부족\",\n  \"reason_code\": \"none\",\n  \"confidence\": 50,\n  \"reason\": \"보험 약관에 대한 정보가 제공되지 않았습니다. 임플란트 치료의 보장 여부와 관련된 정확한 조건을 확인할 수 없습니다.\"\n}",
+  "decision": "근거부족",
+  "reason_code": "none",
+  "confidence": 50,
+  "reason": "보험 약관에 대한 정보가 제공되지 않았습니다. 임플란트 치료의 보장 여부와 관련된 정확한 조건을 확인할 수 없습니다.",
+  "usage": {
+    "prompt_tokens": 397,
+    "completion_tokens": 74
+  }
+}

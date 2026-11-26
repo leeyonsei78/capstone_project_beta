@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-A-017",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "auto",
+  "anomaly": "U1",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"정상\",\n    \"confidence\": 90,\n    \"reason_code\": \"U1\",\n    \"reason\": \"이전 거절 후 조건을 일부 변경하여 재신청하였으나, 거절 사유를 충분히 해소하여 이번 신청은 정상 처리 가능.\"\n}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "U1",
+  "reason": "이전 거절 후 조건을 일부 변경하여 재신청하였으나, 거절 사유를 충분히 해소하여 이번 신청은 정상 처리 가능.",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 67
+  }
+}

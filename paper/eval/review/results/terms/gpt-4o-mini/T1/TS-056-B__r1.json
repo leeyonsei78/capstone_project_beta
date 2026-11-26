@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o-mini",
-  "expected": "부지급",
-  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 95,\n  \"reason\": \"계약 후 730일 미만이므로 이미 지급된 임플란트 건수가 3건으로 개수 한도를 초과하여 부지급입니다.\"\n}",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"annual_cap\",\n  \"confidence\": 100,\n  \"reason\": \"계약 후 730일 미만에 임플란트가 3개 이상 지급되어 부지급으로 판정되었습니다.\"\n}",
   "decision": "부지급",
-  "reason_code": "excluded_kind",
-  "confidence": 95,
-  "reason": "계약 후 730일 미만이므로 이미 지급된 임플란트 건수가 3건으로 개수 한도를 초과하여 부지급입니다.",
+  "reason_code": "annual_cap",
+  "confidence": 100,
+  "reason": "계약 후 730일 미만에 임플란트가 3개 이상 지급되어 부지급으로 판정되었습니다.",
   "usage": {
-    "prompt_tokens": 573,
-    "completion_tokens": 67
+    "prompt_tokens": 566,
+    "completion_tokens": 60
   }
 }

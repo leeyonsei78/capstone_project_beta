@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-029",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 85,\n    \"reason_code\": \"U2\",\n    \"reason\": \"보장한도가 월보험료 대비 20배로 과다합니다.\"\n}",
+  "verdict": "flag",
+  "confidence": 85,
+  "reason_code": "U2",
+  "reason": "보장한도가 월보험료 대비 20배로 과다합니다.",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 47
+  }
+}

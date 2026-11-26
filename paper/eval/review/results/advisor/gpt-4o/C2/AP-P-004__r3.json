@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-004",
+  "cond": "C2",
+  "rep": 3,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "none",
+  "label": "approve",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\"verdict\":\"정상\",\"confidence\":90,\"reason_code\":\"none\",\"reason\":\"과거 청약 이력 없음 및 모든 항목이 기준 내에 있으므로 승인 권고.\"}",
+  "verdict": "clean",
+  "confidence": 90,
+  "reason_code": "none",
+  "reason": "과거 청약 이력 없음 및 모든 항목이 기준 내에 있으므로 승인 권고.",
+  "usage": {
+    "prompt_tokens": 434,
+    "completion_tokens": 40
+  }
+}

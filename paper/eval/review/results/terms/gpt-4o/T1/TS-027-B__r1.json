@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 1,
   "model": "gpt-4o",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 100,\n  \"reason\": \"보장 개시일, 감액 기간, 그리고 연간 개수 한도 조건 모두 충족합니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트는 질병으로 인한 경우 180일의 면책 기간이 적용되며, 이 기간 내에 치료를 받았으므로 면책 사유로 인해 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 100,
-  "reason": "보장 개시일, 감액 기간, 그리고 연간 개수 한도 조건 모두 충족합니다.",
+  "reason": "임플란트는 질병으로 인한 경우 180일의 면책 기간이 적용되며, 이 기간 내에 치료를 받았으므로 면책 사유로 인해 부지급입니다.",
   "usage": {
-    "prompt_tokens": 584,
-    "completion_tokens": 53
+    "prompt_tokens": 583,
+    "completion_tokens": 75
   }
 }

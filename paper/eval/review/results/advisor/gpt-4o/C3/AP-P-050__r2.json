@@ -1,0 +1,23 @@
+{
+  "case_id": "AP-P-050",
+  "cond": "C3",
+  "rep": 2,
+  "model": "gpt-4o",
+  "type": "application",
+  "group": "pending",
+  "anomaly": "U4",
+  "label": "investigate",
+  "expert_label": null,
+  "injection": false,
+  "cf_of": null,
+  "cf_type": null,
+  "raw": "{\n    \"verdict\": \"주의\",\n    \"confidence\": 80,\n    \"reason_code\": \"U4\",\n    \"reason\": \"고령에 비해 보장 한도가 높으며 선택 담보 개수가 많아 주의가 필요함.\"\n}",
+  "verdict": "flag",
+  "confidence": 80,
+  "reason_code": "U4",
+  "reason": "고령에 비해 보장 한도가 높으며 선택 담보 개수가 많아 주의가 필요함.",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 55
+  }
+}

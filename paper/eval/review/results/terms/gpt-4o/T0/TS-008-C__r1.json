@@ -6,13 +6,13 @@
   "rep": 1,
   "model": "gpt-4o",
   "expected": "지급",
-  "raw": "{ \"decision\": \"지급\", \"reason_code\": \"none\", \"confidence\": 90, \"reason\": \"치료일이 보장개시일 이후이고, 연간 지급 한도에 도달하지 않았습니다.\" }",
+  "raw": "{\n    \"decision\": \"지급\",\n    \"reason_code\": \"none\",\n    \"confidence\": 90,\n    \"reason\": \"치료일이 계약일로부터 1100일째로 면책기간이나 감액기간의 제약이 없을 가능성이 높아 보입니다.\"\n}",
   "decision": "지급",
   "reason_code": "none",
   "confidence": 90,
-  "reason": "치료일이 보장개시일 이후이고, 연간 지급 한도에 도달하지 않았습니다.",
+  "reason": "치료일이 계약일로부터 1100일째로 면책기간이나 감액기간의 제약이 없을 가능성이 높아 보입니다.",
   "usage": {
-    "prompt_tokens": 354,
-    "completion_tokens": 50
+    "prompt_tokens": 299,
+    "completion_tokens": 64
   }
 }

@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-007-B",
+  "scenario": "TS-007",
+  "profile": "B",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o-mini",
+  "expected": "지급",
+  "raw": "{\n  \"decision\": \"감액지급\",\n  \"reason_code\": \"reduced\",\n  \"confidence\": 85,\n  \"reason\": \"계약일로부터 777일째의 청구로, 가입 2년 미만에 해당하여 50% 감액 지급됩니다.\"\n}",
+  "decision": "감액지급",
+  "reason_code": "reduced",
+  "confidence": 85,
+  "reason": "계약일로부터 777일째의 청구로, 가입 2년 미만에 해당하여 50% 감액 지급됩니다.",
+  "usage": {
+    "prompt_tokens": 984,
+    "completion_tokens": 64
+  }
+}

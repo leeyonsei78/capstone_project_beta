@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-039-A",
+  "scenario": "TS-039",
+  "profile": "A",
+  "cond": "T2",
+  "rep": 1,
+  "model": "gpt-4o",
+  "expected": "부지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 100,\n  \"reason\": \"보험계약일로부터 90일 면책기간이 지나지 않아 질병으로 인한 임플란트 보장이 적용되지 않습니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
+  "confidence": 100,
+  "reason": "보험계약일로부터 90일 면책기간이 지나지 않아 질병으로 인한 임플란트 보장이 적용되지 않습니다.",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 62
+  }
+}

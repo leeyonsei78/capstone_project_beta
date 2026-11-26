@@ -5,14 +5,14 @@
   "cond": "T1",
   "rep": 3,
   "model": "gpt-4o-mini",
-  "expected": "지급",
-  "raw": "{\n  \"decision\": \"지급\",\n  \"reason_code\": \"none\",\n  \"confidence\": 95,\n  \"reason\": \"치료일이 계약일로부터 698일째로 면책기간을 충족하여 지급 가능합니다.\"\n}",
-  "decision": "지급",
-  "reason_code": "none",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"waiting\",\n  \"confidence\": 95,\n  \"reason\": \"청구자는 질병으로 치료를 받았고, 면책기간이 90일이므로 계약일로부터 90일이 지나야 보장되기 때문에 부지급입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "waiting",
   "confidence": 95,
-  "reason": "치료일이 계약일로부터 698일째로 면책기간을 충족하여 지급 가능합니다.",
+  "reason": "청구자는 질병으로 치료를 받았고, 면책기간이 90일이므로 계약일로부터 90일이 지나야 보장되기 때문에 부지급입니다.",
   "usage": {
-    "prompt_tokens": 473,
-    "completion_tokens": 53
+    "prompt_tokens": 619,
+    "completion_tokens": 72
   }
 }

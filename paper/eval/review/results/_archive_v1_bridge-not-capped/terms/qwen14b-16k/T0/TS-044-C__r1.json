@@ -1,0 +1,18 @@
+{
+  "case_id": "TS-044-C",
+  "scenario": "TS-044",
+  "profile": "C",
+  "cond": "T0",
+  "rep": 1,
+  "model": "qwen14b-16k",
+  "expected": "감액지급",
+  "raw": "{\n  \"decision\": \"부지급\",\n  \"reason_code\": \"excluded_kind\",\n  \"confidence\": 100,\n  \"reason\": \"임플란트 치료는 보험에서 제외된 종류입니다.\"\n}",
+  "decision": "부지급",
+  "reason_code": "excluded_kind",
+  "confidence": 100,
+  "reason": "임플란트 치료는 보험에서 제외된 종류입니다.",
+  "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 54
+  }
+}
