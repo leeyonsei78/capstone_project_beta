@@ -270,7 +270,6 @@ refs.forEach(r => children.push(new Paragraph({
   indent: { left: 360, hanging: 360 },
   children: [new TextRun({ text: r, size: 19, font: FONT })],
 })));
-children.push(note("(6건 모두 2026-11-27 원문 대조 검증 완료. 카메라레디 시 추가 확인: [1] Nature 게재면 권·논문번호·DOI, [4]/[5] 전체 저자 목록.)"));
 
 // ── Appendix A ────────────────────────────────────────────────
 children.push(new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 280, after: 120 },

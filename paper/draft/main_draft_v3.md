@@ -1,9 +1,5 @@
 # A Terms-Grounded Cascade for Insurance Review: Where Deterministic Rules End and LLM Judgment Begins
 
-**[DRAFT v3.0 — 2026-11-26]**
-**Target venue**: domestic conference (short version) → KCI journal (full version); SCIE (Applied Sciences / Future Internet, MDPI) as a later target. Confirm indexing/JCR before submission.
-**Status**: Both experiments complete on synthetic cases scored against planted, terms-derived ground truth. The Experiment-1 capable model is now a **reproducible API model (gpt-5.5-2026-04-23)**, replacing an earlier non-reproducible assistant-session result (Section 4.1); human-expert validation is optional future work (Section 8).
-
 > All numbers are measured on **synthetic** cases and scored against **planted ground-truth labels that are derived from each product's terms**, not from human-expert opinion. See Sections 3 and 8 for what this does and does not establish.
 
 ---
@@ -179,8 +175,6 @@ Insurance eligibility review in a fixed-benefit product is objectively determine
 ---
 
 ## References
-
-*(All six verified against primary sources on 2026-11-27. Remaining to confirm at camera-ready: [1] exact volume/article number and DOI on the Nature publisher page; [4]/[5] full author lists.)*
 
 1. Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain-Based Health Insurance Claims. *Scientific Reports* **2025**, *15* (published 2025-08-01). PMCID: PMC12350640. (Confirm volume/article no. and DOI on the Nature Portfolio page.)
 2. Mo, Z.; Quan, Z.; O'Donohue, E.; Zhong, K. Claim Automation using Large Language Model. *arXiv* preprint **2026**, arXiv:2602.16836 [cs.CL] (submitted 2026-02-18).

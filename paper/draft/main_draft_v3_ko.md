@@ -1,8 +1,5 @@
 # 약관 기반 보험심사 캐스케이드: 결정론적 규칙의 한계와 LLM 판단의 경계
 
-**[완성 초안(한글) v3.0 — 2026-11-27]**
-**투고 목표:** 국내 학술대회(축약본) → KCI 학술지(본문); 이후 SCIE(Applied Sciences / Future Internet, MDPI) 검토. 등재·분위는 투고 전 확인.
-
 > 본 논문의 모든 수치는 **합성(synthetic) 사례**에서, **각 상품 약관으로부터 유도된 planted 정답**과 대조한 결과이며, 사람 전문가 gold 라벨이 아니고 외부 타당성을 증명하지 않는다(3·8장). 실험1의 역량 모델은 **재현 가능한 API 모델(gpt-5.5-2026-04-23)을 건별 블라인드 호출**해 측정했으며, 초기의 재현 불가능한 어시스턴트 세션 결과는 폐기했다(4.1절).
 
 ---
@@ -49,8 +46,6 @@
 **연기(deferral)·인간-AI 협업.** learning-to-defer·비용민감 트리아지는 자동화 경계를 비용/작업량 제약 하 정책으로 정식화한다[4]. 본 연구는 근거 부족 시 상신하는 관점을 취하고 정확도만이 아니라 오류의 *방향*(위험 누수 vs 안전 과잉조사)을 보고한다. 자동화 편향 연구[5]는 확신에 찬 설명이 과의존을 키운다고 경고하며, 사람 실험 부재 하에 오류 방향·인젝션 내성을 배치 위험 대리지표로 보고한다.
 
 **프롬프트 인젝션.** 도구·문서 그라운딩 LLM 에이전트는 입력에 심긴 지시를 수행한다[6]. 인젝션 사례를 포함해 강건성을 정확도와 같은 척도에서 측정한다.
-
-> *인용 현황(2026-11-27):* [1]은 원문 정독 완료. [2]–[6]은 2026-11-27 출처(arXiv/ACM/NeurIPS/TMLR 공식 페이지) 대조로 저자·제목·게재처를 확정함(상세 서지정보는 참고문헌 절). [2]·[3]은 프리프린트이므로 정식 게재 시 서지 갱신.
 
 ---
 
@@ -175,8 +170,6 @@
 ---
 
 ## 참고문헌
-
-*(6건 모두 2026-11-27 원문 대조 검증 완료. 카메라레디 시 추가 확인: [1] Nature 게재면 권·논문번호·DOI, [4]/[5] 전체 저자 목록.)*
 
 1. Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain-Based Health Insurance Claims. *Scientific Reports* **2025**, *15* (2025-08-01 게재). PMCID: PMC12350640.
 2. Mo, Z.; Quan, Z.; O'Donohue, E.; Zhong, K. Claim Automation using Large Language Model. *arXiv* 프리프린트 **2026**, arXiv:2602.16836 [cs.CL] (2026-02-18 제출).
