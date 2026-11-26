@@ -97,13 +97,13 @@ children.push(new Paragraph({
 }));
 // Author apparatus (placeholders for the user to fill)
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
-  children: [new TextRun({ text: "[성명 기입]", size: 22, font: FONT })] }));
+  children: [new TextRun({ text: "이종재", size: 22, font: FONT })] }));
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40 },
   children: [new TextRun({ text: "연세대학교 정보대학원 AI FINTECH 전공 석사과정", size: 19, font: FONT })] }));
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
   children: [new TextRun({ text: "라이나생명보험 법무·프라이버시", size: 19, font: FONT })] }));
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 },
-  children: [new TextRun({ text: "교신저자: [성명 기입], privat@naver.com", size: 18, italics: true, font: FONT })] }));
+  children: [new TextRun({ text: "교신저자: 이종재, privat@naver.com", size: 18, italics: true, font: FONT })] }));
 
 // Scope note
 children.push(new Paragraph({
