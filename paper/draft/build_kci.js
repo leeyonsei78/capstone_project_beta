@@ -1,11 +1,22 @@
 // KCI 국문 본문 manuscript builder (docx-js)
 const docx = require("docx");
 const { Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType,
-        Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType } = docx;
+        Table, TableRow, TableCell, WidthType, BorderStyle, ShadingType, ImageRun } = docx;
 const fs = require("fs");
 
 const FONT = "Malgun Gothic";
 const CW = 9000; // content width dxa (A4, 1in margins)
+const FIGDIR = process.argv[3] || "C:/test_capstone_project_beta/paper/draft/figures";
+
+function figure(file, w, h, captionText) {
+  return [
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 160, after: 40 },
+      children: [new ImageRun({ type: "png", data: fs.readFileSync(FIGDIR + "/" + file),
+        transformation: { width: w, height: h } })] }),
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 180 },
+      children: [new TextRun({ text: captionText, bold: true, size: 18, font: FONT })] }),
+  ];
+}
 
 function P(text, opts = {}) {
   const runs = Array.isArray(text) ? text : [new TextRun({ text, ...(opts.run || {}) })];
@@ -152,7 +163,8 @@ children.push(P([new TextRun({ text: "프롬프트 인젝션. ", bold: true, siz
 // ── 3 ─────────────────────────────────────────────────────────
 children.push(H1(3, "시스템·객관성·범위"));
 children.push(H2("3.1", "캐스케이드와 상신 경계"));
-children.push(P("참조 시스템은 청구액이 보장한도의 고정비율(20%) 이내이고 구조적 규칙에 안 걸리면 자동 지급하고, 나머지는 상신한다. 상신 흐름이 연구 대상이다. 캐스케이드에서 결정론적 규칙엔진이 상신 건을 1차 처리하고, 구조화 필드로 해결 못 하는 건이 LLM 2차로 넘어가 자유텍스트·약관을 읽어 승인/조사(보완)/부지급을 권고하며, 사람이 확정한다."));
+children.push(P("참조 시스템은 청구액이 보장한도의 고정비율(20%) 이내이고 구조적 규칙에 안 걸리면 자동 지급하고, 나머지는 상신한다. 상신 흐름이 연구 대상이다. 캐스케이드에서 결정론적 규칙엔진이 상신 건을 1차 처리하고, 구조화 필드로 해결 못 하는 건이 LLM 2차로 넘어가 자유텍스트·약관을 읽어 승인/조사(보완)/부지급을 권고하며, 사람이 확정한다(그림 1)."));
+children.push(...figure("fig1_cascade.png", 560, 265, "그림 1. 약관 기반 심사 캐스케이드 — 규칙이 구조화 가능한 부분을 처리하고, LLM은 잔여(자유텍스트·약관)만 맡으며 사람이 확정한다."));
 children.push(H2("3.2", "사람 gold 없는 객관성"));
 children.push(P("각 사례의 정답은 상품 약관 + 사례 사실로 정의되며 사람 합의가 아니다. 3개 보험사 규칙 프로파일(A/B/C, 공시 상품요약서·약관 기반)을 인코딩해 같은 시나리오를 세 약관으로 각각 채점한다. 보험사 간 불일치는 라벨 노이즈가 아니라 통제변수다. 그래서 평가에 사람 라벨 gold가 필요 없다 — 정확성은 약관의 속성이다(사람 전문가 검증 서브셋은 외부타당성 보강으로 선택적 향후 과제)."));
 children.push(H2("3.3", "금액적정성 범위 제외"));
@@ -214,7 +226,8 @@ children.push(table([2400, 2200, 2200, 2200], [
   ["gpt-4o-mini", "33% [26,39]", "67% [59,75]", "35% [26,43]"],
   ["Qwen-14B", "7% [3,12]", "48% [39,56]", "33% [26,41]"],
 ]));
-children.push(P("규칙엔진으로는 얻을 수 없는 세 발견: (1) 약관 없이는 각 보험사 규칙을 추측 못 함(37%) — 그라운딩 필수; (2) 깔끔한 조항을 주면 역량 모델이 잘 적용(88%); (3) 실제 약관 원문을 그대로 주면 69%로 하락하고 작은 모델은 무약관 수준(35%)으로 붕괴 — 실제 약관은 요약보다 훨씬 파싱이 어렵고, 역량-약한 모델 격차가 현실 입력에서 더 벌어진다. 약관 그라운딩은 필수이자 제시·모델 민감하다."));
+children.push(P("규칙엔진으로는 얻을 수 없는 세 발견(그림 2): (1) 약관 없이는 각 보험사 규칙을 추측 못 함(37%) — 그라운딩 필수; (2) 깔끔한 조항을 주면 역량 모델이 잘 적용(88%); (3) 실제 약관 원문을 그대로 주면 69%로 하락하고 작은 모델은 무약관 수준(35%)으로 붕괴 — 실제 약관은 요약보다 훨씬 파싱이 어렵고, 역량-약한 모델 격차가 현실 입력에서 더 벌어진다. 약관 그라운딩은 필수이자 제시·모델 민감하다."));
+children.push(...figure("fig2_terms_accuracy.png", 520, 289, "그림 2. 약관 제시형식·모델별 3분류 판정 정확도(실험2, 180건). 같은 정보라도 제시형식(T0→T1→T2)에 따라 정확도가 출렁이며, 작은 모델일수록 민감하다."));
 
 // ── 7 ─────────────────────────────────────────────────────────
 children.push(H1(7, "논의"));
