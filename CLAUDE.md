@@ -2037,9 +2037,9 @@ python paper\eval\harness.py --report
   요청 시 동일 방식으로.
 - **후속(같은 세션) — 저자정보·저널추천·그림 2종 반영**: (저널) 추천 1순위 **지능정보연구(JIIS, 한국지능정보시스템학회)**
   — scope에 AI/ML·블록체인/핀테크·Applications 명시, AI FINTECH 프로그램 정합, KCI 등재. 2순위 한국전자거래학회지, 3순위
-  정보처리학회논문지(KIPS). 보험학회지는 합성데이터 리스크로 보류. (저자) `main_draft_v3_ko.docx` 표지에 소속①연세대
-  정보대학원 AI FINTECH 석사과정 / 소속②라이나생명 법무·프라이버시 / 교신 privat@naver.com 기입 — **성명은 미제공이라
-  `[성명 기입]` placeholder, ORCID 없음(발급 권고)**. ⚠️ 이메일 철자(privat↔private) 사용자 확인 필요. (그림)
+  정보처리학회논문지(KIPS). 보험학회지는 합성데이터 리스크로 보류. (저자) `main_draft_v3_ko.docx` 표지에 성명 **이종재(Jongjae Lee)** /
+  소속①연세대 정보대학원 AI FINTECH 석사과정 / 소속②라이나생명 법무·프라이버시 / 교신 privat@naver.com(철자 사용자 확인됨) /
+  **ORCID https://orcid.org/0009-0001-2693-1482**(이번 세션에 사용자가 직접 발급, employment에 라이나생명 입력) 전부 기입 완료. (그림)
   `paper/draft/fig_gen.py`(matplotlib, Malgun Gothic) → `figures/fig1_cascade.png`(캐스케이드), `fig2_terms_accuracy.png`
   (실험2 그룹막대, Okabe-Ito 색맹안전 팔레트 `validate_palette.js` 통과). 둘 다 .docx에 ImageRun 임베드(그림1=3.1절,
   그림2=6.2절, 한글 캡션). docx 빌더 `paper/draft/build_kci.js`(scratchpad 유실 방지로 저장소에 보존, 실행은 scratchpad

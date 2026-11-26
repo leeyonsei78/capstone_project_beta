@@ -102,8 +102,10 @@ children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after:
   children: [new TextRun({ text: "연세대학교 정보대학원 AI FINTECH 전공 석사과정", size: 19, font: FONT })] }));
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
   children: [new TextRun({ text: "라이나생명보험 법무·프라이버시", size: 19, font: FONT })] }));
+children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 30 },
+  children: [new TextRun({ text: "이종재 ORCID: https://orcid.org/0009-0001-2693-1482", size: 17, font: FONT })] }));
 children.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 },
-  children: [new TextRun({ text: "교신저자: 이종재, privat@naver.com", size: 18, italics: true, font: FONT })] }));
+  children: [new TextRun({ text: "교신저자: 이종재(Jongjae Lee), privat@naver.com", size: 18, italics: true, font: FONT })] }));
 
 // Scope note
 children.push(new Paragraph({
