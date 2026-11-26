@@ -2008,3 +2008,30 @@ python paper\eval\harness.py --report
   JSON 넣고 `import_rater_results.py`(채점기가 expert_label 우선), (4) 원화 표시·고액 시트는 다음
   재생성 시 자동 반영(필요 시 전 3모델 동일 시트로 재실행해 비교 유지). (5) 실험2(약관)를 본문 RQ 틀에
   어떻게 배치할지(별도 절 vs 근거수준 사례) 미확정 — ⑯ 말미 질문 그대로.
+
+### ⑳단계 — 참고문헌 검증 + RQ 틀 + 미커밋 결과 커밋 + KCI 국문 .docx 생성 (2026-11-27)
+
+사용자 "논문 이어서 ⑲의 다음 1~4 전부 + 투고 형태로 + OpenAI 안 써도 되는지 + 만든 문제가 객관적인지 검증
+방법". 유료 API 전혀 쓰지 않고 웹검색만으로 수행.
+- **참고문헌 [1]~[6] 전부 원문 대조 검증**(WebSearch, 공식 페이지): [1] Islayem *Sci Rep* 2025(PMC12350640),
+  [2] Mo·Quan·O'Donohue·Zhong arXiv:2602.16836[cs.CL], [3] Roy·Singh arXiv:2602.13213[cs.AI](**저자명 오류
+  정정**: `Roy,S.;Singh,A.`→`Roy,J.;Singh,S.K.`), [4] Alves 등(DeCCaF) **TMLR 2024** arXiv:2403.06906,
+  [5] Bansal 등 **CHI 2021** DOI 10.1145/3411764.3445717, [6] Debenedetti 등(AgentDojo) **NeurIPS 2024** D&B
+  arXiv:2406.13352. [4]/[5]/[6]은 기존 placeholder였던 것을 실제 논문으로 채움. `main_draft_v3.md`/`_ko.md`
+  참고문헌 절 교체 + 서론에 **RQ1~RQ4 명시 블록** 추가(실험2=RQ3로 확정 — ⑯ 말미 미결 해소). KO 인용원칙 주석도 갱신.
+- **미커밋 1,475개(실제 6,283 스테이징) 커밋**(`91cae86`): ⑯ 브릿지 ceiling 수정 반영된 `cases_terms.json`+재실행
+  결과(gpt-4o/mini T0/T1), v1 archive, T2 verbatim, qwen/advisor/terms_v2_local, 검증문서 등. ⚠️ **루트 `.env`에
+  실 OpenAI 키가 있는데 .gitignore에 없어 untracked 상태였음** → `.gitignore`에 `.env`/`*.env` 추가, `paper/`만
+  선별 스테이징, 스테이징 파일 비밀키 스캔 clean 확인 후 커밋(.env 제외됨). push는 안 함.
+- **KCI 국문 본문 .docx 생성**: `paper/draft/main_draft_v3_ko.docx`(docx-js, scratchpad에 `build_kci.js`). 표지·저자양식
+  (placeholder)·**국문+영문 초록**·키워드·절번호·표3개·참고문헌·부록. `Malgun Gothic`. `validate.py` 통과(187 문단,
+  표 3). ⚠️ **이 머신에 soffice/pandoc 없어 PDF 시각 QA 못함**(기존 제약) — 사용자가 Word로 열어 한글폰트·표 레이아웃 확인 필요.
+- **답변 요지**: (API) 논문 마무리·투고엔 추가 호출 불필요(수치 이미 커밋), 추가 실험만 로컬 Ollama로 무료. (문제 객관성
+  검증) 정답=Claude 의견 아니라 결정론 규칙엔진(`terms_profiles.decide`) 또는 planted 값 → 6겹 검증: ①비순환성
+  ②약관 원문 대조(실제 버그 잡음) ③단위테스트 ④경계회피(MARGIN) ⑤사람 전문가 블라인드+κ ⑥다중모델 교차.
+- **투고 가능성 검토 결론**: 내용·구성은 KCI 투고 근접 수준. **투고 전 필수**: 대상 KCI 저널 1곳 확정(scope)·저자/소속
+  양식 채우기(초록은 국·영 둘 다 이미 포함). **수락률 ↑ 강력권장**: 사람 전문가 검증 30~40건(κ) 소량, 그림 1~2개
+  (아키텍처/결과). 이미 충족: 참고문헌·RQ·한계·재현 프로토콜·안전방향 분석.
+- **다음**: (1) 대상 KCI 저널 선정 후 해당 template로 재서식, (2) 그림 2종(아키텍처 캐스케이드 + 결과 막대), (3) 사람
+  전문가 블라인드 라벨 소량 → `import_rater_results.py`로 합류(모델 재실행 불필요), (4) 학술대회 축약본·영문 SCIE .docx는
+  요청 시 동일 방식으로.
