@@ -33,7 +33,10 @@ VALID = {"approve", "investigate"}
 
 
 def dataset_id(cases_dir):
-    raw = (cases_dir / "review_claims_blind.csv").read_bytes() + (cases_dir / "review_apps_blind.csv").read_bytes()
+    # Must match make_review_html.build(): hash order is claims + complex-claims + apps.
+    raw = ((cases_dir / "review_claims_blind.csv").read_bytes()
+           + (cases_dir / "review_claims_complex_blind.csv").read_bytes()
+           + (cases_dir / "review_apps_blind.csv").read_bytes())
     return hashlib.sha256(raw).hexdigest()[:12]
 
 
@@ -98,7 +101,9 @@ def run(src=None, cases_dir=CASES, results_dir=RESULTS, write=True):
     if not raters:
         raise SystemExit(f"no rater exports in {src}")
     key = json.loads((cases_dir / "blind_key.json").read_text(encoding="utf-8"))
-    files = {"claims": cases_dir / "cases_claims.json", "apps": cases_dir / "cases_apps.json"}
+    key.update(json.loads((cases_dir / "blind_key_complex.json").read_text(encoding="utf-8")))  # RX### complex claims
+    files = {"claims": cases_dir / "cases_claims.json", "apps": cases_dir / "cases_apps.json",
+             "claims_complex": cases_dir / "cases_claims_complex.json"}
     cases = {t: json.loads(p.read_text(encoding="utf-8")) for t, p in files.items()}
     by_id = {c["case_id"]: (t, c) for t in cases for c in cases[t]}
 

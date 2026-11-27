@@ -34,8 +34,10 @@ def read_sheet(path):
 
 def build(cases_dir=CASES):
     raw_c, claims = read_sheet(cases_dir / "review_claims_blind.csv")
+    raw_x, complex_claims = read_sheet(cases_dir / "review_claims_complex_blind.csv")  # X1-X3 (RX###), same columns
     raw_a, apps = read_sheet(cases_dir / "review_apps_blind.csv")
-    dataset_id = hashlib.sha256(raw_c + raw_a).hexdigest()[:12]
+    claims["rows"].extend(complex_claims["rows"])  # merge complex claims into the claims tab (headers verified identical)
+    dataset_id = hashlib.sha256(raw_c + raw_x + raw_a).hexdigest()[:12]
     data = {"dataset_id": dataset_id, "claims": claims, "apps": apps}
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     return TEMPLATE.replace("__DATA__", blob), dataset_id
