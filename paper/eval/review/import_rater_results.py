@@ -89,8 +89,8 @@ def load_exports(src, ds_id):
     latest = {}
     for p in sorted(Path(src).glob("*.json")):
         o = json.loads(p.read_text(encoding="utf-8"))
-        if o.get("format") != "review_rater_v1":
-            raise SystemExit(f"{p.name}: not a review_rater_v1 export")
+        if o.get("format") not in ("review_rater_v1", "LINA"):
+            raise SystemExit(f"{p.name}: not a review_rater_v1/LINA export")
         if o.get("dataset_id") != ds_id:
             raise SystemExit(f"{p.name}: dataset_id {o.get('dataset_id')} != current sheet {ds_id} "
                              "(exported from a different version of the sheet)")
