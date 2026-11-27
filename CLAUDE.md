@@ -2046,3 +2046,11 @@ python paper\eval\harness.py --report
   node_modules의 docx 필요). ⚠️ **③ JIIS 공식 template(폰트·여백·절번호 양식·참고문헌 스타일·영문초록 위치)은 검색으로
   양식 원문을 못 구해 미적용** — 현재는 일반 KCI형 단일컬럼. 저널 확정 후 jiisonline.org 투고규정 받아서 재서식할 것.
   커밋 `91cae86`(결과)·`d7cb870`(.docx+⑳)·`37dd310`(저자정보+빌더)·`deb53e5`(그림). push는 안 함.
+- **후속2 — 성명·ORCID·메타노트 제거·참고문헌 확장**: 성명 **이종재(Jongjae Lee)** + **ORCID 0009-0001-2693-1482**(사용자
+  직접 발급) 반영. 작업용 메타노트(투고목표/DRAFT/Status·인용현황·검증완료 주석) 제거(범위고지·표각주·부록 데이터가용성은 유지).
+  **참고문헌 6→15건 확장**(전부 웹 원문 검증): 신규 [7]RAG(Lewis NeurIPS2020)·[8]환각서베이(Ji CSUR2023)·[9]간접
+  프롬프트인젝션(Abdelnabi/Greshake AISec2023)·[10]learning-to-defer(Mozannar&Sontag ICML2020)·[11]인지강제(Buçinca
+  CSCW2021)·[12]LLM-as-judge(Zheng NeurIPS2023)·[13]Toolformer(Schick NeurIPS2023)·[14]보험사기ML리뷰(Bolton&Hand
+  2002)·[15]**국내 KCI** RAG금융심사(홍지윤·주아림·전수영, 한국자료분석학회지 JKDAS 27(2) 2025). 관련연구 본문도 3→5소절로
+  확장. docx 203문단, 검증 통과. 커밋 `05f43bf`(메타제거)·`9b8a0c6`(성명)·`f6f411f`(ORCID)+이번(참고문헌). 저자 다수(>6)
+  항목은 저자순서 오기 방지로 "et al." 처리. push는 여전히 안 함(요청 시 PowerShell).

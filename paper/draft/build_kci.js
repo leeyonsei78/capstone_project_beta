@@ -155,12 +155,18 @@ children.push(bulletP("RQ4(평가 타당성). 완전 블라인드가 아닌 평�
 
 // ── 2. 관련 연구 ──────────────────────────────────────────────
 children.push(H1(2, "관련 연구"));
-children.push(P([new TextRun({ text: "보험 청구·사기에서의 LLM. ", bold: true, size: 22, font: FONT }),
-  new TextRun({ text: "Islayem 등[1]은 블록체인 저장 건강보험 청구에 LLM+검색을 적용해 사기 분석을 수행, 저자 작성 합성 100건에서 최대 99%를 보고하나, 서술문이 불일치를 산문으로 직접 진술하고 최종 결정은 사람이 한다. 본 연구는 다르다: 사례가 구조화된 심사 입력이고, 규칙이 이미 잡는 이상과 못 잡는 이상을 분리하며, 보험사 차이를 명시적 규칙 프로파일로 모델링하고, 약한 로컬 모델로 배치 민감도를 검증한다. 다른 LLM 청구 자동화·언더라이팅 에이전트 제안[2,3]도 사람을 루프에 두되, LLM 가치가 실제로 어디 있는지가 아니라 downstream 결정으로 평가한다.", size: 22, font: FONT })]));
-children.push(P([new TextRun({ text: "연기(deferral)·인간-AI 협업. ", bold: true, size: 22, font: FONT }),
-  new TextRun({ text: "learning-to-defer·비용민감 트리아지는 자동화 경계를 비용/작업량 제약 하 정책으로 정식화한다[4]. 본 연구는 근거 부족 시 상신하는 관점을 취하고 정확도만이 아니라 오류의 방향(위험 누수 vs 안전 과잉조사)을 보고한다. 자동화 편향 연구[5]는 확신에 찬 설명이 과의존을 키운다고 경고하며, 사람 실험 부재 하에 오류 방향·인젝션 내성을 배치 위험 대리지표로 보고한다.", size: 22, font: FONT })]));
-children.push(P([new TextRun({ text: "프롬프트 인젝션. ", bold: true, size: 22, font: FONT }),
-  new TextRun({ text: "도구·문서 그라운딩 LLM 에이전트는 입력에 심긴 지시를 수행한다[6]. 인젝션 사례를 포함해 강건성을 정확도와 같은 척도에서 측정한다.", size: 22, font: FONT })]));
+const leadP = (lead, body) => P([new TextRun({ text: lead + " ", bold: true, size: 22, font: FONT }),
+  new TextRun({ text: body, size: 22, font: FONT })]);
+children.push(leadP("보험 청구·사기와 전통적 방법.",
+  "보험 사기·이상 탐지는 전통적으로 통계·머신러닝 기반이 주류였고[14], 국내에서도 규칙 기반 금융심사의 한계를 지적하며 RAG와 LLM으로 설명력을 보강하려는 시도가 보고되었다[15]. Islayem 등[1]은 블록체인 저장 건강보험 청구에 LLM+검색을 적용해 저자 작성 합성 100건에서 최대 99%를 보고하나, 서술문이 불일치를 산문으로 직접 진술하고 최종 결정은 사람이 한다. 다른 LLM 청구 자동화·언더라이팅 에이전트[2,3]도 사람을 루프에 두되 downstream 결정으로 평가한다. 본 연구는 다르다: 사례가 구조화된 심사 입력이고, 규칙이 이미 잡는 이상과 못 잡는 이상을 분리하며, 보험사 차이를 명시적 규칙 프로파일로 모델링하고, 약한 로컬 모델로 배치 민감도를 검증한다."));
+children.push(leadP("약관 그라운딩과 환각.",
+  "외부 문서를 검색해 입력에 결합하는 검색증강생성(RAG)[7]은 지식집약 과제의 사실성을 높이지만, LLM의 환각은 여전히 체계적 문제로 보고된다[8]. 본 연구의 실험2(T0/T1/T2)는 바로 이 '약관 그라운딩'이 조항의 제시 형식(요약 vs 실제 약관 원문)에 얼마나 민감한지를 분리해 측정한다."));
+children.push(leadP("연기(deferral)·인간-AI 협업.",
+  "상신 경계를 비용·작업량 제약 하 정책으로 보는 learning-to-defer[4,10]와, 확신에 찬 설명이 과의존을 키운다는 인간-AI 협업 연구[5,11]를 따른다. 본 연구는 근거 부족 시 상신하는 관점을 취하고, 사람 실험 부재 하에 정확도만이 아니라 오류의 방향(위험 누수 vs 안전 과잉조사)과 인젝션 내성을 배치 위험 대리지표로 보고한다."));
+children.push(leadP("LLM 평가 신뢰성·도구 사용.",
+  "LLM을 평가자로 쓰거나 벤치마크로 재는 작업[12]은 평가 자체의 편향·오염을 경고하는데, 이는 본 연구의 '비블라인드 세션이 정확도를 ~19%p 과대추정' 발견과 직결된다. 또한 LLM의 도구 사용·구조화 출력[13]은 캐스케이드에서 LLM에 좁은 역할만 부여하는 설계를 뒷받침한다."));
+children.push(leadP("프롬프트 인젝션.",
+  "도구·문서 그라운딩 LLM 에이전트는 입력에 심긴 지시를 수행한다 — 간접 프롬프트 인젝션[9]이 그 기원이며, 도구 에이전트 벤치마크[6]가 이를 체계적으로 측정한다. 본 연구는 인젝션 사례를 포함해 강건성을 정확도와 같은 척도에서 함께 잰다."));
 
 // ── 3 ─────────────────────────────────────────────────────────
 children.push(H1(3, "시스템·객관성·범위"));
@@ -264,6 +270,15 @@ const refs = [
   "[4] Alves, J.V.; et al. Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints. Transactions on Machine Learning Research (TMLR) 2024. arXiv:2403.06906.",
   "[5] Bansal, G.; et al. Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance. In Proc. 2021 CHI Conference on Human Factors in Computing Systems (CHI '21); ACM, 2021. DOI: 10.1145/3411764.3445717. arXiv:2006.14779.",
   "[6] Debenedetti, E.; Zhang, J.; Balunović, M.; Beurer-Kellner, L.; Fischer, M.; Tramèr, F. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. In Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track; 2024. arXiv:2406.13352.",
+  "[7] Lewis, P.; et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In Advances in Neural Information Processing Systems 33 (NeurIPS 2020); 2020. arXiv:2005.11401.",
+  "[8] Ji, Z.; et al. Survey of Hallucination in Natural Language Generation. ACM Computing Surveys 2023, 55 (12), 1-38. DOI: 10.1145/3571730.",
+  "[9] Abdelnabi, S.; Greshake, K.; Mishra, S.; Endres, C.; Holz, T.; Fritz, M. Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection. In Proc. 16th ACM Workshop on Artificial Intelligence and Security (AISec '23); ACM, 2023; pp. 79-90. arXiv:2302.12173.",
+  "[10] Mozannar, H.; Sontag, D. Consistent Estimators for Learning to Defer to an Expert. In Proc. 37th International Conference on Machine Learning (ICML 2020), PMLR 119; 2020; pp. 7076-7087. arXiv:2006.01862.",
+  "[11] Buçinca, Z.; Malaya, M.B.; Gajos, K.Z. To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making. Proc. ACM Hum.-Comput. Interact. 2021, 5 (CSCW1), Article 188. DOI: 10.1145/3449287. arXiv:2102.09692.",
+  "[12] Zheng, L.; et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. In Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track; 2023. arXiv:2306.05685.",
+  "[13] Schick, T.; et al. Toolformer: Language Models Can Teach Themselves to Use Tools. In Advances in Neural Information Processing Systems 36 (NeurIPS 2023); 2023. arXiv:2302.04761.",
+  "[14] Bolton, R.J.; Hand, D.J. Statistical Fraud Detection: A Review. Statistical Science 2002, 17 (3), 235-255. DOI: 10.1214/ss/1042727940.",
+  "[15] 홍지윤; 주아림; 전수영. RAG와 LLM을 활용한 금융 심사 설명력 향상 방안 (Strategies for Enhancing Explainability in Financial Underwriting Using RAG and LLM). 한국자료분석학회지 (Journal of the Korean Data Analysis Society) 2025, 27 (2), 465-476. DOI: 10.37727/jkdas.2025.27.2.465.",
 ];
 refs.forEach(r => children.push(new Paragraph({
   spacing: { after: 90, line: 264 },
