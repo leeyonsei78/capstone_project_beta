@@ -2054,3 +2054,18 @@ python paper\eval\harness.py --report
   2002)·[15]**국내 KCI** RAG금융심사(홍지윤·주아림·전수영, 한국자료분석학회지 JKDAS 27(2) 2025). 관련연구 본문도 3→5소절로
   확장. docx 203문단, 검증 통과. 커밋 `05f43bf`(메타제거)·`9b8a0c6`(성명)·`f6f411f`(ORCID)+이번(참고문헌). 저자 다수(>6)
   항목은 저자순서 오기 방지로 "et al." 처리. push는 여전히 안 함(요청 시 PowerShell).
+- **후속3 — 전문가 검증 시트 완성(314 전체 지원 + 라이나 기준 + 3way + 40건 표본)**: (1) `make_review_html.py`가 복잡사례
+  (`review_claims_complex_blind.csv`, RX###)까지 읽도록 수정 → 시트가 실험 314건 전체 커버. `import_rater_results.py`도
+  `blind_key_complex.json`+`cases_claims_complex.json` 로드하도록 고침(이전엔 RX 라벨이 조용히 유실되는 버그) + `dataset_id()`를
+  시트 해시(claims+complex+apps)와 일치시킴. (2) **라벨을 2way(approve/investigate)→3way(승인/보완/부지급)**로 변경 —
+  실제 심사자의 실제 결정·논문 2차 출력과 정렬(사용자 요청). importer `VALID` 3way + `to2()`(보완·부지급→"not approve")로
+  planted(2분류) 대비 비교, κ·다수결은 3way로. (3) 시트 상단에 **라이나생명 치아보험 약관 요약**(면책 90/180일·감액 270/730일·
+  개수한도·코드불일치/업코딩/중복/분할 부지급사유·금액적정성 제외) 배너 추가 — 사람도 특정 약관 기준으로 판단해야 객관적이라는
+  사용자 지적 반영. (4) 신규 `select_validation_subset.py` → **메모(치료설명)가 핵심인 40건**(A2 10·A5 6·X2a/X2b/X3 각4·X1 2·
+  정상 10; planted 승인10/조사30) 선별 `cases/subset_memo40.json`. `make_review_html.py --subset` 옵션으로
+  `cases/review_blind_memo40.html`(dataset_id는 전체와 동일 `ba8fa95bcf83`이라 결과 그대로 합류) 생성. 검증: importer가
+  3way+RX 라벨을 write=False로 정상 처리(케이스파일 미변경), JS 문법 node --check 통과, 40건·버튼·배너 함유 확인. ⚠️ **로컬
+  HTTP 서버 실행이 Claude Code 분류기에 차단**(Undermining Oversight)되고 navigate가 file://를 거부해 **라이브 렌더 QA는 못함**
+  — 베이스 템플릿은 과거 Chrome 테스트됨(⑭ 후속9)이고 변경은 대칭적·문법통과라 위험은 낮으나, 실제 전문가 배포 전 사용자가
+  크롬/엣지로 한 번 열어 확인 권장. 커밋 `3489eaa`(314커버)+이번(3way/라이나/40). 미해결 참고: 3way vs 2분류 planted 비교는
+  to2 축약으로 κ 측정, 보완/부지급 세분은 ground truth가 없어 분포만 보고(논문에 명시할 것).

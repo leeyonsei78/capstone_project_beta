@@ -29,7 +29,13 @@ from pathlib import Path
 HERE = Path(__file__).parent
 CASES = HERE / "cases"
 RESULTS = HERE / "results"
-VALID = {"approve", "investigate"}
+VALID = {"approve", "supplement", "reject"}  # 3-way expert decision (승인/보완/부지급)
+
+
+def to2(label):
+    # Collapse the expert's 3-way decision to the 2-way planted ground truth (approve vs. flag-for-review):
+    # both 보완(supplement) and 부지급(reject) mean "not a clean auto-approve", i.e. the planted "investigate".
+    return "approve" if label == "approve" else "investigate"
 
 
 def dataset_id(cases_dir):
@@ -163,9 +169,9 @@ def run(src=None, cases_dir=CASES, results_dir=RESULTS, write=True):
     fk = fleiss_kappa([Counter(per_case[c].values()) for c in everyone]) if len(ids) >= 2 else None
     planted = {}
     for rid in ids:
-        both = [(per_case[c][rid], by_id[c][1]["label"]) for c in per_case if rid in per_case[c]]
+        both = [(to2(per_case[c][rid]), by_id[c][1]["label"]) for c in per_case if rid in per_case[c]]
         planted[rid] = (sum(a == b for a, b in both) / len(both), len(both)) if both else (None, 0)
-    cons_pairs = [(consensus(per_case[c]), by_id[c][1]["label"]) for c in per_case if consensus(per_case[c])]
+    cons_pairs = [(to2(consensus(per_case[c])), by_id[c][1]["label"]) for c in per_case if consensus(per_case[c])]
     cons_planted = (sum(a == b for a, b in cons_pairs) / len(cons_pairs), len(cons_pairs)) if cons_pairs else (None, 0)
 
     authored = []

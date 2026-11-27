@@ -32,22 +32,40 @@ def read_sheet(path):
     return raw, {"cols": cols, "rows": out}
 
 
-def build(cases_dir=CASES):
+def build(cases_dir=CASES, subset=None):
     raw_c, claims = read_sheet(cases_dir / "review_claims_blind.csv")
     raw_x, complex_claims = read_sheet(cases_dir / "review_claims_complex_blind.csv")  # X1-X3 (RX###), same columns
     raw_a, apps = read_sheet(cases_dir / "review_apps_blind.csv")
     claims["rows"].extend(complex_claims["rows"])  # merge complex claims into the claims tab (headers verified identical)
+    # dataset_id always hashes the FULL frozen CSVs (not the subset), so a subset sheet's exports
+    # still carry the same dataset_id and merge back via import_rater_results.py unchanged.
     dataset_id = hashlib.sha256(raw_c + raw_x + raw_a).hexdigest()[:12]
+    note = ""
+    if subset:
+        ids = set(subset)
+        nclaim = sum(1 for r in claims["rows"] if r["id"] in ids)
+        napp = sum(1 for r in apps["rows"] if r["id"] in ids)
+        claims["rows"] = [r for r in claims["rows"] if r["id"] in ids]
+        apps["rows"] = [r for r in apps["rows"] if r["id"] in ids]
+        note = ('<div class="warn" style="margin:8px 0;padding:8px 12px"><b>검증용 표본 '
+                f'{nclaim + napp}건</b> (청구 {nclaim} · 청약 {napp}) — 메모(치료설명)가 판단의 핵심인 사례만 '
+                '추렸습니다. 데이터 ID는 전체 세트와 동일하므로 결과는 그대로 합류됩니다.</div>')
     data = {"dataset_id": dataset_id, "claims": claims, "apps": apps}
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    return TEMPLATE.replace("__DATA__", blob), dataset_id
+    return TEMPLATE.replace("__DATA__", blob).replace("__SUBSET_NOTE__", note), dataset_id
 
 
 def main():
-    html, dataset_id = build()
-    out = CASES / "review_blind.html"
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--subset", help="path to JSON list of blind ids to include (default: all)")
+    ap.add_argument("--out", default="review_blind.html", help="output filename under cases/")
+    a = ap.parse_args()
+    subset = json.loads(Path(a.subset).read_text(encoding="utf-8")) if a.subset else None
+    html, dataset_id = build(subset=subset)
+    out = CASES / a.out
     out.write_text(html, encoding="utf-8")
-    print(f"wrote {out} ({len(html) // 1024} KB), dataset_id {dataset_id}")
+    print(f"wrote {out} ({len(html) // 1024} KB), dataset_id {dataset_id}, cases {'subset ' + str(len(subset)) if subset else 'all'}")
 
 
 TEMPLATE = r'''<!doctype html>
@@ -57,8 +75,8 @@ TEMPLATE = r'''<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>보험 심사 라벨링 시트</title>
 <style>
-:root{--bg:#f5f6f8;--fg:#1c2330;--muted:#596579;--card:#fff;--line:#d8dde6;--accent:#2457c5;--okc:#1d7a46;--invc:#b4531a;--soft:#eef1f6}
-@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e6e9ef;--muted:#9aa5b8;--card:#1b212b;--line:#2d3644;--accent:#7aa2ff;--okc:#5ec98b;--invc:#f0a066;--soft:#232b37}}
+:root{--bg:#f5f6f8;--fg:#1c2330;--muted:#596579;--card:#fff;--line:#d8dde6;--accent:#2457c5;--okc:#1d7a46;--invc:#b4531a;--rejc:#b42318;--soft:#eef1f6}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e6e9ef;--muted:#9aa5b8;--card:#1b212b;--line:#2d3644;--accent:#7aa2ff;--okc:#5ec98b;--invc:#f0a066;--rejc:#f0675a;--soft:#232b37}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
 header{padding:12px 20px;border-bottom:1px solid var(--line);background:var(--card);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
@@ -71,6 +89,7 @@ button:hover{border-color:var(--accent)}
 button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 button.sel-ok{background:var(--okc);border-color:var(--okc);color:#fff}
 button.sel-inv{background:var(--invc);border-color:var(--invc);color:#fff}
+button.sel-rej{background:var(--rejc);border-color:var(--rejc);color:#fff}
 input,select,textarea{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px;width:100%}
 textarea{min-height:70px;resize:vertical}
 label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
@@ -82,6 +101,7 @@ label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
 .list button{padding:3px 0;width:44px;font-size:12px}
 .list button.done-ok{border-color:var(--okc);color:var(--okc)}
 .list button.done-inv{border-color:var(--invc);color:var(--invc)}
+.list button.done-rej{border-color:var(--rejc);color:var(--rejc)}
 .list button.cur{outline:2px solid var(--accent)}
 table.f{border-collapse:collapse;width:100%}
 table.f td{border-top:1px solid var(--line);padding:8px 10px;vertical-align:top}
@@ -118,14 +138,23 @@ table.f td:first-child{width:130px;color:var(--muted);white-space:nowrap}
     <div><label>주 담당 분야</label>
       <select id="raterField"><option value="">선택</option><option>보험금 심사(청구)</option><option>계약 심사(언더라이팅)</option><option>둘 다</option><option>기타</option></select></div>
   </div>
-  <h3>판단 기준</h3>
+  __SUBSET_NOTE__
+  <h3>판단 기준 — 라이나생명 치아보험 약관 기준으로 판정하세요</h3>
+  <p class="muted" style="margin:4px 0 8px">심사자의 판단도 특정 보험사 약관에 근거해야 객관적입니다. 아래 <b>라이나생명 치아보험 약관</b>을 기준으로 세 가지 중 하나를 고르세요. 약관에 없는 쟁점은 라이나 실무 기준으로 판단하고 사유를 메모에 적어 주세요.</p>
   <ul>
-    <li><b>approve (승인)</b>: 추가 조사 없이 그대로 처리해도 된다고 판단.</li>
-    <li><b>investigate (조사)</b>: 지급·승인 전에 사람이 추가로 확인하거나 보완을 요청해야 한다고 판단.</li>
-    <li>애매하면 실무에서 하시듯 판단하고, 이유를 메모에 짧게 적어 주세요. 사례가 비현실적이면 현실성 점수를 낮게 주세요.</li>
-    <li><b>시간은 자동으로 측정됩니다.</b> 사례를 열면 시작되고, 다른 창으로 가거나 3분간 입력이 없으면 자동 일시정지됩니다. 자리를 비울 때는 일시정지를 눌러 주세요.</li>
-    <li>중간에 브라우저를 닫아도 이 브라우저에 자동 저장됩니다. 그래도 <b>수시로 "결과 내보내기"로 파일을 저장</b>해 두세요.</li>
+    <li><b>승인 (approve)</b>: 약관상 그대로 지급·처리해도 되는 정상 건.</li>
+    <li><b>보완 (supplement)</b>: 지급 전에 추가 확인·자료 보완·조사가 필요한 건(판단 보류).</li>
+    <li><b>부지급 (reject)</b>: 약관상 면책·제외·중복·불일치 등으로 지급할 수 없다고 판단되는 건.</li>
+    <li>사례가 비현실적이면 현실성 점수를 낮게 주세요. <b>시간은 자동 측정</b>되며(다른 창/3분 무입력 시 자동 일시정지), 중간에 닫아도 자동 저장되지만 <b>수시로 "결과 내보내기"</b>로 파일을 저장하세요.</li>
   </ul>
+  <details style="margin:6px 0 10px"><summary style="cursor:pointer;color:var(--accent)">📋 라이나생명 치아보험 약관 요약 (판정 기준 — 펼치기)</summary>
+  <ul style="margin-top:8px">
+    <li><b>면책(대기기간)</b>: 질병으로 인한 치료는 크라운 계약일로부터 90일, 임플란트·브릿지 180일이 지나야 보장(그 전 치료는 부지급). 상해는 계약일부터 보장.</li>
+    <li><b>감액</b>: 질병 크라운은 계약 후 270일 미만 치료 시 50% 감액. 임플란트·브릿지는 2년(730일) 미만 치료 시 50% 감액(부분지급), 2년 이상이면 100%.</li>
+    <li><b>개수 한도</b>: 임플란트·브릿지는 가입 2년 미만 계약연도당 3개까지, 2년 이후 제한 없음(한도 초과분은 부지급).</li>
+    <li><b>지급 불가(보험사 공통)</b>: 치료코드와 실제 치료 설명이 모순, 업코딩(실제보다 비싼 코드 청구), 동일 건 중복청구, 한도회피용 분할청구 — 명백하면 부지급, 추가확인이 필요하면 보완.</li>
+    <li><b>금액 적정성은 판단 대상 아님</b>(정액 상품): 통화·금액 수치가 아니라 위 약관 조건으로만 판정.</li>
+  </ul></details>
   <div class="row">
     <button id="btnStart" class="primary">시작</button>
     <label style="margin:0">이전에 내보낸 결과 이어서 하기:</label>
@@ -154,8 +183,9 @@ table.f td:first-child{width:130px;color:var(--muted);white-space:nowrap}
       </div>
       <div class="card">
         <div class="row">
-          <button id="bOk">approve (승인)</button>
-          <button id="bInv">investigate (조사)</button>
+          <button id="bOk">승인</button>
+          <button id="bSup">보완</button>
+          <button id="bRej">부지급</button>
           <span class="muted" id="labelState"></span>
         </div>
         <div class="grid2">
@@ -254,7 +284,8 @@ function buildList() {
     const b = document.createElement('button'); b.textContent = i + 1; b.dataset.id = id;
     const r = S.rec[id];
     if (r && r.label === 'approve') b.classList.add('done-ok');
-    if (r && r.label === 'investigate') b.classList.add('done-inv');
+    if (r && r.label === 'supplement') b.classList.add('done-inv');
+    if (r && r.label === 'reject') b.classList.add('done-rej');
     if (id === cur) b.classList.add('cur');
     b.onclick = () => openCase(id);
     box.appendChild(b);
@@ -282,9 +313,11 @@ function openCase(id) {
 }
 function paintLabel() {
   const x = rec(cur);
+  const KO = {approve: '승인', supplement: '보완', reject: '부지급'};
   $('bOk').className = x.label === 'approve' ? 'sel-ok' : '';
-  $('bInv').className = x.label === 'investigate' ? 'sel-inv' : '';
-  $('labelState').textContent = x.label ? '선택됨: ' + x.label : '아직 선택하지 않음';
+  $('bSup').className = x.label === 'supplement' ? 'sel-inv' : '';
+  $('bRej').className = x.label === 'reject' ? 'sel-rej' : '';
+  $('labelState').textContent = x.label ? '선택됨: ' + (KO[x.label] || x.label) : '아직 선택하지 않음';
 }
 function setLabel(l) {
   const x = rec(cur);
@@ -314,7 +347,7 @@ const AUTH_FIELDS = [
   ['narrative', '서술(비정형)', 'textarea', null, true, '진단서 요지, 치료 경위, 고지사항 답변, 청구 사유 등 자유 서술 (3~8문장)'],
   ['clause', '관련 약관 발췌', 'textarea', null, false, '판단에 쓰이는 약관 조항을 짧게 (없으면 공란). 가상 약관 권장'],
   ['history', '과거 이력 (기존 치료이력 포함)', 'textarea', null, true, '날짜(며칠 전)·코드·금액·처리상태 / 청약이면 기존 치료이력과 고지 답변도 여기에. 없으면 "없음"'],
-  ['label', '정답', 'select', ['approve', 'investigate'], true],
+  ['label', '정답', 'select', ['approve', 'supplement', 'reject'], true],
   ['action', '세부처리 (참고)', 'select', ['', '지급', '부분지급', '부지급', '보완요청', '계약인수', '조건부인수', '거절'], false],
   ['rationale', '판단근거', 'textarea', null, true, '정답을 낸 핵심 이유 한두 문장'],
   ['why_rules_fail', '규칙으로 못 잡는 이유', 'textarea', null, true, '예: 서술-코드 의미 불일치, 고지의무 해석, 면책 요건 해당 여부'],
@@ -409,7 +442,8 @@ $('fileLoad').onchange = ev => {
 };
 $('tabs').onclick = ev => { const t = ev.target.dataset && ev.target.dataset.tab; if (t) setTab(t); };
 $('bOk').onclick = () => cur && setLabel('approve');
-$('bInv').onclick = () => cur && setLabel('investigate');
+$('bSup').onclick = () => cur && setLabel('supplement');
+$('bRej').onclick = () => cur && setLabel('reject');
 $('bPrev').onclick = () => move(-1); $('bNext').onclick = () => move(1); $('bNextTodo').onclick = nextTodo;
 $('btnPause').onclick = () => { manualPause = !manualPause; lastTick = performance.now(); showPaused(); };
 $('memo').oninput = () => { if (cur) { rec(cur).memo = $('memo').value; save(); } };
