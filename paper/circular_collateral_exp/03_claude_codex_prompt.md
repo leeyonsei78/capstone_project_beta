@@ -28,6 +28,7 @@
 - 청구빈도 λ ∈ {0.5, 2.0, 6.0} / 청구심도 s ∈ {5%, 18%, 40%} of coverageLimit
 - 실행 수 3,000 (9셀 × 333 + 최고분산 셀 3), 코호트 50 증권, 36개월, 체크포인트 12/24/36
 - 보험료 100 USDC/월, 보장한도 250,000 USDC, 초기 준비금 50,000 USDC, 만기환급율 70%(주)/100%(민감도 500회)
+- 코호트 50 증권 = 유연납입 30%(15) + 보장한도 상한 근처 10%(5) + 기본 60%(30). 연체확률 p_delinq ∈ {5%, 20%}, 관리자 승인율 90%, 청구금액 변동 ±15%(균등)
 - 부트스트랩 10,000회, α=0.05, Holm 보정
 - 불변식 I1~I6의 **정의·수식** (01 문서 §5). 술어를 느슨하게/엄격하게 바꾸지 않는다.
 
@@ -200,7 +201,7 @@ function invariant_fundIsolation() public;         // I6
 | P1 | `cashPremiums`, `financedPremiums`, `accruedLiabilities` 상태·이벤트·뷰. `totalPremiumsCollected`는 현금만 | auto-cover 후 I2 통과 |
 | P2 | `getMaxLoanAmount`가 `cashPremiumsOf(policy)` 기준. 대환분은 receivable, 담보·환급 대상 제외. 대환 누적 상한 = 현금납입의 50% | 대환 후 I3 통과, 기존 대출 기능 회귀 테스트 |
 | P3 | `settle` 계열 진입부 여력 검사 + `ReserveGateTripped` + 인수 시 `coverageLimit ≤ 100 × cashPremiums`(계수는 상수로 노출) | 준비금 부족 시 지급 거부, I4 통과 |
-| P4 | `ReinsurancePool.totalCededReceived`, 보험계약 앞 지분/회수채권 발행, `recoverable()`, 호출자 제한 회수 | I5 통등(양측 일치), 회수 경로 테스트 |
+| P4 | `ReinsurancePool.totalCededReceived`, 보험계약 앞 지분/회수채권 발행, `recoverable()`, 호출자 제한 회수 | I5 통과(양측 일치), 회수 경로 테스트 |
 | P5 | 이자를 보험료·운용수익 버킷에서 지급(파우셋 제거), `_compound` 폐형식(이진거듭제곱, WAD) | d=30/365/3650 가스 측정, 값 일치(±1e-9) |
 
 **요구**: 수리 후에도 기존 `test/*.test.js`의 의도된 동작(대출 실행·상환·만기환급)이 유지되어야 한다. 회귀 테스트를 Foundry로 옮겨 `PatchedRegression.t.sol`을 만든다.
