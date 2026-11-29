@@ -172,7 +172,7 @@
 | `solc` | **없음** | — | Foundry가 자동 다운로드 |
 | `docker` | **없음** | `command -v docker` | 컨테이너 재현은 선택 사항 |
 | `git` | **있음** — 2.47.3 | `git --version` | 형상관리 정상 |
-| 저장소 | `441b4c2` (`main`) | `git log -1` | Baseline 확정 |
+| 저장소 | `441b4c2` = **실험 베이스라인**(문서 커밋 이후 `main`이 전진해도 불변) | `git merge-base --is-ancestor 441b4c2 HEAD` | Baseline 확정 |
 
 > **주의**: 셸이 `sh`(dash)라 `which` 명령이 없다. `command -v`를 쓴다.
 > **측정하지 않은 것**: 메인넷 RPC, GitHub 외 외부 API 접속, GPU. 필요 시 별도 확인.
@@ -200,16 +200,18 @@ cd blockchain-dental && npm ci
 
 ### 5.3 실행 순서 (명령 단위)
 
+> 아래 명령은 **bash** 기준이다(이 셸은 `sh`/dash지만, 실제 실험은 bash·zsh에서 수행).
+
 ```bash
-# ── 0. 동기화·브랜치 ─────────────────────────────
+# ── 0. 디렉토리·동기화·브랜치 ───────────────────────
 cd capstone_project_beta
 git pull --ff-only
+mkdir -p experiments/circular_collateral/{pre-registration,harness,patched,simulator,results/{spike0,invariant,gas,mc/raw,stats,figures}}
 git checkout -b exp/circular-collateral-fix
 git rev-parse HEAD > experiments/circular_collateral/results/BASE_COMMIT.txt
 
 # ── 1. 사전 등록 고정 ────────────────────────────
-mkdir -p experiments/circular_collateral/{pre-registration,harness,patched,simulator,results}
-cp work_blockchain_paper/01_experiment_plan.md experiments/circular_collateral/pre-registration/
+cp paper/circular_collateral_exp/01_experiment_plan.md experiments/circular_collateral/pre-registration/
 git add experiments/circular_collateral/pre-registration
 git commit -m "Pre-register hypotheses, parameters, and invariant specs"
 git rev-parse HEAD > experiments/circular_collateral/results/PREREG_COMMIT.txt

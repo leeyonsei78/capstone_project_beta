@@ -40,7 +40,7 @@
 - 모든 수정은 브랜치 `exp/circular-collateral-fix` **에서만** 한다.
 - `main`에 직접 커밋·푸시 금지, `git reset --hard`·`git rebase` 금지, 원본 컨트랙트 파일 **덮어쓰기 금지**.
 - 테스트용 뷰가 필요하면 **상속 컨트랙트**(`DentalInsuranceHarness is DentalInsurance`)로 추가한다. 원본 `.sol` 파일 변경은 `git diff`에 반드시 드러나야 한다.
-- 시작 시 `git rev-parse HEAD > results/BASE_COMMIT.txt`.
+- 시작 시 `git rev-parse HEAD > results/HEAD_AT_START.txt`(현재 HEAD)와 `echo 441b4c285e3e309c1a6828bc126d93edc058d1ca > results/BASE_COMMIT.txt`(동결 베이스라인)를 **둘 다** 남긴다. 문서 커밋 때문에 HEAD가 441b4c2보다 앞서 있는 것은 정상이다.
 
 ### R3. 요약만 남기지 않는다
 
@@ -71,10 +71,12 @@
 
 ```bash
 git status --porcelain          # 깨끗해야 함. 아니면 먼저 보고
-git log -1 --format='%H'        # 441b4c2... 확인
+git merge-base --is-ancestor 441b4c285e3e309c1a6828bc126d93edc058d1ca HEAD && echo BASE_OK || echo BASE_MISMATCH
 git checkout -b exp/circular-collateral-fix
 
 mkdir -p experiments/circular_collateral/{pre-registration,harness,patched,simulator,results/{spike0,invariant,gas,mc/raw,stats,figures}}
+echo 441b4c285e3e309c1a6828bc126d93edc058d1ca > experiments/circular_collateral/results/BASE_COMMIT.txt
+git rev-parse HEAD > experiments/circular_collateral/results/HEAD_AT_START.txt
 
 python3 -m pip install --quiet scipy pandas statsmodels
 command -v forge || { echo "FOUNDRY_MISSING"; }
@@ -84,7 +86,7 @@ curl -L https://foundry.paradigm.xyz | bash && foundryup
 forge --version
 ```
 
-`results/env.json`에 반드시 기록: `solc_version`, `forge_version`, `python_version`, `numpy`, `scipy`, `pandas`, `os`, `BASE_COMMIT`, 컨트랙트 바이트코드 `keccak256`.
+`results/env.json`에 반드시 기록: `solc_version`, `forge_version`, `python_version`, `numpy`, `scipy`, `pandas`, `os`, `BASE_COMMIT`(=441b4c2), `HEAD_AT_START`, 컨트랙트 바이트코드 `keccak256`.
 
 **Foundry를 설치할 수 없으면**: J-1 대안(§9)으로 진행하고 `results/DEVIATIONS.md`에 기록한다. 임의로 끝내지 말고 사용자에게 알린다.
 
