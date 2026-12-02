@@ -125,13 +125,14 @@ def main():
 
     print()
     print("=" * 78)
-    print("[F] ceding(5%)의 양측 대조 가능성")
+    print("[F] ceding(5%)의 양측 대조 가능성 — 범위 외 기록")
     print("=" * 78)
     print("  _cedeToPool은 stablecoin.transfer(pool, cut)만 수행:")
     print("   - ReinsurancePool에 수취 카운터가 없다(totalDeposited/totalWithdrawn/totalDrawnForClaims만 존재)")
     print("   - 풀 지분이 보험계약에 발행되지 않는다 → 보험계약은 풀에 대한 청구권이 없다")
     print("   - 회수는 owner의 drawForClaim → owner 지갑 → depositFunds 2단계 수동")
-    print("   ⇒ I5(Σceded == pool 수취 누적)는 현재 상태로는 계산 불가 → 수리 설계에서 카운터 신설 필요")
+    print("   ⇒ 회수권·양측 대사는 본 논문의 불변식에서 제외하고 Future Work로 남긴다(01 §1.5)")
+    print("     ceding은 I1의 고정 유출(X)로만 계상하고 회수는 0으로 둔다")
 
 
 if __name__ == "__main__":

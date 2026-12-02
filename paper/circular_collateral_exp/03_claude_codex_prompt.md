@@ -1,5 +1,7 @@
 # Claude Code / Codex 실행 지시서 — 순환담보·지급능력 불변식 실험
 
+> **범위(v1.1, 2026-12-03)**: 불변식 I1~I5 · 수리 P1~P4. 재보험(`ReinsurancePool`)은 수정·시험·검증 대상이 아니며, ceding 5%는 고정 유출로만 쓴다(01 §1.5).
+>
 > **사용법**: 이 파일 전체를 복사해 Claude Code(또는 Codex CLI)의 첫 프롬프트로 붙여넣는다. 작업 디렉터리는 `capstone_project_beta` 저장소 루트다. 먼저 `paper/circular_collateral_exp/01_experiment_plan.md`를 읽고, 그 문서의 §2(가설) · §5(불변식) · §6(객관성 장치)을 **수정하지 않고** 따른다.
 
 ---
@@ -30,7 +32,9 @@
 - 보험료 100 USDC/월, 보장한도 250,000 USDC, 초기 준비금 50,000 USDC, 만기환급율 70%(주)/100%(민감도 500회)
 - 코호트 50 증권 = 유연납입 30%(15) + 보장한도 상한 근처 10%(5) + 기본 60%(30). 연체확률 p_delinq ∈ {5%, 20%}, 관리자 승인율 90%, 청구금액 변동 ±15%(균등)
 - 부트스트랩 10,000회, α=0.05, Holm 보정
-- 불변식 I1~I6의 **정의·수식** (01 문서 §5). 술어를 느슨하게/엄격하게 바꾸지 않는다.
+- 불변식 I1~I5의 **정의·수식** (01 문서 §5). 술어를 느슨하게/엄격하게 바꾸지 않는다.
+
+**범위 제외(이번 실행에서 지킬 선)**: 재보험(`ReinsurancePool.sol`)은 **수정·테스트·검증 대상이 아니다**. 재보험 대사 불변식과 재보험 정합 수리는 01 문서에서 범위 밖으로 떼어졌으므로(01 §1.5), ceding 5%를 **고정 유출 파라미터**로만 쓰고 회수는 0으로 둔다. `ReinsurancePool`의 상태 변수·`drawForClaim`을 시험하거나 고치는 작업을 만들지 않는다.
 
 **금지 예시**: 위반이 안 나와서 임계값을 바꾸기, 실패 실행을 제외하기, 코호트를 줄이기, 시드를 여러 번 돌려 유리한 결과 고르기, 시나리오를 추가해 유의성을 만들기.
 
@@ -55,8 +59,7 @@
 
 | 파일 | 확인할 내용 |
 |---|---|
-| `blockchain-dental/contracts/DentalInsurance.sol` | `autoCoverArrearsWithLoan`(L794), `getMaxLoanAmount`(L653), `_payMaturityRefund`(L1146), `submitClaim`(L1019), `_autoPayClaim`(L1001), `submitApplication`(L449), `_underwrite`(L527), `_cedeToPool`(L858) |
-| `blockchain-dental/contracts/ReinsurancePool.sol` | 상태 변수 3개(`totalDeposited`, `totalWithdrawn`, `totalDrawnForClaims`)만 있는지, `drawForClaim`(L100) |
+| `blockchain-dental/contracts/DentalInsurance.sol` | `autoCoverArrearsWithLoan`(L794), `getMaxLoanAmount`(L653), `_payMaturityRefund`(L1146), `submitClaim`(L1019), `_autoPayClaim`(L1001), `submitApplication`(L449), `_underwrite`(L527), `_cedeToPool`(L858 — ceding 5% 고정 유출만 확인) |
 | `blockchain-dental/contracts/AltInvestmentFund.sol` | `invest`(L187), `_investRiskLinked`(L224), `withdraw`(L248), `_compound`(L110), `_fundInterest`(L97) |
 | `blockchain-dental/contracts/ReserveFund.sol` | `_compound`(L77), `_accrue`(L87), `_fundInterest`(L64) |
 | `blockchain-dental/scripts/deploy.js` | 준비금 50,000, ceding 5%, 환급율 70%, 펀드 APR |
@@ -136,15 +139,11 @@ submitClaim(policy, 50_000e6, "D0120", "");   // 20% 임계값 → 즉시 지급
 
 **기록**: `spike0/G3.json` = `{fixed_apr_withdraw_reverted, revert_reason, balance_before, required, available}`.
 
-### G4 — I5 측정 가능성 확인
-
-`pool.totalCededReceived()` 같은 함수가 **존재하지 않음**을 확인하고(`cast call` 또는 ABI 조회), `spike0/G4.json`에 `{counter_exists:false, measurable:false}`로 기록한다. 이후 모든 표에서 I5는 **`N/A`** 로 표기한다(0이나 통과로 쓰지 말 것).
-
-**게이트 판정 후 `results/spike0/VERDICT.md`** 작성: H0 채택/기각, G2·G3 결과, 이후 RQ1의 중심을 어디에 둘지 1문단.
+**게이트 판정 후 `results/spike0/VERDICT.md`** 작성: H0 채택/기각, G2·G3 결과, 이후 RQ1의 중심을 어디에 둘지 1문단. (Spike-0은 **게이트 3종**으로 끝난다 — 재보험 관련 확인은 범위 밖이다.)
 
 ---
 
-## 5. 2단계 — 불변식 하네스 (I1~I4, I6)
+## 5. 2단계 — 불변식 하네스 (I1~I5)
 
 ### 5.1 구조
 
@@ -173,7 +172,7 @@ function invariant_cashConservation() public;      // I1
 function invariant_revenueAuthenticity() public;   // I2
 function invariant_nonCircularCollateral() public; // I3
 function invariant_solvencyHeadroom() public;      // I4
-function invariant_fundIsolation() public;         // I6
+function invariant_fundIsolation() public;         // I5
 ```
 
 - `runs = 256`, `depth = 100`, `fail_on_revert = false`.
@@ -188,23 +187,22 @@ function invariant_fundIsolation() public;         // I6
 | I2 | 위반 발생 (`totalPremiumsCollected > cashIn`) | auto-cover 호출이 handler에 있는지 확인 |
 | I3 | 위반 발생 (대환 1건으로 담보 초과) | `cashPremiumsOf` 재구성식 확인 |
 | I4 | 위반 발생 (준비금 고갈 후) | G2 재현 여부 확인 |
-| I6 | 위반 발생 (공유 잔액) | 락업 0일 설정 확인 |
+| I5 | 위반 발생 (공유 잔액) | 락업 0일 설정 확인 |
 
 **I1이 위반되면 멈추고** 원인을 분석한다(그 자체가 새로운 발견일 수 있으므로 `QUESTIONS.md`에 적고 보고).
 
 ---
 
-## 6. 3단계 — 수리 P1~P5
+## 6. 3단계 — 수리 P1~P4
 
-`experiments/circular_collateral/patched/`에 **누적 적용**으로 작성한다. 각 버전은 이전 버전을 상속/복사해 만들고, 단독 적용 측정을 위해 **플래그 컨트랙트**(`P_atomic(uint8 mask)`)를 하나 둔다(mask 비트 = P1..P5).
+`experiments/circular_collateral/patched/`에 **누적 적용**으로 작성한다. 각 버전은 이전 버전을 상속/복사해 만들고, 단독 적용 측정을 위해 **플래그 컨트랙트**(`P_atomic(uint8 mask)`)를 하나 둔다(mask 비트 = P1..P4).
 
 | 버전 | 필수 변경 | 자체 테스트(반드시 작성) |
 |---|---|---|
 | P1 | `cashPremiums`, `financedPremiums`, `accruedLiabilities` 상태·이벤트·뷰. `totalPremiumsCollected`는 현금만 | auto-cover 후 I2 통과 |
 | P2 | `getMaxLoanAmount`가 `cashPremiumsOf(policy)` 기준. 대환분은 receivable, 담보·환급 대상 제외. 대환 누적 상한 = 현금납입의 50% | 대환 후 I3 통과, 기존 대출 기능 회귀 테스트 |
 | P3 | `settle` 계열 진입부 여력 검사 + `ReserveGateTripped` + 인수 시 `coverageLimit ≤ 100 × cashPremiums`(계수는 상수로 노출) | 준비금 부족 시 지급 거부, I4 통과 |
-| P4 | `ReinsurancePool.totalCededReceived`, 보험계약 앞 지분/회수채권 발행, `recoverable()`, 호출자 제한 회수 | I5 통과(양측 일치), 회수 경로 테스트 |
-| P5 | 이자를 보험료·운용수익 버킷에서 지급(파우셋 제거), `_compound` 폐형식(이진거듭제곱, WAD) | d=30/365/3650 가스 측정, 값 일치(±1e-9) |
+| P4 | 이자를 보험료·운용수익 버킷에서 지급(파우셋 제거), `_compound` 폐형식(이진거듭제곱, WAD) | I5 통과, d=30/365/3650 가스 측정, 값 일치(±1e-9) |
 
 **요구**: 수리 후에도 기존 `test/*.test.js`의 의도된 동작(대출 실행·상환·만기환급)이 유지되어야 한다. 회귀 테스트를 Foundry로 옮겨 `PatchedRegression.t.sol`을 만든다.
 
@@ -262,7 +260,7 @@ python3 experiments/circular_collateral/simulator/stats.py \
 
 `results/capital_efficiency.json`
 ```json
-{"versions": ["B0","P1","P2","P3","P4","P5","P_all"],
+{"versions": ["B0","P1","P2","P3","P4","P_all"],
  "required_reserve_usdc": {"B0":0,"P_all":0},
  "coverage_capacity_usdc": {"B0":0,"P_all":0},
  "capital_increase_pct": 0.0,
@@ -277,19 +275,20 @@ python3 experiments/circular_collateral/simulator/stats.py \
 ```
 run_id,month,event,policies,cells,policy_ok,amount_usdc,cash_in_usdc,financed_usdc,ceded_usdc,
 claims_paid_usdc,refund_paid_usdc,loans_out_usdc,loan_repaid_usdc,balance_usdc,
-inv_i1,inv_i2,inv_i3,inv_i4,inv_i5,inv_i6,revert_reason
+inv_i1,inv_i2,inv_i3,inv_i4,inv_i5,revert_reason
 ```
+`ceded_usdc`는 재보험으로 나가는 고정 유출(5%)이다. 회수(recovery) 열은 두지 않는다.
 
 `results/mc/all_runs.csv` (1행 = 1 실행)
 ```
 run_id,cell_id,lambda,severity,checkpoint_month,n_policies,cash_in,
 financed,total_paid,ceded,loans_out,loan_repaid,claims_paid,refund_paid,
 final_balance,phantom_ratio,inflation_factor,loss_ratio_booked,loss_ratio_cash,
-first_i1_month,first_i2_month,first_i3_month,first_i4_month,first_i5_month,first_i6_month,
+first_i1_month,first_i2_month,first_i3_month,first_i4_month,first_i5_month,
 payment_failures,payment_attempts,deviations
 ```
 
-`inv_i5`는 `N/A` 문자열로 기록한다(숫자 0 금지).
+재보험 대사·회수권 관련 열·지표는 만들지 않는다(01 §1.5 범위 외).
 
 ---
 
@@ -324,7 +323,6 @@ Python 시뮬레이터만으로 RQ1·RQ3을 수행한다. 이때 `results/DEVIAT
 - G1: H0 기각/채택 (근거 수치: 연속 대환 성공 횟수, inflation_factor)
 - G2: 자동지급 후 reserve_ratio
 - G3: 펀드 인출 revert 여부
-- G4: I5 측정 가능 여부
 
 ## 3. RQ1 (B0)
 | 불변식 | 첫 위반 월(중앙값, 95% CI) | 최소 호출 수 | 재현율 |
@@ -353,7 +351,8 @@ Python 시뮬레이터만으로 RQ1·RQ3을 수행한다. 이때 `results/DEVIAT
 - [ ] `results/mc/raw/`에 3,000개 파일이 있다.
 - [ ] `all_runs.csv` 행 수 = 3,000.
 - [ ] 모든 표의 숫자가 CSV에서 재계산된다(수동 확인 3건 이상).
-- [ ] I5가 `N/A`로 표기되어 있다(0 아님).
+- [ ] I5(펀드 분리)가 `all_runs.csv`의 `first_i5_month`와 `inv_i5`에 기록되어 있다.
+- [ ] 재보험 대사·회수권 지표가 결과물에 없다(범위 외 — 01 §1.5).
 - [ ] 실패 실행이 삭제되지 않았다(`deviations` 열 존재).
 - [ ] 개인정보·개인키·토큰·이메일이 결과물에 없다(`grep -rn` 점검).
 - [ ] `MANIFEST.sha256` 검증 통과.
@@ -378,9 +377,8 @@ Python 시뮬레이터만으로 RQ1·RQ3을 수행한다. 이때 `results/DEVIAT
 | `requestPolicyLoan` | `:686` | `amount ≤ maxLoan`, 실제 transfer |
 | `repayPolicyLoan` | `:713` | 원금+이자 전액 |
 | `_payMaturityRefund` | `:1146` | `totalPaid×refundRate% − (대출+이자)` |
-| `_cedeToPool` | `:858` | `transfer(pool, amount×cedingBps/10000)` — 카운터 없음 |
+| `_cedeToPool` | `:858` | `transfer(pool, amount×cedingBps/10000)` — 카운터 없음. **고정 유출로만 취급(정산·회수권은 범위 외)** |
 | `_requireBalance` | `:991` | 잔액 부족 → revert |
-| `drawForClaim` | `ReinsurancePool.sol:100` | owner 지갑으로 인출(2단계 수동) |
 | `_compound` | `ReserveFund.sol:77` / `AltInvestmentFund.sol:110` | 일 단위 for 루프 |
 
 ### 12.2 파라미터
