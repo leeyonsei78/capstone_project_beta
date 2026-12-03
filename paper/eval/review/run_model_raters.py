@@ -68,6 +68,17 @@ CONTEXT_BLOCK = (
     "investigate로 판정하세요."
 )
 
+# 보정(calibrate) 조건: 동일 모델·동일 사례에, '1차 자동 필터'로서 임계값을 높이는 지시만 추가한다.
+# 사례별 정답도, 과제 스키마도 제공하지 않는다 — 오직 판정 기준선(얼마나 쉽게 investigate로 보낼지)만
+# 조정한다. 목적: 기본 프롬프트에서의 낮은 특이도(정상건 과잉조사)가 '능력 한계'가 아니라 조정 가능한
+# '운영점(operating point)'임을 같은 모델에서 보이기 위함.
+CALIBRATE_BLOCK = (
+    "\n\n[1차 자동 필터 기준] 당신은 대량 심사의 1차 자동 필터입니다. 뒤에 사람 심사자가 있으므로, "
+    "명백하고 구체적인 이상 신호가 있을 때만 investigate로 보내세요. 경미하거나 모호한 정황, 단순히 "
+    "'확인하면 더 좋겠다'는 수준의 사유만으로는 investigate하지 마세요. 뚜렷한 이상 근거가 없으면, "
+    "통상적인 정상 청구·청약은 approve로 통과시키세요. 불필요한 과잉조사는 피해야 합니다."
+)
+
 
 def load_blind_rows(cases_dir=CASES):
     """Read the two blind CSVs exactly as a human rater sees them. Returns a list of
@@ -237,10 +248,19 @@ def main():
     ap.add_argument("--context", action="store_true",
                     help="맥락제공 조건: 과제 스키마/루브릭을 시스템 프롬프트에 추가(사례별 정답은 미제공). "
                          "출력 rater id에 '-ctx' 접미사가 붙는다.")
+    ap.add_argument("--calibrate", action="store_true",
+                    help="보정 조건: '1차 자동 필터'로서 임계값을 높이는 지시만 추가(스키마·정답 미제공). "
+                         "출력 rater id에 '-cal' 접미사가 붙는다.")
     ap.add_argument("--dry-run", action="store_true", help="print the first prompts and exit")
     args = ap.parse_args()
-    system = SYSTEM + (CONTEXT_BLOCK if args.context else "")
-    ctx_suffix = "-ctx" if args.context else ""
+    system = SYSTEM
+    ctx_suffix = ""
+    if args.context:
+        system += CONTEXT_BLOCK
+        ctx_suffix += "-ctx"
+    if args.calibrate:
+        system += CALIBRATE_BLOCK
+        ctx_suffix += "-cal"
 
     rows = load_blind_rows()
     if args.limit:
