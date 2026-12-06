@@ -1,0 +1,27 @@
+{
+  "format": "three_tier_structural_audit_v1",
+  "network": false,
+  "tests": {
+    "primary_tool_then_cross_review": "passed",
+    "cross_review_conservative_escalation": "passed",
+    "route_ignored_and_recomputed_from_tier": "passed",
+    "plain_output_safe_fallback": "passed",
+    "one_supplement_resubmission_limit": "passed"
+  },
+  "observed": {
+    "primary_and_review_llm_calls": 4,
+    "final_tier": "고위험",
+    "final_route": "human_review",
+    "cross_review_opinions": [
+      {
+        "focus": "건강·만성질환·치료이력 관점",
+        "tier": "고위험"
+      },
+      {
+        "focus": "신용·행동(역선택) 관점",
+        "tier": "중위험"
+      }
+    ]
+  },
+  "interpretation": "This is a no-network execution/safety test of the implemented pipeline. It is not an accuracy estimate and does not establish live-model tool-selection quality."
+}
