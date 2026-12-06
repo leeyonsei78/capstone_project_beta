@@ -364,8 +364,11 @@ def summarize(records, rows):
         if r.get("seconds") is not None:
             secs.append(r["seconds"])
         calls += r.get("n_tool_calls", 0)
-        in_calls += len(r.get("in_scope_tools") or [])
-        out_calls += len(r.get("out_of_scope_tools") or [])
+        for c in (r.get("tool_calls") or []):
+            if c.get("name") in DENTAL_SCOPE_TOOLS:
+                in_calls += 1
+            elif c.get("name") in OUT_OF_SCOPE_TOOLS:
+                out_calls += 1
         if r.get("out_of_scope_tools"):
             scope_out_cases.append(r["case_id"])
             for t in r["out_of_scope_tools"]:
