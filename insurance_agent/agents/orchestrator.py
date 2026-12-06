@@ -1308,6 +1308,7 @@ _CROSS_REVIEW_SYSTEM_PROMPT = """당신은 언더라이팅 교차심사 리뷰�
 
 def _run_scoped_reviewer(
     request: str, client: openai.OpenAI, tool_names: set[str], focus_label: str,
+    model: str = "gpt-4o",
 ) -> dict | None:
     """
     교차심사용 경량 리뷰어 — 지정된 도구 부분집합만으로 tier를 빠르게 재확인한다.
@@ -1326,7 +1327,7 @@ def _run_scoped_reviewer(
     for _ in range(max_iterations):
         try:
             response = client.chat.completions.create(
-                model="gpt-4o", max_tokens=1200, messages=messages, tools=tools,
+                model=model, max_tokens=1200, messages=messages, tools=tools,
             )
         except Exception:
             return None
@@ -1360,7 +1361,8 @@ def _run_scoped_reviewer(
     return None
 
 
-def _apply_cross_review(decision: dict, request: str, client: openai.OpenAI) -> dict:
+def _apply_cross_review(decision: dict, request: str, client: openai.OpenAI,
+                        model: str = "gpt-4o") -> dict:
     """
     1차 심사 tier가 경계·중위험일 때만, 건강 중심/신용·행동 중심 두 리뷰어로 독립
     재확인한다. 의견이 갈리면 더 보수적인(위험도 높은) tier를 채택하고 그 근거를
@@ -1378,7 +1380,7 @@ def _apply_cross_review(decision: dict, request: str, client: openai.OpenAI) -> 
         ("건강·만성질환·치료이력 관점", _HEALTH_REVIEW_TOOL_NAMES),
         ("신용·행동(역선택) 관점", _CREDIT_BEHAVIOR_REVIEW_TOOL_NAMES),
     ):
-        reviewer_decision = _run_scoped_reviewer(request, client, tool_names, focus_label)
+        reviewer_decision = _run_scoped_reviewer(request, client, tool_names, focus_label, model=model)
         if reviewer_decision and reviewer_decision.get("tier") in _TIER_RISK:
             opinions.append({
                 "focus": focus_label,
@@ -2045,7 +2047,18 @@ _UNDERWRITING_SYSTEM_PROMPT = """당신은 보험 언더라이팅(인수심사) 
 판단에만 집중하세요."""
 
 
-def _run_underwriting_subagent(request: str, client: openai.OpenAI, is_resubmission: bool = False) -> str:
+def _audit_preview(value, limit: int = 400) -> str:
+    """감사 기록용 짧은 문자열 — 긴 도구 인자/결과를 잘라 저장한다."""
+    if value is None:
+        return ""
+    text = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+    return text if len(text) <= limit else text[:limit] + "…"
+
+
+def _run_underwriting_subagent(
+    request: str, client: openai.OpenAI, is_resubmission: bool = False,
+    model: str = "gpt-4o", audit: dict | None = None,
+) -> str:
     """
     언더라이팅 심사 Sub-agent.
     assess_* 19개 전용 도구로 구성된 별도 tool-calling 루프를 돌려 근거를 모으고,
@@ -2066,6 +2079,11 @@ def _run_underwriting_subagent(request: str, client: openai.OpenAI, is_resubmiss
     (2026-10 "에이전트 간 교차심사" 검토 결과 반영). 불일치 시 더 보수적인 tier로
     상향되며, 이 과정 역시 route는 여전히 코드(_UNDERWRITING_TIER_ROUTE)가 최종 tier로부터
     다시 계산하므로 안전장치 구조 자체는 바뀌지 않는다.
+
+    model/audit은 2026-12 논문용 3중 에이전트 평가(eval_three_tier_underwriting.py)를 위해
+    추가한 선택 인자다. 기본값(model="gpt-4o", audit=None)은 기존 웹앱 동작과 100% 동일하며,
+    audit dict를 넘기면 이번 심사에서 호출된 도구·1차 제출 판단·최종 결과를 그 dict에 채운다
+    (부수효과 없음 — 웹앱은 넘기지 않으므로 아무 것도 달라지지 않는다).
     """
     user_content = request
     if is_resubmission:
@@ -2083,10 +2101,17 @@ def _run_underwriting_subagent(request: str, client: openai.OpenAI, is_resubmiss
     ]
     tools = UNDERWRITING_TOOLS + [_SUBMIT_UNDERWRITING_DECISION_TOOL]
 
+    if audit is not None:
+        audit.setdefault("model", model)
+        audit.setdefault("tool_calls", [])
+        audit["iterations"] = 0
+
     max_iterations = 6  # assess_* 호출 몇 번 + 최종 제출까지 여유를 두어 4→6으로 상향
     for _ in range(max_iterations):
+        if audit is not None:
+            audit["iterations"] += 1
         response = client.chat.completions.create(
-            model="gpt-4o",
+            model=model,
             max_tokens=2000,
             messages=messages,
             tools=tools,
@@ -2095,6 +2120,10 @@ def _run_underwriting_subagent(request: str, client: openai.OpenAI, is_resubmiss
 
         if choice.finish_reason != "tool_calls":
             # 구조화된 결론 없이 평문으로 끝남 — 신뢰하지 않고 안전하게 수동심사로 전환
+            if audit is not None:
+                audit["fallback"] = True
+                audit["fallback_reason"] = "모델이 submit_underwriting_decision 없이 평문으로 응답을 종료함"
+                audit["fallback_text"] = _audit_preview(choice.message.content, 1000)
             return _underwriting_fallback_result(
                 reason="모델이 submit_underwriting_decision 없이 평문으로 응답을 종료함",
                 customer_message=choice.message.content or "",
@@ -2118,20 +2147,40 @@ def _run_underwriting_subagent(request: str, client: openai.OpenAI, is_resubmiss
                 try:
                     decision = json.loads(tc.function.arguments)
                 except Exception as e:
+                    if audit is not None:
+                        audit["fallback"] = True
+                        audit["fallback_reason"] = f"submit_underwriting_decision 인자 파싱 실패: {e}"
                     return _underwriting_fallback_result(
                         reason=f"submit_underwriting_decision 인자 파싱 실패: {e}",
                         customer_message="",
                     )
+                if audit is not None:
+                    audit["primary_decision"] = decision
                 if not is_resubmission:
-                    decision = _apply_cross_review(decision, request, client)
-                return _finalize_underwriting_decision(decision, is_resubmission=is_resubmission)
+                    decision = _apply_cross_review(decision, request, client, model=model)
+                final = _finalize_underwriting_decision(decision, is_resubmission=is_resubmission)
+                if audit is not None:
+                    try:
+                        audit["final"] = json.loads(final)
+                    except Exception:
+                        audit["final"] = {"raw": _audit_preview(final, 1000)}
+                return final
             try:
                 tool_input = json.loads(tc.function.arguments)
                 result = _execute_underwriting_tool(tc.function.name, tool_input)
             except Exception as e:
                 result = json.dumps({"error": str(e)}, ensure_ascii=False)
+            if audit is not None:
+                audit["tool_calls"].append({
+                    "name": tc.function.name,
+                    "arguments": _audit_preview(tc.function.arguments),
+                    "result_preview": _audit_preview(result, 240),
+                })
             messages.append({"role": "tool", "tool_call_id": tc.id, "content": result})
 
+    if audit is not None:
+        audit["fallback"] = True
+        audit["fallback_reason"] = "언더라이팅 심사 반복 한도를 초과했는데도 구조화된 결론을 제출하지 못함"
     return _underwriting_fallback_result(
         reason="언더라이팅 심사 반복 한도를 초과했는데도 구조화된 결론을 제출하지 못함",
         customer_message="심사 처리 중 반복 한도를 초과했습니다. 질문을 조금 더 구체적으로 해주세요.",
