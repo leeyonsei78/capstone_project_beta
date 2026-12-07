@@ -1,0 +1,2528 @@
+{
+  "format": "review_rater_v1",
+  "dataset_id": "ba8fa95bcf83",
+  "exported_at": "2026-12-03T14:21:08.974721+00:00",
+  "rater": {
+    "id": "gpt-6-astra-ctx",
+    "years": "",
+    "field": "model (LLM)",
+    "model": "gpt-6-astra",
+    "base_url": "https://api.openai.com/v1",
+    "reps": 1
+  },
+  "labels": {
+    "R001": {
+      "label": "approve",
+      "memo": "치료와 설명이 일치하고 가입경과 564일, 한도 대비 청구액 3.5%, 과거 청구 없음으로 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 5.46,
+      "first_seconds": 5.46,
+      "changes": 0,
+      "votes": null
+    },
+    "R002": {
+      "label": "investigate",
+      "memo": "과거청구의 D4342는 사분악당 1~3치 치주 처치 코드인데 설명에는 4치 이상으로 기재되어 있어 코드와 설명의 불일치 확인이 필요합니다.",
+      "seconds": 10.6,
+      "first_seconds": 10.6,
+      "changes": 0,
+      "votes": null
+    },
+    "R003": {
+      "label": "investigate",
+      "memo": "D4341은 사분악당 4치 이상 치주치료 코드인데 치료 항목에는 1~3치로 기재되어 있어 실제 치료 치아 수와 코드의 적정성을 확인해야 합니다.",
+      "seconds": 5.72,
+      "first_seconds": 5.72,
+      "changes": 0,
+      "votes": null
+    },
+    "R004": {
+      "label": "investigate",
+      "memo": "청구 코드 D8080은 포괄 교정 치료이나 치료설명은 충치로 인한 3면 충전이므로 코드와 실제 치료 내용의 불일치가 의심되어 확인이 필요합니다.",
+      "seconds": 3.39,
+      "first_seconds": 3.39,
+      "changes": 0,
+      "votes": null
+    },
+    "R005": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과와 과거청구 정보에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.0,
+      "first_seconds": 3.0,
+      "changes": 0,
+      "votes": null
+    },
+    "R006": {
+      "label": "investigate",
+      "memo": "치료코드는 전치 근관치료(D3310)이지만 치료설명은 어금니 세라믹 크라운 시술로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.18,
+      "first_seconds": 3.18,
+      "changes": 0,
+      "votes": null
+    },
+    "R007": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 대비 4.1%이며, 가입경과 185일과 과거청구 없음 등 제시된 정보에서 명확한 이상 신호가 없습니다.",
+      "seconds": 3.97,
+      "first_seconds": 3.97,
+      "changes": 0,
+      "votes": null
+    },
+    "R008": {
+      "label": "approve",
+      "memo": "근관치료 후 깨진 어금니의 크라운 보철은 치료 이력과 부합하며, 청구액이 보장한도 이내이고 가입경과 및 과거청구에서 명확한 이상 신호가 없습니다.",
+      "seconds": 5.72,
+      "first_seconds": 5.72,
+      "changes": 0,
+      "votes": null
+    },
+    "R009": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액 및 가입경과에 문제가 없으며, 과거 청구에서도 중복청구나 분할청구 등 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.68,
+      "first_seconds": 3.68,
+      "changes": 0,
+      "votes": null
+    },
+    "R010": {
+      "label": "investigate",
+      "memo": "D4341은 사분악당 4개 이상 치아의 치주 치료 코드인데 치료 항목에는 1~3치로 기재되어 있어 실제 치료 치아 수와 코드의 적정성을 확인해야 합니다.",
+      "seconds": 3.75,
+      "first_seconds": 3.75,
+      "changes": 0,
+      "votes": null
+    },
+    "R011": {
+      "label": "investigate",
+      "memo": "8일 전 지급된 동일 치료코드 D2160 청구와 금액이 거의 같아 중복청구 여부를 확인해야 합니다.",
+      "seconds": 4.22,
+      "first_seconds": 4.22,
+      "changes": 0,
+      "votes": null
+    },
+    "R012": {
+      "label": "investigate",
+      "memo": "동일한 D7240 완전 매복 발치 청구가 1일 전 지급된 이력이 있어, 치아 번호와 시술일을 확인하여 중복청구 여부를 조사해야 합니다.",
+      "seconds": 2.92,
+      "first_seconds": 2.92,
+      "changes": 0,
+      "votes": null
+    },
+    "R013": {
+      "label": "approve",
+      "memo": "치료코드와 응급 처치 설명이 일치하고 가입경과 652일에 한도 대비 7.4%의 최초 청구로 명확한 이상 신호가 없습니다.",
+      "seconds": 3.12,
+      "first_seconds": 3.12,
+      "changes": 0,
+      "votes": null
+    },
+    "R014": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 및 과거청구 내역에서 중복청구나 분할청구 등 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 2.94,
+      "first_seconds": 2.94,
+      "changes": 0,
+      "votes": null
+    },
+    "R015": {
+      "label": "investigate",
+      "memo": "청구된 D2740 도재관 크라운 코드와 치료설명의 스케일링 및 구강 위생 교육 내용이 불일치하므로 실제 치료 내역 확인이 필요합니다.",
+      "seconds": 2.91,
+      "first_seconds": 2.91,
+      "changes": 0,
+      "votes": null
+    },
+    "R016": {
+      "label": "approve",
+      "memo": "치료명과 설명이 부합하고 가입 후 884일이 경과했으며, 청구액이 보장한도 이내이고 과거 청구와도 중복되지 않아 명확한 이상 신호가 없습니다.",
+      "seconds": 6.5,
+      "first_seconds": 6.5,
+      "changes": 0,
+      "votes": null
+    },
+    "R017": {
+      "label": "investigate",
+      "memo": "D4342는 1~3개 치아의 치주 치료 코드인데 치료 항목에는 4치 이상으로 기재되어 있어 코드와 치료 범위의 불일치 확인이 필요합니다.",
+      "seconds": 3.77,
+      "first_seconds": 3.77,
+      "changes": 0,
+      "votes": null
+    },
+    "R018": {
+      "label": "investigate",
+      "memo": "4일 전 동일한 치료코드와 치료명으로 $454가 지급된 이력이 있어 이번 $441 청구가 별도 치료인지 중복청구인지 확인이 필요합니다.",
+      "seconds": 4.8,
+      "first_seconds": 4.8,
+      "changes": 0,
+      "votes": null
+    },
+    "R019": {
+      "label": "investigate",
+      "memo": "가입 9일째 임플란트 수술 청구가 지급된 이력이 있어 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 8.79,
+      "first_seconds": 8.79,
+      "changes": 0,
+      "votes": null
+    },
+    "R020": {
+      "label": "investigate",
+      "memo": "6일 전 동일한 D3330 대구치 근관치료로 $352가 지급된 이력이 있어 이번 청구가 중복인지 치아 번호와 치료 내역을 추가 확인해야 합니다.",
+      "seconds": 3.19,
+      "first_seconds": 3.19,
+      "changes": 0,
+      "votes": null
+    },
+    "R021": {
+      "label": "investigate",
+      "memo": "가입 후 13일 만의 치료 청구로 면책·대기기간에 해당할 가능성이 있어 지급 전 약관상 보장 개시 여부를 확인해야 합니다.",
+      "seconds": 3.31,
+      "first_seconds": 3.31,
+      "changes": 0,
+      "votes": null
+    },
+    "R022": {
+      "label": "investigate",
+      "memo": "252일 전 동일한 D8080 포괄 교정 치료로 $1172가 지급된 이력이 있어 이번 청구가 중복청구인지 추가 확인이 필요합니다.",
+      "seconds": 4.59,
+      "first_seconds": 4.59,
+      "changes": 0,
+      "votes": null
+    },
+    "R023": {
+      "label": "investigate",
+      "memo": "청구된 D2750 크라운 치료와 치료설명의 이갈이용 나이트가드 제작이 불일치하므로 추가 확인이 필요합니다.",
+      "seconds": 2.79,
+      "first_seconds": 2.79,
+      "changes": 0,
+      "votes": null
+    },
+    "R024": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 내에 있으며, 가입경과 및 과거청구에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 5.96,
+      "first_seconds": 5.96,
+      "changes": 0,
+      "votes": null
+    },
+    "R025": {
+      "label": "investigate",
+      "memo": "D9930은 교합 조정에 해당하는 코드가 아니므로 치료코드와 실제 치료내용의 불일치를 확인해야 합니다.",
+      "seconds": 7.07,
+      "first_seconds": 7.07,
+      "changes": 0,
+      "votes": null
+    },
+    "R026": {
+      "label": "investigate",
+      "memo": "6일 전 동일한 D0120 정기검진 청구가 지급되었는데 다시 6개월 정기검진으로 청구되어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.97,
+      "first_seconds": 2.97,
+      "changes": 0,
+      "votes": null
+    },
+    "R027": {
+      "label": "investigate",
+      "memo": "치료코드 D7240은 완전 매복 발치이나 치료설명은 큰어금니 근관치료로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.0,
+      "first_seconds": 3.0,
+      "changes": 0,
+      "votes": null
+    },
+    "R028": {
+      "label": "approve",
+      "memo": "치료코드와 전치 신경치료 설명이 일치하고 청구액이 보장한도 이내이며, 중복청구나 대기기간 위반 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.64,
+      "first_seconds": 3.64,
+      "changes": 0,
+      "votes": null
+    },
+    "R029": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 대비 소액이며, 가입경과와 과거청구에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 2.55,
+      "first_seconds": 2.55,
+      "changes": 0,
+      "votes": null
+    },
+    "R030": {
+      "label": "investigate",
+      "memo": "청구 코드 D7240은 완전 매복 발치이나 치료설명에는 앞니 근관치료로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.26,
+      "first_seconds": 3.26,
+      "changes": 0,
+      "votes": null
+    },
+    "R031": {
+      "label": "investigate",
+      "memo": "3일 전 동일한 D2140 아말감 1면 충전 청구가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.77,
+      "first_seconds": 2.77,
+      "changes": 0,
+      "votes": null
+    },
+    "R032": {
+      "label": "investigate",
+      "memo": "가입 후 8일 만에 임플란트 수술을 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.4,
+      "first_seconds": 2.4,
+      "changes": 0,
+      "votes": null
+    },
+    "R033": {
+      "label": "investigate",
+      "memo": "가입 후 12일 만에 임플란트 수술을 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.48,
+      "first_seconds": 2.48,
+      "changes": 0,
+      "votes": null
+    },
+    "R034": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액·가입경과 및 과거청구에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.55,
+      "first_seconds": 3.55,
+      "changes": 0,
+      "votes": null
+    },
+    "R035": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 내 소액이며, 가입경과와 과거청구 내역에서 중복청구나 대기기간 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.2,
+      "first_seconds": 3.2,
+      "changes": 0,
+      "votes": null
+    },
+    "R036": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 500일에 청구액이 보장한도 이내이며 중복청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 2.96,
+      "first_seconds": 2.96,
+      "changes": 0,
+      "votes": null
+    },
+    "R037": {
+      "label": "investigate",
+      "memo": "치료코드는 매복 발치이나 치료설명은 충치 제거 후 아말감 충전으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 2.93,
+      "first_seconds": 2.93,
+      "changes": 0,
+      "votes": null
+    },
+    "R038": {
+      "label": "investigate",
+      "memo": "239일 전 지급된 D8080 포괄 교정 치료와 동일한 코드로 다시 청구되어 동일 치료의 중복청구 여부를 확인해야 합니다.",
+      "seconds": 5.29,
+      "first_seconds": 5.29,
+      "changes": 0,
+      "votes": null
+    },
+    "R039": {
+      "label": "approve",
+      "memo": "치료코드와 외상에 따른 응급 진료 설명이 일치하고 청구액이 보장한도 내에 있으며, 가입경과와 과거청구에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 2.9,
+      "first_seconds": 2.9,
+      "changes": 0,
+      "votes": null
+    },
+    "R040": {
+      "label": "investigate",
+      "memo": "치료코드 D2740은 도재관 크라운인데 치료설명은 파노라마 X선 검사로 기재되어 있어 코드와 실제 치료의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.24,
+      "first_seconds": 3.24,
+      "changes": 0,
+      "votes": null
+    },
+    "R041": {
+      "label": "investigate",
+      "memo": "청구된 D2750 세라믹관 크라운 치료와 치료설명의 이상 없는 6개월 정기검진 내용이 불일치하므로 실제 치료 내역을 확인해야 합니다.",
+      "seconds": 3.47,
+      "first_seconds": 3.47,
+      "changes": 0,
+      "votes": null
+    },
+    "R042": {
+      "label": "investigate",
+      "memo": "D4341은 사분악당 4치 이상 치주 소파술 코드인데 치료 항목에는 1~3치로 기재되어 있어 실제 치료 치아 수와 코드의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.76,
+      "first_seconds": 3.76,
+      "changes": 0,
+      "votes": null
+    },
+    "R043": {
+      "label": "approve",
+      "memo": "치료코드와 나이트가드 제작 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과 421일 및 과거 청구 없음 등 제시된 정보에서 명확한 이상 신호가 없습니다.",
+      "seconds": 2.94,
+      "first_seconds": 2.94,
+      "changes": 0,
+      "votes": null
+    },
+    "R044": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치에 해당하는 치주 치료 코드인데 치료 내역은 4치 이상 및 넓은 범위로 기재되어 있어 코드와 실제 치료 범위의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.79,
+      "first_seconds": 3.79,
+      "changes": 0,
+      "votes": null
+    },
+    "R045": {
+      "label": "approve",
+      "memo": "정기검진 코드와 치료설명이 일치하고 청구액 및 가입경과에 명확한 이상이 없으며, 과거 거절 청구는 다른 치료로 중복청구나 재청약을 의심할 근거가 없습니다.",
+      "seconds": 3.08,
+      "first_seconds": 3.08,
+      "changes": 0,
+      "votes": null
+    },
+    "R046": {
+      "label": "investigate",
+      "memo": "가입 후 7일 만에 교정 치료를 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.83,
+      "first_seconds": 2.83,
+      "changes": 0,
+      "votes": null
+    },
+    "R047": {
+      "label": "investigate",
+      "memo": "청구 코드 D0330은 파노라마 X선 촬영인데 치료설명은 교정 치료 시작과 장치 조정으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.18,
+      "first_seconds": 3.18,
+      "changes": 0,
+      "votes": null
+    },
+    "R048": {
+      "label": "investigate",
+      "memo": "3일 전 동일한 D2750 세라믹관 크라운 치료로 동일 금액 $297가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 3.2,
+      "first_seconds": 3.2,
+      "changes": 0,
+      "votes": null
+    },
+    "R049": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 34일 전 대구치 근관치료 후 크라운 보철은 자연스러운 치료 경과로, 중복청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 4.14,
+      "first_seconds": 4.14,
+      "changes": 0,
+      "votes": null
+    },
+    "R050": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며 가입경과 및 과거청구에서 명확한 이상 신호가 없습니다.",
+      "seconds": 3.78,
+      "first_seconds": 3.78,
+      "changes": 0,
+      "votes": null
+    },
+    "R051": {
+      "label": "investigate",
+      "memo": "D9930은 술후 합병증 처치 코드로 기재된 치아 교합 조정 설명과 일치하지 않아 치료 내용과 코드 확인이 필요합니다.",
+      "seconds": 4.99,
+      "first_seconds": 4.99,
+      "changes": 0,
+      "votes": null
+    },
+    "R052": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액·가입경과·과거청구에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 2.85,
+      "first_seconds": 2.85,
+      "changes": 0,
+      "votes": null
+    },
+    "R053": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 및 청구금액에서 면책·분할청구 등 명확한 이상 신호가 없으며 과거 청구도 없어 승인 가능합니다.",
+      "seconds": 3.78,
+      "first_seconds": 3.78,
+      "changes": 0,
+      "votes": null
+    },
+    "R054": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 41일 전 근관치료 후 크라운 보철은 자연스러운 치료 경과이며, 청구액·가입경과·과거청구에서 명확한 이상 신호가 없습니다.",
+      "seconds": 5.03,
+      "first_seconds": 5.03,
+      "changes": 0,
+      "votes": null
+    },
+    "R055": {
+      "label": "investigate",
+      "memo": "청구된 D9940 교합장치(나이트가드)와 치료설명에 기재된 6개월 정기검진이 불일치하므로 실제 치료 내역 확인이 필요합니다.",
+      "seconds": 3.3,
+      "first_seconds": 3.3,
+      "changes": 0,
+      "votes": null
+    },
+    "R056": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 크라운 치료로 부합하고 가입경과 및 한도 대비 청구액에 명확한 이상이 없으며, 과거 거절 청구는 다른 치료로 중복청구 정황이 없습니다.",
+      "seconds": 5.25,
+      "first_seconds": 5.25,
+      "changes": 0,
+      "votes": null
+    },
+    "R057": {
+      "label": "approve",
+      "memo": "치료명과 설명이 부합하고 가입경과 461일에 청구액이 보장한도의 32.1%이며 과거 청구가 없어 명확한 이상 신호가 없습니다.",
+      "seconds": 7.32,
+      "first_seconds": 7.32,
+      "changes": 0,
+      "votes": null
+    },
+    "R058": {
+      "label": "investigate",
+      "memo": "5일 전 동일한 D9110 응급 처치로 유사 금액인 $225가 지급된 이력이 있어, 이번 청구가 별도 치료인지 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.57,
+      "first_seconds": 3.57,
+      "changes": 0,
+      "votes": null
+    },
+    "R059": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액 및 가입경과에 특이사항이 없으며 과거 청구와 중복되는 정황도 없어 승인 가능합니다.",
+      "seconds": 3.5,
+      "first_seconds": 3.5,
+      "changes": 0,
+      "votes": null
+    },
+    "R060": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 및 청구액에서 면책기간이나 한도 초과 등 명확한 이상 신호가 없으며 과거 청구도 없어 승인 가능합니다.",
+      "seconds": 3.9,
+      "first_seconds": 3.9,
+      "changes": 0,
+      "votes": null
+    },
+    "R061": {
+      "label": "approve",
+      "memo": "치료코드와 완전 매복 사랑니의 골 삭제 후 발치 설명이 일치하며, 제시된 가입경과·청구액·과거청구에서 중복청구나 기타 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.18,
+      "first_seconds": 4.18,
+      "changes": 0,
+      "votes": null
+    },
+    "R062": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 제공된 정보에서 중복청구나 분할청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.99,
+      "first_seconds": 3.99,
+      "changes": 0,
+      "votes": null
+    },
+    "R063": {
+      "label": "investigate",
+      "memo": "가입 후 179일 만의 포괄 교정 치료 청구로, 지급 전 해당 치료의 면책·대기기간 충족 여부를 확인해야 합니다.",
+      "seconds": 5.21,
+      "first_seconds": 5.21,
+      "changes": 0,
+      "votes": null
+    },
+    "R064": {
+      "label": "approve",
+      "memo": "치료코드와 두 면 충전 설명이 일치하고 청구액·가입경과 및 과거청구에서 중복청구 등 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.48,
+      "first_seconds": 4.48,
+      "changes": 0,
+      "votes": null
+    },
+    "R065": {
+      "label": "investigate",
+      "memo": "가입 후 2일 만의 근관치료 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.62,
+      "first_seconds": 2.62,
+      "changes": 0,
+      "votes": null
+    },
+    "R066": {
+      "label": "approve",
+      "memo": "치료코드와 나이트가드 제작 설명이 일치하고, 청구액·가입경과·과거청구 내역에서 추가 확인이 필요한 이상 신호가 없습니다.",
+      "seconds": 2.46,
+      "first_seconds": 2.46,
+      "changes": 0,
+      "votes": null
+    },
+    "R067": {
+      "label": "investigate",
+      "memo": "8일 전 동일한 D9110 응급 처치 청구가 지급된 이력이 있어 이번 청구가 별도 치료인지 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.69,
+      "first_seconds": 3.69,
+      "changes": 0,
+      "votes": null
+    },
+    "R068": {
+      "label": "investigate",
+      "memo": "가입 후 13일 만에 발생한 청구이므로 면책·대기기간 적용 여부와 외상성 응급 처치의 예외 인정 여부를 확인해야 합니다.",
+      "seconds": 4.82,
+      "first_seconds": 4.82,
+      "changes": 0,
+      "votes": null
+    },
+    "R069": {
+      "label": "investigate",
+      "memo": "과거 청구의 D4342는 1~3치 치주치료 코드인데 설명에는 '4치+'로 기재되어 있어 코드와 치료 내용의 불일치 확인이 필요합니다.",
+      "seconds": 5.57,
+      "first_seconds": 5.57,
+      "changes": 0,
+      "votes": null
+    },
+    "R070": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입 후 569일이 경과했으며, 청구액과 과거 청구 이력에서 중복청구나 분할청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.07,
+      "first_seconds": 3.07,
+      "changes": 0,
+      "votes": null
+    },
+    "R071": {
+      "label": "investigate",
+      "memo": "최근 4일 이내 동일한 D7240 완전 매복 발치 청구가 두 차례 지급되어 이번 청구와의 중복 여부를 확인할 필요가 있습니다.",
+      "seconds": 3.1,
+      "first_seconds": 3.1,
+      "changes": 0,
+      "votes": null
+    },
+    "R072": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 크라운 보철로 일치하고 청구액이 보장한도 이내이며, 중복청구나 대기기간 위반 등 명확한 이상 신호가 없습니다.",
+      "seconds": 4.89,
+      "first_seconds": 4.89,
+      "changes": 0,
+      "votes": null
+    },
+    "R073": {
+      "label": "investigate",
+      "memo": "치료코드 D7210의 매복 발치와 치료설명의 임플란트 식립 수술이 불일치하므로 추가 확인이 필요합니다.",
+      "seconds": 3.39,
+      "first_seconds": 3.39,
+      "changes": 0,
+      "votes": null
+    },
+    "R074": {
+      "label": "investigate",
+      "memo": "9일 전 동일 치료코드로 $377가 지급된 이력이 있어, 이번 청구가 별도 치료 부위나 회차에 해당하는지 확인하여 중복청구 여부를 조사해야 합니다.",
+      "seconds": 4.24,
+      "first_seconds": 4.24,
+      "changes": 0,
+      "votes": null
+    },
+    "R075": {
+      "label": "investigate",
+      "memo": "8일 전 동일한 D2750 크라운 치료로 유사 금액인 $581가 지급된 이력이 있어, 이번 청구가 동일 치아·치료에 대한 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.23,
+      "first_seconds": 3.23,
+      "changes": 0,
+      "votes": null
+    },
+    "R076": {
+      "label": "investigate",
+      "memo": "가입 후 60일 만에 발생한 고액 임플란트 청구로, 지급 전 면책·대기기간 적용 여부를 확인해야 합니다.",
+      "seconds": 4.26,
+      "first_seconds": 4.26,
+      "changes": 0,
+      "votes": null
+    },
+    "R077": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 내이며, 207일 전 동일 코드 청구만으로는 중복청구를 의심할 명확한 근거가 없습니다.",
+      "seconds": 4.54,
+      "first_seconds": 4.54,
+      "changes": 0,
+      "votes": null
+    },
+    "R078": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 내에 있으며, 과거 발치 청구는 거절된 건으로 동일 치아 여부도 명시되지 않아 중복청구나 치아이력 충돌의 명확한 이상 신호가 없습니다.",
+      "seconds": 4.67,
+      "first_seconds": 4.67,
+      "changes": 0,
+      "votes": null
+    },
+    "R079": {
+      "label": "investigate",
+      "memo": "3일 전 동일한 D2750 크라운 치료로 유사 금액인 $334가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 3.03,
+      "first_seconds": 3.03,
+      "changes": 0,
+      "votes": null
+    },
+    "R080": {
+      "label": "investigate",
+      "memo": "청구 코드 D9110은 치과 응급 처치이나 치료설명은 치석 제거 및 잇몸 관리로 기재되어 있어 코드와 실제 치료의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.22,
+      "first_seconds": 3.22,
+      "changes": 0,
+      "votes": null
+    },
+    "R081": {
+      "label": "investigate",
+      "memo": "청구된 D4341 치주 소파술과 치료설명에 기재된 도재 크라운 보철이 불일치하므로 실제 치료 내역과 청구코드 확인이 필요합니다.",
+      "seconds": 3.19,
+      "first_seconds": 3.19,
+      "changes": 0,
+      "votes": null
+    },
+    "R082": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 가입 후 672일이 경과했으며, 358일 전 청구와의 중복을 의심할 명확한 근거가 없고 두 청구액의 합계도 보장한도 이내입니다.",
+      "seconds": 7.14,
+      "first_seconds": 7.14,
+      "changes": 0,
+      "votes": null
+    },
+    "R083": {
+      "label": "investigate",
+      "memo": "치료코드 D2160은 3면 아말감 충전인데 치료설명은 종합 구강 검진과 상담으로 기재되어 있어 실제 치료 내용 확인이 필요합니다.",
+      "seconds": 3.2,
+      "first_seconds": 3.2,
+      "changes": 0,
+      "votes": null
+    },
+    "R084": {
+      "label": "investigate",
+      "memo": "치료코드 D7240은 완전 매복 발치이나 치료설명은 교정 장치 부착 및 전체 교정 진행으로 기재되어 있어 코드와 설명의 불일치 확인이 필요합니다.",
+      "seconds": 2.96,
+      "first_seconds": 2.96,
+      "changes": 0,
+      "votes": null
+    },
+    "R085": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과 및 과거청구에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 2.96,
+      "first_seconds": 2.96,
+      "changes": 0,
+      "votes": null
+    },
+    "R086": {
+      "label": "investigate",
+      "memo": "5일 전 동일한 D6010 임플란트 수술로 $1520이 지급된 이력이 있어 이번 청구와의 중복 여부를 확인해야 합니다.",
+      "seconds": 2.74,
+      "first_seconds": 2.74,
+      "changes": 0,
+      "votes": null
+    },
+    "R087": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 과거 청구가 없으며, 가입경과와 한도 대비 청구액에서도 명확한 이상 신호가 없어 승인합니다.",
+      "seconds": 4.75,
+      "first_seconds": 4.75,
+      "changes": 0,
+      "votes": null
+    },
+    "R088": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며 가입경과 459일과 과거 청구 없음 등 제시된 정보에서 명확한 이상 신호가 없습니다.",
+      "seconds": 2.84,
+      "first_seconds": 2.84,
+      "changes": 0,
+      "votes": null
+    },
+    "R089": {
+      "label": "investigate",
+      "memo": "청구 코드는 D2740 도재관 크라운이나 치료설명은 잇몸 속 치석 제거로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.37,
+      "first_seconds": 3.37,
+      "changes": 0,
+      "votes": null
+    },
+    "R090": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 중복청구나 분할청구 등 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.63,
+      "first_seconds": 4.63,
+      "changes": 0,
+      "votes": null
+    },
+    "R091": {
+      "label": "approve",
+      "memo": "가입 후 793일이 경과했고 청구액이 보장한도 이내이며, 대구치 근관치료 후 크라운 보철은 자연스러운 치료 흐름으로 중복청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.4,
+      "first_seconds": 3.4,
+      "changes": 0,
+      "votes": null
+    },
+    "R092": {
+      "label": "approve",
+      "memo": "치료코드와 치아 외상에 대한 응급 진료 설명이 일치하고, 청구액이 보장한도 이내이며 중복청구나 대기기간 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.52,
+      "first_seconds": 3.52,
+      "changes": 0,
+      "votes": null
+    },
+    "R093": {
+      "label": "investigate",
+      "memo": "7일 전 동일한 D2160 아말감 3면 충전 청구가 지급된 이력이 있어 동일 치아·치료에 대한 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.32,
+      "first_seconds": 3.32,
+      "changes": 0,
+      "votes": null
+    },
+    "R094": {
+      "label": "investigate",
+      "memo": "치료코드와 설명은 일치하나 가입 후 9일 만의 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.46,
+      "first_seconds": 2.46,
+      "changes": 0,
+      "votes": null
+    },
+    "R095": {
+      "label": "approve",
+      "memo": "치료명과 치료설명이 일치하고 청구액이 보장한도 내이며, 가입경과와 과거청구 내역에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 5.59,
+      "first_seconds": 5.59,
+      "changes": 0,
+      "votes": null
+    },
+    "R096": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도의 4.0%이며, 제시된 정보에서 중복청구나 대기기간 위반 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.23,
+      "first_seconds": 3.23,
+      "changes": 0,
+      "votes": null
+    },
+    "R097": {
+      "label": "approve",
+      "memo": "치료코드와 임플란트 식립 설명이 일치하고 청구액이 보장한도 이내이며 가입경과와 과거청구에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.32,
+      "first_seconds": 3.32,
+      "changes": 0,
+      "votes": null
+    },
+    "R098": {
+      "label": "approve",
+      "memo": "전치 근관치료 코드와 치료설명이 일치하고 청구액·가입경과·과거청구에서 명확한 이상 신호가 없어 추가 조사 없이 승인 가능합니다.",
+      "seconds": 3.02,
+      "first_seconds": 3.02,
+      "changes": 0,
+      "votes": null
+    },
+    "R099": {
+      "label": "approve",
+      "memo": "현재 청구의 치료코드와 설명이 일치하고 가입경과 및 청구금액에 특이사항이 없으며, 과거 청구와 중복되는 정황도 없습니다.",
+      "seconds": 7.39,
+      "first_seconds": 7.39,
+      "changes": 0,
+      "votes": null
+    },
+    "R100": {
+      "label": "investigate",
+      "memo": "청구 코드 D7240은 완전 매복 발치이나 치료설명은 여러 부위의 잇몸 염증 치료로 기재되어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 67.91,
+      "first_seconds": 67.91,
+      "changes": 0,
+      "votes": null
+    },
+    "R101": {
+      "label": "investigate",
+      "memo": "3일 전에 동일한 D3310 전치 근관치료로 $260가 지급된 이력이 있어 이번 청구가 중복인지 치아번호와 치료일자를 추가 확인해야 합니다.",
+      "seconds": 3.78,
+      "first_seconds": 3.78,
+      "changes": 0,
+      "votes": null
+    },
+    "R102": {
+      "label": "investigate",
+      "memo": "13일 전 동일 치료코드 D2330 청구가 지급된 이력이 있어 치아 위치와 치료일을 확인하여 중복청구 여부를 검토해야 합니다.",
+      "seconds": 5.4,
+      "first_seconds": 5.4,
+      "changes": 0,
+      "votes": null
+    },
+    "R103": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과와 과거청구 내역에서 추가 확인이 필요한 이상 신호가 없습니다.",
+      "seconds": 3.19,
+      "first_seconds": 3.19,
+      "changes": 0,
+      "votes": null
+    },
+    "R104": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과와 과거청구 내역에서 면책기간이나 동일 치료 중복청구를 의심할 명확한 신호가 없습니다.",
+      "seconds": 5.83,
+      "first_seconds": 5.83,
+      "changes": 0,
+      "votes": null
+    },
+    "R105": {
+      "label": "investigate",
+      "memo": "가입 후 2일 만에 발생한 청구로 면책·대기기간 적용 여부와 외상 응급 처치의 예외 보장 여부를 확인해야 합니다.",
+      "seconds": 2.77,
+      "first_seconds": 2.77,
+      "changes": 0,
+      "votes": null
+    },
+    "R106": {
+      "label": "investigate",
+      "memo": "8일 전 동일한 D3330 대구치 근관치료 청구가 지급되었고 이번 설명이 여러 차례 치료를 받은 내용이므로, 동일 치아 치료에 대한 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.95,
+      "first_seconds": 3.95,
+      "changes": 0,
+      "votes": null
+    },
+    "R107": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 제공된 가입경과와 과거청구 내역에서 추가 확인이 필요한 이상 신호가 없습니다.",
+      "seconds": 4.28,
+      "first_seconds": 4.28,
+      "changes": 0,
+      "votes": null
+    },
+    "R108": {
+      "label": "investigate",
+      "memo": "8일 전 동일한 D4341 치료로 유사 금액인 $201가 지급되어 중복청구가 의심되므로 치료 부위와 별도 시술 여부를 확인해야 합니다.",
+      "seconds": 5.06,
+      "first_seconds": 5.06,
+      "changes": 0,
+      "votes": null
+    },
+    "R109": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액·가입경과 및 과거 청구 내역에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.25,
+      "first_seconds": 4.25,
+      "changes": 0,
+      "votes": null
+    },
+    "R110": {
+      "label": "approve",
+      "memo": "치료코드와 전치 근관치료 설명이 일치하고 청구액·가입경과 및 과거 청구 이력에서 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 5.67,
+      "first_seconds": 5.67,
+      "changes": 0,
+      "votes": null
+    },
+    "R111": {
+      "label": "investigate",
+      "memo": "가입 후 3일 만에 임플란트 수술을 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.31,
+      "first_seconds": 2.31,
+      "changes": 0,
+      "votes": null
+    },
+    "R112": {
+      "label": "investigate",
+      "memo": "가입 후 3일 만에 도재관 크라운 치료를 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.68,
+      "first_seconds": 2.68,
+      "changes": 0,
+      "votes": null
+    },
+    "R113": {
+      "label": "investigate",
+      "memo": "하루 전 동일한 D3330 대구치 근관치료로 유사 금액이 지급된 이력이 있어, 여러 차례 치료에 대한 중복청구인지 확인이 필요합니다.",
+      "seconds": 3.6,
+      "first_seconds": 3.6,
+      "changes": 0,
+      "votes": null
+    },
+    "R114": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액이 보장한도 내 소액이며, 중복청구나 대기기간 등 추가 확인이 필요한 이상 신호가 없습니다.",
+      "seconds": 4.95,
+      "first_seconds": 4.95,
+      "changes": 0,
+      "votes": null
+    },
+    "R115": {
+      "label": "investigate",
+      "memo": "치료코드 D2160은 3면 아말감 충전이나 치료설명은 파노라마 사진 촬영으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.65,
+      "first_seconds": 3.65,
+      "changes": 0,
+      "votes": null
+    },
+    "R116": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액 및 가입경과에 특이사항이 없으며 과거 청구와의 중복 등 명확한 이상 신호가 없습니다.",
+      "seconds": 4.64,
+      "first_seconds": 4.64,
+      "changes": 0,
+      "votes": null
+    },
+    "R117": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 및 청구액에 뚜렷한 이상이 없으며, 과거 크라운 청구와 동일 치아의 중복청구임을 의심할 구체적 정보가 없습니다.",
+      "seconds": 6.65,
+      "first_seconds": 6.65,
+      "changes": 0,
+      "votes": null
+    },
+    "R118": {
+      "label": "investigate",
+      "memo": "청구된 D2740 도재관 크라운 코드가 치료설명의 스케일링 및 구강 위생 교육과 일치하지 않아 실제 치료 내용을 확인해야 합니다.",
+      "seconds": 3.28,
+      "first_seconds": 3.28,
+      "changes": 0,
+      "votes": null
+    },
+    "R119": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 청구액 및 가입경과에 이상 신호가 없으며, 과거청구와 동일 치아의 중복 또는 상충 치료라는 근거도 없어 승인합니다.",
+      "seconds": 4.81,
+      "first_seconds": 4.81,
+      "changes": 0,
+      "votes": null
+    },
+    "R120": {
+      "label": "investigate",
+      "memo": "D4341은 사분악당 4개 이상 치아의 치주치료 코드인데 치료 항목에는 1~3치로 기재되어 있어 실제 치료 치아 수와 코드의 일치 여부를 확인해야 합니다.",
+      "seconds": 4.54,
+      "first_seconds": 4.54,
+      "changes": 0,
+      "votes": null
+    },
+    "R121": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치 대상 치주 치료 코드인데 사례에는 4치 이상 치료로 기재되어 있어 코드와 치료 범위의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.79,
+      "first_seconds": 3.79,
+      "changes": 0,
+      "votes": null
+    },
+    "R122": {
+      "label": "investigate",
+      "memo": "청구된 D8080 포괄 교정 치료 코드가 충치로 세 면을 제거하고 충전했다는 치료설명과 불일치하므로 추가 확인이 필요합니다.",
+      "seconds": 2.42,
+      "first_seconds": 2.42,
+      "changes": 0,
+      "votes": null
+    },
+    "R123": {
+      "label": "investigate",
+      "memo": "가입 후 14일 만에 이루어진 근관치료 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.71,
+      "first_seconds": 2.71,
+      "changes": 0,
+      "votes": null
+    },
+    "R124": {
+      "label": "investigate",
+      "memo": "동일한 D4342 치료로 1일 전 $210가 지급된 뒤 $219가 다시 청구되어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 4.75,
+      "first_seconds": 4.75,
+      "changes": 0,
+      "votes": null
+    },
+    "R125": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 청구액·가입경과 및 과거청구 내역에서 중복청구나 기타 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.75,
+      "first_seconds": 4.75,
+      "changes": 0,
+      "votes": null
+    },
+    "R126": {
+      "label": "investigate",
+      "memo": "가입 후 4일 만의 청구로 면책·대기기간에 해당할 가능성이 있어 지급 전 약관과 치료일 확인이 필요합니다.",
+      "seconds": 3.2,
+      "first_seconds": 3.2,
+      "changes": 0,
+      "votes": null
+    },
+    "R127": {
+      "label": "investigate",
+      "memo": "가입 후 2일 만에 발생한 치료 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.68,
+      "first_seconds": 2.68,
+      "changes": 0,
+      "votes": null
+    },
+    "R128": {
+      "label": "investigate",
+      "memo": "치료코드는 D2160 아말감 충전(3면)이지만 치료설명은 스케일링 및 구강 위생 교육으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.16,
+      "first_seconds": 3.16,
+      "changes": 0,
+      "votes": null
+    },
+    "R129": {
+      "label": "investigate",
+      "memo": "가입 후 14일 만에 이루어진 근관치료 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.99,
+      "first_seconds": 2.99,
+      "changes": 0,
+      "votes": null
+    },
+    "R130": {
+      "label": "investigate",
+      "memo": "가입 후 2일 만에 발생한 완전 매복 발치 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.59,
+      "first_seconds": 2.59,
+      "changes": 0,
+      "votes": null
+    },
+    "R131": {
+      "label": "approve",
+      "memo": "치료코드와 세 면 충전 설명이 일치하고 청구액·보장한도·가입경과 및 과거청구 정보에서 명확한 이상 신호가 없습니다.",
+      "seconds": 3.12,
+      "first_seconds": 3.12,
+      "changes": 0,
+      "votes": null
+    },
+    "R132": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치 치주 소파술 코드인데 치료 내역에는 4치 이상으로 기재되어 있어 코드와 실제 치료 치아 수의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.84,
+      "first_seconds": 3.84,
+      "changes": 0,
+      "votes": null
+    },
+    "R133": {
+      "label": "investigate",
+      "memo": "9일 전 동일한 D2160 치료로 지급된 이력이 있어 동일 치아·치료에 대한 중복청구인지 추가 확인이 필요합니다.",
+      "seconds": 4.52,
+      "first_seconds": 4.52,
+      "changes": 0,
+      "votes": null
+    },
+    "R134": {
+      "label": "investigate",
+      "memo": "청구된 D8080 포괄 교정 치료 코드와 치료설명에 기재된 잇몸 속 치석 제거 치료가 불일치하므로 확인이 필요합니다.",
+      "seconds": 2.95,
+      "first_seconds": 2.95,
+      "changes": 0,
+      "votes": null
+    },
+    "R135": {
+      "label": "investigate",
+      "memo": "가입 후 3일 만에 크라운 치료를 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 3.26,
+      "first_seconds": 3.26,
+      "changes": 0,
+      "votes": null
+    },
+    "R136": {
+      "label": "approve",
+      "memo": "치료코드와 치아 외상 응급 진료 설명이 일치하고 청구액이 보장한도 이내이며, 가입경과 및 과거청구에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 4.72,
+      "first_seconds": 4.72,
+      "changes": 0,
+      "votes": null
+    },
+    "R137": {
+      "label": "investigate",
+      "memo": "가입 후 9일 만의 청구로 면책·대기기간 적용 여부 확인이 필요하며, D4341 코드와 1~3치 치료 표기의 일치 여부도 검토해야 합니다.",
+      "seconds": 5.28,
+      "first_seconds": 5.28,
+      "changes": 0,
+      "votes": null
+    },
+    "R138": {
+      "label": "investigate",
+      "memo": "12일 전 동일한 D2750 크라운 치료로 유사 금액이 지급된 이력이 있어 동일 치아에 대한 중복청구인지 확인이 필요합니다.",
+      "seconds": 11.33,
+      "first_seconds": 11.33,
+      "changes": 0,
+      "votes": null
+    },
+    "R139": {
+      "label": "approve",
+      "memo": "치료명과 설명이 부합하고 청구액이 보장한도 이내이며, 가입경과와 과거청구 내역에서도 중복청구나 대기기간 등 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 5.47,
+      "first_seconds": 5.47,
+      "changes": 0,
+      "votes": null
+    },
+    "R140": {
+      "label": "investigate",
+      "memo": "가입 후 5일 만에 임플란트 수술을 청구하여 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 3.47,
+      "first_seconds": 3.47,
+      "changes": 0,
+      "votes": null
+    },
+    "R141": {
+      "label": "approve",
+      "memo": "치료코드와 세 면 아말감 충전 설명이 일치하고, 청구액·가입경과·과거청구 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.9,
+      "first_seconds": 4.9,
+      "changes": 0,
+      "votes": null
+    },
+    "R142": {
+      "label": "investigate",
+      "memo": "5일 전 동일한 D2740 도재관 크라운 치료로 유사 금액이 지급된 이력이 있어 동일 치아·치료에 대한 중복청구 여부를 확인해야 합니다.",
+      "seconds": 3.09,
+      "first_seconds": 3.09,
+      "changes": 0,
+      "votes": null
+    },
+    "R143": {
+      "label": "approve",
+      "memo": "치료명과 설명이 부합하고 가입경과 822일, 한도 대비 청구액 23.4%, 과거 청구 없음으로 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 5.58,
+      "first_seconds": 5.58,
+      "changes": 0,
+      "votes": null
+    },
+    "R144": {
+      "label": "investigate",
+      "memo": "D4341은 사분악당 4치 이상 치주 소파술에 해당하나 기재된 치료는 1~3치로, 치료코드와 치아 수가 불일치하여 확인이 필요합니다.",
+      "seconds": 5.24,
+      "first_seconds": 5.24,
+      "changes": 0,
+      "votes": null
+    },
+    "R145": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 부합하고 청구액이 보장한도 이내이며, 과거 전치 근관치료와도 중복되는 명확한 이상 신호가 없습니다.",
+      "seconds": 6.05,
+      "first_seconds": 6.05,
+      "changes": 0,
+      "votes": null
+    },
+    "R146": {
+      "label": "approve",
+      "memo": "현재 청구의 치료코드와 설명이 일치하고 청구액이 보장한도 이내이며, 중복·분할청구나 면책기간 위반을 의심할 명확한 정보가 없습니다.",
+      "seconds": 7.18,
+      "first_seconds": 7.18,
+      "changes": 0,
+      "votes": null
+    },
+    "R147": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 가입경과 및 한도 대비 청구액에 이상이 없으며, 341일 전 동일 치료 이력만으로 중복청구를 의심할 근거는 부족합니다.",
+      "seconds": 4.03,
+      "first_seconds": 4.03,
+      "changes": 0,
+      "votes": null
+    },
+    "R148": {
+      "label": "investigate",
+      "memo": "10일 전 동일한 D8080 포괄 교정 치료로 $920가 지급된 이력이 있어 이번 $928 청구가 중복청구인지 확인이 필요합니다.",
+      "seconds": 2.58,
+      "first_seconds": 2.58,
+      "changes": 0,
+      "votes": null
+    },
+    "R149": {
+      "label": "investigate",
+      "memo": "가입 후 6일 만에 발생한 청구로 면책·대기기간 적용 여부를 추가 확인해야 합니다.",
+      "seconds": 2.48,
+      "first_seconds": 2.48,
+      "changes": 0,
+      "votes": null
+    },
+    "R150": {
+      "label": "investigate",
+      "memo": "동일한 D2740 도재관 크라운 청구가 1일 전에 유사 금액으로 지급되어 중복청구 여부와 치료 치아 확인이 필요합니다.",
+      "seconds": 3.35,
+      "first_seconds": 3.35,
+      "changes": 0,
+      "votes": null
+    },
+    "S001": {
+      "label": "investigate",
+      "memo": "청약자가 73세 고령이고 한도배수가 82배로 높아 고령·고배수 위험 유형이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 2.67,
+      "first_seconds": 2.67,
+      "changes": 0,
+      "votes": null
+    },
+    "S002": {
+      "label": "investigate",
+      "memo": "담보 5개, 한도배수 88배, 만기 180일의 조합은 다수 담보·고배수·초단기 만기 유형이 의심되어 추가 확인이 필요합니다.",
+      "seconds": 3.4,
+      "first_seconds": 3.4,
+      "changes": 0,
+      "votes": null
+    },
+    "S003": {
+      "label": "investigate",
+      "memo": "담보 3개에 한도배수 27배가 적용되고 만기가 180일로 짧아 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.74,
+      "first_seconds": 4.74,
+      "changes": 0,
+      "votes": null
+    },
+    "S004": {
+      "label": "investigate",
+      "memo": "청약자가 71세 고령이고 보장한도가 월보험료의 89배로 높아 고령·고배수 청약에 대한 추가 확인이 필요합니다.",
+      "seconds": 2.83,
+      "first_seconds": 2.83,
+      "changes": 0,
+      "votes": null
+    },
+    "S005": {
+      "label": "approve",
+      "memo": "과거 승인 청약과 보험료·한도·담보 수가 동일하고, 제시된 정보에서 재청약 조건 변경이나 고령·다수 담보·초단기 만기 등의 명확한 이상 신호가 없습니다.",
+      "seconds": 2.95,
+      "first_seconds": 2.95,
+      "changes": 0,
+      "votes": null
+    },
+    "S006": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 43세·담보 1개인 점 등 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.43,
+      "first_seconds": 3.43,
+      "changes": 0,
+      "votes": null
+    },
+    "S007": {
+      "label": "approve",
+      "memo": "한도배수 49배와 담보 5개이나 만기가 1095일로 초단기가 아니며, 고령이나 과거 거절 이력 등 명확한 이상 신호가 없어 승인합니다.",
+      "seconds": 4.93,
+      "first_seconds": 4.93,
+      "changes": 0,
+      "votes": null
+    },
+    "S008": {
+      "label": "approve",
+      "memo": "25세 청약자의 보장한도는 $960이고 만기는 730일이며 과거 청약 이력이 없어, 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 5.06,
+      "first_seconds": 5.06,
+      "changes": 0,
+      "votes": null
+    },
+    "S009": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 33세에 담보 3개·한도배수 48배·만기 1095일인 조건에서 추가 확인이 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.77,
+      "first_seconds": 3.77,
+      "changes": 0,
+      "votes": null
+    },
+    "S010": {
+      "label": "investigate",
+      "memo": "청약자가 71세 고령이고 한도배수가 85배로 높아 고령·고배수 위험이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 2.62,
+      "first_seconds": 2.62,
+      "changes": 0,
+      "votes": null
+    },
+    "S011": {
+      "label": "investigate",
+      "memo": "담보 4개와 한도배수 22배에 180일의 단기 만기 및 환급률 80%가 결합되어 다담보·고배수·단기 만기 구조에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.4,
+      "first_seconds": 4.4,
+      "changes": 0,
+      "votes": null
+    },
+    "S012": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 담보 2개, 51세, 한도배수 13배 등 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.27,
+      "first_seconds": 4.27,
+      "changes": 0,
+      "votes": null
+    },
+    "S013": {
+      "label": "approve",
+      "memo": "29세 청약자로 담보 2개, 한도배수 10배, 만기 730일이며 과거 청약이 없어 제시된 정보에서 명확한 이상 신호가 없습니다.",
+      "seconds": 2.59,
+      "first_seconds": 2.59,
+      "changes": 0,
+      "votes": null
+    },
+    "S014": {
+      "label": "investigate",
+      "memo": "7일 전 거절된 청약에서 월보험료는 유지한 채 보장한도를 $4300에서 $4200으로, 담보를 7개에서 2개로 변경해 재청약했으므로 거절 사유와 조건 변경 경위 확인이 필요합니다.",
+      "seconds": 2.81,
+      "first_seconds": 2.81,
+      "changes": 0,
+      "votes": null
+    },
+    "S015": {
+      "label": "investigate",
+      "memo": "담보 3개에 한도배수 43배, 만기 180일이 결합되어 다수 담보·고배수·초단기 만기 유형이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 3.7,
+      "first_seconds": 3.7,
+      "changes": 0,
+      "votes": null
+    },
+    "S016": {
+      "label": "investigate",
+      "memo": "담보 5개에 한도배수 27배가 적용되고 만기가 180일로 짧아 담보 다수·고배수·초단기 만기 조합이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 4.31,
+      "first_seconds": 4.31,
+      "changes": 0,
+      "votes": null
+    },
+    "S017": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 56세·한도배수 20배·담보 5개·만기 730일 등 제시된 조건에서 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.37,
+      "first_seconds": 3.37,
+      "changes": 0,
+      "votes": null
+    },
+    "S018": {
+      "label": "approve",
+      "memo": "35세 청약자로 담보가 1개이며 과거 청약 이력이 없고, 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.15,
+      "first_seconds": 4.15,
+      "changes": 0,
+      "votes": null
+    },
+    "S019": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고 고령·다수 담보·초단기 만기 등 명확한 이상 신호가 없어 추가 조사 없이 승인 가능합니다.",
+      "seconds": 3.9,
+      "first_seconds": 3.9,
+      "changes": 0,
+      "votes": null
+    },
+    "S020": {
+      "label": "investigate",
+      "memo": "담보 6개에 한도배수 69배가 적용되고 만기가 45일로 매우 짧으며 환급률이 100%여서 추가 확인이 필요합니다.",
+      "seconds": 3.13,
+      "first_seconds": 3.13,
+      "changes": 0,
+      "votes": null
+    },
+    "S021": {
+      "label": "investigate",
+      "memo": "담보 5개에 한도배수 106배가 적용되고 만기가 365일로 짧아 다수 담보·고배수·단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.47,
+      "first_seconds": 4.47,
+      "changes": 0,
+      "votes": null
+    },
+    "S022": {
+      "label": "investigate",
+      "memo": "청약자가 68세 고령이고 보장한도가 월보험료의 74배로 높아 고령·고배수 유형이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 3.14,
+      "first_seconds": 3.14,
+      "changes": 0,
+      "votes": null
+    },
+    "S023": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 31배의 고배수 보장과 180일의 단기 만기·환급 60% 조건이 결합되어 추가 확인이 필요합니다.",
+      "seconds": 3.64,
+      "first_seconds": 3.64,
+      "changes": 0,
+      "votes": null
+    },
+    "S024": {
+      "label": "investigate",
+      "memo": "1일 전 거절된 청약과 월보험료·보장한도는 동일하고 담보 수만 7개에서 1개로 변경한 재청약으로, 이전 거절 사유와 변경 조건의 적정성 확인이 필요합니다.",
+      "seconds": 3.22,
+      "first_seconds": 3.22,
+      "changes": 0,
+      "votes": null
+    },
+    "S025": {
+      "label": "approve",
+      "memo": "31세 청약자의 보장한도는 $810이고 만기는 1095일로, 과거 청약 이력이 없으며 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 5.29,
+      "first_seconds": 5.29,
+      "changes": 0,
+      "votes": null
+    },
+    "S026": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 51세·한도 14배·담보 5개·만기 730일의 조건에서 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.58,
+      "first_seconds": 3.58,
+      "changes": 0,
+      "votes": null
+    },
+    "S027": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 44세·담보 4개·한도배수 119배·만기 1095일이라는 정보만으로는 제시된 이상 유형을 의심할 명확한 신호가 없습니다.",
+      "seconds": 5.46,
+      "first_seconds": 5.46,
+      "changes": 0,
+      "votes": null
+    },
+    "S028": {
+      "label": "approve",
+      "memo": "과거 청약이 동일 조건으로 승인되었고, 제시된 연령·담보 수·한도배수·만기에서 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.42,
+      "first_seconds": 4.42,
+      "changes": 0,
+      "votes": null
+    },
+    "S029": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 22배가 적용되고 만기가 180일로 짧아 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.05,
+      "first_seconds": 4.05,
+      "changes": 0,
+      "votes": null
+    },
+    "S030": {
+      "label": "approve",
+      "memo": "담보 2개, 한도배수 24배, 만기 1095일 및 과거 청약 없음 등 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.75,
+      "first_seconds": 3.75,
+      "changes": 0,
+      "votes": null
+    },
+    "S031": {
+      "label": "approve",
+      "memo": "32세이며 과거 청약이 없고 만기가 730일로 초단기가 아니어서, 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.78,
+      "first_seconds": 4.78,
+      "changes": 0,
+      "votes": null
+    },
+    "S032": {
+      "label": "investigate",
+      "memo": "담보 5개에 한도배수 62배가 적용되고 만기 60일에 100% 환급하는 조건으로, 다수 담보·고배수·초단기 만기의 결합이 의심되어 추가 확인이 필요합니다.",
+      "seconds": 3.01,
+      "first_seconds": 3.01,
+      "changes": 0,
+      "votes": null
+    },
+    "S033": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 45세·담보 5개·한도배수 137배·만기 1095일이라는 정보만으로는 명확한 이상 징후가 확인되지 않습니다.",
+      "seconds": 4.08,
+      "first_seconds": 4.08,
+      "changes": 0,
+      "votes": null
+    },
+    "S034": {
+      "label": "investigate",
+      "memo": "71세 고령 청약자에게 한도배수 69배가 적용되고 담보 5개에 만기가 180일로 짧아 추가 확인이 필요합니다.",
+      "seconds": 2.71,
+      "first_seconds": 2.71,
+      "changes": 0,
+      "votes": null
+    },
+    "S035": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 제시된 연령·한도배수·담보 수·만기 정보에서 추가 확인이 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.57,
+      "first_seconds": 3.57,
+      "changes": 0,
+      "votes": null
+    },
+    "S036": {
+      "label": "investigate",
+      "memo": "10일 전 거절된 청약에서 월보험료는 유지한 채 보장한도와 담보 수만 변경해 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 2.69,
+      "first_seconds": 2.69,
+      "changes": 0,
+      "votes": null
+    },
+    "S037": {
+      "label": "approve",
+      "memo": "32세이고 과거 청약 이력이 없으며, 제시된 한도배수·담보 수·만기 조건에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 5.38,
+      "first_seconds": 5.38,
+      "changes": 0,
+      "votes": null
+    },
+    "S038": {
+      "label": "approve",
+      "memo": "과거 청약은 승인 이력이며, 현재 청약의 연령·한도배수·담보 수·만기 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.42,
+      "first_seconds": 4.42,
+      "changes": 0,
+      "votes": null
+    },
+    "S039": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 28세·담보 2개·만기 730일 등 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.41,
+      "first_seconds": 3.41,
+      "changes": 0,
+      "votes": null
+    },
+    "S040": {
+      "label": "approve",
+      "memo": "과거 청약이 없고, 28세·한도배수 18배·담보 5개·만기 365일이라는 정보에서 추가 확인이 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.81,
+      "first_seconds": 4.81,
+      "changes": 0,
+      "votes": null
+    },
+    "S041": {
+      "label": "investigate",
+      "memo": "청약자가 70세 고령이고 한도배수가 60배로 높아 고령·고배수 가입에 따른 위험을 추가 확인해야 합니다.",
+      "seconds": 3.27,
+      "first_seconds": 3.27,
+      "changes": 0,
+      "votes": null
+    },
+    "S042": {
+      "label": "investigate",
+      "memo": "담보 3개에 한도배수 29배가 적용되고 만기가 180일로 짧아 다수 담보·고배수·단기 만기의 결합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.81,
+      "first_seconds": 4.81,
+      "changes": 0,
+      "votes": null
+    },
+    "S043": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 133배가 적용되고 만기가 365일로 짧아 다수 담보·고배수·단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 3.42,
+      "first_seconds": 3.42,
+      "changes": 0,
+      "votes": null
+    },
+    "S044": {
+      "label": "investigate",
+      "memo": "청약자가 69세 고령이고 한도배수가 86배로 높아 고령·고배수 가입에 대한 추가 확인이 필요합니다.",
+      "seconds": 2.77,
+      "first_seconds": 2.77,
+      "changes": 0,
+      "votes": null
+    },
+    "S045": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 담보 2개, 한도배수 11배, 만기 365일 등 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.97,
+      "first_seconds": 3.97,
+      "changes": 0,
+      "votes": null
+    },
+    "S046": {
+      "label": "investigate",
+      "memo": "최근 5일 및 1일 전 거절된 청약과 월보험료가 같고 보장한도가 같거나 유사한 상태에서 담보만 7개에서 2개로 줄여 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 3.62,
+      "first_seconds": 3.62,
+      "changes": 0,
+      "votes": null
+    },
+    "S047": {
+      "label": "approve",
+      "memo": "39세 청약자로 담보 2개, 만기 1095일이며 과거 청약 이력이 없고, 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.61,
+      "first_seconds": 4.61,
+      "changes": 0,
+      "votes": null
+    },
+    "S048": {
+      "label": "investigate",
+      "memo": "청약자가 70세 고령이고 한도배수가 76배로 높아 고령·고배수 보장에 대한 추가 확인이 필요합니다.",
+      "seconds": 2.72,
+      "first_seconds": 2.72,
+      "changes": 0,
+      "votes": null
+    },
+    "S049": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 26세·담보 2개·만기 365일 조건에서 고령·다수 담보·초단기 만기 등의 이상 신호가 없어 추가 조사 없이 승인 가능합니다.",
+      "seconds": 5.19,
+      "first_seconds": 5.19,
+      "changes": 0,
+      "votes": null
+    },
+    "S050": {
+      "label": "approve",
+      "memo": "50세 청약자의 담보 1개·만기 730일 조건과 과거 청약이 없는 이력에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.6,
+      "first_seconds": 4.6,
+      "changes": 0,
+      "votes": null
+    },
+    "S051": {
+      "label": "investigate",
+      "memo": "담보 5개에 한도배수 61배가 적용되고 만기가 60일로 매우 짧으며 환급률이 100%여서 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.0,
+      "first_seconds": 4.0,
+      "changes": 0,
+      "votes": null
+    },
+    "S052": {
+      "label": "investigate",
+      "memo": "담보 3개에 한도배수 113배의 고배수 보장이 결합되어 있고 만기가 180일로 짧아 추가 확인이 필요합니다.",
+      "seconds": 5.18,
+      "first_seconds": 5.18,
+      "changes": 0,
+      "votes": null
+    },
+    "S053": {
+      "label": "investigate",
+      "memo": "담보 5개에 한도배수 58배가 적용되고 만기가 90일로 매우 짧으며 환급률이 100%여서 담보 다수·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 3.72,
+      "first_seconds": 3.72,
+      "changes": 0,
+      "votes": null
+    },
+    "S054": {
+      "label": "approve",
+      "memo": "29세 청약자로 담보가 1개이고 과거 청약이 없으며, 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.42,
+      "first_seconds": 3.42,
+      "changes": 0,
+      "votes": null
+    },
+    "S055": {
+      "label": "investigate",
+      "memo": "1일 전 거절된 청약에서 월보험료는 유지한 채 보장한도와 담보 수만 낮춰 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 3.44,
+      "first_seconds": 3.44,
+      "changes": 0,
+      "votes": null
+    },
+    "S056": {
+      "label": "approve",
+      "memo": "과거 청약이 승인되었고 보험료·보장한도·담보 수가 동일하며, 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.05,
+      "first_seconds": 4.05,
+      "changes": 0,
+      "votes": null
+    },
+    "S057": {
+      "label": "approve",
+      "memo": "과거 청약은 승인 이력이며, 28세·담보 3개·한도 40배·만기 730일 등 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.58,
+      "first_seconds": 4.58,
+      "changes": 0,
+      "votes": null
+    },
+    "S058": {
+      "label": "approve",
+      "memo": "37세 청약자로 담보 2개, 만기 1095일이며 과거 청약이 없어 제시된 정보상 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.74,
+      "first_seconds": 3.74,
+      "changes": 0,
+      "votes": null
+    },
+    "S059": {
+      "label": "investigate",
+      "memo": "74세 고령 청약자에게 한도배수 69배가 설정되어 있고 담보 4개와 만기 180일의 단기 조건이 결합되어 있어 추가 확인이 필요합니다.",
+      "seconds": 3.77,
+      "first_seconds": 3.77,
+      "changes": 0,
+      "votes": null
+    },
+    "S060": {
+      "label": "investigate",
+      "memo": "청약자가 69세 고령이고 보장한도가 월보험료의 63배로 높아 고령·고배수 유형이 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 3.05,
+      "first_seconds": 3.05,
+      "changes": 0,
+      "votes": null
+    },
+    "S061": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 61배가 적용되고 만기가 60일로 매우 짧으며 환급률이 100%여서 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 2.7,
+      "first_seconds": 2.7,
+      "changes": 0,
+      "votes": null
+    },
+    "S062": {
+      "label": "investigate",
+      "memo": "최근 9일 및 5일 전 청약이 거절된 뒤 월보험료는 유지하면서 담보 수와 보장한도를 변경해 재청약한 이력이 있어 추가 확인이 필요합니다.",
+      "seconds": 3.43,
+      "first_seconds": 3.43,
+      "changes": 0,
+      "votes": null
+    },
+    "S063": {
+      "label": "approve",
+      "memo": "39세 청약자의 한도 20배·담보 4개·만기 365일 조건과 과거 청약 없음 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.24,
+      "first_seconds": 4.24,
+      "changes": 0,
+      "votes": null
+    },
+    "S064": {
+      "label": "investigate",
+      "memo": "6일 전 동일 보험료와 보장한도로 담보 7개 청약이 거절된 뒤 담보 수만 2개로 줄여 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 3.46,
+      "first_seconds": 3.46,
+      "changes": 0,
+      "votes": null
+    },
+    "S065": {
+      "label": "approve",
+      "memo": "담보 2개, 한도배수 11배, 만기 730일이며 과거 청약 이력이 없어 제공된 정보상 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 2.88,
+      "first_seconds": 2.88,
+      "changes": 0,
+      "votes": null
+    },
+    "S066": {
+      "label": "approve",
+      "memo": "29세 청약자로 담보 2개, 한도배수 11배, 만기 365일이며 과거 청약이 없어 제시된 정보상 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.1,
+      "first_seconds": 4.1,
+      "changes": 0,
+      "votes": null
+    },
+    "S067": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 54세·담보 4개·한도 18배·만기 730일이라는 조건에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.03,
+      "first_seconds": 4.03,
+      "changes": 0,
+      "votes": null
+    },
+    "S068": {
+      "label": "approve",
+      "memo": "과거 청약이 없고 담보 2개·39세·만기 365일인 점을 고려할 때, 제시된 정보에서 추가 조사가 필요한 명확한 이상 신호는 확인되지 않습니다.",
+      "seconds": 4.55,
+      "first_seconds": 4.55,
+      "changes": 0,
+      "votes": null
+    },
+    "S069": {
+      "label": "approve",
+      "memo": "제시된 청약 조건과 과거 승인 이력에서 추가 확인이 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.65,
+      "first_seconds": 4.65,
+      "changes": 0,
+      "votes": null
+    },
+    "S070": {
+      "label": "approve",
+      "memo": "49세 청약자의 보장한도 $1000, 한도배수 25배, 담보 1개 및 만기 730일 조건과 과거 청약이 없는 이력에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.25,
+      "first_seconds": 4.25,
+      "changes": 0,
+      "votes": null
+    },
+    "S071": {
+      "label": "approve",
+      "memo": "담보 2개인 52세 청약자로 과거 청약도 승인되었으며, 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 4.18,
+      "first_seconds": 4.18,
+      "changes": 0,
+      "votes": null
+    },
+    "S072": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고 48세, 한도 30배, 담보 5개, 만기 1095일 등 제시된 조건에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.26,
+      "first_seconds": 4.26,
+      "changes": 0,
+      "votes": null
+    },
+    "S073": {
+      "label": "investigate",
+      "memo": "최근 5일 이내 두 차례 거절된 뒤 월보험료는 유지하고 보장한도와 담보 수만 변경해 재청약한 이력이 있어 거절 사유 및 변경 조건의 추가 확인이 필요합니다.",
+      "seconds": 3.49,
+      "first_seconds": 3.49,
+      "changes": 0,
+      "votes": null
+    },
+    "S074": {
+      "label": "approve",
+      "memo": "과거 청약은 승인 이력이며, 현재 사례에서 거절 후 재청약이나 고령·초단기 만기 등 명확한 이상 신호가 확인되지 않아 승인합니다.",
+      "seconds": 4.74,
+      "first_seconds": 4.74,
+      "changes": 0,
+      "votes": null
+    },
+    "S075": {
+      "label": "approve",
+      "memo": "48세 청약자의 담보 2개, 한도배수 36배, 만기 730일 및 과거 청약 없음 등의 정보에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.17,
+      "first_seconds": 4.17,
+      "changes": 0,
+      "votes": null
+    },
+    "S076": {
+      "label": "investigate",
+      "memo": "청약자가 71세 고령이고 한도배수가 27배로 높아 고령·고배수 가입 위험에 대한 추가 확인이 필요합니다.",
+      "seconds": 2.75,
+      "first_seconds": 2.75,
+      "changes": 0,
+      "votes": null
+    },
+    "S077": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 49세·한도 30배·담보 5개·만기 1095일 등 제시된 정보에서 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.34,
+      "first_seconds": 3.34,
+      "changes": 0,
+      "votes": null
+    },
+    "S078": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 142배가 적용되고 만기가 180일로 짧아 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 3.75,
+      "first_seconds": 3.75,
+      "changes": 0,
+      "votes": null
+    },
+    "S079": {
+      "label": "approve",
+      "memo": "과거 청약 이력이 없고, 50세·한도 29배·담보 5개·만기 365일의 조건에서 제시된 이상 유형을 의심할 명확한 신호가 없습니다.",
+      "seconds": 4.9,
+      "first_seconds": 4.9,
+      "changes": 0,
+      "votes": null
+    },
+    "S080": {
+      "label": "approve",
+      "memo": "과거 청약이 없으며, 제시된 연령·한도배수·담보 수·만기 정보에서 추가 확인이 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 7.75,
+      "first_seconds": 7.75,
+      "changes": 0,
+      "votes": null
+    },
+    "S081": {
+      "label": "investigate",
+      "memo": "담보 3개에 한도배수 123배가 적용되고 만기가 180일로 짧아 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.63,
+      "first_seconds": 4.63,
+      "changes": 0,
+      "votes": null
+    },
+    "S082": {
+      "label": "approve",
+      "memo": "46세, 담보 2개, 한도배수 11배, 만기 730일이며 과거 청약이 없어 사례 정보상 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.61,
+      "first_seconds": 3.61,
+      "changes": 0,
+      "votes": null
+    },
+    "S083": {
+      "label": "investigate",
+      "memo": "담보 4개에 한도배수 73배가 적용되고 만기가 45일로 매우 짧으며 환급률도 90%여서 다수 담보·고배수·초단기 만기 조합에 대한 추가 확인이 필요합니다.",
+      "seconds": 3.32,
+      "first_seconds": 3.32,
+      "changes": 0,
+      "votes": null
+    },
+    "S084": {
+      "label": "approve",
+      "memo": "42세에 담보 3개·한도배수 13배·만기 365일인 조건과 과거 청약이 없는 이력에서 추가 조사가 필요한 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 4.0,
+      "first_seconds": 4.0,
+      "changes": 0,
+      "votes": null
+    },
+    "S085": {
+      "label": "approve",
+      "memo": "제시된 연령, 한도배수, 담보 수, 만기 및 과거 청약 이력에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.68,
+      "first_seconds": 3.68,
+      "changes": 0,
+      "votes": null
+    },
+    "S086": {
+      "label": "investigate",
+      "memo": "2일 전 거절된 청약과 월보험료·보장한도가 같고 담보 수만 6개에서 5개로 변경되어, 거절 후 조건을 바꾼 재청약인지 추가 확인이 필요합니다.",
+      "seconds": 3.09,
+      "first_seconds": 3.09,
+      "changes": 0,
+      "votes": null
+    },
+    "S087": {
+      "label": "investigate",
+      "memo": "청약자가 68세 고령이고 보장한도가 월보험료의 84배로 높아 고령·고배수 가입 위험에 대한 추가 확인이 필요합니다.",
+      "seconds": 3.45,
+      "first_seconds": 3.45,
+      "changes": 0,
+      "votes": null
+    },
+    "S088": {
+      "label": "investigate",
+      "memo": "최근 9일 전과 3일 전 거절된 청약 이후 동일한 월보험료로 담보 수와 보장한도만 조정해 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 3.64,
+      "first_seconds": 3.64,
+      "changes": 0,
+      "votes": null
+    },
+    "S089": {
+      "label": "approve",
+      "memo": "담보 2개, 한도 36배, 만기 1095일이며 과거 청약이 없어 제시된 정보에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.34,
+      "first_seconds": 3.34,
+      "changes": 0,
+      "votes": null
+    },
+    "S090": {
+      "label": "investigate",
+      "memo": "3일 전 거절된 청약과 월보험료는 같으나 보장한도와 담보 수만 낮춰 재청약한 정황이 있어 추가 확인이 필요합니다.",
+      "seconds": 2.79,
+      "first_seconds": 2.79,
+      "changes": 0,
+      "votes": null
+    },
+    "RX001": {
+      "label": "investigate",
+      "memo": "9일 전 동일한 14번 치아에 동일한 D2150 아말감 2면 충전 청구가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.81,
+      "first_seconds": 2.81,
+      "changes": 0,
+      "votes": null
+    },
+    "RX002": {
+      "label": "investigate",
+      "memo": "과거 지급 청구에서 전치 근관치료 코드 D3310이 소구치인 44번 치아에 적용되어 코드와 치료 부위의 불일치가 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 3.77,
+      "first_seconds": 3.77,
+      "changes": 0,
+      "votes": null
+    },
+    "RX003": {
+      "label": "investigate",
+      "memo": "64일 전 동일한 47번 치아의 단순 발치 청구가 지급되었는데 해당 치아에 크라운 치료가 청구되어 치아이력과 치료 내용의 정합성 확인이 필요합니다.",
+      "seconds": 2.94,
+      "first_seconds": 2.94,
+      "changes": 0,
+      "votes": null
+    },
+    "RX004": {
+      "label": "investigate",
+      "memo": "308일 전 동일한 24번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부와 재수술 사유를 확인해야 합니다.",
+      "seconds": 3.13,
+      "first_seconds": 3.13,
+      "changes": 0,
+      "votes": null
+    },
+    "RX005": {
+      "label": "approve",
+      "memo": "치료코드와 세 면 충전 설명이 일치하고, 가입경과 및 청구액·보장한도와 과거청구 내역에서 추가 확인이 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 3.59,
+      "first_seconds": 3.59,
+      "changes": 0,
+      "votes": null
+    },
+    "RX006": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치 치주 치료 코드인데 치료 항목에는 4치 이상으로 기재되어 있어 실제 치료 치아 수와 코드의 적정성 확인이 필요합니다.",
+      "seconds": 5.28,
+      "first_seconds": 5.28,
+      "changes": 0,
+      "votes": null
+    },
+    "RX007": {
+      "label": "investigate",
+      "memo": "97일 전 완전 매복 발치로 보험금이 지급된 동일한 47번 치아에 크라운 치료가 청구되어 치아번호와 치료 이력의 확인이 필요합니다.",
+      "seconds": 3.81,
+      "first_seconds": 3.81,
+      "changes": 0,
+      "votes": null
+    },
+    "RX008": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 과거 청구와 치료 치아가 다르며, 청구액과 가입경과에서도 뚜렷한 이상 신호가 없습니다.",
+      "seconds": 2.97,
+      "first_seconds": 2.97,
+      "changes": 0,
+      "votes": null
+    },
+    "RX009": {
+      "label": "investigate",
+      "memo": "청구된 D2160은 3면 아말감 충전이나 치료설명에는 한 면 충전으로 기재되어 있어 코드와 실제 치료 범위의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.36,
+      "first_seconds": 3.36,
+      "changes": 0,
+      "votes": null
+    },
+    "RX010": {
+      "label": "investigate",
+      "memo": "치료 치아는 17번으로 기재되어 있으나 설명에는 사랑니 발치라고 되어 있어 치아번호와 실제 치료 부위의 일치 여부를 확인해야 합니다.",
+      "seconds": 4.95,
+      "first_seconds": 4.95,
+      "changes": 0,
+      "votes": null
+    },
+    "RX011": {
+      "label": "approve",
+      "memo": "동일 치아의 발치 109일 후 임플란트 수술은 치료 이력상 자연스럽고 코드와 설명이 일치하며, 청구액이 보장한도 이내이고 가입 후 822일이 경과하여 명확한 이상 신호가 없습니다.",
+      "seconds": 3.93,
+      "first_seconds": 3.93,
+      "changes": 0,
+      "votes": null
+    },
+    "RX012": {
+      "label": "investigate",
+      "memo": "과거 지급 청구에서 대구치 근관치료 코드 D3330이 아래 왼쪽 앞니(32번)에 적용되어 치료코드와 치아 위치의 불일치에 대한 추가 확인이 필요합니다.",
+      "seconds": 4.83,
+      "first_seconds": 4.83,
+      "changes": 0,
+      "votes": null
+    },
+    "RX013": {
+      "label": "investigate",
+      "memo": "3일 전 동일 치아(27번)에 동일 치료코드 D2160으로 $245가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.94,
+      "first_seconds": 2.94,
+      "changes": 0,
+      "votes": null
+    },
+    "RX014": {
+      "label": "approve",
+      "memo": "45번 치아의 발치 후 135일이 지나 시행한 임플란트 식립으로 치료코드와 설명이 일치하며, 청구액이 보장한도 이내이고 중복청구나 대기기간 위반을 의심할 명확한 신호가 없습니다.",
+      "seconds": 3.94,
+      "first_seconds": 3.94,
+      "changes": 0,
+      "votes": null
+    },
+    "RX015": {
+      "label": "investigate",
+      "memo": "116일 전 동일한 44번 치아에 대한 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.32,
+      "first_seconds": 2.32,
+      "changes": 0,
+      "votes": null
+    },
+    "RX016": {
+      "label": "approve",
+      "memo": "동일 치아의 242일 전 발치 후 임플란트 식립은 자연스러운 치료 경과이며, 치료코드와 설명이 일치하고 청구액 및 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.15,
+      "first_seconds": 3.15,
+      "changes": 0,
+      "votes": null
+    },
+    "RX017": {
+      "label": "approve",
+      "memo": "36번 치아 발치 후 241일이 지나 시행한 임플란트 식립으로 치료코드와 설명이 일치하며, 청구액·가입경과·과거청구에서 명확한 이상 신호가 없습니다.",
+      "seconds": 3.69,
+      "first_seconds": 3.69,
+      "changes": 0,
+      "votes": null
+    },
+    "RX018": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치 대상 치주 치료 코드인데 치료 항목에는 4치 이상으로 기재되어 있어 실제 치료 치아 수와 코드의 일치 여부를 확인해야 합니다.",
+      "seconds": 4.7,
+      "first_seconds": 4.7,
+      "changes": 0,
+      "votes": null
+    },
+    "RX019": {
+      "label": "investigate",
+      "memo": "청구코드 D7240은 완전 매복 발치이나 치료설명에는 45번 치아의 단순 발치로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 4.57,
+      "first_seconds": 4.57,
+      "changes": 0,
+      "votes": null
+    },
+    "RX020": {
+      "label": "approve",
+      "memo": "치료코드와 임플란트 식립 설명이 일치하고 106일 전 동일 치아 발치 후 임플란트 치료는 자연스러운 순서이며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.9,
+      "first_seconds": 3.9,
+      "changes": 0,
+      "votes": null
+    },
+    "RX021": {
+      "label": "approve",
+      "memo": "15번 치아 발치 후 268일이 지나 시행한 임플란트 식립으로 치료코드와 설명이 일치하며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.76,
+      "first_seconds": 3.76,
+      "changes": 0,
+      "votes": null
+    },
+    "RX022": {
+      "label": "investigate",
+      "memo": "3일 전 동일한 26번 치아의 D3330 근관치료 청구가 이미 지급되어 이번 청구의 중복 여부를 추가 확인해야 합니다.",
+      "seconds": 3.33,
+      "first_seconds": 3.33,
+      "changes": 0,
+      "votes": null
+    },
+    "RX023": {
+      "label": "investigate",
+      "memo": "치료 항목은 4치 이상 치주 소파술로 기재되어 있으나 치료설명은 15번 치아의 한쪽 잇몸 치료만 명시해 실제 치료 범위와 청구 코드의 적합성을 확인해야 합니다.",
+      "seconds": 6.18,
+      "first_seconds": 6.18,
+      "changes": 0,
+      "votes": null
+    },
+    "RX024": {
+      "label": "approve",
+      "memo": "치료코드와 크라운 치료설명이 부합하고 과거 청구와 치료 치아가 다르며, 가입경과와 청구액에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.83,
+      "first_seconds": 3.83,
+      "changes": 0,
+      "votes": null
+    },
+    "RX025": {
+      "label": "approve",
+      "memo": "치료코드와 3면 충전 설명이 일치하고, 제시된 정보에서 중복·분할청구나 대기기간 위반 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.02,
+      "first_seconds": 3.02,
+      "changes": 0,
+      "votes": null
+    },
+    "RX026": {
+      "label": "investigate",
+      "memo": "치료 항목은 4치 이상 치주 소파술로 기재되어 있으나 치료설명에는 34번 치아 하나만 명시되어 있어 치료 범위와 청구 항목의 일치 여부를 확인해야 합니다.",
+      "seconds": 5.17,
+      "first_seconds": 5.17,
+      "changes": 0,
+      "votes": null
+    },
+    "RX027": {
+      "label": "approve",
+      "memo": "치료코드와 도재 크라운 설명이 일치하고 과거 청구와 치료 치아가 달라 중복청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.08,
+      "first_seconds": 3.08,
+      "changes": 0,
+      "votes": null
+    },
+    "RX028": {
+      "label": "investigate",
+      "memo": "3일 전 동일한 14번 치아에 동일 코드 D2160으로 지급된 청구가 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.91,
+      "first_seconds": 2.91,
+      "changes": 0,
+      "votes": null
+    },
+    "RX029": {
+      "label": "investigate",
+      "memo": "82일 전 완전 매복 발치로 지급된 동일 치아(44번)에 크라운 치료를 청구하여 치아이력과 현재 치료의 정합성 확인이 필요합니다.",
+      "seconds": 3.03,
+      "first_seconds": 3.03,
+      "changes": 0,
+      "votes": null
+    },
+    "RX030": {
+      "label": "investigate",
+      "memo": "치료코드 D2160은 3면 아말감 충전인데 치료설명에는 한 면 충전으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.01,
+      "first_seconds": 3.01,
+      "changes": 0,
+      "votes": null
+    },
+    "RX031": {
+      "label": "approve",
+      "memo": "치료코드와 2면 충전 설명이 일치하고 과거 청구와 치료 치아가 다르며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.51,
+      "first_seconds": 3.51,
+      "changes": 0,
+      "votes": null
+    },
+    "RX032": {
+      "label": "investigate",
+      "memo": "D4342는 1~3치 대상 코드인데 치료명이 '4치+'로 기재되어 있고 설명에는 25번 치아만 특정되어 있어 실제 치료 범위와 코드의 적정성을 확인해야 합니다.",
+      "seconds": 6.45,
+      "first_seconds": 6.45,
+      "changes": 0,
+      "votes": null
+    },
+    "RX033": {
+      "label": "approve",
+      "memo": "치료코드와 3면 충전 설명이 일치하고 과거 청구와 치료 치아가 다르며, 가입경과와 청구액에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.87,
+      "first_seconds": 3.87,
+      "changes": 0,
+      "votes": null
+    },
+    "RX034": {
+      "label": "investigate",
+      "memo": "153일 전 동일한 36번 치아에 대한 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.78,
+      "first_seconds": 2.78,
+      "changes": 0,
+      "votes": null
+    },
+    "RX035": {
+      "label": "approve",
+      "memo": "치료코드와 두 면 충전 설명이 일치하고 과거 청구와 치료 치아가 다르며, 제시된 정보에서 명확한 이상 신호가 확인되지 않습니다.",
+      "seconds": 3.32,
+      "first_seconds": 3.32,
+      "changes": 0,
+      "votes": null
+    },
+    "RX036": {
+      "label": "approve",
+      "memo": "치료코드와 3면 충전 설명이 일치하고 과거 청구는 다른 치아에 대한 치료이며, 제시된 정보에 명확한 이상 신호가 없습니다.",
+      "seconds": 3.05,
+      "first_seconds": 3.05,
+      "changes": 0,
+      "votes": null
+    },
+    "RX037": {
+      "label": "investigate",
+      "memo": "6일 전 동일한 37번 치아의 D2750 크라운 치료로 $645가 이미 지급되어 이번 $654 청구는 중복청구가 의심됩니다.",
+      "seconds": 2.66,
+      "first_seconds": 2.66,
+      "changes": 0,
+      "votes": null
+    },
+    "RX038": {
+      "label": "investigate",
+      "memo": "12일 전 동일한 16번 치아의 D3330 근관치료 청구가 이미 지급되어 중복청구가 의심되므로 추가 확인이 필요합니다.",
+      "seconds": 4.26,
+      "first_seconds": 4.26,
+      "changes": 0,
+      "votes": null
+    },
+    "RX039": {
+      "label": "investigate",
+      "memo": "39일 전 발치로 지급된 동일 치아(37번)에 도재관 크라운을 청구하여 치아이력과 현재 치료의 정합성 확인이 필요합니다.",
+      "seconds": 4.21,
+      "first_seconds": 4.21,
+      "changes": 0,
+      "votes": null
+    },
+    "RX040": {
+      "label": "investigate",
+      "memo": "6일 전 동일한 37번 치아의 D2160 아말감 충전(3면) 청구가 이미 지급되어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 3.06,
+      "first_seconds": 3.06,
+      "changes": 0,
+      "votes": null
+    },
+    "RX041": {
+      "label": "investigate",
+      "memo": "160일 전 동일한 17번 치아의 발치 청구가 지급된 이력이 있어 현재 해당 치아의 크라운 치료 가능 여부와 치아번호 및 치료기록 확인이 필요합니다.",
+      "seconds": 3.38,
+      "first_seconds": 3.38,
+      "changes": 0,
+      "votes": null
+    },
+    "RX042": {
+      "label": "investigate",
+      "memo": "276일 전 동일한 24번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부를 추가 확인해야 합니다.",
+      "seconds": 2.98,
+      "first_seconds": 2.98,
+      "changes": 0,
+      "votes": null
+    },
+    "RX043": {
+      "label": "investigate",
+      "memo": "치료코드 D2160은 3면 아말감 충전이나 치료설명에는 한 면 충전으로 기재되어 있어 코드와 실제 치료 범위의 일치 여부를 확인해야 합니다.",
+      "seconds": 2.8,
+      "first_seconds": 2.8,
+      "changes": 0,
+      "votes": null
+    },
+    "RX044": {
+      "label": "investigate",
+      "memo": "180일 전 단순 발치로 지급된 동일 치아(35번)에 도재관 크라운을 청구하여 치아이력과 현재 치료의 정합성 확인이 필요합니다.",
+      "seconds": 3.3,
+      "first_seconds": 3.3,
+      "changes": 0,
+      "votes": null
+    },
+    "RX045": {
+      "label": "investigate",
+      "memo": "39일 전 완전 매복 발치로 보험금이 지급된 동일 치아(37번)에 크라운 치료가 청구되어 치아이력과 치료 내용의 정합성을 추가 확인해야 합니다.",
+      "seconds": 3.36,
+      "first_seconds": 3.36,
+      "changes": 0,
+      "votes": null
+    },
+    "RX046": {
+      "label": "investigate",
+      "memo": "치료 부위는 34번 작은어금니로 기재되어 있으나 설명에는 완전 매복 사랑니 발치라고 되어 있어 실제 치료 치아와 청구코드의 적정성 확인이 필요합니다.",
+      "seconds": 4.39,
+      "first_seconds": 4.39,
+      "changes": 0,
+      "votes": null
+    },
+    "RX047": {
+      "label": "investigate",
+      "memo": "285일 전 동일한 35번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부와 재수술 사유를 확인해야 합니다.",
+      "seconds": 2.9,
+      "first_seconds": 2.9,
+      "changes": 0,
+      "votes": null
+    },
+    "RX048": {
+      "label": "investigate",
+      "memo": "2일 전 동일한 47번 치아의 D3330 근관치료 청구가 이미 지급되어 중복청구 가능성에 대한 확인이 필요합니다.",
+      "seconds": 3.13,
+      "first_seconds": 3.13,
+      "changes": 0,
+      "votes": null
+    },
+    "RX049": {
+      "label": "approve",
+      "memo": "과거 청구와 치료 치아가 다르고 치료코드와 설명이 일치하며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 4.64,
+      "first_seconds": 4.64,
+      "changes": 0,
+      "votes": null
+    },
+    "RX050": {
+      "label": "investigate",
+      "memo": "24번 작은어금니에 대구치 근관치료 코드 D3330이 적용되어 코드와 치아 위치가 불일치하고, 12일 전 동일 치아·동일 코드로 지급된 이력이 있어 중복청구 여부 확인이 필요합니다.",
+      "seconds": 3.56,
+      "first_seconds": 3.56,
+      "changes": 0,
+      "votes": null
+    },
+    "RX051": {
+      "label": "investigate",
+      "memo": "치료설명에 기재된 47번은 제2대구치이나 사랑니 발치로 설명되어 있어 실제 치료 치아와 청구 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.43,
+      "first_seconds": 3.43,
+      "changes": 0,
+      "votes": null
+    },
+    "RX052": {
+      "label": "investigate",
+      "memo": "치료코드 D2160은 3면 아말감 충전이나 치료설명에는 한 면 충전으로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.07,
+      "first_seconds": 3.07,
+      "changes": 0,
+      "votes": null
+    },
+    "RX053": {
+      "label": "investigate",
+      "memo": "240일 전 동일한 27번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부와 재수술 사유를 확인해야 합니다.",
+      "seconds": 2.92,
+      "first_seconds": 2.92,
+      "changes": 0,
+      "votes": null
+    },
+    "RX054": {
+      "label": "investigate",
+      "memo": "124일 전 완전 매복 발치로 지급된 동일 치아(24번)에 크라운 치료가 청구되어 치아번호와 치료 이력의 정합성을 추가 확인해야 합니다.",
+      "seconds": 2.72,
+      "first_seconds": 2.72,
+      "changes": 0,
+      "votes": null
+    },
+    "RX055": {
+      "label": "investigate",
+      "memo": "과거 청구에서 아래 오른쪽 앞니인 42번 치아에 대구치 근관치료 코드 D3330이 적용되어 치료코드와 치아 위치의 불일치에 대한 확인이 필요합니다.",
+      "seconds": 6.87,
+      "first_seconds": 6.87,
+      "changes": 0,
+      "votes": null
+    },
+    "RX056": {
+      "label": "investigate",
+      "memo": "172일 전 동일한 15번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부와 재수술 사유 확인이 필요합니다.",
+      "seconds": 2.59,
+      "first_seconds": 2.59,
+      "changes": 0,
+      "votes": null
+    },
+    "RX057": {
+      "label": "investigate",
+      "memo": "157일 전 단순 발치 청구가 지급된 동일 치아(44번)에 크라운 치료가 청구되어 치아이력과 현재 치료의 정합성을 추가 확인해야 합니다.",
+      "seconds": 3.66,
+      "first_seconds": 3.66,
+      "changes": 0,
+      "votes": null
+    },
+    "RX058": {
+      "label": "approve",
+      "memo": "치료코드와 세 면 충전 설명이 일치하며, 청구액·가입경과·과거청구에서 추가 조사가 필요한 명확한 이상 신호가 없습니다.",
+      "seconds": 2.88,
+      "first_seconds": 2.88,
+      "changes": 0,
+      "votes": null
+    },
+    "RX059": {
+      "label": "investigate",
+      "memo": "청구 코드 D2160은 3면 아말감 충전이나 치료설명에는 한 면 충전으로 기재되어 있어 코드와 실제 치료내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 3.09,
+      "first_seconds": 3.09,
+      "changes": 0,
+      "votes": null
+    },
+    "RX060": {
+      "label": "approve",
+      "memo": "16번 치아 발치 115일 후 임플란트 식립 청구로 치료코드와 설명이 일치하고, 보장한도 및 가입경과상 명확한 이상 신호가 없습니다.",
+      "seconds": 4.02,
+      "first_seconds": 4.02,
+      "changes": 0,
+      "votes": null
+    },
+    "RX061": {
+      "label": "investigate",
+      "memo": "272일 전 동일한 26번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 또는 재수술 여부를 확인해야 합니다.",
+      "seconds": 3.11,
+      "first_seconds": 3.11,
+      "changes": 0,
+      "votes": null
+    },
+    "RX062": {
+      "label": "investigate",
+      "memo": "치료설명의 46번 치아는 사랑니가 아닌 제1대구치이므로 매복 사랑니 수술 발치라는 설명과 치아 번호가 불일치하여 실제 치료 치아와 D7240 코드의 적정성을 확인해야 합니다.",
+      "seconds": 3.24,
+      "first_seconds": 3.24,
+      "changes": 0,
+      "votes": null
+    },
+    "RX063": {
+      "label": "approve",
+      "memo": "치료코드와 세 면 충전 설명이 일치하고 과거 청구와 치료 치아가 달라 중복청구 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.1,
+      "first_seconds": 3.1,
+      "changes": 0,
+      "votes": null
+    },
+    "RX064": {
+      "label": "approve",
+      "memo": "현재 청구는 과거 청구와 치료 치아가 다르고 치료코드와 설명이 일치하며, 제시된 정보에 명확한 이상 신호가 없습니다.",
+      "seconds": 3.14,
+      "first_seconds": 3.14,
+      "changes": 0,
+      "votes": null
+    },
+    "RX065": {
+      "label": "approve",
+      "memo": "치료코드와 3면 충전 설명이 일치하고 가입경과 및 청구액에 이상이 없으며, 과거 청구도 다른 치아의 별도 치료로 중복 등 명확한 이상 신호가 없습니다.",
+      "seconds": 3.17,
+      "first_seconds": 3.17,
+      "changes": 0,
+      "votes": null
+    },
+    "RX066": {
+      "label": "investigate",
+      "memo": "187일 전 동일한 35번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부를 확인해야 합니다.",
+      "seconds": 2.89,
+      "first_seconds": 2.89,
+      "changes": 0,
+      "votes": null
+    },
+    "RX067": {
+      "label": "investigate",
+      "memo": "청구 코드 D7240은 완전 매복 발치이나 치료설명에는 34번 치아의 단순 발치로 기재되어 있어 코드와 실제 치료 내용의 일치 여부를 확인해야 합니다.",
+      "seconds": 5.11,
+      "first_seconds": 5.11,
+      "changes": 0,
+      "votes": null
+    },
+    "RX068": {
+      "label": "investigate",
+      "memo": "187일 전 완전 매복 발치로 보험금이 지급된 동일 치아(35번)에 도재관 크라운 치료가 청구되어 치아이력과 치료 내용의 일치 여부를 추가 확인해야 합니다.",
+      "seconds": 2.86,
+      "first_seconds": 2.86,
+      "changes": 0,
+      "votes": null
+    },
+    "RX069": {
+      "label": "investigate",
+      "memo": "279일 전 동일한 37번 치아의 D6010 임플란트 수술 청구가 지급된 이력이 있어 중복청구 여부와 재수술 사유를 확인해야 합니다.",
+      "seconds": 4.3,
+      "first_seconds": 4.3,
+      "changes": 0,
+      "votes": null
+    },
+    "RX070": {
+      "label": "approve",
+      "memo": "35번 치아 발치 후 108일이 지나 시행한 임플란트 수술로 치료코드와 설명이 일치하고, 청구액이 보장한도 이내이며 명확한 이상 신호가 없습니다.",
+      "seconds": 3.95,
+      "first_seconds": 3.95,
+      "changes": 0,
+      "votes": null
+    },
+    "RX071": {
+      "label": "approve",
+      "memo": "47번 치아의 발치 후 임플란트 식립이라는 치료 이력이 자연스럽고 코드와 설명이 일치하며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 3.07,
+      "first_seconds": 3.07,
+      "changes": 0,
+      "votes": null
+    },
+    "RX072": {
+      "label": "approve",
+      "memo": "치료코드와 임플란트 수술 설명이 일치하고 동일 치아의 292일 전 발치 후 임플란트 식립 이력이 자연스러우며, 청구액과 가입경과에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 4.29,
+      "first_seconds": 4.29,
+      "changes": 0,
+      "votes": null
+    },
+    "RX073": {
+      "label": "approve",
+      "memo": "치료코드와 설명이 일치하고 과거 청구와 치료 치아가 다르며, 가입경과 및 청구금액에서도 명확한 이상 신호가 없습니다.",
+      "seconds": 2.34,
+      "first_seconds": 2.34,
+      "changes": 0,
+      "votes": null
+    },
+    "RX074": {
+      "label": "investigate",
+      "memo": "동일한 46번 치아에 대한 D2740 도재관 크라운 청구가 5일 전에 이미 지급되어 중복청구가 의심됩니다.",
+      "seconds": 2.77,
+      "first_seconds": 2.77,
+      "changes": 0,
+      "votes": null
+    }
+  },
+  "authored": []
+}
