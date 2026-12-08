@@ -1,4 +1,12 @@
 {
+  "input_provenance": {
+    "archived_sheet_id_windows": "ba8fa95bcf83",
+    "archived_sheet_id_git_lf": "7c48a7ac9285",
+    "joined_case_count": 314,
+    "primary_export_sheet_id": "aa25553d314f",
+    "primary_export_matches_archived_sheet_id": false,
+    "auxiliary_export_sheet_id": "ba8fa95bcf83"
+  },
   "metrics": {
     "primary": {
       "legacy_rules": {
@@ -720,6 +728,57 @@
         0.01603207762937767
       ],
       "exact_mcnemar_p": 0.361594608053565
+    }
+  },
+  "subtype_rule_sensitivity": {
+    "primary": {
+      "n": 294,
+      "tp": 148,
+      "tn": 141,
+      "fp": 0,
+      "fn": 5,
+      "correct": 289,
+      "review_count": 148,
+      "accuracy": 0.9829931972789115,
+      "recall": 0.9673202614379085,
+      "specificity": 1.0
+    },
+    "x3": {
+      "n": 12,
+      "tp": 7,
+      "tn": 0,
+      "fp": 0,
+      "fn": 5,
+      "correct": 7,
+      "review_count": 7,
+      "accuracy": 0.5833333333333334,
+      "recall": 0.5833333333333334,
+      "specificity": null
+    },
+    "normal_complex": {
+      "n": 32,
+      "tp": 0,
+      "tn": 32,
+      "fp": 0,
+      "fn": 0,
+      "correct": 32,
+      "review_count": 0,
+      "accuracy": 1.0,
+      "recall": null,
+      "specificity": 1.0
+    },
+    "cascade_model_review_count": 37,
+    "cascade": {
+      "n": 294,
+      "tp": 153,
+      "tn": 123,
+      "fp": 18,
+      "fn": 0,
+      "correct": 276,
+      "review_count": 171,
+      "accuracy": 0.9387755102040817,
+      "recall": 1.0,
+      "specificity": 0.8723404255319149
     }
   },
   "context": {

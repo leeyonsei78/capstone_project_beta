@@ -44,10 +44,18 @@ def framework():
 def errors():
     path = HERE.parent / "eval" / "review" / "results" / "v9_reanalysis.json"
     result = json.loads(path.read_text(encoding="utf-8"))
-    names = ["Legacy R0", "Structured R1", "Lexicon R2", "Blind LLM", "R2 + targeted LLM"]
-    rows = list(result["metrics"]["primary"].values()) + [result["exploratory_cascade"]["metrics"]]
+    primary = result["metrics"]["primary"]
+    arms = [
+        ("Legacy R0", primary["legacy_rules"]),
+        ("Structured R1", primary["structured_rules"]),
+        ("Lexicon R2", primary["structured_text_rules"]),
+        ("R2 + subtype cues", result["subtype_rule_sensitivity"]["primary"]),
+        ("Blind LLM", primary["gpt5_5_blind"]),
+        ("Targeted replay", result["exploratory_cascade"]["metrics"]),
+    ]
+    names, rows = zip(*arms)
     y = list(range(len(names)))
-    fig, ax = plt.subplots(figsize=(10.1, 4.1))
+    fig, ax = plt.subplots(figsize=(10.1, 4.5))
     fig.subplots_adjust(left=0.25, right=0.96, top=0.96, bottom=0.25)
     for key, offset, shade, hatch, label in [
         ("fn", -0.17, "#86AEC7", "////", "Missed referrals (of 153)"),

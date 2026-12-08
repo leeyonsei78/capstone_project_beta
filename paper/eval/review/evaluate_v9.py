@@ -2,10 +2,11 @@
 
 No model calls and no mutation of the archived inputs. The expanded
 comparators are retrospective engineering probes, not a validated insurer
-policy. Rule functions receive neither the synthetic labels nor the case kind.
+policy. Predictions ignore case IDs, synthetic labels and generation kinds.
 """
 
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -19,6 +20,11 @@ from rules_baseline import detectors
 
 RATER_DIR = archive.CASES / "rater_results"
 PRIMARY_NAME = "gpt5_5_blind"
+BLIND_SHEETS = (
+    "review_claims_blind.csv",
+    "review_claims_complex_blind.csv",
+    "review_apps_blind.csv",
+)
 EXTRACTION_CODES = {"D7140", "D7210", "D7240"}
 CROWN_CODES = {"D2740", "D2750"}
 TREATMENT_FAMILY = {
@@ -30,6 +36,12 @@ TREATMENT_FAMILY = {
     "D7140": "extraction", "D7210": "extraction", "D7240": "extraction",
     "D8080": "orthodontic", "D9110": "emergency", "D9930": "occlusion",
     "D9940": "guard",
+}
+# A separate sensitivity probe, not part of R2: use only explicit detail
+# visible in the claim description and the benchmark's mock code meanings.
+SUBTYPE_CONFLICTS = {
+    "D2160": r"(?:한|두)\s*면\s*충전",
+    "D7240": r"단순\s*발치|간단히\s*뽑",
 }
 FAMILY_CUES = {
     "exam": "검진|상담",
@@ -91,6 +103,14 @@ def treatment_family_conflict(code, description):
     return expected is not None and len(matches) == 1 and expected not in matches
 
 
+def explicit_subtype_conflict(case):
+    if case["type"] != "claim":
+        return False
+    claim = case["claim"]
+    pattern = SUBTYPE_CONFLICTS.get(claim["treatment_code"])
+    return pattern is not None and re.search(pattern, claim["description"]) is not None
+
+
 def expanded_prediction(case, limits, use_text):
     if case["type"] == "application":
         flags = application_flags(case["applicant"], case["history"])
@@ -139,8 +159,25 @@ def paired(cases, left, right):
 
 def match_saved_export(path, keys):
     raw = archive.load_from(path)
-    labels = raw.get("labels", {}) | raw.get("complex_labels", {})
-    return {keys[blind_id]: result["label"] for blind_id, result in labels.items()}
+    labels = raw.get("labels", {})
+    complex_labels = raw.get("complex_labels", {})
+    if set(labels) & set(complex_labels):
+        raise ValueError(f"Repeated blind ID in {path.name}.")
+    labels = labels | complex_labels
+    if set(labels) != set(keys):
+        raise ValueError(f"Blind IDs in {path.name} do not match the frozen mapping.")
+    return raw["dataset_id"], {keys[blind_id]: result["label"] for blind_id, result in labels.items()}
+
+
+def blind_sheet_fingerprints():
+    # The historical sheet IDs hash the raw CSV bytes, so a CRLF checkout
+    # differs from LF git blobs even when the CSV content is identical.
+    parts = [(archive.CASES / name).read_bytes().replace(b"\r\n", b"\n") for name in BLIND_SHEETS]
+    lf = b"".join(parts)
+    return {
+        "archived_sheet_id_windows": hashlib.sha256(lf.replace(b"\n", b"\r\n")).hexdigest()[:12],
+        "archived_sheet_id_git_lf": hashlib.sha256(lf).hexdigest()[:12],
+    }
 
 
 def injection_observations(cases, preds):
@@ -164,11 +201,19 @@ def build():
         "basic_claims": [c for c in archive.CLAIMS if c["anomaly"] != "A3"],
         "complex_claims": archive.COMPLEX, "applications": archive.APPS,
     }
+    base_key = archive.load("blind_key.json")
+    complex_key = archive.load("blind_key_complex.json")
+    keys = base_key | complex_key
+    if set(base_key) & set(complex_key) or len(keys) != len(ids) or set(keys.values()) != ids:
+        raise ValueError("The two frozen blind mappings must be one-to-one with the scored cases.")
+    primary_id, primary_predictions = match_saved_export(
+        RATER_DIR / "comparison_20261203/rater_gpt5.5-blind.json", keys
+    )
     preds = {
         "legacy_rules": {c["case_id"]: archive.rule_prediction(c, archive.DB) for c in all_cases},
         "structured_rules": {c["case_id"]: expanded_prediction(c, archive.DB, False) for c in all_cases},
         "structured_text_rules": {c["case_id"]: expanded_prediction(c, archive.DB, True) for c in all_cases},
-        PRIMARY_NAME: archive.load_rater("rater_gpt5.5-blind.json"),
+        PRIMARY_NAME: primary_predictions,
     }
     # A deployable eligibility signal for the replay, rather than a label or
     # synthetic anomaly type: tooth present on a claim the lexicon rules pass.
@@ -180,12 +225,14 @@ def build():
     cascade = preds["structured_text_rules"] | {
         case_id: preds[PRIMARY_NAME][case_id] for case_id in eligible
     }
-    keys = archive.load("blind_key.json") | archive.load("blind_key_complex.json")
     context_path = RATER_DIR / "rerun_gpt-6-astra_1x"
-    expanded = match_saved_export(context_path / "gpt-6-astra-ctx.json", keys)
-    calibration = match_saved_export(context_path / "gpt-6-astra-cal.json", keys)
+    expanded_id, expanded = match_saved_export(context_path / "gpt-6-astra-ctx.json", keys)
+    calibration_id, calibration = match_saved_export(context_path / "gpt-6-astra-cal.json", keys)
     blind_path = RATER_DIR / "rerun_gpt-6-astra_3x"
-    majority = match_saved_export(blind_path / "gpt-6-astra.json", keys)
+    majority_id, majority = match_saved_export(blind_path / "gpt-6-astra.json", keys)
+    fingerprints = blind_sheet_fingerprints()
+    if {expanded_id, calibration_id, majority_id} != {fingerprints["archived_sheet_id_windows"]}:
+        raise ValueError("The auxiliary exports must refer to the frozen archived sheet.")
     blind_cache = archive.load_from(blind_path / "_cache/gpt-6-astra.json")
     blind_runs = {rep: {} for rep in ("r1", "r2", "r3")}
     for run_key, result in blind_cache.items():
@@ -210,7 +257,21 @@ def build():
         "text_strata_normal": [c for c in archive.COMPLEX if archive.gt(c) == "approve"],
     }
     disputes = {"CX-L3-063", "CX-L3-064", "CX-L3-065", "CL-L-077", "CL-L-078", "CL-L-001"}
+    lexicon = preds["structured_text_rules"]
+    subtype_extension = lexicon | {
+        case["case_id"]: "investigate" for case in primary if explicit_subtype_conflict(case)
+    }
+    # Comparable to the original replay: send only the cases still passed by
+    # the extended rule, using the same observable tooth-ID gate.
+    subtype_eligible = {case_id for case_id in eligible if subtype_extension[case_id] == "approve"}
+    subtype_cascade = subtype_extension | {case_id: preds[PRIMARY_NAME][case_id] for case_id in subtype_eligible}
     return {
+        "input_provenance": fingerprints | {
+            "joined_case_count": len(ids),
+            "primary_export_sheet_id": primary_id,
+            "primary_export_matches_archived_sheet_id": primary_id in fingerprints.values(),
+            "auxiliary_export_sheet_id": majority_id,
+        },
         "metrics": {name: {arm: metrics(cases, pred) for arm, pred in preds.items()} for name, cases in scopes.items()},
         "paired": {
             name: {arm: paired(cases, pred, preds[PRIMARY_NAME]) for arm, pred in preds.items() if arm != PRIMARY_NAME}
@@ -224,6 +285,13 @@ def build():
             "model_review_count": len(eligible),
             "metrics": metrics(primary, cascade),
             "against_lexicon_rules": paired(primary, preds["structured_text_rules"], cascade),
+        },
+        "subtype_rule_sensitivity": {
+            "primary": metrics(primary, subtype_extension),
+            "x3": metrics(strata["X3"], subtype_extension),
+            "normal_complex": metrics(strata["text_strata_normal"], subtype_extension),
+            "cascade_model_review_count": len(subtype_eligible),
+            "cascade": metrics(primary, subtype_cascade),
         },
         "context": {name: metrics(primary, pred) | {"injection": injection_observations(primary, pred)} for name, pred in conditions.items()},
         "execution_audit": {

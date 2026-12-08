@@ -6,13 +6,13 @@
 
 ### 국문 초록
 
-보험 심사는 조사할 건을 놓치는 오류와 정상 건을 불필요하게 조사하는 오류를 함께 줄여야 한다. 본 연구는 정액형 치아보험 합성 사례 294건에서 블라인드 대규모 언어모델(LLM) 판정 계층과 세 결정적 규칙을 짝비교하고, 전체 314건을 민감도 분석에 사용하였다. 정확도는 기존 규칙 61.9%, 치아·청약 이력을 활용한 사후 구성 규칙 88.1%, 치료군 키워드를 추가한 규칙 95.9%, LLM 72.4%였다. 키워드 규칙과 LLM의 미탐은 각각 12건과 11건이었으나, 과잉 조사는 각각 0건과 70건이었다. LLM은 키워드 규칙이 놓친 동일 치료군 내 합성 업코딩 12건을 모두 조사 대상으로 분류했지만 정상 복잡 청구 32건 중 18건도 조사로 보냈다. 규칙을 통과한 치아번호 포함 청구에만 저장된 LLM 판정을 적용한 탐색적 재생에서는 남은 미탐 12건을 포착하고 과잉 조사 18건을 추가했다. 청약 90건의 별도 감사에서는 언더라이팅 위임과 조건부 교차심사를 관찰했다. 이 결과는 강화된 규칙과 비교해 LLM에 남는 탐지 범위를 보여 주며, 운영 정확도와 안전성은 독립 검증이 필요하다.
+보험 심사는 조사할 건을 놓치는 오류와 정상 건을 불필요하게 조사하는 오류를 함께 줄여야 한다. 정액형 치아보험 합성 사례 294건에서 블라인드 대규모 언어모델(LLM)과 세 결정적 규칙을 짝비교했다. 정확도는 기존 규칙 61.9%, 치아·청약 이력을 활용한 사후 구성 규칙 88.1%, 치료군 키워드 추가 규칙 95.9%, LLM 72.4%였다. 키워드 규칙과 LLM의 미탐은 12건과 11건, 과잉 조사는 0건과 70건이었다. LLM은 키워드 규칙이 놓친 동일 치료군 내 합성 업코딩 12건을 모두 조사로 분류했으나, 세부 처치 규칙 두 가지를 추가하자 규칙도 이 중 7건을 포착했다. 나머지 치아번호 포함 청구에 저장된 LLM 판정을 적용한 사후 재생에서는 미탐 5건을 더 포착하고 과잉 조사 18건을 추가했다. 청약 90건의 별도 감사에서는 언더라이팅 위임과 조건부 교차심사를 관찰했다. 규칙의 세분화 수준에 따라 LLM의 추가 탐지와 검토 부담이 달라진다.
 
 주제어: 치아보험, 보험 심사, 대규모 언어모델, 규칙 기반 선별, 짝비교, 비대칭 오류, 에이전트 실행
 
 ### Abstract
 
-Insurance review must balance missed referrals against unnecessary investigations. We compare a blind large language model (LLM) decision layer with three deterministic comparators on the same 294 synthetic fixed-benefit dental insurance cases; 314 cases are retained for sensitivity analysis. Accuracy was 61.9% for the legacy rules, 88.1% for retrospective rules incorporating tooth and application history, 95.9% for a treatment-family lexicon extension, and 72.4% for the LLM. The lexicon rules missed 12 planted referral cases and generated no unnecessary referrals; the LLM missed 11 and generated 70. The LLM flagged all 12 synthetic within-family upcoding cases missed by the lexicon but referred 18 of 32 normal complex claims. An exploratory replay that applied the LLM only to lexicon-passed claims with tooth identifiers eliminated the remaining planted misses and added 18 unnecessary referrals. A separate 90-application audit observed underwriting delegation and conditional cross-review but did not measure decision accuracy or production safety. These findings favor evaluating narrow referral policies against capable rules and qualify conclusions about LLM superiority from weak comparators.
+Insurance review must balance missed referrals against unnecessary investigations. We compare a blind large language model (LLM) with three deterministic comparators on 294 synthetic dental insurance cases. Accuracy was 61.9% for legacy rules, 88.1% for retrospective rules using tooth and application history, 95.9% for a treatment-family lexicon extension, and 72.4% for the LLM. The lexicon and LLM missed 12 and 11 planted referral cases, respectively, but generated 0 and 70 unnecessary referrals. The LLM flagged all 12 planted within-family upcoding cases missed by the lexicon; adding two explicit subtype rules detected 7 of the 12. In a retrospective replay, applying the stored LLM decisions to the remaining tooth-coded claims flagged five additional planted cases and added 18 unnecessary referrals. A separate 90-application audit documented underwriting delegation and conditional cross-review without evaluating workflow accuracy or production safety. The results show that estimates of incremental LLM value depend on rule granularity and the trade-off between additional detections and review workload.
 
 Keywords: dental insurance; insurance review; large language models; rule-based triage; paired evaluation; asymmetric errors; agent execution
 
@@ -20,11 +20,11 @@ Keywords: dental insurance; insurance review; large language models; rule-based 
 
 보험사는 확인이 필요한 사례를 놓치지 않으면서 정상 고객의 처리 지연과 심사자의 불필요한 업무를 줄여야 한다. 청약 심사는 계약을 수락할지를 검토하고, 보험금 청구 심사는 계약의 보장 요건에 따라 지급 가능성을 검토한다. 이 연구의 공통 과제는 두 업무에서 추가 조사나 자료 보완이 필요한 건을 선별하는 것이다. 조사 권고는 사기 확정, 실제 청약 승인이나 보험금 지급 결정을 의미하지 않는다.
 
-규칙은 명시적인 처리 기준을 적용하고 판단을 추적하기 쉽다. LLM은 자유서술과 구조화된 항목을 함께 읽지만, 더 많은 건을 조사로 보내면 미탐을 줄이는 대신 정상 고객에게 보완 부담을 줄 수 있다. 보험 사기 탐지, LLM 청구 판정, 에이전트 워크플로에는 이미 여러 실증 연구가 있다 [1–14]. 그러나 같은 치아보험 사례에서 치아별·과거 청약 이력 및 텍스트 단서를 활용할 수 있는 규칙과 LLM을 비교했을 때 어느 유형에서 어떤 오류가 바뀌는지는 검토한 문헌만으로 충분히 알기 어렵다.
+규칙은 명시적인 처리 기준을 적용하고 판단을 추적하기 쉽다. LLM은 자유서술과 구조화된 항목을 함께 읽지만, 더 많은 건을 조사로 보내면 미탐을 줄이는 대신 정상 고객에게 보완 부담을 줄 수 있다. 보험 사기 탐지, LLM 청구 판정, 에이전트 워크플로에는 이미 여러 실증 연구가 있으며, 조사 용량과 오류 비용을 함께 반영한 연구도 있다 [1–14,23–25]. 그러나 같은 치아보험 사례에서 치아별·과거 청약 이력 및 텍스트 단서를 활용할 수 있는 규칙과 LLM을 비교했을 때 어느 유형에서 어떤 오류가 바뀌는지는 검토한 문헌만으로 충분히 알기 어렵다.
 
 RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다른 규칙 기준선이 단순 청구·복잡 청구·청약의 미탐과 과잉 조사에서 어떻게 다른가이다. RQ2는 규칙을 통과한 일부 청구만 재검토할 때 두 오류의 교환관계가 어떻게 달라지는가이다. 같은 모델 내 맥락 조건 차이와 구현 경로 실행은 보조 질문으로 구분하였다. 본 실험이 평가하는 대상은 에이전트의 역할을 모사한 **단일 LLM 판정 계층**이다. 언더라이팅 도구와 교차심사 경로의 실행은 별도 감사에서 관찰한다.
 
-결과는 기준선 구성에 민감했다. LLM은 기존 규칙의 정확도를 10.5%p 앞섰지만, 두 강화 규칙의 정확도보다 낮았다. 반면 테스트한 키워드 규칙의 표현 범위 밖에 있는 동일 치료군 내 업코딩은 LLM이 포착했다. 따라서 본 연구의 기여는 규칙과 LLM의 일반적 우열을 정하는 것이 아니라, 규칙의 표현 범위를 넓히면 어떤 오류가 남고 표적 재검토가 무엇을 얻고 잃는지 같은 사례에서 보여 주는 것이다. 2장은 문헌과 공백, 3장은 방법, 4–6장은 각각 판정·맥락·실행 결과를 제시한다. 7–9장은 실무 적용 조건, 한계와 결론을 다룬다.
+결과는 기준선 구성에 민감했다. LLM은 기존 규칙의 정확도를 10.5%p 앞섰지만, 두 강화 규칙의 정확도보다 낮았다. 치료군 키워드 규칙이 놓친 사례 중 일부는 세부 처치 단서를 규칙에 추가하자 포착됐다. 본 연구는 규칙의 표현 범위를 넓힐 때 어떤 오류가 남고 표적 재검토가 무엇을 얻고 잃는지 같은 사례에서 보여 준다. 2장은 문헌과 공백, 3장은 방법, 4–6장은 각각 판정·맥락·실행 결과를 제시한다. 7–9장은 실무 적용 조건, 한계와 결론을 다룬다.
 
 ### 2. 보험 심사 연구의 체계적 문헌 매핑
 
@@ -32,20 +32,20 @@ RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다
 
 2026년 12월 6일자 검색 기록을 사용했다. Crossref 7개 질의의 상위 각 20개와 arXiv 2개 질의의 상위 각 15개를 저장했다. 질의는 보험금 청구 판정, 언더라이팅, 사기 선별, 치과보험 심사, 보험 설명가능성, 전문가 위임, 에이전트 실패를 포함한다. 결과는 170개였고 같은 DOI 중복 한 건을 제거하면 식별자 169개였다. 동일 연구의 출판본과 프리프린트는 별개 근거로 세지 않았다. V9는 이 검색 기록과 이전 초안의 관련 보충 문헌을 두 경로로 기록했다.
 
-보험 청약·청구의 심사, 조사 우선순위 부여 또는 이러한 자동화 연구의 종합을 다루며 서지와 과제 또는 방법을 확인할 수 있는 연구를 선정 대상으로 삼았다. 가격·준비금 예측만 다룬 연구, 보험과 무관한 범용 LLM 평가, 청구 전달만 다룬 연구 및 법리 중심 자료는 종합 범위 밖으로 두었다. 17편을 선정했으며, 검색 로그 연결 7편과 보충 10편이다. 이 중 3편은 프리프린트 또는 워킹페이퍼로 구별하였다. 포함 문헌과 유입 경로는 별도 기록에 남겼다. 단일 검토자와 상위 순위 제한이 있고 사전 등록은 없었으므로, 본 절은 체계적 절차로 정리한 제한된 증거 지도와 서술 종합이다 [18]. 분야 전체의 완전한 검색이나 효과의 메타분석으로 해석하지 않는다.
+보험 청약·청구의 심사, 조사 우선순위 부여 또는 이러한 자동화 연구의 종합을 다루며 서지와 과제 또는 방법을 확인할 수 있는 연구를 선정 대상으로 삼았다. 가격·준비금 예측만 다룬 연구, 보험과 무관한 범용 LLM 평가, 청구 전달만 다룬 연구 및 법리 중심 자료는 종합 범위 밖으로 두었다. 20편을 선정했으며, 검색 로그 연결 10편과 보충 10편이다. 이 중 3편은 프리프린트 또는 워킹페이퍼로 구별하였다. 단일 검토자가 순위 제한 검색 기록을 검토했으며, 사전 등록과 모든 관련 후보의 전문 적격성 판단은 수행하지 않았다. 본 절은 선정 경로와 연구별 목적을 기록한 제한된 문헌 매핑 및 서술 종합으로, 포괄적 체계적 문헌고찰이나 효과의 메타분석으로 해석하지 않는다 [18].
 
 @TABLE 표 1. 보험 심사 연구의 증거 지도
 | 연구 흐름 | 포함 문헌 | 주요 비교 대상과 한계 |
 |---|---|---|
 | 규칙·통계·혼합 선별 | Major와 Riedinger [5], Rayan [6], Baruah 등 [7] | 전문가 규칙·통계 신호로 조사 우선순위를 정했다. 동일 치아 사례에서 LLM의 증분을 분리하지 않는다. |
-| 기계학습·설명가능성·리뷰 | Ding 등 [3], Schrijver 등 [8], Curtis 등 [9], Owens 등 [10], Alkhelb와 Alshagrawi [11] | 보험 사기 탐지 모델 및 실무 적용을 다루지만 데이터, 기준선과 성능 지표가 서로 다르다. |
-| LLM 청구 판정·문서화 | Miao 등 [1], Anand Kumar와 Sountharrajan [2], Islayem 등 [4], Liu 등 [13] | 시각·약관·검색·논증을 활용한다. 과제 정의나 평가 자료가 달라 본 연구의 규칙·맥락 효과와 같지 않다. |
+| 기계학습·검토 용량·리뷰 | Ding 등 [3], Schrijver 등 [8], Curtis 등 [9], Owens 등 [10], Alkhelb와 Alshagrawi [11], Quang [23], Yankol-Schalck [24] | 분류기 비교, 설명가능성 또는 검토 용량 제약을 다룬다. 모집단·대조군·결과가 다르며, 검토 용량 분석 자체는 이미 선행연구가 수행했다. |
+| LLM 청구 판정·문서화 | Miao 등 [1], Anand Kumar와 Sountharrajan [2], Islayem 등 [4], Liu 등 [13], Karadağ 등 [25] | 시각·약관·검색·논증을 활용한다. 과제 정의나 평가 입력이 달라 본 연구의 규칙·맥락 효과와 같지 않다. |
 | 에이전트 워크플로 | Hoang과 Shunmugam [12], Roy와 Singh [14] | 수의보험 청구 및 상용 보험 언더라이팅 실행을 분석한다. 구현 경로와 단일 판정 성능을 각각 측정할 필요가 있다. |
 | 최신 보충 근거 | Mo 등 [15], Winder 등 [16], Zhang 등 [17] | 청구 자동화·실무 사례·의사결정 단계 평가. 심사 출판본과 구별하여 포지셔닝에 활용한다. |
 
 #### 2.2 연구 공백과 본 연구의 위치
 
-보험 AI를 경험적으로 검증한 연구가 없다고 볼 수는 없다. 규칙과 기계학습을 결합한 연구도 있고, LLM을 청구 판정에 적용한 연구도 있다 [1,4,7,12,13,15–17]. 차이는 평가 증거의 구성이다. 본 검토 범위에서는 동일한 정액형 치아 사례에서 단순 규칙, 치아·과거 이력 규칙, 치료군 텍스트 규칙을 단계적으로 강화하여 LLM에 남는 미탐·과잉 조사의 차이를 함께 해석한 근거가 제한적이었다. 본 연구는 기준선이 약할 때의 외견상 우위가 더 많은 사례 정보와 표현력을 규칙에 제공해도 남는지 확인하고, 남는 영역을 구체적으로 기술한다. 분야 전체의 최초성은 주장하지 않는다.
+규칙과 기계학습을 결합한 연구 [5–7]와 LLM·에이전트를 청구 판정에 적용한 연구 [1,4,12,13,15–17,25]가 있다. Quang [23]은 자동차보험 청구에서 판정 시점 정보, 비대칭 오류 비용, 검토 용량을 다루고 시간순으로 구분한 평가를 수행했다. 본 연구의 차별점은 동일한 합성 치아 사례에서 **기존 규칙, 이력 규칙, 치료군 규칙과 세부 처치 단서**를 비교해 규칙의 표현 범위가 넓어질 때 LLM의 추가 탐지와 검토 부담이 얼마나 달라지는지 보여 주는 것이다. 제한된 검색과 모의 자료에서 확인한 방법론적 비교이며 분야 전체의 최초성을 주장하지 않는다.
 
 ### 3. 연구 방법
 
@@ -57,7 +57,7 @@ RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다
 
 #### 3.2 합성 데이터의 생성과 범위
 
-시드 20261115의 생성기는 기본 청구 150건과 청약 90건, 시드 20261116의 생성기는 복잡 청구 74건을 생성했다. 기본 청구는 데모 계약의 보장한도 20% 자동지급선을 기준으로 금액대를 나누고, 날짜·치료코드·설명·청구 이력 조합에 따라 중복, 코드–설명 불일치, 분할 및 대기 관련 이상을 삽입하였다. 복잡 청구에는 치아번호와 과거 처치 이력을 입력하고, 같은 코드의 다른 치아 처치, 같은 치아 발치 뒤 보철, 재식립 등과 같은 치료군 내 설명–코드 불일치를 구성하였다. 지급액 판단을 일반화하기 위한 한국 진료 수가 표본이 아니라 절차를 시험하기 위한 모의 데이터다.
+시드 20261115의 생성기는 기본 청구 150건과 청약 90건, 시드 20261116의 생성기는 복잡 청구 74건을 생성했다. 기본 청구는 데모 계약의 보장한도 20% 자동지급선을 기준으로 금액대를 나누고, 날짜·치료코드·설명·청구 이력 조합에 따라 중복, 코드–설명 불일치, 분할 및 대기 관련 이상을 삽입하였다. 복잡 청구에는 다른 치아의 반복 처치와 같은 치아의 발치 후 보철·재식립 등 이력 조건을 구성했다. X3는 모의 치료코드표에서 동일 치료군의 더 높은 금액 코드와 실제 서술이 불일치하도록 심은 유형이다. 이 코드 배정과 금액은 공식 치과 코드, 한국 진료수가, 판매 상품의 보장을 검증한 자료가 아니며 임상·법적 사실 판단으로 사용하지 않는다.
 
 청약은 담보 수, 나이, 월보험료, 한도, 만기, 환급률 및 과거 신청 이력으로 구성했다. 데모 기준의 담보 두 개 구간 30건과 수동심사 구간 60건을 포함하며, 최근 거절 후 신청, 보험료 대비 높은 한도와 복합 조건을 변화시켰다. 동결된 314건의 저장 라벨은 구성 과정에서 부여한 1차 조사 라벨이고 전문가 재지정은 반영되지 않았다. 생성 템플릿에서 나온 표현이 판정의 단서가 될 수 있으며 실모집단의 이상 비율을 반영하지 않는다. 정액형의 연구 질문에 맞지 않는 단가 과다 유형 A3 20건을 **개정 단계에서 결과 범위를 재정의해** 주 분석에서 제외했다. 전체 자료에서의 결과도 함께 보고한다.
 
@@ -78,11 +78,11 @@ RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다
 
 **텍스트 강화 규칙 R2**는 치료군 수준의 주제어 사전을 R1에 더한다. 자유서술에서 하나의 치료군만 식별되고 청구 코드의 치료군과 다르면 조사 대상으로 분류한다. 명확하지 않으면 텍스트 규칙은 새 판단을 추가하지 않는다. 같은 치료군 안의 세부 처치 구분은 구현 범위 밖이다. R1·R2는 실제 비교를 수행했지만, 동결 사례의 구조를 알고 구성한 사후 비교군이다. 규칙 입력에는 결과 라벨·생성 유형·사례 ID를 사용하지 않았으며, 새로운 보험사 자료나 독립 합성 템플릿에서 검증하지 않았다.
 
-**블라인드 LLM**은 단일 호출 gpt-5.5의 기존 저장 판정을 사용한다. 기록된 스냅샷은 `gpt-5.5-2026-04-23`, 데이터셋 ID는 `aa25553d314f`다. 모델에 사례 입력과 공통 출력 형식을 주며 정답·생성 유형 목록·채점 키와 도구를 전달하지 않는다. 재분석은 두 블라인드 매핑으로 예측과 사례를 연결한다. 비교는 같은 건의 관측 증거를 대상으로 하지만, 구조화, 키워드, 자연어 해석의 인식 능력이 동등하다고 가정하지 않는다.
+**블라인드 LLM**은 gpt-5.5의 저장 판정을 사용한다. 원 실행 기록은 사례별 단일 블라인드 호출, 공통 출력 형식, 정답·생성 유형 목록·채점 키 및 저장소 도구의 미제공을 보고한다. 저장 파일의 모델 식별자는 `gpt-5.5-2026-04-23`, 당시 시트 ID는 `aa25553d314f`다. 현재 함께 보존된 블라인드 CSV의 ID는 Windows 직렬화 기준 `ba8fa95bcf83`으로 다르다. 저장 판정의 블라인드 ID는 314건 모두 채점 사례에 일대일로 연결했지만, 당시의 정확한 프롬프트 바이트와 현재 파일의 동일성은 확인하지 못했다. 따라서 재현 범위는 보존된 판정의 재채점이다.
 
 #### 3.4 맥락 정의와 접근 감사
 
-합법적인 과제 맥락은 입력 항목의 의미, 업무 정의, 공개 약관의 설명으로 제한할 수 있다. 사례별 정답 라벨, 사례 생성 코드 또는 채점 기준·키가 있는 저장소에 접근할 수 있다면, 열람 여부와 별개로 **프로토콜상 정답 유출 노출 조건**으로 처리해 성능 비교에서 제외한다. 실제 파일 열람이나 답안 활용까지 확인된 것으로 표현하지 않는다. 공통 출력 형식과 평가 정답 표는 구별한다.
+실험에서 허용하는 과제 맥락은 입력 항목의 의미, 업무 정의, 공개 약관의 설명으로 제한할 수 있다. 사례별 정답 라벨, 사례 생성 코드 또는 채점 기준·키에 접근할 수 있으면 열람 여부와 별개로 **프로토콜상 정답 유출 노출 조건**으로 처리해 성능 비교에서 제외한다. 실제 파일 열람이나 답안 활용까지 확인된 것으로 표현하지 않는다. 공통 출력 형식과 평가 정답 표는 구별한다.
 
 @TABLE 표 3. 맥락 비교의 조건 정의
 | 조건 | 제공 또는 접근한 정보 | 사용 범위 |
@@ -93,13 +93,13 @@ RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다
 | C4 저장소 접근 세션 | 정답 라벨·생성 코드·채점 자료가 있는 저장소에 접근 가능. | 유출 노출 조건으로 성능 비교 제외. 실제 열람 및 기반 스냅샷 미확인. |
 | 후속 순수 과제 맥락 | C1에 업무 정의·입력 스키마·공개 약관 설명만 추가. 동일 모델과 반복 수, 정답 접근 차단. | 확인용 설계; 본 논문에 완료한 실험으로 포함하지 않음. |
 
-보조 분석은 `gpt-6-astra`, 동결 데이터셋 ID `ba8fa95bcf83`, OpenAI 호환 엔드포인트와 최대 출력 2,048 토큰의 저장 실행을 사용한다. C1 반복의 단일 호출 결과를 복원하여 C2·C3의 단일 실행과 나란히 제시한다. C2는 묶음 처치이므로 스키마 단독 인과효과는 분석하지 않는다. 지시문이 포함된 11건은 승인 횟수와 정답별 분모만 보고한다. 대응하는 깨끗한 입력의 판정 및 지시문 준수 판정이 없어, 승인 기록으로 공격 성공이나 방어를 확인할 수 없다.
+보조 분석의 저장 출력에는 요청 모델 `gpt-6-astra`, 데이터셋 ID `ba8fa95bcf83`, OpenAI 호환 엔드포인트가 기록되어 있다. 최대 출력 2,048 토큰은 실행 기록에서 보고한 값이다. C1 반복의 단일 호출을 복원하여 C2·C3의 단일 실행과 나란히 제시한다. C2는 묶음 조건이므로 스키마 단독 인과효과를 뜻하지 않는다. 지시문이 포함된 11건은 승인 횟수와 정답별 분모만 보고한다. 대응하는 깨끗한 입력의 판정이 없어 승인 기록으로 지시문의 인과 효과, 공격 성공이나 방어를 확인할 수 없다.
 
 #### 3.5 지표 및 재검토 정책 재생
 
 양성=조사, 음성=승인으로 정확도 (TP+TN)/n, 조사 재현율 TP/(TP+FN), 정상 특이도 TN/(TN+FP)를 산출한다. 미탐은 조사 정답을 승인한 FN, 과잉 조사는 승인 정답을 조사로 보낸 FP이다. 같은 사례에서 서로 다른 판정자의 정답 여부를 연결하고 두 불일치 방향을 사용한 양측 정확 McNemar 검정을 보고한다. 주 짝차의 신뢰구간은 사례 간 독립 가정의 대응 정규근사로, 생성 템플릿 의존성이 강하면 정밀도가 과장될 수 있다. 층별 비교와 사후 기준선 비교는 탐색에 해당한다. 전문가 검토에서 이견이 보고된 6건을 제외한 민감도에서 기존 라벨은 바꾸지 않았다.
 
-정책 재생은 R2 통과 사례 중 치아번호가 관측되는 청구만 저장된 LLM 판정으로 재검토한다. 나머지 사례는 R2를 유지한다. 이는 사례 유형 라벨이 아니라 관측 가능한 입력으로 결정하며, 실제 두 시스템의 연동을 실행한 것은 아니다. 가정 손실 L = w × FN + FP에서 정상 건의 불필요한 심사 비용을 1로 두고, 미탐의 가중치를 w로 둔다. 실제 호출료·정당한 조사 비용·고객 지연·실손해를 측정한 값은 아니다.
+정책 재생에서는 R2 통과 사례 중 치아번호가 관측되는 청구만 저장된 LLM 판정으로 재검토한다. 그 밖의 사례는 R2를 유지한다. 치료군 키워드 범위에 대한 민감도 분석으로, 모의 코드에서 세 면 충전 코드에 한두 면을 명시한 설명이 붙거나 완전 매복 발치 코드에 단순 발치가 명시된 경우를 별도로 탐지하는 규칙 두 가지를 추가했다. 전체 치과 처치군의 의미를 학습한 모델은 아니다. 가정 손실 L = w × FN + FP에서 정상 건의 불필요한 심사 비용을 1로 두고, 미탐의 가중치를 w로 둔다. 호출료·정당한 조사 비용·고객 지연·실손해는 반영하지 않았다.
 
 #### 3.6 3중 에이전트의 구성과 별도 감사
 
@@ -135,13 +135,13 @@ RQ1은 정액형 치아보험 합성 사례에서 블라인드 LLM과 서로 다
 | 복잡 청구 74건 | 32 (43.2%) | 62 (83.8%) | 62 (83.8%) | 56 (75.7%) |
 | 청약 90건 | 43 (47.8%) | 90 (100.0%) | 90 (100.0%) | 60 (66.7%) |
 
-기존 규칙은 다른 치료군의 설명과 코드가 섞인 A2 23건 중 0건, LLM은 22건, 치료군 키워드 규칙은 23건을 조사로 분류했다. 치아 이력 규칙을 적용할 수 있도록 구성한 복잡 이상 30건에서는 기존 규칙이 10건, R1·R2 및 LLM이 30건을 조사했다. 반면 치료군이 같아도 세부 행위가 다른 업코딩(X3) 12건에서 R2는 0건, LLM은 12건을 조사했다. 정상 복잡 청구 32건 중 R2의 과잉 조사는 0건이었고 LLM은 18건이었다. A2 전체 탐지나 청약 전건 정답은 합성 사례 구성과 맞물린 결과다. X3 중 일부는 사람 검토에서 이견이 있어 12/12를 현실 업코딩 포착률로 일반화할 수 없다.
+다른 치료군 설명과 코드가 섞인 A2 23건 중 R0는 0건, LLM은 22건, R2는 23건을 조사로 분류했다. 치아 이력 규칙을 적용할 수 있도록 구성한 복잡 이상 30건에서는 R0가 10건, R1·R2 및 LLM이 30건을 조사했다. 동일 치료군 내 합성 불일치(X3) 12건에서는 R2가 0건, LLM이 12건을 조사했고, 정상 복잡 청구 32건을 R2는 모두 통과시켰으나 LLM은 18건을 조사로 분류했다. 세부 처치 규칙 두 가지를 더한 사후 민감도에서는 X3 12건 중 7건을 새 과잉 조사 없이 포착했고 전체 289/294건(98.3%)이 일치했다. LLM의 추가 포착 범위는 치료군 규칙 대비 12건, 세부 처치 규칙 대비 5건이다. X3 중 일부는 전문가 검토에서 이견이 있었으며, 이 결과는 LLM 고유 기전이나 실제 업코딩의 임상 판정을 입증하지 않는다.
 
 #### 4.3 표적 재검토 재생과 비용 경계
 
-R2가 통과시킨 치아번호 포함 청구 44건에만 저장된 LLM 출력을 적용하면, 294건 중 276건(93.9%)이 일치했다. R2에서 놓친 12건을 더 조사하는 동시에 정상 18건을 추가 조사하였다. 손실은 R2가 12w, 표적 재검토가 18, LLM 전건 적용이 11w + 70이다. 호출비 등을 제외한 이 단순 모델에서는 w=1.5에서 R2와 표적 재검토의 손실이 같다. 이는 선택 기준과 검토 비용에 영향을 받는 조건부 수치이며 이 연구의 합성 비율에서 계산한 것이다. 이 정책은 기존 자료로 결과를 재생한 탐색적 가설이고 실제 업무 성과와 별개다.
+R2가 통과시킨 치아번호 포함 청구 44건에만 저장된 LLM 출력을 적용하면, 294건 중 276건(93.9%)이 일치했다. 조사 권고 건수는 R2의 141건에서 171건으로 증가했다(미탐 12건 감소, 정상 과잉 조사 18건 증가). 단순 손실의 분기점은 w=18/12=1.5다. 세부 처치 규칙을 먼저 적용하면 LLM 대상은 37건으로 줄고 최종 정확도와 조사 권고 171건은 같다. 세부 규칙 단독 148건 대비 미탐 5건이 감소하고 과잉 조사 18건이 증가해 분기점은 w=18/5=3.6이다. 건당 모델 호출 비용을 과잉 조사 비용의 c배로 두면, 다른 생략 항목을 그대로 둔 후자의 분기점은 (18+37c)/5이다. 치아번호는 이 자료에서 복잡 청구층에만 있으므로, 이 기준이 현장에서 의미 불일치만 고른다는 증거는 아니다.
 
-@FIG paper/draft/figures/fig_v9_errors.png|6.2|그림 2. 294건의 미탐 및 과잉 조사. 마지막 행은 표적 재검토 재생값이다.
+@FIG paper/draft/figures/fig_v9_errors.png|6.2|그림 2. 294건의 미탐 및 과잉 조사. 세부 처치 민감도와 표적 재검토는 사후 분석이다. 두 표적 재검토의 최종 오류 수는 같다.
 
 ### 5. 보조 결과: 맥락 조건 및 전문가 일치
 
@@ -165,7 +165,7 @@ R2가 통과시킨 치아번호 포함 청구 44건에만 저장된 LLM 출력�
 
 ### 7. 논의와 실무적 시사점
 
-주 비교의 반전은 LLM 평가에서 어떤 규칙을 기준선으로 두는지가 중요하다는 점을 보인다. 단순 규칙 대비 우위만으로 자유서술을 모두 LLM에 맡길 이유는 없다. 치료군 키워드와 치아 이력을 갖춘 규칙으로 해결되는 오류와, 그 규칙 어휘의 해상도 밖에서 남는 세부 처치 불일치를 구별해야 한다. 관측된 LLM 장점은 후자 12건에서, 주의점은 정상 복잡 사례 18건의 과잉 조사에서 동시에 나타난다.
+주 비교의 반전은 규칙을 어떻게 구현하는지가 비교 결과에 영향을 준다는 점을 보인다. R0에서 R1으로 바뀔 때 치아 이력 처리와 함께 청약의 계약 라우팅 대리판정을 이상 선별 규칙으로 바꾸었으므로, 이력 정보만의 효과를 분리한 것으로 해석할 수 없다. 치료군 단서로 A2의 차이가 해소되었고, 세부 처치 단서로 X3에서 LLM이 추가로 포착한 사례 수가 12건에서 5건으로 줄었다. 실무 판단은 그 5건을 추가 확인하는 가치가 과잉 조사 18건과 추가 모델 처리의 부담을 상쇄하는지에 달려 있다.
 
 보험사는 독립 짝비교에서 표적 재검토의 미탐과 심사 노동량을 함께 검증할 수 있다. 심사자의 관점에서는 치아 이력·설명 근거의 정확성, 사례당 소요시간, 재분류와 상신의 양이 중요하다. 고객의 관점에서는 추가 서류 요구, 정상 건의 가입·지급 지연과 정정 기회가 중요하며, 감독·감사 담당자에게는 라우팅 규칙의 일관성과 고지 가능성이 중요하다. 합성 비용 경계는 이러한 비용을 실측하지 않았다. 또한 블라인드와 맥락의 비교에서는 정답 접근을 막고 동일 모델·동일 반복 수로 공개 업무 정보만을 바꾸어야 하며, 실험 결과와 구현의 권한 통제는 별도로 확인할 필요가 있다 [19–22].
 
@@ -179,12 +179,12 @@ R2가 통과시킨 치아번호 포함 청구 44건에만 저장된 LLM 출력�
 
 ### 9. 결론
 
-정액형 치아보험 합성 사례에서 블라인드 LLM은 기존 규칙보다 미탐을 줄였지만 정상 건의 과잉 조사를 늘렸다. 치아·청약 이력과 치료군 텍스트를 규칙에 반영하자 정확도 우위가 역전됐으며, LLM의 잔여 탐지 이점은 테스트한 규칙이 구분하지 못한 같은 치료군 내 불일치에 집중됐다. 따라서 이 벤치마크가 지지하는 다음 단계는 규칙을 대체하는 자율 심사가 아니라, 독립 자료에서 **강한 규칙 뒤의 표적 재검토**를 검증하는 것이다. 90건 감사가 확인한 에이전트 경로의 실행은 그 검증을 위한 구현 근거로 구분한다.
+정액형 치아보험 합성 사례에서 블라인드 LLM은 기존 규칙보다 미탐을 줄였지만 강화 규칙의 정확도에는 못 미쳤다. 세부 처치 단서를 규칙에 더하자 저장된 LLM 판정이 추가로 포착한 사례가 12건에서 5건으로 줄었으며, 재검토의 과잉 조사 18건은 그대로였다. 규칙의 세분화에 따라 LLM의 추가 탐지와 검토 부담을 다시 견줘야 한다. 90건 감사는 별도의 실행 경로를 보여 주며, 표적 재검토의 실무 효과는 독립 사례에서 검증할 과제다.
 
 ### 참고문헌
 @REF [1] Miao, J.; Su, Z.; Xiao, X. MMLM-CA: A Multimodal Large Language Model Framework for Automated Insurance Claims Adjudication Integrating Policy Document Understanding and Visual Damage Assessment. Proc. AISNS, 2025, 57–62. https://doi.org/10.1145/3797161.3797170
 @REF [2] Anand Kumar, P.; Sountharrajan, S. YUNet_LLMClaimReport: An Enhanced Automobile Insurance Fraud Detection and Automated Claim Report Generation Using Large Language Models. IEEE Access 2025, 13, 121935–121954. https://doi.org/10.1109/ACCESS.2025.3584927
-@REF [3] Ding, N.; Ruan, X.; Wang, H.; Liu, Y. Automobile Insurance Fraud Detection Based on PSO-XGBoost Model and Interpretable Machine Learning Method. Insurance: Mathematics and Economics 2025, 51–60. https://doi.org/10.1016/j.insmatheco.2024.11.006
+@REF [3] Ding, N.; Ruan, X.; Wang, H.; Liu, Y. Automobile Insurance Fraud Detection Based on PSO-XGBoost Model and Interpretable Machine Learning Method. Insurance: Mathematics and Economics 2025, 120, 51–60. https://doi.org/10.1016/j.insmatheco.2024.11.006
 @REF [4] Islayem, R.; Gebreab, S.; AlKhader, W.; Musamih, A.; Salah, K.; Jayaraman, R.; Khan, M.K. Using Large Language Models for Enhanced Fraud Analysis and Detection in Blockchain Based Health Insurance Claims. Scientific Reports 2025, 15. https://doi.org/10.1038/s41598-025-15676-4
 @REF [5] Major, J.A.; Riedinger, D.R. EFD: A Hybrid Knowledge/Statistical-Based System for the Detection of Fraud. International Journal of Intelligent Systems 1992, 7, 687–703. https://doi.org/10.1002/int.4550070709
 @REF [6] Rayan, N. Framework for Analysis and Detection of Fraud in Health Insurance. Proc. IEEE CCIS, 2019, 47–56. https://doi.org/10.1109/CCIS48116.2019.9073700
@@ -204,3 +204,6 @@ R2가 통과시킨 치아번호 포함 청구 44건에만 저장된 LLM 출력�
 @REF [20] Buçinca, Z.; Malaya, M.B.; Gajos, K.Z. To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making. Proc. ACM Hum.-Comput. Interact. 2021, 5. https://doi.org/10.1145/3449287
 @REF [21] Debenedetti, E.; et al. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. NeurIPS Datasets and Benchmarks, 2024. https://arxiv.org/abs/2406.13352
 @REF [22] Elham Tabassi. Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1, 2023. https://doi.org/10.6028/NIST.AI.100-1
+@REF [23] Quang, N.T. Insurance Fraud Risk Screening Under Review Capacity Constraints: An Explainable Decision Support Framework for Claims Risk Management. Risk Management and Insurance Review 2026. https://doi.org/10.1111/rmir.70053
+@REF [24] Yankol-Schalck, M. Auto Insurance Fraud Detection: Machine Learning and Deep Learning Applications. Journal of Risk and Insurance 2026, 93, 534–568. https://doi.org/10.1111/jori.70046
+@REF [25] Karadağ, B.; Oban, V.; Karataş, F.; Şenocak, U.; Çandır, A.; Alagöz, F. Large Language Models (LLMs) for Insurance Intelligence: Automating Multimodal Damage Evaluation and Claim Decisions. Proc. IEEE UBMK, 2025, 288–292. https://doi.org/10.1109/UBMK67458.2025.11206911
