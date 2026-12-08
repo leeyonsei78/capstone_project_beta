@@ -49,7 +49,7 @@ def errors():
         ("Legacy R0", primary["legacy_rules"]),
         ("Structured R1", primary["structured_rules"]),
         ("Lexicon R2", primary["structured_text_rules"]),
-        ("R2 + subtype cues", result["subtype_rule_sensitivity"]["primary"]),
+        ("R2 + circular probe", result["circular_subtype_probe"]["primary"]),
         ("Blind LLM", primary["gpt5_5_blind"]),
         ("Targeted replay", result["exploratory_cascade"]["metrics"]),
     ]

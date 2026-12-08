@@ -1,10 +1,13 @@
-# The repository is PUBLIC. These files contain the planted answers (label, anomaly kind) or the rater inputs, so they
-# must not be pushed while raters are still labelling blind. gen_cases.py (fixed seed) regenerates the case files
-# byte-identically; rater exports and authored cases are local experiment data.
-blind_key.json
-cases_claims.json
-cases_apps.json
+# Reproduction inputs for paper/draft/main_draft_v9_*.md are committed, including the answer keys and
+# the saved rater exports (see paper/draft/v9_revision_and_reproduction.md). Ignore only unblinded working
+# sheets, authored scratch cases, and rater exports that are not part of the reproduction record.
 review_claims.csv
 review_apps.csv
-rater_results/
 expert_authored.json
+rater_results/*
+!rater_results/api_rerun_gpt55_20261127/
+!rater_results/human_raters_20261127/
+!rater_results/rerun_gpt-6-astra_1x/
+!rater_results/rerun_gpt-6-astra_3x/
+!rater_results/rater_R02_202611270628.json
+!rater_results/rater_R03_202611270656.json

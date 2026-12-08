@@ -730,7 +730,105 @@
       "exact_mcnemar_p": 0.361594608053565
     }
   },
-  "subtype_rule_sensitivity": {
+  "prevalence_sensitivity": {
+    "legacy_rules": {
+      "tpr": 0.5424836601307189,
+      "fpr": 0.2978723404255319,
+      "by_prevalence": {
+        "0.0300": {
+          "prevalence": 0.03,
+          "referrals_per_1000": 305.2106800166875,
+          "ppv": 0.05332221599529791,
+          "missed_per_1000": 13.725490196078432
+        },
+        "0.1000": {
+          "prevalence": 0.1,
+          "referrals_per_1000": 322.3334723960506,
+          "ppv": 0.16829889123775835,
+          "missed_per_1000": 45.75163398692811
+        },
+        "0.5204": {
+          "prevalence": 0.5204081632653061,
+          "referrals_per_1000": 425.17006802721085,
+          "ppv": 0.664,
+          "missed_per_1000": 238.09523809523813
+        }
+      }
+    },
+    "structured_rules": {
+      "tpr": 0.7712418300653595,
+      "fpr": 0.0,
+      "by_prevalence": {
+        "0.0300": {
+          "prevalence": 0.03,
+          "referrals_per_1000": 23.137254901960784,
+          "ppv": 1.0,
+          "missed_per_1000": 6.862745098039214
+        },
+        "0.1000": {
+          "prevalence": 0.1,
+          "referrals_per_1000": 77.12418300653596,
+          "ppv": 1.0,
+          "missed_per_1000": 22.87581699346405
+        },
+        "0.5204": {
+          "prevalence": 0.5204081632653061,
+          "referrals_per_1000": 401.3605442176871,
+          "ppv": 1.0,
+          "missed_per_1000": 119.04761904761902
+        }
+      }
+    },
+    "structured_text_rules": {
+      "tpr": 0.9215686274509803,
+      "fpr": 0.0,
+      "by_prevalence": {
+        "0.0300": {
+          "prevalence": 0.03,
+          "referrals_per_1000": 27.64705882352941,
+          "ppv": 1.0,
+          "missed_per_1000": 2.3529411764705896
+        },
+        "0.1000": {
+          "prevalence": 0.1,
+          "referrals_per_1000": 92.15686274509804,
+          "ppv": 1.0,
+          "missed_per_1000": 7.843137254901966
+        },
+        "0.5204": {
+          "prevalence": 0.5204081632653061,
+          "referrals_per_1000": 479.59183673469386,
+          "ppv": 1.0,
+          "missed_per_1000": 40.81632653061227
+        }
+      }
+    },
+    "gpt5_5_blind": {
+      "tpr": 0.9281045751633987,
+      "fpr": 0.49645390070921985,
+      "by_prevalence": {
+        "0.0300": {
+          "prevalence": 0.03,
+          "referrals_per_1000": 509.4034209428452,
+          "ppv": 0.05465832405162813,
+          "missed_per_1000": 2.156862745098038
+        },
+        "0.1000": {
+          "prevalence": 0.1,
+          "referrals_per_1000": 539.6189681546377,
+          "ppv": 0.17199257808473353,
+          "missed_per_1000": 7.189542483660128
+        },
+        "0.5204": {
+          "prevalence": 0.5204081632653061,
+          "referrals_per_1000": 721.0884353741496,
+          "ppv": 0.669811320754717,
+          "missed_per_1000": 37.41496598639454
+        }
+      }
+    }
+  },
+  "circular_subtype_probe": {
     "primary": {
       "n": 294,
       "tp": 148,
@@ -779,6 +877,32 @@
       "accuracy": 0.9387755102040817,
       "recall": 1.0,
       "specificity": 0.8723404255319149
+    },
+    "label_dispute_exclusion": {
+      "rules": {
+        "n": 288,
+        "tp": 146,
+        "tn": 140,
+        "fp": 0,
+        "fn": 2,
+        "correct": 286,
+        "review_count": 146,
+        "accuracy": 0.9930555555555556,
+        "recall": 0.9864864864864865,
+        "specificity": 1.0
+      },
+      "cascade": {
+        "n": 288,
+        "tp": 148,
+        "tn": 122,
+        "fp": 18,
+        "fn": 0,
+        "correct": 270,
+        "review_count": 166,
+        "accuracy": 0.9375,
+        "recall": 1.0,
+        "specificity": 0.8714285714285714
+      }
     }
   },
   "context": {

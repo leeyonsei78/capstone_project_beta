@@ -5,7 +5,7 @@
   - **R03**: 보험금 심사(청구) 7년
   - **LINA**: 법무·컴플라이언스 배경(연구 참여자 본인)
 - 시트: `cases/review_blind_memo40.html`, dataset_id `ba8fa95bcf83`
-- 원자료: `cases/rater_results/{rater_LINA,rater_R02,rater_R03}.json` (아카이브 `human_lina_20261127/`)
+- 원자료: `cases/rater_results/human_raters_20261127/{rater_LINA,rater_R02,rater_R03}.json` (최상위 사본과 바이트 동일)
 - **검토 기준 상품(전원 동일)**: **(무)THE건강한치아보험V 및 관련 선택특약** (금액적정성 제외)
 
 ## 핵심 수치

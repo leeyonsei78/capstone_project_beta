@@ -17,11 +17,13 @@ from rules_baseline import detectors
 HERE = Path(__file__).resolve().parent
 CASES = HERE / "cases"
 RESULTS = HERE / "results"
-RATERS = CASES / "rater_results" / "comparison_20261203"
+RATERS = CASES / "rater_results" / "api_rerun_gpt55_20261127"
+PRIMARY_EXPORT = RATERS / "rater_gpt55.json"
+REPOSITORY_ROOT = HERE.parents[2]
 SOURCE_ROOT = Path(
     os.environ.get(
         "CAPSTONE_REFERENCE_ROOT",
-        os.environ.get("CAPSTONE_ROOT", r"C:\test_capstone_project_beta"),
+        os.environ.get("CAPSTONE_ROOT", REPOSITORY_ROOT),
     )
 )
 
@@ -46,7 +48,13 @@ def rule_prediction(case, db):
 
 
 def load_rater(filename):
-    raw = load_from(RATERS / filename)
+    # Accept the old local aliases, but read the archived files in Git.
+    archived_name = {
+        "rater_gpt5.5-blind.json": PRIMARY_EXPORT.name,
+        "rater_qwen-blind.json": "rater_qwen.json",
+        "rater_deepseek-blind.json": "rater_deepseek.json",
+    }.get(filename, filename)
+    raw = load_from(RATERS / archived_name)
     merged = {**(raw.get("labels") or {}), **(raw.get("complex_labels") or {})}
     keys = {**load("blind_key.json"), **load("blind_key_complex.json")}
     return {keys[bid]: value["label"] for bid, value in merged.items() if bid in keys}
@@ -58,10 +66,8 @@ def load_from(path):
 
 def load_treatment_db_portable():
     """Read the frozen treatment limits without requiring blockchain-dental in the work copy."""
-    candidates = [
-        SOURCE_ROOT / "blockchain-dental" / "scripts" / "hospital-provider" / "mock-provider.js",
-        HERE.parent.parent.parent / "blockchain-dental" / "scripts" / "hospital-provider" / "mock-provider.js",
-    ]
+    relative_path = Path("blockchain-dental/scripts/hospital-provider/mock-provider.js")
+    candidates = [REPOSITORY_ROOT / relative_path, SOURCE_ROOT / relative_path]
     provider = next((path for path in candidates if path.exists()), None)
     if provider is None:
         raise SystemExit(

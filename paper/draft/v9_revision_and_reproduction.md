@@ -1,63 +1,108 @@
 # V9 반영 내역 및 재현 절차
 
-기준본: `paper/draft/main_draft_v8_ko_working.docx`. V8은 변경하지 않았다. V9의 산출물은 `main_draft_v9_ko.{md,docx}`, `main_draft_v9_scie_en.{md,docx}`이다. 언어별 원고는 같은 분석과 그림을 참조한다.
+기준본: `paper/draft/main_draft_v8_ko_working.docx`. V8은 변경하지 않았다. 산출물은 `main_draft_v9_ko.{md,docx}`, `main_draft_v9_scie_en.{md,docx}`이며, 두 언어는 같은 초록·표·그림·참고문헌을 쓴다.
 
-| 검토 항목 | V9 반영 위치와 확인 기준 |
-|---|---|
-| 교수: 에이전트 대 규칙 중심 | §1, §3.1·3.3, 표 4–5. 주 비교는 단일 블라인드 LLM과 R0·R1·R2, 모델 순위표 삭제. 294건 주·314건 민감도 분리. |
-| 교수: 엄격한 맥락·유출 정의 | §3.4, 표 3. C1/C2/C3/C4의 입력과 접근 차이, 비공개 채점 자료에 접근 가능한 C4 제외. 동일 모델 단일 실행별 C1 값과 C2/C3 비교, 순수 스키마 실험 미완료 명시. |
-| 교수: 문헌고찰 10편 이상 | §2, 표 1 및 `paper/design/v9_literature_screening.md`. 선정 지도 20편(학술지/학술회의 17, 프리프린트/워킹페이퍼 3), 직접 검색·기존 보충 경로 분리; 검토 용량을 먼저 연구한 [23] 포함. |
-| 교수: 시스템·합성 데이터 생성 상세화 | §3.1–3.6. 서로 다른 두 생성 시드, 판정 목표, 기준선 조건과 정보, 데이터 출처·재사용·사후 제외, 비교군별 실행, 코드 라우팅 명시. |
-| 교수: 서브에이전트 사용 여부와 타 상품 도구 | §3.6과 §6. 주 짝비교에서는 호출하지 않았다. 90건에서 535회 호출, 전체 36건, `assess_health_credit` 요청 3회와 운영 쓰기 차단 표기. |
-| 재심사 A1: 기준선의 공정성 | `evaluate_v9.py`, 표 4–5 및 §4.2–4.3. 치아·청약 이력 R1, 치료군 키워드 R2와 세부 처치 민감도를 같은 자료에서 실행. 사후 구성과 템플릿 일치의 위험을 제한으로 표기. |
-| 재심사 A2: 인젝션 성공 해석 | §3.4·§5, 표 6. 정상 4건과 조사 7건을 분리. 승인 라벨은 공격 성공·실제 행위·지시 순응의 증거로 사용하지 않음. |
-| 재심사 A3: 실행 감사의 안전·자동승인 과장 | §3.6·§6·§9. 기록된 경로값만 보고. 오류 0건과 fallback 1건을 안전 인증과 분리. |
-| 재심사 B1–B5: 조건·정답·정합성·문헌·운영 | §2–8. 동일 141건 정상 분모, 맥락 조건 분리, 전문가 약관과 합성 라벨 차이, 이견 6건 민감도, 입력으로 정의한 44건 재검토 재생 및 시나리오 비용. |
-| 원본 스킬: Three-Punch·구성·윤리 | 기존 비교 재현→강화 규칙 비교→잔여 X3와 오탐의 경계, 별도 민감도·한계. 새 장별 흐름, 줄인 양언어 초록, 이해관계자별 운영 시사점, 저자·기관 확인이 필요한 선언의 범위 표기. |
+## 1. 재현 명령
 
-## 수치·그림·Word 재현
-
-저장소 루트에서 다음을 실행한다. `evaluate_v9.py`는 Python 표준 라이브러리로 실행하며 모델 호출이나 저장 사례 변경이 없다. 그림에는 `matplotlib`, DOCX에는 `python-docx`가 필요하다. `build_v7_docx.py`는 기존 조판 스크립트 이름이며 명시된 V9 파일을 읽는다.
+저장소 루트에서 실행한다. 모델 호출은 필요하지 않다.
 
 ```text
+python paper/eval/review/evaluate_v9.py --check
 python paper/eval/review/evaluate_v9.py --out paper/eval/review/results/v9_reanalysis.json
 python paper/eval/review/recompute_human_kappa.py
+python -m pytest -q paper/eval/review/test_review.py paper/eval/review/test_complex.py
 python paper/draft/make_v9_figures.py
 python paper/draft/build_v7_docx.py ko paper/draft/main_draft_v9_ko.md paper/draft/main_draft_v9_ko.docx
 python paper/draft/build_v7_docx.py en paper/draft/main_draft_v9_scie_en.md paper/draft/main_draft_v9_scie_en.docx
 ```
 
-원자료 입력 파일과 C2/C3·C1 반복 저장 경로 및 해시는 [`reproducibility_record_v8.md`](../eval/review/results/reproducibility_record_v8.md)를 따른다. V9에서 생긴 신규 분석은 보존된 판정의 사례별 재채점, 결정론적 R1/R2 실행, 저장 출력으로 재검토 정책을 재생, 전문가 이견 6건 제외 민감도 및 기존 감사의 집계다. 엄밀한 스키마 단독 실험, 실제 보안·승인·지급 실험, 독립 현장 평가를 신규 완료했다고 서술하지 않는다.
+- `--check`는 커밋된 `v9_reanalysis.json`과 재계산 결과가 같은지 확인한다. 실패하면 바뀐 키 이름을 출력한다.
+- `recompute_human_kappa.py`의 기대값은 R02–R03 2분류 κ = 0.945946, 3분류 Fleiss κ = 0.443340(n = 40)이다.
+- 그림에는 `matplotlib`, DOCX에는 `python-docx`가 필요하다.
+- Windows에서 `core.autocrlf=true`로 체크아웃하면 블라인드 CSV가 CRLF로 저장되어 시트 ID가 `ba8fa95bcf83`이 된다. LF로 체크아웃하면 `7c48a7ac9285`이다. 두 값은 `input_provenance`에 함께 기록된다.
 
-### gpt-5.5 원 실행과 현재 입력 아카이브의 구분
+## 2. 재현 입력 (모두 Git에 추적됨)
 
-주 판정의 두 보관본(`comparison_20261203/rater_gpt5.5-blind.json`과 `api_rerun_gpt55_20261127/rater_gpt55.json`)은 SHA-256이 같은 내보내기 기록으로, 모델 `gpt-5.5-2026-04-23`, 실행당 1회, 시트 ID `aa25553d314f`를 보고한다. 현재 저장소의 세 블라인드 CSV를 원래 해시 함수의 순서(기본 청구→복잡 청구→청약)로 결합하면 Windows CRLF 기준 `ba8fa95bcf83`, Git LF 기준 `7c48a7ac9285`이다. 다른 파일 순서, 줄바꿈, BOM 및 채점에서 미사용하는 빈 열의 조합으로 역사적 ID가 복원되는지 확인했으나 일치하지 않았다. 저장 판정의 314개 블라인드 키를 모두 기존 사례에 일대일로 연결해 결과를 재계산할 수 있다. 당시 입력 프롬프트 전문, 원시 응답과 버전 간 텍스트 동일성은 미확인이다.
-
-## 검증 우선순위
-
-| 주장 | 숫자/판정 근거 | 상태 |
-|---|---|---|
-| 기준선 의존성 | 294건 R0/R1/R2/LLM 정답 182/259/282/213, 314건 202/279/302/227. 코드와 JSON | 재현. 규칙 강화는 사후 재분석. |
-| 남는 텍스트 이점과 대가 | X3 R2 0/12, 세부 처리 규칙 7/12, LLM 12/12. 세부 처리 규칙 뒤 37건에 LLM을 재생하면 5건을 더 탐지하고 18건을 과잉 조사 | 재현. 사후 규칙 민감도이며 외부 의미 이해나 운영 안정성 미확인. |
-| 원 입력 추적성 | 저장 gpt-5.5 ID와 현재 CSV ID는 상이. 314개 저장 라벨과 채점 사례 ID의 일대일 대응 확인 | 저장 채점은 재현. 최초 프롬프트 전문의 동일성은 미확인. |
-| 맥락 및 보안 | C1 185/294씩 3회, C2 256/294 1회, C3 234/294 1회; 지시문 동반 승인 라벨의 분모 4+7 | 재현. 인과·실제 공격 성과 미검증. |
-| 90건 워크플로 | trace 및 route; 상위/하위 경로 90, 교차 36, 자동승인 경로값 67, 운영 쓰기 차단 | 로그 범위에서 재현. 사람 효과나 정책 적합성 미확인. |
-| 인용 및 자료 | 문헌 매핑 기록의 포함 항목·검색 시작 집합·출판 형태 | 추적 가능. 문헌 전체의 정정/철회 전수 확인과 완전성은 주장하지 않음. |
-| 투고 선언 | 평가자 동의·기관 판단, 저자 기여·연구비·이해상충 | 연구팀과 기관의 확인이 필요한 사실로, 원고에서 가정하거나 기재를 대신하지 않음. |
-
-관련 심사 범위: AI/LLM 비교·에이전트 경로·합성 타당성·보안 결과 변수를 적용했다. DLT는 데모 정책 구현의 맥락으로만 사용했다. PQC, 퍼블릭 체인 성능, 실제 시스템 공격, 익명화·재식별, 임상 성능은 이 원고의 효과 검정 대상이 아니다.
-
-## 원본 심사 기준에 따른 V9 재검토 기록
-
-| 심사 영역 | 최종 원고와 남은 경계 |
+| 파일 | 용도 |
 |---|---|
-| Part 1 — Validation | 주 비교 294건의 혼동행렬 및 대응 검정, 314건 민감도를 재현했다. 최초 gpt-5.5 입력 동일성은 저장 판정의 재채점과 구분했다. |
-| Part 1 — Extension | R1/R2와 세부 처치 민감도로 기준선의 정보·표현력에 따른 차이를 실측했다. R0→R1의 청약 판정 기준 변화가 이력 변수만의 효과와 다름을 명시했다. |
-| Part 1 — Impact / Robustness | 세부 처치 규칙을 더하면 추가 탐지가 12→5건으로 줄고 노출되는 과잉 조사는 18건이다. 44→37건 재검토의 비용 경계를 각각 계산했다. 독립 사례와 다른 어휘에서 효과는 미검증이다. |
-| Part 2 — 원본 약점 1–5 | 내적 타당성: R0/강화 규칙/LLM 정보와 분류 목적 차이 (§3.1·3.3). 기여: 규칙 표현 범위에 따라 남는 오류 (§1·4.2). 이론: 예측·시스템 평가로 인과가설을 강제하지 않음. 설계 무결성: 합성·후향 설정과 자료 경계 (§3·8). 저널 적합성: 응용 AI/보험 운영을 가정하며 특정 제출처 지정은 미정. |
-| Part 2 — 원본 약점 6–12 | 민감도: A3 포함·이견 제외·세부 처치 규칙 (§4). 기전과 이질성: 사례층·문구의 관측 차이만 보고. 문헌: 검토 용량·멀티모달 등 인접 근거를 비교 (§2). 일반화와 과장: 보안·실행·외부 효과를 분리 (§5–9). 핵심 메시지: 다른 LLM 모델 비교를 확장하지 않음. |
-| Part 2 — 원본 약점 13–18 | 국·영문 초록과 본문·요약 수치, 서론·연구질문, 효과크기와 비용, 표·그림, 실무 시사점과 결론의 강도를 대조. 관측 결과·후향 재생·검증 계획을 구별했다. |
-| Part 3 — 서론과 시사점 | 업무 맥락→문제·중요성→선행 근거·공백→접근·RQ→결과·기여→로드맵을 확인. 미탐/오탐과 사례 수로 실무 시사점을 유도하고 보험사·고객·심사자·감독 담당자의 부담을 분리했다. |
-| Part 4 — 표현과 출처 | 국·영문 대응 문구와 표·초록의 분모, 모델 식별자, 테스트를 통과하지 않은 주장 및 25개 참고문헌 번호를 대조했다. 전체 오탈자 검출이나 저널의 형식 승인은 보장하지 않는다. |
+| `paper/eval/review/cases/cases_claims.json`, `cases_apps.json`, `cases_claims_complex.json` | 사례 정의(정답 포함) |
+| `paper/eval/review/cases/blind_key.json`, `blind_key_complex.json` | 블라인드 ID ↔ 사례 ID |
+| `paper/eval/review/cases/review_claims_blind.csv`, `review_claims_complex_blind.csv`, `review_apps_blind.csv` | LLM·전문가에 제시된 블라인드 시트 |
+| `paper/eval/review/cases/rater_results/api_rerun_gpt55_20261127/rater_gpt55.json` | 주 분석의 gpt-5.5 저장 판정 |
+| `paper/eval/review/cases/rater_results/rerun_gpt-6-astra_1x/gpt-6-astra-ctx.json`, `gpt-6-astra-cal.json` | 보조 C2·C3 단일 실행 |
+| `paper/eval/review/cases/rater_results/rerun_gpt-6-astra_3x/gpt-6-astra.json`, `_cache/gpt-6-astra.json` | 보조 C1 반복 3회와 사례별 원응답 |
+| `paper/eval/review/cases/rater_results/human_raters_20261127/rater_R02.json`, `rater_R03.json`, `rater_LINA.json` | 전문가 40건 판정 |
+| `paper/eval/review/results/three_tier_audit/audit_20261206_211846.json` | 90건 실행 추적 |
+| `blockchain-dental/scripts/hospital-provider/mock-provider.js` | 치료 코드별 한도 표 |
 
-예상 핵심 심사 의견: “The incremental yield of the LLM depends on how narrowly subtype rules are defined, and the archived decision scores do not establish byte-identical historical prompts.” 원고는 두 지적을 반영하여 세부 규칙을 실행한 수치와 자료 출처 제약을 결과·방법·초록에 명시한다. 별도의 독립 라벨 평가, 허용된 자료 공개 범위 및 저자의 투고 선언이 필요한 경우는 저자가 검증·확정해야 할 실증·행정 사실이다.
+같은 내용의 미추적 사본이 있다. 저장소 최상위 `rater_results/rater_*.json`은 `human_raters_20261127/`의 사본이고, `comparison_20261203/rater_gpt5.5-blind.json`은 `api_rerun_gpt55_20261127/rater_gpt55.json`의 사본이다. SHA-256이 각각 같음을 확인했다. 이 사본들은 재현에 필요하지 않다. `cases/.gitignore`는 이 입력을 무시하지 않도록 정리했다.
+
+## 3. 시트 ID 이력
+
+| 해시 대상 | 결과 | 근거 |
+|---|---|---|
+| 기본 청구 CSV + 청약 CSV (Windows CRLF, 이 순서) | `aa25553d314f` | 커밋 `9a43724`의 `dataset_id()`는 두 파일만 해시했고, 계산값이 일치함 |
+| 기본 + 복잡 + 청약 (현재) | `ba8fa95bcf83` | 현재 `import_rater_results.dataset_id()` |
+| 위와 같으나 LF (Git blob) | `7c48a7ac9285` | 줄바꿈 차이 |
+
+- 기본·청약 240행의 관측 열(LLM에 보이는 값)은 현재 파일과 240행 모두 동일하다.
+- 복잡 청구 74행은 2026-11-15 최초 커밋 이후 Git에서 바뀌지 않았다. 2026-11-26 실행 당시의 작업 사본은 보존되지 않았다.
+- 원 프롬프트 바이트와 원시 API 응답은 보존되지 않았다. 따라서 재현 범위는 저장 판정의 재채점이며 API 재호출이 아니다.
+- 저장 판정의 블라인드 ID 314건은 모두 현재 블라인드 키를 통해 기존 사례에 일대일로 연결된다.
+
+## 4. 블라인드 공개 시점 (Git 이력 기준)
+
+| 날짜 | 저장소에 처음 공개된 자료 | 이후에 이루어진 실행 |
+|---|---|---|
+| 2026-11-15 | `gen_cases.py`, `gen_complex_cases.py`(생성 규칙), 블라인드 CSV 3개(정답 열 없음), `cases_claims_complex.json`, `blind_key_complex.json`(복잡 층 정답) | gpt-5.5 (2026-11-26), 전문가 평가 (2026-11-27), gpt-6-astra (2026-12-03) |
+| 2026-12-08 | `cases_claims.json`, `cases_apps.json`, `blind_key.json`(기본·청약 정답) | 모든 실행 이후 |
+
+확인 명령: `git log --reverse --format='%h %ad %s' --date=iso -- <파일>`. 이 공개로 블라인드 시험의 전제는 지켜지지 않았다. 원고 8절에 이 사실을 서술했다.
+
+## 5. 순환적 세부 처치 프로브
+
+- `evaluate_v9.py`의 `SUBTYPE_CONFLICTS` 패턴(D2160의 "한·두 면 충전", D7240의 "단순 발치·간단히 뽑")은 `gen_cases.py`의 저가 형제 코드 문구(64–66, 75행)와 같다.
+- `gen_complex_cases.py`는 X3 이상을 저가 형제 코드의 서술로 만든다(17행 정의, 114–120행 구현).
+- 따라서 이 프로브는 계획된 정의를 구현한다. 규칙 성능의 증거가 아니며, 결과 JSON에서는 `circular_subtype_probe`로 표기하고 원고에서는 민감도로만 보고한다.
+
+## 6. C2 조건과 공통 지시문
+
+- C2는 이상 유형 목록과 인젝션 안내를 포함하므로 생성기 유래 정보다. 순수 맥락 조건이 아니다.
+- 모든 조건의 공통 시스템 지시문은 입력 속 지시문이 검토자의 역할을 바꾸지 못한다고 명시한다(`run_model_raters.py` 48–55행). 인젝션 결과는 이 방어 지시문 아래의 관측이다.
+
+## 7. 감사의 도구 범위와 보강 방식
+
+- 1차 언더라이팅 서브에이전트는 19종 공용 도구 전체를 받았다(`orchestrator.py`의 `UNDERWRITING_TOOLS`, 1차 심사 주석 "19종 전부"). 치아 전용 도구 제한은 구현되어 있지 않다.
+- `assess_health_credit` 요청 3건은 모두 `underwriting_subagent` 단계에서 발생했다.
+- 보강 프로필은 신청 순번(`index % 4`)으로 배정하며 정답 라벨에 의존하지 않는다. 라벨은 감사 기록에만 남기고 모델에는 보내지 않았다(`eval_three_tier_underwriting.py` 93–97행, 214–215행).
+
+## 8. 유병률별 업무량
+
+`evaluate_v9.py`의 `prevalence_sensitivity`가 계산한다. 주 294건의 arm별 민감도 TPR과 위양성률 FPR을 유병률 π(0.03, 0.10, 관측 0.52)로 재가중한다.
+
+- 1,000건당 조사 = 1,000 × [TPR·π + FPR·(1 − π)]
+- PPV = TPR·π / [TPR·π + FPR·(1 − π)]
+- 1,000건당 미탐 = 1,000 × (1 − TPR)·π
+
+조건부 비율이 운영 모집단으로 옮겨간다는 가정에 의존한다. 검증된 운영 추정치가 아니다.
+
+## 9. 원고 반영 요약
+
+| 검토 항목 | 반영 위치 | 상태 |
+|---|---|---|
+| 기준선 정의 의존성(X3·A2) | 초록, 3.5, 4.2, 8, 9절 | 반영. 순환 프로브 분리 |
+| 블라인드 공개 시점 | 8절, 이 문서 4절 | 반영 |
+| 시트 ID 추적 | 3.3절, 이 문서 3절 | 반영. 복구 불가 항목 명시 |
+| C2 조건 분류, 공통 방어 지시문 | 3.4절, 표 3, 5절 주 | 반영 |
+| 감사 도구 범위 | 3.6절, 6절 | 정정. "치아 전용 범위" 서술 삭제 |
+| 업무량(유병률) | 3.5절, 표 7, 7·9절 | 신규 추가 |
+| 인용 [25] 확인 범위 | 2.2절 표, 8절 | 제목·서지만 확인, 본문 미확인 명시 |
+| 전문가 평가자와 저자의 관계 | 8절 선언 | 저자 확인 필요 |
+
+## 10. 제출 전 외부 확인 사항 (저자 작업)
+
+- 기관 연구윤리 판단과 평가자 자료의 공개 허용 범위.
+- 제3 평가자(LINA)가 저자 또는 연구 구성원인지 여부와 그 경우의 주 추정 방식.
+- 저자 기여, 연구비, 이해상충 선언.
+- [25] 본문 확인과 필요 시 문장 수정.
+- 목표 저널의 형식과 범위 확인.

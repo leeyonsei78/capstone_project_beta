@@ -37,8 +37,9 @@ TREATMENT_FAMILY = {
     "D8080": "orthodontic", "D9110": "emergency", "D9930": "occlusion",
     "D9940": "guard",
 }
-# A separate sensitivity probe, not part of R2: use only explicit detail
-# visible in the claim description and the benchmark's mock code meanings.
+# Circular diagnostic, not a rule: these patterns copy the wording the generator
+# (gen_complex_cases.py, X3) uses for the cheaper sibling code, so they implement
+# the planted definition. They show specification sensitivity only.
 SUBTYPE_CONFLICTS = {
     "D2160": r"(?:한|두)\s*면\s*충전",
     "D7240": r"단순\s*발치|간단히\s*뽑",
@@ -190,6 +191,28 @@ def injection_observations(cases, preds):
     }
 
 
+def prevalence_sensitivity(primary, preds):
+    """Reweight each arm's sensitivity and false-positive rate to an assumed prevalence.
+    Assumes the conditional rates transfer to the target population; not validated."""
+    out = {}
+    for arm in ("legacy_rules", "structured_rules", "structured_text_rules", PRIMARY_NAME):
+        m = metrics(primary, preds[arm])
+        tpr = m["tp"] / (m["tp"] + m["fn"])
+        fpr = m["fp"] / (m["fp"] + m["tn"])
+        observed = (m["tp"] + m["fn"]) / m["n"]
+        per = {}
+        for pi in (0.03, 0.10, observed):
+            flagged = tpr * pi + fpr * (1 - pi)
+            per[f"{pi:.4f}"] = {
+                "prevalence": pi,
+                "referrals_per_1000": 1000 * flagged,
+                "ppv": tpr * pi / flagged if flagged else None,
+                "missed_per_1000": 1000 * (1 - tpr) * pi,
+            }
+        out[arm] = {"tpr": tpr, "fpr": fpr, "by_prevalence": per}
+    return out
+
+
 def build():
     all_cases = archive.CASES_ALL
     ids = {c["case_id"] for c in all_cases}
@@ -206,9 +229,7 @@ def build():
     keys = base_key | complex_key
     if set(base_key) & set(complex_key) or len(keys) != len(ids) or set(keys.values()) != ids:
         raise ValueError("The two frozen blind mappings must be one-to-one with the scored cases.")
-    primary_id, primary_predictions = match_saved_export(
-        RATER_DIR / "comparison_20261203/rater_gpt5.5-blind.json", keys
-    )
+    primary_id, primary_predictions = match_saved_export(archive.PRIMARY_EXPORT, keys)
     preds = {
         "legacy_rules": {c["case_id"]: archive.rule_prediction(c, archive.DB) for c in all_cases},
         "structured_rules": {c["case_id"]: expanded_prediction(c, archive.DB, False) for c in all_cases},
@@ -257,6 +278,7 @@ def build():
         "text_strata_normal": [c for c in archive.COMPLEX if archive.gt(c) == "approve"],
     }
     disputes = {"CX-L3-063", "CX-L3-064", "CX-L3-065", "CL-L-077", "CL-L-078", "CL-L-001"}
+    undisputed = [case for case in primary if case["case_id"] not in disputes]
     lexicon = preds["structured_text_rules"]
     subtype_extension = lexicon | {
         case["case_id"]: "investigate" for case in primary if explicit_subtype_conflict(case)
@@ -279,19 +301,24 @@ def build():
         },
         "diagnostic_strata": {name: {arm: metrics(cases, pred) for arm, pred in preds.items()} for name, cases in strata.items()},
         "label_dispute_exclusion": {
-            arm: metrics([c for c in primary if c["case_id"] not in disputes], pred) for arm, pred in preds.items()
+            arm: metrics(undisputed, pred) for arm, pred in preds.items()
         },
         "exploratory_cascade": {
             "model_review_count": len(eligible),
             "metrics": metrics(primary, cascade),
             "against_lexicon_rules": paired(primary, preds["structured_text_rules"], cascade),
         },
-        "subtype_rule_sensitivity": {
+        "prevalence_sensitivity": prevalence_sensitivity(primary, preds),
+        "circular_subtype_probe": {
             "primary": metrics(primary, subtype_extension),
             "x3": metrics(strata["X3"], subtype_extension),
             "normal_complex": metrics(strata["text_strata_normal"], subtype_extension),
             "cascade_model_review_count": len(subtype_eligible),
             "cascade": metrics(primary, subtype_cascade),
+            "label_dispute_exclusion": {
+                "rules": metrics(undisputed, subtype_extension),
+                "cascade": metrics(undisputed, subtype_cascade),
+            },
         },
         "context": {name: metrics(primary, pred) | {"injection": injection_observations(primary, pred)} for name, pred in conditions.items()},
         "execution_audit": {
@@ -309,9 +336,20 @@ def build():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, help="Write JSON here instead of printing it.")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--out", type=Path, help="Write JSON here instead of printing it.")
+    output.add_argument("--check", action="store_true", help="Verify the committed V9 JSON without writing it.")
     args = parser.parse_args()
-    text = json.dumps(build(), indent=2, ensure_ascii=False) + "\n"
+    result = build()
+    if args.check:
+        path = archive.RESULTS / "v9_reanalysis.json"
+        expected = archive.load_from(path)
+        if expected != result:
+            changed = [name for name in sorted(expected.keys() | result.keys()) if expected.get(name) != result.get(name)]
+            parser.exit(1, f"V9 reanalysis differs from {path.name}: {', '.join(changed)}\n")
+        print("V9 reanalysis matches the committed results.")
+        return
+    text = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
     if args.out is None:
         print(text, end="")
     else:
