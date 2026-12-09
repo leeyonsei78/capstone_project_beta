@@ -1,6 +1,7 @@
 # 사전 고정 평가 모델 (2026-12-09). 바꿔쓰기 모델 exaone3.5:7.8b는 평가 제외
+# deepseek-r1:8b: 제외 기준 0-1 해당(think=false 무시)으로 제외
+# gemma4:26b: 시험 2건 확인 후 추가 예정
 llama3.1:8b
-deepseek-r1:8b
 qwen2.5:14b
 qwen14b-16k:latest
 qwen2.5:32b
