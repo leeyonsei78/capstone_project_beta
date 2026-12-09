@@ -56,3 +56,38 @@
 | 25 Karadağ 등 | C1 #18, 학술회의 | [IEEE UBMK](https://doi.org/10.1109/ubmk67458.2025.11206911) | 멀티모달 손해 평가와 보험금 청구 결정. 서지·제목에서 과제 범위 확인; 성능이나 세부 설계에 관한 추가 주장은 사용하지 않음. |
 
 확인 범위: DOI/Crossref, arXiv, ACL Anthology, Europe PMC 또는 대학 공식 저장소에서 제목·저자·출판 형태·식별자를 대조했다. 선택한 문헌의 저널 지위와 프리프린트 지위를 분리하며, 수치·효과크기는 원문 근거가 없는 한 인용하지 않았다. 새 메타분석과 문헌별 정정/철회 전수 조사는 수행하지 않았다.
+
+## V9.1 갱신 (2026-12-09)
+
+### 단계별 집계
+
+원고 2.1절의 PRISMA 흐름도(`paper/draft/figures/fig_v9_1_prisma_ko.png`·`_en.png`, 생성 스크립트 `paper/draft/make_v9_1_prisma_figure.py`)는 아래 집계를 그대로 사용한다.
+
+| 단계 | 건수 | 근거 |
+|---|---:|---|
+| 식별(전체 검색 히트) | 170 | Crossref 7질의 × 20 = 140, arXiv 2질의 × 15 = 30 |
+| 중복 식별자 제거 | 1 | C4 #14 = C3 #1과 같은 DOI |
+| 제목·초록 선별 대상 | 169 | 170 − 1 |
+| 범위 외 배제 | 108 | 아래 섹션별 "범위 외" 순위 합계 |
+| 선별 통과 | 61 | 169 − 108 |
+| 미편입(관련 후보) | 51 | 아래 섹션별 "관련 후보·미편입" 순위 합계 |
+| 검색 경로 포함 | 10 | 아래 섹션별 "포함" 순위 합계 |
+| 보충 경로 | 14 | V8 문헌 10편 + V9.1 신규 4편 |
+| 증거 지도 포함 | 24 | 10 + 14 (학술지·회의 18, 프리프린트·워킹페이퍼 6) |
+
+섹션별 순위 배정(배타 배정, 합계 170): C1 포함 4·후보 2·범위 외 14, C2 0·17·3, C3 3·17·0, C4 0·4·15·중복 1, C5 1·4·15, C6 1·4·15, C7 0·0·20, A1 1·3·11, A2 0·0·15.
+
+### V9.1에서 추가한 보충 문헌 4편
+
+| 번호 | 서지 | 확인한 범위 |
+|---|---|---|
+| 26 | Richardson, R.; Meyers, J.; Hartman, B.; Sandberg, D. Agentic AI and Retrieval-Augmented Models in Straight-Through Underwriting. arXiv:2607.07858, 2026. | arXiv 본문(초록·1장·5.3–5.4절) 확인. 합성 상업용 BOP 청약 635건에서 단일 LLM 73.4/77.6%, 단순 RAG 71.5/76.9%, 에이전트 RAG 85.1/86.5%(gpt-4o-mini/gpt-5.2) 보고를 직접 읽음 |
+| 27 | Dsouza, A.; Ramakrishnan, R.; Dickens, C.; et al. Benchmarking Agents in Insurance Underwriting Environments. arXiv:2602.00456, 2026. | arXiv 본문 확인. 전문가 공동 설계 청약 에이전트 벤치마크(Underwrite), 13개 모델 평가, pass^k 20% 하락 보고 |
+| 28 | Sajid, M.I. Multi-Agentic Automation for Evaluating Property Claims in Underwriting. Open Journal of Applied Sciences 2025, 15. https://doi.org/10.4236/ojapps.2025.154055 | DOI 랜딩 페이지(초록·도입) 확인. 규칙 기반 소프트웨어·단일 LLM·에이전트·사람 심사자를 같은 청구 파일에 비교, 정확도 92.9% 보고 |
+| 29 | Mainali, M.; Sureshbabu, H.; Sen, A.; Rauch, C.B.; Reifsnyder, N.; Meyer, J.; et al. Classical AI vs. LLMs for Decision-Maker Alignment in Health Insurance Choices. arXiv:2510.06093, 2025. | arXiv 본문 확인. 동일 건강보험 의사결정 데이터에서 고전 AI와 LLM(GPT-5·GPT-4)의 정렬도 비교 |
+
+네 편 모두 원문 또는 출판사 랜딩 페이지에서 제목·저자·식별자·초록을 직접 확인했으며, 확인하지 못한 수치는 원고에 넣지 않았다.
+
+### [25] Karadağ 확인 범위 갱신
+
+DOI 레코드(OpenAlex)와 보아지치대 AVESİS 출판 기록, 출판사 초록으로 제목·저자·회의명(UBMK 2025, pp.288–292)·초록을 확인했다. 초록은 차량 손해 사진·문서를 이용한 비전-언어 LLM 평가(Gemma·Llama·Mistral, Gemma 3-27B 최고 성능)와 일정 금액 이하 자동 결정을 보고한다. IEEE 원문 PDF는 접근이 차단되어(HTTP 403) 본문 설계·수치·한계는 확인하지 못했으며, 원고는 "초록과 서지만 확인"으로 한정해 서술한다.
