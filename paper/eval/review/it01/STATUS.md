@@ -1,4 +1,4 @@
-# V_IT_01 진행 현황 (2026-12-09 22시 기준)
+# V_IT_01 진행 현황 (2026-12-10 06시 기준)
 
 폐쇄망 보험 심사에서 로컬 LLM이 규칙에 무엇을 더하는지 평가하는 기술 논문(V_IT_01)의 실험 기록이다.
 원고: `paper/draft/main_draft_V_IT_01_ko.docx` (노란 [기입] 칸은 실험 후 채움).
@@ -84,8 +84,8 @@ C1 블라인드, RI 규칙 결과 제공, D1 입력 구획 방어.
 
 ## 7. 다음 일정
 
-1. 오늘 밤: `run_it01.py --models llama3.1:8b,gemma4:26b --stage ABCD --num-ctx 4096`
-2. 내일: gemma4:12b(ABCD), qwen2.5:14b(ABCD), qwen14b-16k(A)
+1. ~~실행 순서 ①: llama3.1:8b, gemma4:26b (ABCD)~~ **완료** (2026-12-09 22:20 ~ 12-10 05:52 KST, 각 2,468건, 판정 불가 0). 수행 기록은 `RUN_LOG.md`, 파일 해시는 `results/run_inventory.md`, 중간 분석은 `results/it01_results.md`(6개 중 2개 모델 기준, Holm 값은 최종 아님)
+2. 다음: gemma4:12b(ABCD), qwen2.5:14b(ABCD), qwen14b-16k(A)
 3. 주말: qwen2.5:32b(ABCD)
 4. 모델별 완료 후 `analyze_it01.py`로 중간 분석, 전체 완료 후 원고 표 6·8~11과 부록 기입
 5. 투고 전: 규제 인용 [R2]를 금융위원회 원문으로 교체

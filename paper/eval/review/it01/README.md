@@ -56,7 +56,12 @@ python -X utf8 paper/eval/review/it01/run_it01.py --models <모델1>,<모델2> -
 ```
 python -X utf8 paper/eval/review/it01/analyze_it01.py
 ```
-`results/it01_results.json`, `results/it01_results.md`가 생깁니다. 원고 V_IT_01의 [기입] 표는 이 파일의 값으로 채웁니다.
+`results/it01_results.json`, `results/it01_results.md`가 생깁니다.
+
+```
+python -X utf8 paper/eval/review/it01/runlog_it01.py
+```
+실행 원문의 건수·판정 불가·SHA-256과 실행 환경을 `results/run_inventory.md`로 정리합니다. 세션마다 `RUN_LOG.md`에 수행 기록을 추가하고 `runs/`, `run_logs/`, `results/`를 함께 커밋합니다. 원고 V_IT_01의 [기입] 표는 이 파일의 값으로 채웁니다.
 
 ## 5. 파일
 

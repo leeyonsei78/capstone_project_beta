@@ -1,0 +1,43 @@
+[
+ {
+  "created_utc": "2026-12-09T13:20:04.248194+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3",
+  "base_url": "http://localhost:11434",
+  "ollama_version": {
+   "version": "0.40.21"
+  },
+  "model": {
+   "name": "llama3.1:8b",
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "size_bytes": 4920753328,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+     "llama"
+    ],
+    "parameter_size": "8.0B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 131072,
+    "embedding_length": 4096,
+    "runner": "ggml"
+   },
+   "parameters": "stop                           \"<|start_header_id|>\"\nstop                           \"<|end_header_id|>\"\nstop                           \"<|eot_id|>\"",
+   "capabilities": [
+    "completion",
+    "tools"
+   ]
+  },
+  "gpu": "NVIDIA GeForce RTX 3050, 6144 MiB, 610.88",
+  "git_commit": "2692581fbc6bc64fbd64f2ed4410a72c0b30ef22",
+  "git_dirty": false,
+  "inputs_manifest_sha256": "63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272",
+  "system_prompt_sha256": "886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072",
+  "stage": "ABCD",
+  "num_predict": 1024,
+  "num_ctx": 4096,
+  "limit": 0
+ }
+]

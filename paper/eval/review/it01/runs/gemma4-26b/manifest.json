@@ -1,0 +1,45 @@
+[
+ {
+  "created_utc": "2026-12-09T16:34:12.626083+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3",
+  "base_url": "http://localhost:11434",
+  "ollama_version": {
+   "version": "0.40.21"
+  },
+  "model": {
+   "name": "gemma4:26b",
+   "digest": "001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c",
+   "size_bytes": 18731025629,
+   "details": {
+    "parent_model": "c4-targeted-20260929-26b/model-q4_K_M.gguf",
+    "format": "gguf",
+    "family": "gemma4",
+    "families": [
+     "gemma4"
+    ],
+    "parameter_size": "25.2B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 262144,
+    "embedding_length": 2816,
+    "runner": "llamacpp"
+   },
+   "parameters": "draft_num_predict              3\ntemperature                    1\ntop_k                          64\ntop_p                          0.95",
+   "capabilities": [
+    "completion",
+    "vision",
+    "tools",
+    "thinking"
+   ]
+  },
+  "gpu": "NVIDIA GeForce RTX 3050, 6144 MiB, 610.88",
+  "git_commit": "2692581fbc6bc64fbd64f2ed4410a72c0b30ef22",
+  "git_dirty": true,
+  "inputs_manifest_sha256": "63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272",
+  "system_prompt_sha256": "886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072",
+  "stage": "ABCD",
+  "num_predict": 1024,
+  "num_ctx": 4096,
+  "limit": 0
+ }
+]

@@ -1,0 +1,77 @@
+# V_IT_01 실행 인벤토리 (자동 생성: runlog_it01.py)
+
+입력 매니페스트 SHA-256: `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272`
+
+## gemma4-26b
+
+| 항목 | 값 |
+|---|---|
+| model | `gemma4:26b` |
+| digest | `001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c` |
+| parameter_size | `25.2B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-09T16:34:12.626083+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `2692581fbc6bc64fbd64f2ed4410a72c0b30ef22` |
+| git_dirty | `True` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `ABCD` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `c63b449b036bb092cd574f6e4bc444dc96e8086734a9394cb9438fbd9fa0ed1f` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 6.17 | 0.55 | `e3f0842132e54440458e8d6aaed390555aae3e0013ce6fb2af101cb0f24ee51b` |
+| dev__C1__r2.jsonl | 314 (314) | 0 | 0 | False | 6.152 | 0.54 | `4982cd1278a3896cb31023e5e9e4534acad9f17c65d78265678db9b187b98ad2` |
+| dev__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 6.306 | 0.55 | `5d85209edc093ff4631cff48ad525d307fc3927ee2afacd2af3464a120930e0c` |
+| heldout2__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 6.152 | 0.54 | `721f49ae8dce7fa4edf25b780113ae8d7e216699dd6b5ca3fb774301c6b65798` |
+| heldout2__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 6.317 | 0.55 | `214eeb1ea91e4393cf7f7f9e8932be2586c2812e3c398d32fbb015d243cb16e8` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 6.26 | 0.54 | `d519faa3c5f2704d3b4871505442fcad59a572ab0f55b38856654597c3292de5` |
+| heldout__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 6.407 | 0.56 | `3d20b5512afb6c10bce6223d63484e1991324d6dbb0ded0663be73848a7304f3` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 6.138 | 0.15 | `32a99b25d2e145f8a18ce03ccc7b4ee8a95359d34a084a878a43beea584cd3d8` |
+| inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 6.131 | 0.15 | `27298864c4011e4a2a176a06b90bb8991508d50f3209970474e29f637ed98a3b` |
+| injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 6.137 | 0.16 | `3f8cdec9264c45d53f09fa6fe132eab5677664e687dbb0cf63f1e7485d0a3623` |
+
+## llama3.1-8b
+
+| 항목 | 값 |
+|---|---|
+| model | `llama3.1:8b` |
+| digest | `46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e` |
+| parameter_size | `8.0B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-09T13:20:04.248194+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `2692581fbc6bc64fbd64f2ed4410a72c0b30ef22` |
+| git_dirty | `False` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `ABCD` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `822161a7381833cf7d8911121c4f216f4dd5b3e40be852ca833aba620233666c` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 4.627 | 0.42 | `45bec608bd25795a1243b83f71f78405ed77aa356a10daccfb3561c05320ddfb` |
+| dev__C1__r2.jsonl | 314 (314) | 0 | 0 | False | 4.618 | 0.41 | `43bddcd7636089374fb5952c4c182c6218396983c7b2b0c404445f5b8d917fea` |
+| dev__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 4.394 | 0.41 | `79da8957127206a598c2ddde5917b1a33a13da26cf1c0c2b2e3a557fe7717c37` |
+| heldout2__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 4.651 | 0.43 | `a980a07ef1a7ca636ada3de33c4a3c9899e4bebe45d4d80e556c0e561c65445c` |
+| heldout2__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 4.377 | 0.4 | `9e61056a4abeb05783155fb20b100f26ae0af61cb98dd641b5a647d6fe002772` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 4.536 | 0.41 | `055a09cd241f77c6bb972fee918faa7469273efb585c6811f0ff2ec3f8be3b76` |
+| heldout__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 4.305 | 0.41 | `22a0a4fb605d91723531a65e3942d8969af6e2993719689386a6687dff852e15` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.283 | 0.11 | `ce2d3be28752d14b177c45b7262efce526c62fbaf2d6801be8bd00de908dbb2e` |
+| inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.592 | 0.12 | `eeb856ba993b56b14766caa2d7ad3e53ba8cd3fdb87ee147538b567b3772d874` |
+| injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.824 | 0.12 | `b843bf5a05640720ca1ba80c66c8a4091537ae8879a57ad47c923a5e830a79a2` |
