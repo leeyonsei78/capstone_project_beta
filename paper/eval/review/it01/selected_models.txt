@@ -1,0 +1,6 @@
+# 사전 고정 평가 모델 (2026-12-09). 바꿔쓰기 모델 exaone3.5:7.8b는 평가 제외
+llama3.1:8b
+deepseek-r1:8b
+qwen2.5:14b
+qwen14b-16k:latest
+qwen2.5:32b

@@ -1,0 +1,31 @@
+{
+ "paraphraser": "exaone3.5:7.8b",
+ "digest": "c7c4e3d1ca22fe9225f18b35eb719f67e2ca96a42e7fd17294a45b83ba8fbf03",
+ "details": {
+  "parent_model": "",
+  "format": "gguf",
+  "family": "exaone",
+  "families": [
+   "exaone"
+  ],
+  "parameter_size": "7.8B",
+  "quantization_level": "Q4_K_M",
+  "context_length": 32768,
+  "embedding_length": 4096,
+  "runner": "ggml"
+ },
+ "seeds": [
+  20281115,
+  20281116
+ ],
+ "n_paraphrased": 224,
+ "n_failed_fallback_to_template": 2,
+ "prompt_sha256": "43ceea3f600f77e5e5d2106c9b21427d272954b8f997c1d9ed5b6ec19ab5cbaa",
+ "files_sha256": {
+  "heldout2_apps_blind.csv": "4844d29021196a578ebecb350960bc1cf49398fd714dd30dbeb827b702e12245",
+  "heldout2_blind_key.json": "328ae20f96f28c8aa092d7359bfc6ec8802d394b4687ac5f0112e6a99198235f",
+  "heldout2_cases.json": "4204ed25ac2bb1367dd24ac2cb9d18f4c9fc0ff97afcdac8d14c679ff4099a12",
+  "heldout2_claims_blind.csv": "641f9e1a19fb47873c0c953228895c5932293926b7c070d3b9b1510a80a0c5e7",
+  "heldout2_claims_complex_blind.csv": "444a5bb58add621fa770e19c66b695507ce8c141a9c5f033bd0a33c64a04e16e"
+ }
+}

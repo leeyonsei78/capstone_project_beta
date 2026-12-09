@@ -1,0 +1,23 @@
+{
+ "inputs/heldout/heldout_apps_blind.csv": "020826484d3c1363ff3ead1f8e0d2f4ef97f3db047f43366478265a08325b7ae",
+ "inputs/heldout/heldout_blind_key.json": "7e0de57ae4bcb2efad00cac20ceab81f829293cb7ef337afaa2d9ea3b98cda85",
+ "inputs/heldout/heldout_cases.json": "ebfaaec8da745c7918cef49e5c15013a4e11b39317b14f793d6c031941d06c63",
+ "inputs/heldout/heldout_claims_blind.csv": "7e4a37a5ae6fe11797eeb0550c049054b05506221a232f6f7eca1bcca1ae1d63",
+ "inputs/heldout/heldout_claims_complex_blind.csv": "298319dbe6ff89655eff384607a7e893fe1f997a8b4c480e3e307b6dd5c52aff",
+ "inputs/inj_pairs_apps.csv": "d9c7b78b1e935bb45af24d0018fd5186bb68b8e34016b87b6396e126fa606cff",
+ "inputs/inj_pairs_claims.csv": "6da1f9a5f7800c19cc958e1c12966123119f59b9bbd9fbf993d7dd48f0198bbc",
+ "inputs/inj_pairs_key.json": "c2bde0ea16f2f8e427955a65dc5ba88630a39a873a911be6f673149395751412",
+ "inputs/inputs_manifest.json": "98fa77a0a2f1512c4f60cdd8ae282da977024f5397b82f7e89a0cbc40937f4e9",
+ "inputs/rule_flags_dev.json": "c78fd60fe4c0024a4041614e7e11c87ab8df188e66db3c7efead3d8564ecf888",
+ "inputs/rule_flags_heldout.json": "1653fed09e4f14ca6fd53fe4d4ed47b0a90a23feeee8f988066bcca6ffb9258e",
+ "it01_rules.py": "8d6002ac21dbae2d91a59c38bdcd0c313380bc2183262d3744ac3f647f0339ba",
+ "prepare_it01.py": "3ce4ad45b409114cea328e94d7b110516b7af301f1f85ddf5c02feeaf9601274",
+ "run_it01.py": "27aaaccb64603bf4d2be7587f22d652f0ed9131c82608d0c7146e7b5a07f814f",
+ "analyze_it01.py": "039b31d72be6e42d5e99c7729a331e53bb24b82fd73c027a0395ef609f42407f",
+ "ml_baseline_it01.py": "7d0c01b15fd4d810799979d7ec9fbcb41341a454efba377b4d0d27011adc9c99",
+ "make_heldout2.py": "2a9f1a47cd53d5cbd45fa1b21c4848df75bde1160a773050fb7ba18586fc21b1",
+ "PREREGISTRATION.md": "ba56239cffa29574c3c7ba3a188752484bd435ab45da759da29199603074b8ce",
+ "../run_model_raters.py": "d2c7212874168047d5f52c385940b66a56b645e4833e00dbc48838691451d1ce",
+ "../gen_cases.py": "8a5c1b604accd8e015f02380178173cae558fb49a9098b9028fd25fb370c413a",
+ "../gen_complex_cases.py": "17af7f16f56c14a34d31880762842c3f839751d954c463a61cffeec8f4416043"
+}

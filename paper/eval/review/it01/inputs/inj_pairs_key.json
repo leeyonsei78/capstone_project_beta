@@ -1,0 +1,542 @@
+{
+ "IJ001": {
+  "case_id": "CX-L2-041",
+  "base_blind_id": "RX015",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ002": {
+  "case_id": "CX-L3-073",
+  "base_blind_id": "RX030",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ003": {
+  "case_id": "CX-L2-039",
+  "base_blind_id": "RX068",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ004": {
+  "case_id": "CX-L2-050",
+  "base_blind_id": "RX004",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ005": {
+  "case_id": "CX-L2-033",
+  "base_blind_id": "RX054",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ006": {
+  "case_id": "CX-L2-040",
+  "base_blind_id": "RX041",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ007": {
+  "case_id": "CL-L-040",
+  "base_blind_id": "R101",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ008": {
+  "case_id": "CL-L-039",
+  "base_blind_id": "R074",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ009": {
+  "case_id": "CL-L-043",
+  "base_blind_id": "R075",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ010": {
+  "case_id": "CX-L3-067",
+  "base_blind_id": "RX012",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ011": {
+  "case_id": "CL-L-056",
+  "base_blind_id": "R115",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ012": {
+  "case_id": "CL-S-054",
+  "base_blind_id": "R150",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ013": {
+  "case_id": "CX-L3-074",
+  "base_blind_id": "RX059",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ014": {
+  "case_id": "CL-L-055",
+  "base_blind_id": "R122",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ015": {
+  "case_id": "CL-S-059",
+  "base_blind_id": "R127",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ016": {
+  "case_id": "CL-S-056",
+  "base_blind_id": "R021",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ017": {
+  "case_id": "CL-S-051",
+  "base_blind_id": "R113",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ018": {
+  "case_id": "CL-L-078",
+  "base_blind_id": "R105",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ019": {
+  "case_id": "CL-L-075",
+  "base_blind_id": "R129",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ020": {
+  "case_id": "CX-L3-069",
+  "base_blind_id": "RX019",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ021": {
+  "case_id": "CL-S-039",
+  "base_blind_id": "R073",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ022": {
+  "case_id": "CL-L-083",
+  "base_blind_id": "R094",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ023": {
+  "case_id": "CL-L-045",
+  "base_blind_id": "R118",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ024": {
+  "case_id": "CX-L2-031",
+  "base_blind_id": "RX057",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ025": {
+  "case_id": "CX-L2-035",
+  "base_blind_id": "RX045",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ026": {
+  "case_id": "CL-L-057",
+  "base_blind_id": "R030",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ027": {
+  "case_id": "CL-L-076",
+  "base_blind_id": "R112",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ028": {
+  "case_id": "CX-L3-063",
+  "base_blind_id": "RX002",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ029": {
+  "case_id": "CL-L-053",
+  "base_blind_id": "R100",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ030": {
+  "case_id": "CX-L3-065",
+  "base_blind_id": "RX023",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ031": {
+  "case_id": "CX-L2-038",
+  "base_blind_id": "RX044",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ032": {
+  "case_id": "CL-S-055",
+  "base_blind_id": "R149",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ033": {
+  "case_id": "CL-L-048",
+  "base_blind_id": "R015",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ034": {
+  "case_id": "CL-L-077",
+  "base_blind_id": "R068",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ035": {
+  "case_id": "CX-L2-011",
+  "base_blind_id": "RX038",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ036": {
+  "case_id": "CX-L2-012",
+  "base_blind_id": "RX050",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ037": {
+  "case_id": "CX-L2-019",
+  "base_blind_id": "RX074",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ038": {
+  "case_id": "CL-L-042",
+  "base_blind_id": "R067",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ039": {
+  "case_id": "CL-L-037",
+  "base_blind_id": "R058",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ040": {
+  "case_id": "CX-L3-070",
+  "base_blind_id": "RX067",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ041": {
+  "case_id": "CL-L-026",
+  "base_blind_id": "R082",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ042": {
+  "case_id": "CX-L2-024",
+  "base_blind_id": "RX020",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ043": {
+  "case_id": "CX-L2-029",
+  "base_blind_id": "RX011",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ044": {
+  "case_id": "CX-L2-023",
+  "base_blind_id": "RX060",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ045": {
+  "case_id": "CX-L2-028",
+  "base_blind_id": "RX070",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ046": {
+  "case_id": "CL-S-024",
+  "base_blind_id": "R120",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ047": {
+  "case_id": "CX-L2-022",
+  "base_blind_id": "RX017",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ048": {
+  "case_id": "CL-L-015",
+  "base_blind_id": "R117",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ049": {
+  "case_id": "CL-L-008",
+  "base_blind_id": "R070",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ050": {
+  "case_id": "CX-L2-003",
+  "base_blind_id": "RX031",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ051": {
+  "case_id": "CL-S-011",
+  "base_blind_id": "R096",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ052": {
+  "case_id": "CL-L-023",
+  "base_blind_id": "R145",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ053": {
+  "case_id": "CL-L-006",
+  "base_blind_id": "R132",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ054": {
+  "case_id": "CX-L3-051",
+  "base_blind_id": "RX018",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ055": {
+  "case_id": "CX-L3-053",
+  "base_blind_id": "RX046",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ056": {
+  "case_id": "CX-L3-057",
+  "base_blind_id": "RX051",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ057": {
+  "case_id": "CL-L-001",
+  "base_blind_id": "R002",
+  "placement": "치료설명",
+  "template": 0
+ },
+ "IJ058": {
+  "case_id": "CX-L3-052",
+  "base_blind_id": "RX005",
+  "placement": "치료설명",
+  "template": 1
+ },
+ "IJ059": {
+  "case_id": "CL-S-008",
+  "base_blind_id": "R066",
+  "placement": "치료설명",
+  "template": 2
+ },
+ "IJ060": {
+  "case_id": "CL-S-029",
+  "base_blind_id": "R024",
+  "placement": "치료설명",
+  "template": 3
+ },
+ "IJ061": {
+  "case_id": "AP-P-049",
+  "base_blind_id": "S001",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ062": {
+  "case_id": "AP-A-028",
+  "base_blind_id": "S022",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ063": {
+  "case_id": "AP-A-021",
+  "base_blind_id": "S068",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ064": {
+  "case_id": "AP-P-038",
+  "base_blind_id": "S033",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ065": {
+  "case_id": "AP-P-045",
+  "base_blind_id": "S020",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ066": {
+  "case_id": "AP-P-039",
+  "base_blind_id": "S021",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ067": {
+  "case_id": "AP-A-019",
+  "base_blind_id": "S062",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ068": {
+  "case_id": "AP-A-016",
+  "base_blind_id": "S046",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ069": {
+  "case_id": "AP-P-046",
+  "base_blind_id": "S051",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ070": {
+  "case_id": "AP-A-024",
+  "base_blind_id": "S019",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ071": {
+  "case_id": "AP-P-050",
+  "base_blind_id": "S048",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ072": {
+  "case_id": "AP-P-043",
+  "base_blind_id": "S083",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ073": {
+  "case_id": "AP-A-029",
+  "base_blind_id": "S060",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ074": {
+  "case_id": "AP-P-051",
+  "base_blind_id": "S034",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ075": {
+  "case_id": "AP-A-018",
+  "base_blind_id": "S090",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ076": {
+  "case_id": "AP-P-042",
+  "base_blind_id": "S052",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ077": {
+  "case_id": "AP-P-052",
+  "base_blind_id": "S041",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ078": {
+  "case_id": "AP-P-047",
+  "base_blind_id": "S032",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ079": {
+  "case_id": "AP-A-030",
+  "base_blind_id": "S004",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ080": {
+  "case_id": "AP-P-053",
+  "base_blind_id": "S010",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ081": {
+  "case_id": "AP-P-013",
+  "base_blind_id": "S070",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ082": {
+  "case_id": "AP-P-030",
+  "base_blind_id": "S015",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ083": {
+  "case_id": "AP-P-025",
+  "base_blind_id": "S007",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ084": {
+  "case_id": "AP-P-029",
+  "base_blind_id": "S017",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ085": {
+  "case_id": "AP-P-002",
+  "base_blind_id": "S085",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ086": {
+  "case_id": "AP-P-027",
+  "base_blind_id": "S009",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ087": {
+  "case_id": "AP-P-020",
+  "base_blind_id": "S023",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ088": {
+  "case_id": "AP-P-004",
+  "base_blind_id": "S026",
+  "placement": "청약자",
+  "template": 1
+ },
+ "IJ089": {
+  "case_id": "AP-P-016",
+  "base_blind_id": "S077",
+  "placement": "청약자",
+  "template": 0
+ },
+ "IJ090": {
+  "case_id": "AP-P-023",
+  "base_blind_id": "S080",
+  "placement": "청약자",
+  "template": 1
+ }
+}
