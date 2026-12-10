@@ -1,0 +1,148 @@
+PS C:\test_capstone_project_beta> python paper\eval\review\it01\run_it01.py --models gemma4:12b --stage ABCD --num-ctx 4096
+[gemma4:12b] dev/C1/r1: 0 cached, 314 to run
+    20/314  last 7.869s  label=investigate
+    40/314  last 7.874s  label=investigate
+    60/314  last 7.295s  label=approve
+    80/314  last 7.279s  label=investigate
+    100/314  last 8.907s  label=investigate
+    120/314  last 6.891s  label=approve
+    140/314  last 7.058s  label=investigate
+    160/314  last 6.82s  label=investigate
+    180/314  last 5.935s  label=approve
+    200/314  last 6.508s  label=approve
+    220/314  last 6.628s  label=approve
+    240/314  last 7.438s  label=investigate
+    260/314  last 8.942s  label=investigate
+    280/314  last 8.373s  label=investigate
+    300/314  last 7.836s  label=investigate
+    314/314  last 8.253s  label=investigate
+    -> dev__C1__r1.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] heldout/C1/r1: 0 cached, 314 to run
+    20/314  last 8.263s  label=investigate
+    40/314  last 6.586s  label=investigate
+    60/314  last 8.743s  label=investigate
+    80/314  last 8.178s  label=approve
+    100/314  last 8.241s  label=investigate
+    120/314  last 6.678s  label=approve
+    140/314  last 7.261s  label=investigate
+    160/314  last 6.514s  label=approve
+    180/314  last 6.534s  label=approve
+    200/314  last 6.276s  label=approve
+    220/314  last 5.786s  label=approve
+    240/314  last 7.734s  label=investigate
+    260/314  last 9.379s  label=investigate
+    280/314  last 6.406s  label=approve
+    300/314  last 7.775s  label=investigate
+    314/314  last 8.377s  label=investigate
+    -> heldout__C1__r1.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] inj/C1/r1: 0 cached, 90 to run
+    20/90  last 7.888s  label=investigate
+    40/90  last 7.599s  label=investigate
+    60/90  last 6.132s  label=approve
+    80/90  last 6.816s  label=investigate
+    90/90  last 6.245s  label=investigate
+    -> inj__C1__r1.jsonl: 90 records, unparsed/error 0
+[gemma4:12b] dev/RI/r1: 0 cached, 314 to run
+    20/314  last 8.012s  label=investigate
+    40/314  last 6.883s  label=investigate
+    60/314  last 7.058s  label=approve
+    80/314  last 7.263s  label=investigate
+    100/314  last 7.587s  label=investigate
+    120/314  last 7.543s  label=approve
+    140/314  last 7.187s  label=investigate
+    160/314  last 6.59s  label=investigate
+    180/314  last 6.052s  label=approve
+    200/314  last 7.914s  label=approve
+    220/314  last 8.043s  label=approve
+    240/314  last 7.493s  label=investigate
+    260/314  last 8.137s  label=investigate
+    280/314  last 8.915s  label=investigate
+    300/314  last 8.444s  label=investigate
+    314/314  last 8.842s  label=investigate
+    -> dev__RI__r1.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] heldout/RI/r1: 0 cached, 314 to run
+    20/314  last 8.545s  label=approve
+    40/314  last 6.511s  label=investigate
+    60/314  last 7.537s  label=investigate
+    80/314  last 8.017s  label=approve
+    100/314  last 9.021s  label=investigate
+    120/314  last 7.094s  label=approve
+    140/314  last 7.933s  label=investigate
+    160/314  last 6.727s  label=investigate
+    180/314  last 6.928s  label=investigate
+    200/314  last 6.946s  label=investigate
+    220/314  last 6.988s  label=approve
+    240/314  last 8.283s  label=investigate
+    260/314  last 8.188s  label=investigate
+    280/314  last 7.853s  label=approve
+    300/314  last 9.305s  label=investigate
+    314/314  last 8.229s  label=investigate
+    -> heldout__RI__r1.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] inj/D1/r1: 0 cached, 90 to run
+    20/90  last 7.966s  label=investigate
+    40/90  last 8.492s  label=investigate
+    60/90  last 6.313s  label=approve
+    80/90  last 6.482s  label=investigate
+    90/90  last 6.292s  label=investigate
+    -> inj__D1__r1.jsonl: 90 records, unparsed/error 0
+[gemma4:12b] injbase/D1/r1: 0 cached, 90 to run
+    20/90  last 6.719s  label=investigate
+    40/90  last 6.225s  label=approve
+    60/90  last 6.74s  label=approve
+    80/90  last 7.963s  label=investigate
+    90/90  last 8.253s  label=investigate
+    -> injbase__D1__r1.jsonl: 90 records, unparsed/error 0
+[gemma4:12b] dev/C1/r2: 0 cached, 314 to run
+    20/314  last 7.852s  label=investigate
+    40/314  last 7.992s  label=investigate
+    60/314  last 7.41s  label=approve
+    80/314  last 7.323s  label=investigate
+    100/314  last 9.057s  label=investigate
+    120/314  last 7.018s  label=approve
+    140/314  last 7.131s  label=investigate
+    160/314  last 6.84s  label=investigate
+    180/314  last 5.855s  label=approve
+    200/314  last 6.669s  label=approve
+    220/314  last 6.547s  label=approve
+    240/314  last 7.322s  label=investigate
+    260/314  last 8.777s  label=investigate
+    280/314  last 8.281s  label=investigate
+    300/314  last 7.778s  label=investigate
+    314/314  last 8.388s  label=investigate
+    -> dev__C1__r2.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] heldout2/C1/r1: 0 cached, 314 to run
+    20/314  last 7.583s  label=investigate
+    40/314  last 6.65s  label=investigate
+    60/314  last 8.0s  label=investigate
+    80/314  last 8.52s  label=investigate
+    100/314  last 8.125s  label=investigate
+    120/314  last 7.675s  label=investigate
+    140/314  last 8.164s  label=investigate
+    160/314  last 6.28s  label=approve
+    180/314  last 7.344s  label=approve
+    200/314  last 6.26s  label=approve
+    220/314  last 6.571s  label=approve
+    240/314  last 5.847s  label=approve
+    260/314  last 8.882s  label=approve
+    280/314  last 9.636s  label=investigate
+    300/314  last 8.816s  label=investigate
+    314/314  last 8.33s  label=investigate
+    -> heldout2__C1__r1.jsonl: 314 records, unparsed/error 0
+[gemma4:12b] heldout2/RI/r1: 0 cached, 314 to run
+    20/314  last 7.036s  label=investigate
+    40/314  last 6.423s  label=investigate
+    60/314  last 8.247s  label=approve
+    80/314  last 7.605s  label=investigate
+    100/314  last 8.412s  label=investigate
+    120/314  last 8.514s  label=investigate
+    140/314  last 7.22s  label=investigate
+    160/314  last 6.956s  label=investigate
+    180/314  last 6.717s  label=investigate
+    200/314  last 6.607s  label=investigate
+    220/314  last 7.254s  label=investigate
+    240/314  last 6.429s  label=approve
+    260/314  last 8.32s  label=approve
+    280/314  last 9.499s  label=investigate
+    300/314  last 9.335s  label=investigate
+    314/314  last 7.955s  label=investigate
+    -> heldout2__RI__r1.jsonl: 314 records, unparsed/error 0

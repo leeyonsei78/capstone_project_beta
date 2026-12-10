@@ -2,6 +2,43 @@
 
 입력 매니페스트 SHA-256: `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272`
 
+## gemma4-12b
+
+| 항목 | 값 |
+|---|---|
+| model | `gemma4:12b` |
+| digest | `6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b` |
+| parameter_size | `11.9B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-09T21:23:28.946281+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `fc847ea0cb343b09895d895ba3b06e259c462b89` |
+| git_dirty | `False` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `ABCD` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `bff79c953140dbf98407af65f4b42d882702764941fe456465fcb94808cc20ad` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 7.455 | 0.65 | `458ac3cb952c61d20857180492718ff68aa2d3d708e4851319978a6a3853b8d9` |
+| dev__C1__r2.jsonl | 314 (314) | 0 | 0 | False | 7.453 | 0.65 | `b41f0c4634114a8de78764eb8102b6f83646850615b4959de62ca652d491242a` |
+| dev__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 7.55 | 0.67 | `16ce28d31bf0f249ca4704e3bac4625f845c054ff437f18d1e25723c44e2265a` |
+| heldout2__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 7.474 | 0.66 | `9ff4b2fe9a7c3b2d29ff8e4d1e9f42cae0d2c0f8802d8bce713b276c761f4b20` |
+| heldout2__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 7.605 | 0.67 | `41d0443a2634a0e8704f29a65259a01aa8ae8f23d491e8033f31329006459577` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 7.633 | 0.66 | `c56c37979286d060c655b4307fd015fcd07337249224620f2bd5949c05febb67` |
+| heldout__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 7.708 | 0.67 | `d7a31157ee0c848290616532cc7af89088b1a5e8d6b717e8056b25afb27023af` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 6.974 | 0.18 | `56cb7d0eb1008af009a395d33b3fbe94283fb1c6e9068e51b0b31f2580efa9b6` |
+| inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 7.409 | 0.19 | `877a5d6ef11838a0892d250c7c10453b08a56034e667c7cc2768c37cd5540eb7` |
+| injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 7.573 | 0.19 | `bde74983e44db876582f45b382789b52c4505ed5f434a5865a91643049a03385` |
+
 ## gemma4-26b
 
 | 항목 | 값 |
