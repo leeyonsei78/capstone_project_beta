@@ -11,6 +11,8 @@
    python -X utf8 paper/eval/review/it01/run_it01.py --models <모델> --stage ABCD --num-ctx 4096
    ```
    공통 설정: temperature 0, seed = 반복 번호, num_ctx 4096, num_predict 1024, JSON 스키마 출력, think=false, 사례 1건/요청, localhost만 호출.
+
+   > **`--num-ctx 4096`을 반드시 붙일 것.** `run_it01.py`의 첫 주석(24행 "num_ctx 8192")과 `--num-ctx` 옵션의 기본값(257행 `default=8192`)은 사전 고정 문서 7절 12-09 20:40 변경 전의 값이 남은 것이다. 계획 변경(8192→4096)은 첫 평가 실행 전에 기록됐고, 모든 평가 실행은 명령에 `--num-ctx 4096`을 직접 넘겼다(각 `runs/<모델>/manifest.json`의 `num_ctx: 4096`, `verify_it01.py` V3에 표시). 실행 후 코드를 고치지 않는다는 원칙에 따라 주석과 기본값은 그대로 두고 이 기록으로 밝힌다. 실제 최대 입력은 494토큰이어서 4096·8192 어느 쪽에서도 입력이 잘리지 않는다. 다만 옵션을 빼고 실행하면 문맥 길이가 8192가 되어 메모리 사용량과 속도가 달라지므로 같은 조건의 재현이 아니다.
 4. 분석은 모델 호출 없이 실행된다.
    ```
    python -X utf8 paper/eval/review/it01/ml_baseline_it01.py
