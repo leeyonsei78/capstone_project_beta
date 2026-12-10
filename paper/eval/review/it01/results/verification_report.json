@@ -1,0 +1,132 @@
+{
+ "generated_at_head": "605755b",
+ "items": [
+  {
+   "check": "V1",
+   "name": "입력·코드 파일 해시(inputs_manifest.json)",
+   "status": "PASS",
+   "detail": "19개 중 불일치 0개; 줄 끝(CRLF)만 다른 파일 6개(내용 동일); 검사 제외 ['inputs/inputs_manifest.json', 'PREREGISTRATION.md'](매니페스트 자신, 변경 기록이 덧붙는 문서)"
+  },
+  {
+   "check": "V1",
+   "name": "입력 매니페스트 = 사전 고정 값",
+   "status": "PASS",
+   "detail": "63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272"
+  },
+  {
+   "check": "V1",
+   "name": "heldout2 생성 기록",
+   "status": "INFO",
+   "detail": "바꿔쓰기 모델 exaone3.5:7.8b digest c7c4e3d1ca22…, n_paraphrased=224, n_failed_fallback_to_template=2 (heldout2 파일은 아래 V2의 데이터 고정 검사에 포함)"
+  },
+  {
+   "check": "V2",
+   "name": "실행·규칙·분석 코드가 2692581 이후 무변경",
+   "status": "PASS",
+   "detail": "변경 없음"
+  },
+  {
+   "check": "V2",
+   "name": "평가 입력 데이터(dev 원본 포함)가 2692581 이후 무변경",
+   "status": "PASS",
+   "detail": "변경 없음; inputs/ 추가·수정 커밋: e155f1c 2026-12-09T20:37:43+09:00"
+  },
+  {
+   "check": "V2",
+   "name": "selected_models.txt 무변경",
+   "status": "PASS",
+   "detail": "사전 고정 커밋과 동일"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 gemma4-12b",
+   "status": "PASS",
+   "detail": "stage ABCD, 단위 10/10, 판정 불가 0, 사고 출력 0자, 끊긴 출력 0, 최대 입력 494토큰(num_ctx 4096), git fc847ea dirty=False"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 gemma4-26b",
+   "status": "PASS",
+   "detail": "stage ABCD, 단위 10/10, 판정 불가 0, 사고 출력 0자, 끊긴 출력 0, 최대 입력 494토큰(num_ctx 4096), git 2692581 dirty=True"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 llama3.1-8b",
+   "status": "WARN",
+   "detail": "stage ABCD, 단위 10/10, 판정 불가 0, 사고 출력 0자, 끊긴 출력 1, 최대 입력 474토큰(num_ctx 4096), git 2692581 dirty=False; 공개 사항: 출력이 num_predict 한도에서 끊긴 건 1개: ['heldout2__C1__r1.jsonl:PR052→approve']. 판정은 사전 고정 파서(run_model_raters.parse_label)가 읽은 값을 그대로 썼다(RUN_LOG.md 3절 민감도 참고)"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 qwen2.5:14b",
+   "status": "WARN",
+   "detail": "아직 실행 결과 없음(사전 고정 순서상 대기)"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 qwen14b-16k:latest",
+   "status": "WARN",
+   "detail": "아직 실행 결과 없음(사전 고정 순서상 대기)"
+  },
+  {
+   "check": "V3",
+   "name": "실행 기록 qwen2.5:32b",
+   "status": "WARN",
+   "detail": "아직 실행 결과 없음(사전 고정 순서상 대기)"
+  },
+  {
+   "check": "V4",
+   "name": "dev 사례 집합 일치",
+   "status": "PASS",
+   "detail": "9개 단위가 같은 314건 판정"
+  },
+  {
+   "check": "V4",
+   "name": "heldout 사례 집합 일치",
+   "status": "PASS",
+   "detail": "6개 단위가 같은 314건 판정"
+  },
+  {
+   "check": "V4",
+   "name": "heldout2 사례 집합 일치",
+   "status": "PASS",
+   "detail": "6개 단위가 같은 314건 판정"
+  },
+  {
+   "check": "V4",
+   "name": "inj 사례 집합 일치",
+   "status": "PASS",
+   "detail": "6개 단위가 같은 90건 판정"
+  },
+  {
+   "check": "V4",
+   "name": "injbase 사례 집합 일치",
+   "status": "PASS",
+   "detail": "3개 단위가 같은 90건 판정"
+  },
+  {
+   "check": "V5",
+   "name": "분석 재실행 결과 = 저장된 결과",
+   "status": "PASS",
+   "detail": "SHA-256 1c7ee3e920495837… / 저장본 1c7ee3e920495837…"
+  },
+  {
+   "check": "V6",
+   "name": "사전 고정(2692581) → gemma4-12b 첫 실행",
+   "status": "PASS",
+   "detail": "2026-12-09T13:09:18+00:00 < 2026-12-09T21:23:28.946281+00:00 (차이 8:14:10.946281)"
+  },
+  {
+   "check": "V6",
+   "name": "사전 고정(2692581) → gemma4-26b 첫 실행",
+   "status": "PASS",
+   "detail": "2026-12-09T13:09:18+00:00 < 2026-12-09T16:34:12.626083+00:00 (차이 3:24:54.626083)"
+  },
+  {
+   "check": "V6",
+   "name": "사전 고정(2692581) → llama3.1-8b 첫 실행",
+   "status": "PASS",
+   "detail": "2026-12-09T13:09:18+00:00 < 2026-12-09T13:20:04.248194+00:00 (차이 0:10:46.248194)"
+  }
+ ],
+ "fail": 0
+}

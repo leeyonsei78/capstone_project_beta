@@ -68,6 +68,24 @@ python paper\eval\review\it01\run_it01.py --models gemma4:12b --stage ABCD --num
 - 모델이 VRAM 6 GB에 다 들어가지 않아 일부가 공유 GPU 메모리(시스템 RAM)로 넘어갔다. `ollama ps`는 이때 SIZE를 873 MB, PROCESSOR를 100% GPU로 표시했으나 실제 모델 크기와 다르며, 기록상 크기는 `manifest.json`의 `size_bytes`(8,021,618,941)다. 속도에만 영향이 있고 판정 값에는 영향이 없다.
 - 실행 중 설정 변경, 중단·재시작, 모델 재다운로드는 없었다. 콘솔 출력의 모든 단위가 `unparsed/error 0`으로 끝났다.
 
+### 세션 3 — 2026-12-10 19:08 (KST) 시작, 실행 순서 ③ (진행 중)
+
+명령(PowerShell, 저장소 루트):
+```
+python paper\eval\review\it01\run_it01.py --models qwen2.5:14b --stage ABCD --num-ctx 4096
+python paper\eval\review\it01\run_it01.py --models qwen14b-16k:latest --stage A --num-ctx 4096
+```
+
+| 모델 | digest | 시작(KST) | 상태 | 실행 중 CPU/GPU |
+|---|---|---|---|---|
+| qwen2.5:14b | `7cdf5a01…` | 12-10 19:08 | 진행 중(19:10 기준 8건, 사고 출력 0, 판정 불가 0, 건당 약 11초) | 57% / 43% (`ollama ps`, 19:09, SIZE 10.0 GB) |
+| qwen14b-16k:latest | — | qwen2.5:14b 종료 후 | 대기 | — |
+
+- 실행 기록 `git_commit 605755b`, `git_dirty: false`.
+- 모델(10.0 GB)이 GPU 6 GB에 다 들어가지 않아 절반 이상을 CPU에서 계산한다. 이 때문에 세션 1·2보다 느리다.
+- qwen14b-16k가 시작될 때는 qwen2.5:14b의 실행 원문이 아직 커밋 전이므로, 세션 1의 gemma4:26b처럼 `git_dirty: true`로 기록될 것이다. 이때 추적 파일 변경이 없음은 `verify_it01.py` V2로 확인한다.
+- 종료 시각, 호출 수, 콘솔 출력 해시는 종료 후 이 항목에 채운다.
+
 ### 세션 1 이전의 시험 실행 (분석에서 제외, 제외 기준 판정 근거)
 
 `runs_test/`에 저장. `--limit 2`로 세트당 2건만 실행한 것이며 `analyze_it01.py`는 이 폴더를 읽지 않는다.
@@ -90,14 +108,32 @@ python paper\eval\review\it01\run_it01.py --models gemma4:12b --stage ABCD --num
 
 - **중간 결과임**: 지금 결과는 평가 모델 6개 중 3개(세션 2 후)만 포함한다. 분석 스크립트의 Holm 보정은 현재 들어 있는 모델 수로 계산되므로, 사전 고정한 6개 전체 보정 값은 나머지 모델 실행 후 다시 계산한다. 원고에는 최종 값만 쓴다.
 - 기계학습 기준선 결과(dev·heldout·heldout2)는 평가 모델 실행 전(12-09)에 계산해 `PREREGISTRATION.md` 7절에 기록한 값과 같다.
+- **재현성 검증**: `verify_it01.py`가 입력·코드 고정(V1·V2), 실행 기록 일관성(V3), 사례 집합 일치(V4), 분석 재실행 일치(V5), 사전 고정과 실행의 시간 순서(V6)를 점검해 `results/verification_report.md`에 남긴다. 12-10 세션 2 후 실행 결과 실패 0건.
+- **입력 해시의 줄 끝 문제**: `inputs/inputs_manifest.json`은 실행 PC(Windows)에서 만들어졌다. Windows git은 텍스트 파일을 CRLF로 꺼내므로(저장소 안은 LF) CSV 6개는 CRLF 상태의 해시가 기록돼 있다. 줄 끝만 다르고 내용은 같으며, 실행기는 CSV를 줄 단위로 읽어 줄 끝이 판정 입력에 영향을 주지 않는다. `verify_it01.py` V1이 이를 구분해 표시한다. 입력 파일은 모두 `e155f1c`에서 추가된 뒤 바뀌지 않았다(V2).
+- **출력이 끊긴 1건(민감도)**: llama3.1:8b heldout2/C1의 PR052는 같은 문장을 반복하다 num_predict 1024에서 끊겼다(`done_reason: length`). 사전 고정 파서 `run_model_raters.parse_label`은 JSON 해석에 실패하면 본문의 approve/investigate 단어로 판정을 읽는데, 이 건은 approve로 읽혔고 분석도 그 값을 썼다(정답 approve). 판정 불가(investigate)로 처리하면 llama3.1:8b heldout2/C1 정확도가 168/294(57.1%)에서 167/294(56.8%)로 바뀌고, 이 사례가 포함된 단계형 결과도 최대 1건 바뀐다. 결론에는 영향이 없으며 원고에 이 1건을 밝힌다. 다른 모델에서는 끊긴 출력이 없다.
 
-## 4. 남은 실행 (사전 고정 순서)
+## 4. 외부 시간 증거 (GitHub 서버 기록)
+
+git 커밋 시각은 작성자 컴퓨터의 시계로 찍히므로 바꿀 수 있다. GitHub가 서버에서 기록하는 push 시각은 저장소 소유자도 바꿀 수 없어, 사전 고정이 실행보다 앞섰다는 독립 증거가 된다. 아래는 `gh api repos/leeyonsei78/capstone_project_beta/activity?ref=refs/heads/it01-local-llm`로 12-10에 조회한 값이다(UTC).
+
+| 서버 기록 시각(UTC) | 종류 | 커밋 | 내용 |
+|---|---|---|---|
+| 2026-12-09 13:10:14 | 브랜치 생성 | `2692581` | 최종 모델 6개·실행 순서·사전 고정 문서 |
+| 2026-12-09 13:20:04 | (실행 기록) | — | llama3.1:8b 첫 평가 실행 시작(`manifest.json`의 `created_utc`) |
+| 2026-12-09 21:20:19 | push | `2692581→fc847ea` | 세션 1 결과 |
+| 2026-12-09 21:23:28 | (실행 기록) | — | gemma4:12b 실행 시작 |
+| 2026-12-10 09:47:01 | push | `fc847ea→605755b` | 세션 2 결과 |
+| 2026-12-10 10:08:10 | (실행 기록) | — | qwen2.5:14b 실행 시작 |
+
+같은 명령으로 누구나 다시 조회할 수 있다. 이후 push 기록은 세션마다 이 표에 덧붙인다.
+
+## 5. 남은 실행 (사전 고정 순서)
 
 | 순서 | 모델 | 단계 | 상태 |
 |---|---|---|---|
 | ① | llama3.1:8b, gemma4:26b | ABCD | 완료(세션 1) |
 | ② | gemma4:12b | ABCD | 완료(세션 2) |
-| ③ | qwen2.5:14b (ABCD), qwen14b-16k:latest (A) | — | 대기 |
+| ③ | qwen2.5:14b (ABCD), qwen14b-16k:latest (A) | — | 진행 중(세션 3) |
 | ④ | qwen2.5:32b | ABCD | 대기(주말 예정) |
 
 각 세션이 끝나면 이 문서에 세션 항목을 추가하고, `runs/`·`run_logs/`·`results/`를 함께 커밋한다.

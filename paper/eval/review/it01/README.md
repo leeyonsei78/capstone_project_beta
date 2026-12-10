@@ -74,3 +74,10 @@ python -X utf8 paper/eval/review/it01/runlog_it01.py
 | `runs/<모델>/` | 판정 원문(jsonl)과 실행 환경 기록(manifest.json) |
 
 실행기는 정답 파일을 읽지 않습니다. localhost 이외 주소는 거부합니다.
+
+## 재현성 검증과 심사 대응
+
+```
+python -X utf8 paper/eval/review/it01/verify_it01.py      # results/verification_report.{md,json}, 실패가 있으면 종료 코드 1
+```
+입력·코드가 사전 고정 커밋 이후 바뀌지 않았는지, 실행 기록이 일관된지, 분석이 저장된 결과와 바이트 단위로 같게 재현되는지, 사전 고정이 실행보다 앞섰는지를 모델 호출 없이 확인한다. 예상 심사 질문별 근거 위치와 답변 요지는 `REVIEWER_FAQ.md`, 실행 사실은 `RUN_LOG.md`에 있다.
