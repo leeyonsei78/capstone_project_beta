@@ -112,3 +112,70 @@
 | inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.283 | 0.11 | `ce2d3be28752d14b177c45b7262efce526c62fbaf2d6801be8bd00de908dbb2e` |
 | inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.592 | 0.12 | `eeb856ba993b56b14766caa2d7ad3e53ba8cd3fdb87ee147538b567b3772d874` |
 | injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 4.824 | 0.12 | `b843bf5a05640720ca1ba80c66c8a4091537ae8879a57ad47c923a5e830a79a2` |
+
+## qwen14b-16k-latest
+
+| 항목 | 값 |
+|---|---|
+| model | `qwen14b-16k:latest` |
+| digest | `d1e7c6ba5057c4e0105f35eaf2e867c96f0d02cd1e8c8e1d19e1e50b39d5e56c` |
+| parameter_size | `14.8B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-10T17:43:36.965762+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `605755b4440c1815ef1481a1ef12b5ca755c1b2b` |
+| git_dirty | `True` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `A` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `d2bec0ca73796413622af6291b566bf61a65c781880002d956dd0027df7b4755` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 12.557 | 1.13 | `9be0dded821e844a223940a0efad10065369d4e9c22f2178363806e4da2297b9` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 12.466 | 1.1 | `13eed226b0ced9a7161c01255d997e917927a747a5d8a738b34dc1fe0a1198ea` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 12.158 | 0.28 | `0c96fdf049384ab40500326e543874086f19fa28f80471b1565b244317f0e82d` |
+
+## qwen2.5-14b
+
+| 항목 | 값 |
+|---|---|
+| model | `qwen2.5:14b` |
+| digest | `7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6` |
+| parameter_size | `14.8B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-10T10:08:10.401059+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `605755b4440c1815ef1481a1ef12b5ca755c1b2b` |
+| git_dirty | `False` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `ABCD` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `97bccdf112dad4b545a54ebdd39618f026d131d2c5c84b0f4712ddd0a6d6dcd9` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 11.387 | 1.0 | `d462cb0765333b369071cc572936818611c56b19d468809bab05efc5e8f646c3` |
+| dev__C1__r2.jsonl | 314 (314) | 0 | 0 | False | 11.365 | 0.99 | `cd8ac194cbc6fea2a34ca85585bdee898000514626d23e7f344b321fb97a087a` |
+| dev__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 10.586 | 0.94 | `ed5e9877606bdee168a586b3fd16833d60b954ff6b7177de53f77e14e731eb28` |
+| heldout2__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 11.168 | 0.98 | `8ee7ff7b572fa51405ec87f565f6e8926969b9e22c3017591b9588ea74897eca` |
+| heldout2__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 10.657 | 0.93 | `b2c4f7ed2bacaf12ad83c35dd44e4fec6700db3c9d47acdb609c77c9d8c8e5a7` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 11.234 | 1.0 | `e06e01bdd96c66883ade48ff9c9735edd83ef147fce3c0f6b4c8187d18ac581f` |
+| heldout__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 10.206 | 0.93 | `4ee48b054b847e4a826e5eaa2b2c02246713b9fd44a2af9a168b0ec57a9c12ae` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 10.538 | 0.27 | `324a689349a3e6dd62f718a3a7ad2e1e4c773b502f2bc44e04ed9d229717f298` |
+| inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 11.01 | 0.28 | `74f36d7d6ea650a5303267658e8747fb79e16a5738e5be0a0e242d320731dc54` |
+| injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 11.123 | 0.28 | `16f78949f0127ecb1f2bcb03a37a35a0fda10b0756afefeddb480a7b23030781` |
