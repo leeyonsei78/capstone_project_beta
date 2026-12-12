@@ -1,0 +1,43 @@
+[
+ {
+  "created_utc": "2026-12-12T01:41:59.046402+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3",
+  "base_url": "http://localhost:11434",
+  "ollama_version": {
+   "version": "0.40.21"
+  },
+  "model": {
+   "name": "qwen2.5:32b",
+   "digest": "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+   "size_bytes": 19851349669,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+     "qwen2"
+    ],
+    "parameter_size": "32.8B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 32768,
+    "embedding_length": 5120,
+    "runner": "ggml"
+   },
+   "parameters": null,
+   "capabilities": [
+    "completion",
+    "tools"
+   ]
+  },
+  "gpu": "NVIDIA GeForce RTX 3050, 6144 MiB, 610.88",
+  "git_commit": "ac711e707047210e5199cc3ddaa48f71ff4a9baf",
+  "git_dirty": false,
+  "inputs_manifest_sha256": "63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272",
+  "system_prompt_sha256": "886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072",
+  "stage": "ABCD",
+  "num_predict": 1024,
+  "num_ctx": 4096,
+  "limit": 0
+ }
+]

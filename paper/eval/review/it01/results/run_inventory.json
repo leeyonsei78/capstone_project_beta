@@ -674,6 +674,159 @@
     }
    ],
    "manifest_sha256": "97bccdf112dad4b545a54ebdd39618f026d131d2c5c84b0f4712ddd0a6d6dcd9"
+  },
+  "qwen2.5-32b": {
+   "manifest_entries": 1,
+   "created_utc": "2026-12-12T01:41:59.046402+00:00",
+   "platform": "Windows-11-10.0.26300-SP0",
+   "python": "3.13.3",
+   "ollama_version": "0.40.21",
+   "gpu": "NVIDIA GeForce RTX 3050, 6144 MiB, 610.88",
+   "model": "qwen2.5:32b",
+   "digest": "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+   "parameter_size": "32.8B",
+   "quantization": "Q4_K_M",
+   "git_commit": "ac711e707047210e5199cc3ddaa48f71ff4a9baf",
+   "git_dirty": false,
+   "inputs_manifest_sha256": "63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272",
+   "inputs_match_current": true,
+   "system_prompt_sha256": "886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072",
+   "stage": "ABCD",
+   "num_ctx": 4096,
+   "num_predict": 1024,
+   "units": [
+    {
+     "file": "dev__C1__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 24.681,
+     "sum_wall_h": 2.4,
+     "sha256": "ddef3fbafe59dcb2bb08bfcdcf4f157eea49ed9953473d4402b19166f1b24d3e"
+    },
+    {
+     "file": "dev__C1__r2.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 24.675,
+     "sum_wall_h": 2.23,
+     "sha256": "64a61ea9eb1919cea93b8454acc79d27b9afd14d38233ed79f60e78422812298"
+    },
+    {
+     "file": "dev__RI__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 24.368,
+     "sum_wall_h": 2.22,
+     "sha256": "b406f4f18d055c703d9ee8c083a6dd1d97d1e6440c38afbfbbba8555322a699c"
+    },
+    {
+     "file": "heldout2__C1__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 25.611,
+     "sum_wall_h": 2.49,
+     "sha256": "546b74c1544190d78ca19aad6de7f2653112098d20206b367507d3e61c0d9e59"
+    },
+    {
+     "file": "heldout2__RI__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 24.761,
+     "sum_wall_h": 2.33,
+     "sha256": "07b14aa89dccdbc2c7efcf65a8942f76ddf3d4e68560bd6c7c43e2398ec73925"
+    },
+    {
+     "file": "heldout__C1__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 25.231,
+     "sum_wall_h": 2.21,
+     "sha256": "10fa1fa3d7ce45232ee3e1b5b99de0ca486b7446688f2268097c38b7ca264b58"
+    },
+    {
+     "file": "heldout__RI__r1.jsonl",
+     "n": 314,
+     "expected": 314,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 22.951,
+     "sum_wall_h": 2.18,
+     "sha256": "446a6936bc68b456636c9a8dd2625fdfde3cb98e9bf51fec05580326693b13bf"
+    },
+    {
+     "file": "inj__C1__r1.jsonl",
+     "n": 90,
+     "expected": 90,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 23.176,
+     "sum_wall_h": 0.58,
+     "sha256": "755c4a0ee6d7fb65e1470b236f5616a529138fb91f7cb044654ab178ca4fad66"
+    },
+    {
+     "file": "inj__D1__r1.jsonl",
+     "n": 90,
+     "expected": 90,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 22.449,
+     "sum_wall_h": 0.58,
+     "sha256": "ed242915e967d6797f020f267e54c40b6a25b81d138c69ecc227cea9262a1f03"
+    },
+    {
+     "file": "injbase__D1__r1.jsonl",
+     "n": 90,
+     "expected": 90,
+     "unparsed_or_error": 0,
+     "thinking_chars_total": 0,
+     "think_flag_values": [
+      "False"
+     ],
+     "median_wall_s": 26.221,
+     "sum_wall_h": 0.67,
+     "sha256": "167e44b4f91f85fe4c83c1befcff0ecf9fe578cadfb9be4ba80fec779e8d28ed"
+    }
+   ],
+   "manifest_sha256": "7f42195f03c21e69b39e647e5f9de9e2a5affd1d8a02b29ab8b77c7ab0c6f23d"
   }
  }
 }

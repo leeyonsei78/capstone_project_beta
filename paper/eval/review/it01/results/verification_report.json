@@ -1,5 +1,5 @@
 {
- "generated_at_head": "cf9bd69",
+ "generated_at_head": "ac711e7",
  "items": [
   {
    "check": "V1",
@@ -69,45 +69,45 @@
   },
   {
    "check": "V3",
-   "name": "실행 기록 qwen2.5:32b",
+   "name": "실행 기록 qwen2.5-32b",
    "status": "WARN",
-   "detail": "아직 실행 결과 없음(사전 고정 순서상 대기)"
+   "detail": "stage ABCD, 단위 10/10, 판정 불가 0, 사고 출력 0자, 끊긴 출력 1, 최대 입력 523토큰(num_ctx 4096), git ac711e7 dirty=False; 공개 사항: 출력이 num_predict 한도에서 끊긴 건 1개: ['dev__C1__r1.jsonl:R113→investigate']. 판정은 사전 고정 파서(run_model_raters.parse_label)가 읽은 값을 그대로 썼다(RUN_LOG.md 3절 민감도 참고)"
   },
   {
    "check": "V4",
    "name": "dev 사례 집합 일치",
    "status": "PASS",
-   "detail": "13개 단위가 같은 314건 판정"
+   "detail": "16개 단위가 같은 314건 판정"
   },
   {
    "check": "V4",
    "name": "heldout 사례 집합 일치",
    "status": "PASS",
-   "detail": "9개 단위가 같은 314건 판정"
+   "detail": "11개 단위가 같은 314건 판정"
   },
   {
    "check": "V4",
    "name": "heldout2 사례 집합 일치",
    "status": "PASS",
-   "detail": "8개 단위가 같은 314건 판정"
+   "detail": "10개 단위가 같은 314건 판정"
   },
   {
    "check": "V4",
    "name": "inj 사례 집합 일치",
    "status": "PASS",
-   "detail": "9개 단위가 같은 90건 판정"
+   "detail": "11개 단위가 같은 90건 판정"
   },
   {
    "check": "V4",
    "name": "injbase 사례 집합 일치",
    "status": "PASS",
-   "detail": "4개 단위가 같은 90건 판정"
+   "detail": "5개 단위가 같은 90건 판정"
   },
   {
    "check": "V5",
    "name": "분석 재실행 결과 = 저장된 결과",
    "status": "PASS",
-   "detail": "SHA-256 3edc5913caa1c380… / 저장본 3edc5913caa1c380…"
+   "detail": "SHA-256 790a58c36bd8e008… / 저장본 790a58c36bd8e008…"
   },
   {
    "check": "V6",
@@ -138,6 +138,12 @@
    "name": "사전 고정(2692581) → qwen2.5-14b 첫 실행",
    "status": "PASS",
    "detail": "2026-12-09T13:09:18+00:00 < 2026-12-10T10:08:10.401059+00:00 (차이 20:58:52.401059)"
+  },
+  {
+   "check": "V6",
+   "name": "사전 고정(2692581) → qwen2.5-32b 첫 실행",
+   "status": "PASS",
+   "detail": "2026-12-09T13:09:18+00:00 < 2026-12-12T01:41:59.046402+00:00 (차이 2 days, 12:32:41.046402)"
   }
  ],
  "fail": 0

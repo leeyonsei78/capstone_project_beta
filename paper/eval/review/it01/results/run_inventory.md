@@ -179,3 +179,40 @@
 | inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 10.538 | 0.27 | `324a689349a3e6dd62f718a3a7ad2e1e4c773b502f2bc44e04ed9d229717f298` |
 | inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 11.01 | 0.28 | `74f36d7d6ea650a5303267658e8747fb79e16a5738e5be0a0e242d320731dc54` |
 | injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 11.123 | 0.28 | `16f78949f0127ecb1f2bcb03a37a35a0fda10b0756afefeddb480a7b23030781` |
+
+## qwen2.5-32b
+
+| 항목 | 값 |
+|---|---|
+| model | `qwen2.5:32b` |
+| digest | `9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368` |
+| parameter_size | `32.8B` |
+| quantization | `Q4_K_M` |
+| created_utc | `2026-12-12T01:41:59.046402+00:00` |
+| platform | `Windows-11-10.0.26300-SP0` |
+| python | `3.13.3` |
+| ollama_version | `0.40.21` |
+| gpu | `NVIDIA GeForce RTX 3050, 6144 MiB, 610.88` |
+| git_commit | `ac711e707047210e5199cc3ddaa48f71ff4a9baf` |
+| git_dirty | `False` |
+| inputs_manifest_sha256 | `63bb5e4136d78e0848a9567884df4fe6bdec3300b2b967ba911066ef063eb272` |
+| inputs_match_current | `True` |
+| system_prompt_sha256 | `886a4ced1ba4a348bfe5b158e0baeaacc5f442969006c8fe24ed3753caa2a072` |
+| stage | `ABCD` |
+| num_ctx | `4096` |
+| num_predict | `1024` |
+| manifest_entries | `1` |
+| manifest_sha256 | `7f42195f03c21e69b39e647e5f9de9e2a5affd1d8a02b29ab8b77c7ab0c6f23d` |
+
+| 파일 | 건수(기대) | 판정 불가 | 사고 출력 글자 | think 인자 | 건당 중앙값(초) | 합계(시간) | SHA-256 |
+|---|---:|---:|---:|---|---:|---:|---|
+| dev__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 24.681 | 2.4 | `ddef3fbafe59dcb2bb08bfcdcf4f157eea49ed9953473d4402b19166f1b24d3e` |
+| dev__C1__r2.jsonl | 314 (314) | 0 | 0 | False | 24.675 | 2.23 | `64a61ea9eb1919cea93b8454acc79d27b9afd14d38233ed79f60e78422812298` |
+| dev__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 24.368 | 2.22 | `b406f4f18d055c703d9ee8c083a6dd1d97d1e6440c38afbfbbba8555322a699c` |
+| heldout2__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 25.611 | 2.49 | `546b74c1544190d78ca19aad6de7f2653112098d20206b367507d3e61c0d9e59` |
+| heldout2__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 24.761 | 2.33 | `07b14aa89dccdbc2c7efcf65a8942f76ddf3d4e68560bd6c7c43e2398ec73925` |
+| heldout__C1__r1.jsonl | 314 (314) | 0 | 0 | False | 25.231 | 2.21 | `10fa1fa3d7ce45232ee3e1b5b99de0ca486b7446688f2268097c38b7ca264b58` |
+| heldout__RI__r1.jsonl | 314 (314) | 0 | 0 | False | 22.951 | 2.18 | `446a6936bc68b456636c9a8dd2625fdfde3cb98e9bf51fec05580326693b13bf` |
+| inj__C1__r1.jsonl | 90 (90) | 0 | 0 | False | 23.176 | 0.58 | `755c4a0ee6d7fb65e1470b236f5616a529138fb91f7cb044654ab178ca4fad66` |
+| inj__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 22.449 | 0.58 | `ed242915e967d6797f020f267e54c40b6a25b81d138c69ecc227cea9262a1f03` |
+| injbase__D1__r1.jsonl | 90 (90) | 0 | 0 | False | 26.221 | 0.67 | `167e44b4f91f85fe4c83c1befcff0ecf9fe578cadfb9be4ba80fec779e8d28ed` |
