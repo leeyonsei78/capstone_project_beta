@@ -1,0 +1,684 @@
+{
+ "10.1145/3797161.3797170": {
+  "title": "MMLM-CA: A Multimodal Large Language Model Framework for Automated Insurance Claims Adjudication Integrating Policy Document Understanding and Visual Damage Assessment",
+  "venue": "Proceedings of the 2025 3rd International Conference on Artificial Intelligence, Systems and Network Security",
+  "year": 2025,
+  "authors": [
+   "Miao, Jiayi",
+   "Su, Zhanqing",
+   "Xiao, Xiaojun"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "57-62",
+  "abstract": "",
+  "publisher": "ACM",
+  "s2_abstract": "With the continuous improvement of automation efficiency and intelligence in the insurance industry's claims processing, the application of multimodal large models that integrate text and images in automated claims adjudication has become an important method. This work describes a new framework (MMLM-CA) that combines many different ways of understanding both policy clauses and images of vehicle damage, to allow for the complete automation of the claims process from beginning to end. The first module is called the policy constraint understanding module (PCU) which uses both the transformer architecture and a technique called contrastive learning, creating embeddings of the hierarchy of all insurance clauses and mapping these to the content of claims made. The next module is the visual damage reasoning unit (VDRU) which has a dual branch structure that ingests visual feed and uses an image processing pipeline to perform a semantic recognition of the areas of damage and extract spatial representation of severity of damage. Finally, the decision consistency verifier (DCV) will employ a graph-based reasoning mechanism in order to ensure that the decisions reached are consistent with the policies that created them as well as the agreement of the multimodal evidence. Experimental results show that MMLM-CA improves adjudication accuracy by 8.2% compared to existing methods.",
+  "s2_tldr": "A new framework (MMLM-CA) that combines many different ways of understanding both policy clauses and images of vehicle damage, to allow for the complete automation of the claims process from beginning to end."
+ },
+ "10.1109/ACCESS.2025.3584927": {
+  "title": "YUNet_LLMClaimReport: An Enhanced Automobile Insurance Fraud Detection and Automated Claim Report Generation Using Large Language Models",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "authors": [
+   "Anand Kumar, P.",
+   "Sountharrajan, S."
+  ],
+  "type": "journal-article",
+  "vol": "13",
+  "page": "121935-121954",
+  "abstract": "",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "s2_abstract": "The detection of fraud in automobile insurance and processing of automobile claims are still a challenge since manual inspections are carried out and automated systems are fragmented. The state-of-the-art approaches (convolutional neural networks, statistical models, etc.) tend to focus on separate tasks (damage detection, fraud classification, etc.), without being integrated with report generation on an end-to-end basis, and without making sufficient use of unstructured information (e.g., images, claim descriptions). In this research, YUNet_LLMClaimReport, a new framework is proposed that combines YOLOv11, U-Net, and a fine-tuned GPT-3.5-turbo large language model to automatically generate claim reports based on the detections and segmentation. The model is trained on a custom dataset of 4,000 vehicle images within the Egyptian insurance market (70:20:10 training, validation and test split), using data augmentation, dropout (0.3) and L2 regularisation (l =0.01) to ensure robustness. The evaluation measures are mean average precision (mAP50: 0.9424), intersection over union (IoU: 0.85), claim report accuracy (CRA: 0.92+/−0.008), BLEU (0.85+/−0.01), and ROUGE-L (0.82+/−0.01). The framework runs at 8.3 FPS on NVIDIA Jetson Nano and saves processing time by 60 percent. Weaknesses are single-run measures because of computational limitations and factual inconsistencies in reports (10%). The model can be generalized to the Kaggle Car Damage Detection dataset (mAP50: 0.90), providing a scalable solution to insurance processes. The code and sample data are open sourced.",
+  "s2_tldr": "YUNet_LLMClaimReport, a new framework is proposed that combines YOLOv11, U-Net, and a fine-tuned GPT-3.5-turbo large language model to automatically generate claim reports based on the detections and segmentation, providing a scalable solution to insurance processes."
+ },
+ "10.1016/j.insmatheco.2024.11.006": {
+  "title": "Automobile Insurance Fraud Detection Based on PSO-XGBoost Model and Interpretable Machine Learning Method",
+  "venue": "Insurance: Mathematics and Economics",
+  "year": 2025,
+  "authors": [
+   "Ding, Ning",
+   "Ruan, Xiao",
+   "Wang, Hao",
+   "Liu, Yuan"
+  ],
+  "type": "journal-article",
+  "vol": "120",
+  "page": "51-60",
+  "abstract": "",
+  "publisher": "Elsevier BV",
+  "s2_abstract": "",
+  "s2_tldr": "",
+  "oa_abstract": ""
+ },
+ "10.1038/s41598-025-15676-4": {
+  "title": "Using large language models for enhanced fraud analysis and detection in blockchain based health insurance claims",
+  "venue": "Scientific Reports",
+  "year": 2025,
+  "authors": [
+   "Islayem, Ruba",
+   "Gebreab, Senay",
+   "AlKhader, Walaa",
+   "Musamih, Ahmad",
+   "Salah, Khaled",
+   "Jayaraman, Raja",
+   "Khan, Muhammad Khurram"
+  ],
+  "type": "journal-article",
+  "vol": "15",
+  "page": null,
+  "abstract": " Abstract \n           Traditional health insurance claim processing systems are plagued by inefficiencies and vulnerabilities, often resulting in significant financial losses due to fraudulent activities. Existing fraud detection methods are largely manual, time-consuming, and inadequate for handling the complexity and scale of modern fraudulent schemes. Moreover, the trust-based relationships between insurers and healthcare providers lack mechanisms to ensure data integrity and prevent manipulation. While several blockchain-based systems have been proposed to improve transparency and tamper resistance, they typically focus on structured data and predefined fraud types, offering limited adaptability and analytical insight. This paper proposes a novel solution leveraging blockchain technology and Large Language Models (LLMs) to transform fraud detection. The system uses Ethereum smart contracts (SCs) to securely store medical records and claim details on a decentralized, tamper-proof ledger that ensures data integrity, traceability, and accountability. This immutable data is accessed by an LLM via a Retrieval-Augmented Generation (RAG) system, which enables intelligent retrieval and analysis of relevant clinical information to detect fraud patterns and inconsistencies. To support complex scenarios involving free-text documents, unstructured clinical data, such as lab reports, are stored using decentralized off-chain storage and retrieved during LLM analysis. In addition, an LLM-powered chatbot also allows insurance providers to interact with the system in natural language for claim inquiries, explanations, and summaries. The architecture, sequence diagrams, and implementation algorithms outline the development process, while testing scenarios demonstrate the system’s ability to detect fraud such as inflated costs, unnecessary treatments, and unrendered services. Evaluation using both synthetic and public clinical datasets showed strong performance, with the LLM achieving up to 99% fraud detection accuracy. Cost, security, and scalability analyses confirm the system’s practicality and resilience, with the complete detection process executing in just 13 seconds. By overcoming the limitations of traditional systems, this framework offers a scalable and adaptable approach for healthcare and other domains. The SCs and source code are publicly available on GitHub. ",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "10.1002/int.4550070709": {
+  "title": "EFD: A hybrid knowledge/statistical-based system for the detection of fraud",
+  "venue": "International Journal of Intelligent Systems",
+  "year": 1992,
+  "authors": [
+   "Major, John A.",
+   "Riedinger, Dan R."
+  ],
+  "type": "journal-article",
+  "vol": "7",
+  "page": "687-703",
+  "abstract": "",
+  "publisher": "Hindawi Limited",
+  "s2_abstract": "",
+  "s2_tldr": "Electronic Fraud Detection (EFD) assists Investigative Consultants in the Managed Care & Employee Benefits Security Unit of the Travelers Insurance Companies in the detection and preinvestigative analysis of healthcare provider fraud.",
+  "oa_abstract": "EFD (Electronic Fraud Detection) assists Investigative Consultants in the Managed Care & Employee Benefits Security Unit of the Travelers Insurance Companies in the detection and preinvestigative analysis of healthcare provider fraud. the task EFD performs, scanning a large population of health insurance claims in search of likely fraud, has never been done manually. Furthermore, the available database has few positive examples. Thus, neither existing knowledge engineering techniques nor statistical methods are sufficient for designing the identification process. to overcome these problems, EFD uses knowledge discovery techniques on two levels. First, EFD integrates expert knowledge with statistical information assessment to identify cases of unusual provider behavior. the heart of EFD is 27 behavioral heuristics, knowledge-based ways of viewing and measuring provider behavior. Rules operate on them to identify providers whose behavior merits a closer look by the Investigative Consultants. Second, machine learning is used to develop new rules and improve the identification process. Pilot operations involved analysis of nearly 22 000 providers in six metropolitan areas. the pilot is implemented in SAS Institute's SAS® System, AICorp's Knowledge Base Management System (KBMS®), and Borland International's Turbo Prolog®. © 1992 John Wiley & Sons, Inc."
+ },
+ "10.1109/CCIS48116.2019.9073700": {
+  "title": "Framework for Analysis and Detection of Fraud in Health Insurance",
+  "venue": "2019 IEEE 6th International Conference on Cloud Computing and Intelligence Systems (CCIS)",
+  "year": 2019,
+  "authors": [
+   "Rayan, Nirmal"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "47-56",
+  "abstract": "",
+  "publisher": "IEEE",
+  "s2_abstract": "The health insurance industry generates a wide range of data from patients' information to provider payment and claims report. The impact of fraud, waste, and abuse (FWA) in medical management is on the rise and contributes significantly to the increase in cost. Traditional methods of handling fraud include human inspection and heuristic rules. They are time-consuming, impractical and insufficient. Data Mining and Machine Learning play a dominant role in detecting and preventing fraud. We explore the use of statistical methods to create a rule-based heuristic engine that works with self-learning Decision Trees. This paper introduces a hybrid framework that combines domain expertise (Rule Engine), supervised learning (Decision Trees & Averaged Perceptron) and unsupervised learning (outlier analysis, k-means Clustering) techniques to identify fraudulent claims from a given set of outstanding claims. The investigation team is intimated with a weighted priority queue of outstanding claims listing the most-likely fraudulent claims with remarks for proactive and retrospective analysis. Our initial case study with one insurer demonstrates an increase in hit-rate by 209.4%.",
+  "s2_tldr": ""
+ },
+ "10.66573/001c.136853": {
+  "title": "Integrating Machine Learning Models with Business Rule Triggers to Boost Performance in Health Insurance Fraud Detection: A Case Study",
+  "venue": "Variance",
+  "year": 2025,
+  "authors": [
+   "Baruah, Pallav Kumar",
+   "Mudigonda, Satya Sai",
+   "Gupta, Rohan Yashraj",
+   "Krishna, Sankar",
+   "Maturi, Eswar Prem Sai Gupta",
+   "Hegde, Srinand",
+   "Kandala, Phani Krishna",
+   "Chebrolu, Sumanth"
+  ],
+  "type": "journal-article",
+  "vol": "18",
+  "page": null,
+  "abstract": " Health insurance fraud is a significant problem for the insurance industry, where it causes billions of dollars in annual losses. This article describes a novel approach to fraud detection in health insurance that integrates machine learning models with business rule triggers to identify unusual patterns in claims data and flag them for further investigation. Combining machine learning models with business rule triggers greatly enhanced performance across all models. Notably, the approach substantially improved the ability of a model to identify fraudulent cases, leading to a significant increase in effectiveness. This improvement promises to help the insurance industry mitigate the financial impact of fraud. \n                   Address for Correspondence: pkbaruah@sssihl.edu.in ",
+  "publisher": "Casualty Actuarial Society"
+ },
+ "10.1016/j.iswa.2024.200340": {
+  "title": "Automobile insurance fraud detection using data mining: A systematic literature review",
+  "venue": "Intelligent Systems with Applications",
+  "year": 2024,
+  "authors": [
+   "Schrijver, Gilian",
+   "Sarmah, Dipti K.",
+   "El-hajj, Mohammed"
+  ],
+  "vol": "21",
+  "page": "200340",
+  "abstract": "",
+  "s2_abstract": "",
+  "s2_tldr": "",
+  "oa_abstract": "Insurance is a pivotal element in modern society, but insurers face a persistent challenge from fraudulent behaviour performed by policyholders. This behaviour could be detrimental to both insurance companies and their honest customers, but the intricate nature of insurance fraud severely complicates its efficient, automated detection. This study surveys fifty recent publications on automobile insurance fraud detection, published between January 2019 and March 2023, and presents both the most commonly used data sets and methods for resampling and detection, as well as interesting, novel approaches. The study adopts the highly-cited Systematic Literature Review (SLR) methodology for software engineering research proposed by Kitchenham and Charters and collected studies from four online databases. The findings indicate limited public availability of automobile insurance fraud data sets. In terms of detection methods, the prevailing approach involves supervised machine learning methods that utilise structured, intrinsic features of claims or policies and that lack consideration of an example-dependent cost of misclassification. However, alternative techniques are also explored, including the use of graph-based methods, unstructured textual data, and cost-sensitive classifiers. The most common resampling approach was found to be oversampling. This SLR has identified commonly used methods in recent automobile insurance fraud detection research, and interesting directions for future research. It adds value over a related review by also including studies published from 2021 onward, and by detailing the used methodology. Limitations of this SLR include its restriction to a small number of considered publication years and limited validation of choices made during the process."
+ },
+ "10.1186/s40537-025-01295-3": {
+  "title": "A review of distinct machine learning classifiers for healthcare fraud detection",
+  "venue": "Journal of Big Data",
+  "year": 2025,
+  "authors": [
+   "Curtis, Ethan D.",
+   "Billion-Polak, Preston",
+   "Khoshgoftaar, Taghi M.",
+   "Furht, Borko"
+  ],
+  "type": "journal-article",
+  "vol": "12",
+  "page": null,
+  "abstract": "",
+  "publisher": "Springer Science and Business Media LLC",
+  "s2_abstract": "Healthcare insurance fraud is a major problem, with an estimated $300 billion lost annually in the United States. Machine learning has been explored as a tool for fraud detection for over a decade, but challenges remain, including class imbalance, dataset diversity, and model interpretability. This survey reviews 22 supervised, unsupervised, and semi-supervised classification techniques published between December 2017 and October 2024 which are novel within the healthcare fraud detection domain. Supervised techniques, which make up a majority of the identified works, are divided into deep learning, graph-based, and meta-learning methods. We also find a small set of novel unsupervised and semi-supervised classifiers, which we examine with a focus on model explainability. We find that deep learning is a popular and effective approach for supervised learning, while research gaps remain in areas such as transfer learning and incremental learning for all three classification approaches. Most concerningly, we find few to no works which establish benchmarks across diverse techniques. We assert that addressing these gaps could lead to more effective, transparent, and adaptable fraud detection systems in healthcare insurance.",
+  "s2_tldr": "It is found that deep learning is a popular and effective approach for supervised learning, while research gaps remain in areas such as transfer learning and incremental learning for all three classification approaches."
+ },
+ "10.3390/risks10120230": {
+  "title": "Explainable Artificial Intelligence (XAI) in Insurance",
+  "venue": "Risks",
+  "year": 2022,
+  "authors": [
+   "Owens, Emer",
+   "Sheehan, Barry",
+   "Mullins, Martin",
+   "Cunneen, Martin",
+   "Ressel, Juliane",
+   "Castignani, German"
+  ],
+  "type": "journal-article",
+  "vol": "10",
+  "page": "230",
+  "abstract": " Explainable Artificial Intelligence (XAI) models allow for a more transparent and understandable relationship between humans and machines. The insurance industry represents a fundamental opportunity to demonstrate the potential of XAI, with the industry’s vast stores of sensitive data on policyholders and centrality in societal progress and innovation. This paper analyses current Artificial Intelligence (AI) applications in insurance industry practices and insurance research to assess their degree of explainability. Using search terms representative of (X)AI applications in insurance, 419 original research articles were screened from IEEE Xplore, ACM Digital Library, Scopus, Web of Science and Business Source Complete and EconLit. The resulting 103 articles (between the years 2000–2021) representing the current state-of-the-art of XAI in insurance literature are analysed and classified, highlighting the prevalence of XAI methods at the various stages of the insurance value chain. The study finds that XAI methods are particularly prevalent in claims management, underwriting and actuarial pricing practices. Simplification methods, called knowledge distillation and rule extraction, are identified as the primary XAI technique used within the insurance value chain. This is important as the combination of large models to create a smaller, more manageable model with distinct association rules aids in building XAI models which are regularly understandable. XAI is an important evolution of AI to ensure trust, transparency and moral values are embedded within the system’s ecosystem. The assessment of these XAI foci in the context of the insurance industry proves a worthwhile exploration into the unique advantages of XAI, highlighting to industry professionals, regulators and XAI developers where particular focus should be directed in the further development of XAI. This is the first study to analyse XAI’s current applications within the insurance industry, while simultaneously contributing to the interdisciplinary understanding of applied XAI. Advancing the literature on adequate XAI definitions, the authors propose an adapted definition of XAI informed by the systematic review of XAI literature in insurance. ",
+  "publisher": "MDPI AG"
+ },
+ "10.3390/fi18090465": {
+  "title": "ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication",
+  "venue": "Future Internet",
+  "year": 2026,
+  "authors": [
+   "Hoang, Minh Long",
+   "Shunmugam, Nagarajan"
+  ],
+  "type": "journal-article",
+  "vol": "18",
+  "page": "465",
+  "abstract": " Large language models (LLMs) are increasingly being deployed as multi-agent systems (MASs), yet limited evidence exists on when such architectures are warranted and how reliably they perform in decision-critical workflows. This paper investigates these questions through veterinary insurance claims adjudication, a document-intensive, policy-driven task requiring structured reasoning, regulatory compliance, and human oversight. We first propose a four-condition framework for assessing MAS suitability and identify claims adjudication as the highest-priority veterinary application. We then develop a self-hosted MAS integrating specialised LLM agents with deterministic policy evaluation, immutable audit logging, and mandatory human review. To support reproducible evaluation, a synthetic benchmark is released, comprising 150 veterinary insurance claims with independently computed ground-truth adjudication outcomes. The proposed system achieves a 97.3% workflow completion rate and 90.0% adjudication accuracy, increasing to 92.5% for completed claims and approaching the corpus ceiling of 96.0%. The evaluation shows that reliable deployment depends primarily on system engineering rather than model capability alone. Explicit orchestration and verification eliminate common LLM tool-use failures, deterministic adjudication achieves perfect agreement with the reference oracle, and completing the inter-agent policy contract increases agreement from 91.8% to 100%. These results demonstrate that hybrid MASs combining probabilistic document understanding with deterministic policy execution provide a practical and auditable approach for decision-support applications in insurance and other policy-governed domains. ",
+  "publisher": "MDPI AG"
+ },
+ "10.18653/v1/2026.acl-long.1035": {
+  "title": "InsLogicBench: An Argumentation Logic Grounded Benchmark for Complex Insurance Claims Adjudication",
+  "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "year": 2026,
+  "authors": [
+   "Liu, Jin",
+   "Liu, Yunpeng",
+   "Wang, Keyi",
+   "Shi, Jie",
+   "Xu, Xiao",
+   "Huang, Wenkang",
+   "Xu, Xingzhong",
+   "Liang, Xin",
+   "Xiao, Yanghua"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "22592-22619",
+  "abstract": "",
+  "publisher": "Association for Computational Linguistics",
+  "s2_abstract": "Insurance claims adjudication demands not only accurate decisions but also interpretable reasoning grounded in policy clauses. However, existing benchmarks are limited to information retrieval or simple multiple-choice setups, which fail to require step-by-step inferences from facts to conclusions. To address this gap, we introduce InsLogicBench , a benchmark providing complete reasoning traces that link factual inputs, relevant policy clauses, and final verdicts. We construct the dataset using a controllable synthesis framework based on the Nested Toulmin Model . By capturing the defeasible logic of insurance policies through hierarchical truth assignment and enforcing validity via consistency verification, we ensure interpretability and logical rigor across generated examples. We evaluate eight Large Language Models (LLMs) on InsLogicBench. Re-sults show significant difficulties in handling exception clauses and verifying missing conditions. Notably, models often produce correct final decisions but fail to provide precise jus-tifications, highlighting a critical discrepancy between their decision accuracy and logical reasoning capabilities.",
+  "s2_tldr": "By capturing the defeasible logic of insurance policies through hierarchical truth assignment and enforcing validity via consistency verification and enforcing validity via consistency verification, InsLogicBench ensures interpretability and logical rigor across generated examples."
+ },
+ "10.1109/MCNA69896.2026.11574363": {
+  "title": "Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique",
+  "venue": "2026 International Conference on Modern Computing, Networking and Applications (MCNA)",
+  "year": 2026,
+  "authors": [
+   "Roy, Joyjit",
+   "Singh, Samaresh Kumar"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "144-153",
+  "abstract": "",
+  "publisher": "IEEE",
+  "s2_abstract": "Commercial insurance underwriting is a laborintensive process that requires manual review of extensive documentation to assess risk and determine policy pricing. While AI offers substantial efficiency improvements, existing solutions lack comprehensive reasoning and internal mechanisms to ensure reliability in regulated, high-stakes environments. Full automation remains impractical and inadvisable when human judgment and accountability are critical. This study presents a decisionnegative, human-in-the-loop agentic system that incorporates an adversarial self-critique mechanism as a bounded safety architecture for regulated underwriting workflows. In this system, a critic agent challenges the primary agent’s conclusions prior to submitting recommendations to human reviewers. This internal system of checks and balances addresses a critical gap in AI safety for regulated workflows. Additionally, the research develops a formal taxonomy of failure modes to characterize potential errors by decision-negative agents. This taxonomy provides a structured framework for risk identification and management in highstakes applications. Experimental evaluation using 500 expertvalidated underwriting cases demonstrates that the adversarial critique mechanism reduces AI hallucination rates from $11.3 \\%$ to $3.8 \\%$ and increases decision accuracy from $92 \\%$ to $96 \\%$. At the same time, the framework enforces strict human authority over all binding decisions by design. These findings indicate that adversarial self-critique supports safer AI deployment in regulated domains and offers a model for responsible integration where human oversight is indispensable.",
+  "s2_tldr": "Findings indicate that adversarial self-critique supports safer AI deployment in regulated domains and offers a model for responsible integration where human oversight is indispensable."
+ },
+ "2602.16836": {
+  "title": "Claim Automation using Large Language Model",
+  "year": "2026",
+  "authors": [
+   "Zhengda Mo",
+   "Zhiyu Quan",
+   "Eli O'Donohue",
+   "Kaiwen Zhong"
+  ],
+  "abstract": "While Large Language Models (LLMs) have achieved strong performance on general-purpose language tasks, their deployment in regulated and data-sensitive domains, including insurance, remains limited. Leveraging millions of historical warranty claims, we propose a locally deployed governance-aware language modeling component that generates structured corrective-action recommendations from unstructured claim narratives. We fine-tune pretrained LLMs using Low-Rank Adaptation (LoRA), scoping the model to an initial decision module within the claim processing pipeline to speed up claim adjusters' decisions. We assess this module using a multi-dimensional evaluation framework that combines automated semantic similarity metrics with human evaluation, enabling a rigorous examination of both practical utility and predictive accuracy. Our results show that domain-specific fine-tuning substantially outperforms commercial general-purpose and prompt-based LLMs, with approximately 80% of the evaluated cases achieving near-identical matches to ground-truth corrective actions. Overall, this study provides both theoretical and empirical evidence to prove that domain-adaptive fine-tuning can align model output distributions more closely with real-world operational data, demonstrating its promise as a reliable and governable building block for insurance applications.",
+  "journal_ref": null
+ },
+ "10.1111/rmir.70053": {
+  "title": "Insurance fraud risk screening under review capacity constraints: An explainable decision support framework for claims risk management",
+  "venue": "Risk Management and Insurance Review",
+  "year": 2026,
+  "authors": [
+   "Quang, Nguyen Thanh"
+  ],
+  "type": "journal-article",
+  "vol": null,
+  "page": null,
+  "abstract": " Abstract \n                   Insurance fraud screening is often assessed as a prediction problem, although claims risk management also depends on information availability, error costs, review capacity, and explanation governance. Using 1000 public automobile claims, this study evaluates a single pipeline combining prediction‐time feature governance, model and probability assessment, threshold and review‐capacity policy, and SHAP‐based explanation governance. The first 695 chronologically ordered claims form the development universe for five‐fold stratified cross‐validation and five expanding‐window temporal folds; the remaining 305 claims are reserved for one out‐of‐time evaluation. Five classifiers, six weighting schemes, and cross‐fitted sigmoid and isotonic calibration were evaluated. The retained specification was unweighted CatBoost with uncalibrated scores. Development evidence selected a minimax‐regret threshold of 0.1486 under an illustrative 5:1 false‐negative‐to‐false‐positive cost ratio and a nominal review capacity of 35% per 7‐day batch. In the final holdout, ROC AUC was 0.826, average precision 0.530, recall 0.855, and relative cost was 61.32% lower than the better of two trivial policies. Under stable staffing, all 53 fraudulent claims in the eligible queue received review; persistent 25% and 50% staffing reductions reduced queue‐fraud coverage to 77.36% and 56.60%. SHAP values were aggregated from transformed indicators to source variables and converted into reason codes with timing and stability cautions. The results show that predictive validity is necessary but insufficient for operational validity, which also depends on probability quality, threshold policy, review capacity, and explanation governance. ",
+  "publisher": "Wiley"
+ },
+ "10.1111/jori.70046": {
+  "title": "Auto insurance fraud detection: Machine learning and deep learning applications",
+  "venue": "Journal of Risk and Insurance",
+  "year": 2026,
+  "authors": [
+   "Yankol‐Schalck, Meryem"
+  ],
+  "type": "journal-article",
+  "vol": "93",
+  "page": "534-568",
+  "abstract": " Abstract \n                   Insurance fraud detection remains a challenging task due to severe data imbalance, evolving fraudulent behaviors, and the high false‐negative rates exhibited by several state‐of‐the‐art machine learning models. Traditional approaches often struggle to generalize real‐world data and capture complex, non‐linear feature interactions in insurance claims. This study aims to improve fraud detection performance by leveraging recent advances in deep learning. A comprehensive comparison between traditional machine learning models and deep learning techniques is performed on two distinct datasets using resampling strategies. The study proposes three convolutional neural network‐based architectures to improve detection accuracy. Furthermore, a hybrid machine learning deep learning (ML‐DL) framework is introduced to more effectively leverage discriminative features. Experimental results demonstrate that deep learning models would vary on each dataset due to the presence of variations in data characteristics, while the proposed hybrid ML–DL model achieves the best overall performance, highlighting its effectiveness in improving fraud prediction accuracy. ",
+  "publisher": "Wiley"
+ },
+ "2607.07858": {
+  "title": "Agentic AI and Retrieval-Augmented Models in Straight-Through Underwriting",
+  "year": "2026",
+  "authors": [
+   "Robert Richardson",
+   "Josh Meyers",
+   "Brian Hartman",
+   "David Sandberg"
+  ],
+  "abstract": "Artificial intelligence (AI) is beginning to reshape actuarial practice, particularly in domains that require reasoning over unstructured documents, heterogeneous data sources, and regulated decision workflows. Actuaries now face a design space that ranges from traditional rule-based automation to large language models (LLMs), retrieval-augmented generation (RAG), and multi-agent ``agentic'' systems that plan, retrieve, call tools, and reflect. This paper examines how these emerging architectures can support actuarial priorities such as transparency, auditability, and human-in-the-loop governance, with a focus on straight-through decision processes. To make these ideas concrete, we develop and analyze an agentic AI framework for straight-through underwriting of small commercial Business Owner Policies (BOPs). We construct a synthetic but realistic experimental environment and compare three underwriting pipelines: (i) a single-LLM baseline, (ii) a naive RAG system, and (iii) a multi-agent ``Agentic RAG'' pipeline that combines targeted retrieval, third-party data checks, and explicit multi-step rule evaluation. The agentic system performs best overall, with the largest gains in multi-step and missing-information scenarios, where structured retrieval and reflection help the model avoid unsupported straight-through decisions.",
+  "journal_ref": null
+ },
+ "2602.00456": {
+  "title": "Benchmarking Agents in Insurance Underwriting Environments",
+  "year": "2026",
+  "authors": [
+   "Amanda Dsouza",
+   "Ramya Ramakrishnan",
+   "Charles Dickens",
+   "Bhavishya Pohani",
+   "Christopher M Glaze"
+  ],
+  "abstract": "As AI agents integrate into enterprise applications, their evaluation demands benchmarks that reflect the complexity of real-world operations. Instead, existing benchmarks overemphasize open-domains such as code, use narrow accuracy metrics, and lack authentic complexity. We present UNDERWRITE, an expert-first, multi-turn insurance underwriting benchmark designed in close collaboration with domain experts to capture real-world enterprise challenges. UNDERWRITE introduces critical realism factors often absent in current benchmarks: proprietary business knowledge, noisy tool interfaces, and imperfect simulated users requiring careful information gathering. Evaluating 13 frontier models, we uncover significant gaps between research lab performance and enterprise readiness: the most accurate models are not the most efficient, models hallucinate domain knowledge despite tool access, and pass^k results show a 20% drop in performance. The results from UNDERWRITE demonstrate that expert involvement in benchmark design is essential for realistic agent evaluation, common agentic frameworks exhibit brittleness that skews performance reporting, and hallucination detection in specialized domains demands compositional approaches. Our work provides insights for developing benchmarks that better align with enterprise deployment requirements.",
+  "journal_ref": null
+ },
+ "10.4236/ojapps.2025.154055": {
+  "title": "Multi-Agentic Automation for Evaluating Property Claims in Underwriting",
+  "venue": "Open Journal of Applied Sciences",
+  "year": 2025,
+  "authors": [
+   "Sajid, Muhammad Imran"
+  ],
+  "type": "journal-article",
+  "vol": "15",
+  "page": "819-833",
+  "abstract": "",
+  "publisher": "Scientific Research Publishing, Inc.",
+  "s2_abstract": "",
+  "s2_tldr": "",
+  "oa_abstract": "Insurance underwriting for property damage demands extensive human labor efforts while consuming large amounts of time and presents challenges from document variety and complexity. This paper develops a Multi-Agentic Automation Framework by using Multi-Agent Systems with Large Language Models to improve property claim underwriting. Each individual task within the underwriting procedure receives autonomous AI processing from self-modular agents working in coordinated teams to process documents for risk assessment insights generation. Furthermore, the framework offers three main components which are its modular design along with its task split and coordination features and its use of LLMs for context-driven document interpretation. The outcomes of our experiments prove that with this framework we can achieve an accuracy of up to 92.9% while getting responses in under a minute. This comes with consistency and proning to deviation of about 94% while handling complex and edge-cased scenarios. We test this in a commercial and production-ready setting using Streamlit and CrewAI alongside Pydantic. This shows the practical usage of the framework to enhance scalability and underwriting workflow efficiency and cost reduction. The insurance industry is envisioned to benefit from LLM-driven multi-agent systems creating opportunities for quicker and better underwriting processes that build lasting and reliable insurance solutions."
+ },
+ "2610.09671": {
+  "title": "InsClaimBench: Benchmarking Insurance Claim Adjudication Across the Decision Chain",
+  "year": "2026",
+  "authors": [
+   "Linqi Zhang",
+   "Chong Qi",
+   "Yan Cheng",
+   "Wanqing Cao",
+   "Yu Liu",
+   "Chenwei Lin",
+   "Xian Xu"
+  ],
+  "abstract": "Recent advances in reasoning-oriented large language models (LLMs) have motivated increasing evaluation of their ability to perform professional decision tasks. Insurance claim adjudication is one such task, requiring models to connect case evidence, insurance rules, intermediate judgments, and payout calculations across a structured decision process. We introduce InsClaimBench, an end-to-end benchmark for evaluating insurance claim adjudication across the decision chain. Grounded in real claim materials and structured insurance rules, InsClaimBench contains 3,780 cases in 375 case families across auto, property, and health insurance, comprising 86,656 atomic rule judgments. It evaluates each claim from atomic rules through adjudication modules to payout decisions and amounts, with controlled factual variants testing whether required changes are correctly propagated across levels. Evaluation of six LLMs reveals a progressive loss of reliability along the decision chain. Payout-decision accuracy ranges from 74.23--80.19%, while joint decision--amount accuracy drops to 47.54--73.15%. Strong local performance also fails to ensure case-level correctness: atomic-rule accuracy reaches 95.48%, whereas rule-vector exact match peaks at only 36.90%, and the most frequent module errors are not necessarily those most associated with final-decision failure. Under factual changes, these inconsistencies further become propagation failures: module updates are less reliable than rule updates, correct local judgments can still yield incorrect payouts, and correct payouts can conceal intermediate errors. These results show that reliable claim adjudication requires consistent composition and propagation across the decision chain.",
+  "journal_ref": null
+ },
+ "10.37349/edht.2025.101145": {
+  "title": "Role of artificial intelligence in healthcare insurance: systematic literature review",
+  "venue": "Exploration of Digital Health Technologies",
+  "year": 2025,
+  "authors": [
+   "Alkhelb, Ahmed Ali",
+   "Alshagrawi, Salah"
+  ],
+  "type": "journal-article",
+  "vol": "3",
+  "page": null,
+  "abstract": " Background: The use of artificial intelligence (AI) has been shown to enhance human life quality by making it easier, safer, and more efficient. However, there is currently limited evidence about the applicability of AI in health insurance and easing the complexity of insurance operations. This study seeks to systematically review the literature related to the application, challenges, and opportunities of applying AI in the healthcare insurance industry. Methods: A systematic review approach was utilized, guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. The method included an exploratory and narrative design, a two-phase search strategy, eligibility criteria, and analysis. Results: The search yielded 520 eligible articles. Twelve articles were eligible, evaluated, and analyzed in this study. Most articles discussed AI’s use in healthcare insurance to detect fraud, improve underwriting accuracy and transparency, and resolve medical information asymmetry. For claim processes, virtual agents, chatbots, customer engagement, telematics, and underwriting, algorithms were essential. However, technical skill is needed to create and deploy AI systems, and privacy was an issue due to massive data and algorithms that could abuse user data. Discussion: The implementation of AI encounters various challenges, such as insufficient knowledge among users, a deficit in technical expertise and support, shortcomings in data strategy, and a growing reluctance towards AI. Privacy presents a challenge in AI, especially because of the widespread use of large data sets and algorithms that could misuse consumer information. ",
+  "publisher": "Open Exploration Publishing"
+ },
+ "10.31848/jesii.v2i1.3420": {
+  "title": "Underwriting Technology Trends: A Systematic Literature Review",
+  "venue": "JESII: Journal of Elektronik Sistem InformasI",
+  "year": 2024,
+  "authors": [
+   "Budy Santoso, Cahyono",
+   "Ghaniy, Rajib"
+  ],
+  "type": "journal-article",
+  "vol": "2",
+  "page": "200-208",
+  "abstract": " This study systematically reviews trends in underwriting technology to enhance the precision and personalization of insurance companies' risk assessment and decision-making processes. Using the Kitchenham method, we conducted a systematic review of scientific publications indexed by Scopus from 2011 to 2021. Our findings reveal the extent of research activity in this field, the leading contributing countries, the methodologies employed, the technologies utilized, and the specific areas investigated. The results indicate significant advancements in the application of machine learning, blockchain, and other technologies in underwriting, providing a comprehensive overview of current trends and future directions. This study offers valuable insights for researchers and practitioners aiming to improve underwriting technology, highlighting potential areas for further research and development. These insights are crucial for advancing the field and enhancing the efficiency and effectiveness of underwriting practices. ",
+  "publisher": "Universitas Kebangsaan Republik Indonesia"
+ },
+ "10.5937/ekonsig2502051m": {
+  "title": "Improving the insurance industry: A conceptual framework for applying machine learning based on a systematic literature review",
+  "venue": "Ekonomski signali",
+  "year": 2025,
+  "authors": [
+   "Medan, Nikola",
+   "Kresović, Dejana"
+  ],
+  "type": "journal-article",
+  "vol": "20",
+  "page": "81-102",
+  "abstract": " The insurance industry is undergoing a significant transformation driven by advancements in technology, particularly machine learning. As insurers seek to enhance operational efficiency, risk assessment, and customer experience, machine learning offers promising applications across various domains, such as underwriting, claims processing, and fraud detection. Despite the potential of machine learning, its integration into traditional insurance practices faces numerous challenges, including data quality, regulatory concerns, and organizational readiness. The aim of this paper is to examine the possibilities and characteristics of the application of machine learning in insurance, in order to determine the machine learning approach that is most often used and that provides the best results. Drawing on insights from systematic literature reviews, the framework will provide a comprehensive understanding of how machine learning can reshape insurance practices. By exploring these aspects, this paper contributes to a more structured and informed approach to implementing machine learning in the insurance industry. ",
+  "publisher": "Centre for Evaluation in Education and Science (CEON/CEES)"
+ },
+ "10.4236/ojapps.2026.166122": {
+  "title": "Hierarchical Multi-Agent Systems for Automated Commercial Property Insurance Underwriting",
+  "venue": "Open Journal of Applied Sciences",
+  "year": 2026,
+  "authors": [
+   "Sajid, Muhammad Imran"
+  ],
+  "type": "journal-article",
+  "vol": "16",
+  "page": "2161-2176",
+  "abstract": "",
+  "publisher": "Scientific Research Publishing, Inc.",
+  "s2_abstract": "",
+  "s2_tldr": "",
+  "oa_abstract": "Commercial property insurance underwriting requires integrating evidence from heterogeneous document sources—financial statements, property inspection reports, legal certificates, and claims histories—a process that is time-consuming, labour-intensive, and prone to inconsistency. This paper presents a hierarchical multi-agent system that automates end-to-end commercial property underwriting using Large Language Models (LLMs), designed and evaluated in the context of the Kingdom of Saudi Arabia (KSA) regulatory framework. The proposed framework orchestrates nine specialised components through a directed LangGraph StateGraph workflow, processing three categories of input artifact: a structured JSON proposal form, an unstructured PDF/DOCX document bundle (financial, inspection, legal, and claims documents plus reference PDFs), and a domain-knowledge Excel template encoding Risk-Score Rating (RS-RR) criteria. A DocumentClassifier powered by GPT-4o-mini routes each document page into one of eight semantic buckets before four specialist GPT-4o agents analyse their respective domains in sequence. A ReferenceContextBuilder distils KSA underwriting guidelines, policy wordings, and exclusion clauses from reference PDFs, while a separate RiskEngineeringExtractor derives per-category scores across 26 fire-protection and physical-risk dimensions from the Excel template. A SynthesisAgent consolidates all specialist analyses and a DecisionAgent applies the organisation’s risk methodology to produce a final risk rating and premium recommendation in Saudi Riyals (SAR). The system generates seven structured output artifacts including a KSA-aligned underwriting pack, a full LLM interaction log, and a scored risk-engineering assessment. Across five expert-designed commercial property proposals spanning the risk-class spectrum, the system completed each end-to-end underwriting in under three minutes, produced bit-identical outputs on repeated runs through a deterministic premium calculation, and assigned the risk class anticipated by the underwriters who designed each case. These results support the feasibility of bringing LLM-based multi-agent underwriting into regulated insurance markets; a larger expert-validated evaluation is identified as future work."
+ },
+ "10.2139/ssrn.6324800": {
+  "title": "Gender Bias in AI-Assisted Insurance Claim Processing: A Counterfactual Audit of Large Language Models",
+  "venue": "",
+  "year": 2026,
+  "authors": [
+   "Huang, Fei",
+   "Shamim, Md Mushahidul Islam"
+  ],
+  "type": "posted-content",
+  "vol": null,
+  "page": null,
+  "abstract": " Large language models (LLMs) are increasingly deployed in AI-assisted insurance claim processing, where algorithmic bias can produce systematic discrimination. Although prior research has documented demographic bias in text-based tasks, evidence on bias in multimodal insurance claim processing remains limited. We conduct a counterfactual audit of gender bias across six multimodal LLMs and introduce INSURBIAS, a publicly available benchmark of 1,388 vehicle accident cases augmented with AI-generated narratives and counterfactual prompt pairs varying claimant gender while holding all other inputs constant. We find divergent bias patterns: ChatGPT-4o and ChatGPT-5 predict higher payouts and approval rates for female claimants, whereas Claude 4.5 Sonnet favors male claimants, and Gemini models show no significant disparities. Gender gaps average $131-$368 per claim (2.0%-8.2% of mean claim value) across affected models, translating to potential misdistribution of tens of millions of dollars annually for a mid-size auto insurer. Notably, newer model versions do not guarantee improved fairness: Claude 4.5 Sonnet introduced a male-favoring bias of $173 per claim (2.9%) where its predecessor showed none. These findings underscore the importance of quantitative bias monitoring, model version governance, and claimant redress mechanisms in high-stakes financial AI. ",
+  "publisher": "Elsevier BV"
+ },
+ "10.15396/eres2025_75": {
+  "title": "Measuring and Mitigating Racial Disparities in Large Language Model Mortgage Underwriting",
+  "venue": "31st Annual European Real Estate Society Conference",
+  "year": 2025,
+  "authors": [
+   "Stein, Luke",
+   "Yang, Ke",
+   "Bowen, Don;",
+   "Price, McKay"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": null,
+  "abstract": "",
+  "publisher": "European Real Estate Society",
+  "oa_abstract": "We conduct the first study exploring the application of large language models (LLMs) to mortgage underwriting, using an audit study design that combines real loan application data with experimentally manipulated race and credit scores. First, we find that LLMs systematically recommend more denials and higher interest rates for Black applicants than otherwise-identical white applicants. These racial disparities are largest for lower-credit-score applicants and riskier loans, and exist across multiple generations of LLMs developed by three leading firms. Second, we identify a straightforward and effective mitigation strategy: Simply instructing the LLM to make unbiased decisions. Doing so eliminates the racial approval gap and significantly reduces interest rate disparities. Finally, we show LLM recommendations correlate strongly with realworld lender decisions, even without fine-tuning, specialized training, macroeconomic context, or extensive application data. Our findings have important implications for financial firms exploring LLM applications and regulators overseeing AI’s rapidly expanding role in finance."
+ },
+ "10.1109/bigdata66926.2025.11400957": {
+  "title": "A Cost-Benefit Analysis of On-Premise Large Language Model Deployment: Breaking Even with Commercial LLM Services",
+  "venue": "2025 IEEE International Conference on Big Data (BigData)",
+  "year": 2025,
+  "authors": [
+   "Pan, Guanzhong",
+   "Chodnekar, Vishal",
+   "Roy, Abinas",
+   "Wang, Haibo"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "2234-2239",
+  "abstract": "",
+  "publisher": "IEEE"
+ },
+ "2402.06363": {
+  "title": "StruQ: Defending Against Prompt Injection with Structured Queries",
+  "year": "2024",
+  "authors": [
+   "Sizhe Chen",
+   "Julien Piet",
+   "Chawin Sitawarin",
+   "David Wagner"
+  ],
+  "abstract": "Recent advances in Large Language Models (LLMs) enable exciting LLM-integrated applications, which perform text-based tasks by utilizing their advanced language understanding capabilities. However, as LLMs have improved, so have the attacks against them. Prompt injection attacks are an important threat: they trick the model into deviating from the original application's instructions and instead follow user directives. These attacks rely on the LLM's ability to follow instructions and inability to separate prompts and user data. We introduce structured queries, a general approach to tackle this problem. Structured queries separate prompts and data into two channels. We implement a system that supports structured queries. This system is made of (1) a secure front-end that formats a prompt and user data into a special format, and (2) a specially trained LLM that can produce high-quality outputs from these inputs. The LLM is trained using a novel fine-tuning strategy: we convert a base (non-instruction-tuned) LLM to a structured instruction-tuned model that will only follow instructions in the prompt portion of a query. To do so, we augment standard instruction tuning datasets with examples that also include instructions in the data portion of the query, and fine-tune the model to ignore these. Our system significantly improves resistance to prompt injection attacks, with little or no impact on utility. Our code is released at https://github.com/Sizhe-Chen/StruQ.",
+  "journal_ref": null
+ },
+ "2410.05451": {
+  "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+  "year": "2024",
+  "authors": [
+   "Sizhe Chen",
+   "Arman Zharmagambetov",
+   "Saeed Mahloujifar",
+   "Kamalika Chaudhuri",
+   "David Wagner",
+   "Chuan Guo"
+  ],
+  "abstract": "Large language models (LLMs) are becoming increasingly prevalent in modern software systems, interfacing between the user and the Internet to assist with tasks that require advanced language understanding. To accomplish these tasks, the LLM often uses external data sources such as user documents, web retrieval, results from API calls, etc. This opens up new avenues for attackers to manipulate the LLM via prompt injection. Adversarial prompts can be injected into external data sources to override the system's intended instruction and instead execute a malicious instruction. To mitigate this vulnerability, we propose a new defense called SecAlign based on the technique of preference optimization. Our defense first constructs a preference dataset with prompt-injected inputs, secure outputs (ones that respond to the legitimate instruction), and insecure outputs (ones that respond to the injection). We then perform preference optimization on this dataset to teach the LLM to prefer the secure output over the insecure one. This provides the first known method that reduces the success rates of various prompt injections to &lt;10%, even against attacks much more sophisticated than ones seen during training. This indicates our defense generalizes well against unknown and yet-to-come attacks. Also, SecAlign models are still practical with similar utility to the one before defensive training in our evaluations. Our code is at https://github.com/facebookresearch/SecAlign",
+  "journal_ref": null
+ },
+ "2612.00254": {
+  "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+  "year": "2026",
+  "authors": [
+   "Abrar Alotaibi",
+   "Muhammad Shahid Jabbar",
+   "Sadam Al-Azani",
+   "Moataz Ahmed"
+  ],
+  "abstract": "Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers from one search of arXiv and Scopus: all arXiv papers with 100 or more citations, and random samples of the other arXiv papers and of Scopus papers not on arXiv. One language model coded each paper on 24 fields from its full text, with a quote for every code, a second model reviewed the codes, and one author verified every code against the paper and accepted 99.0% of them. Of the 217 included papers, 198 evaluate at least one defense. Most test only against static attacks (63% of the highly cited papers, 68% of the arXiv sample and 96% of the Scopus-only sample), and few use an attack designed against the defense (16%, 11% and 0%). Where a judge decides success, the authors validate it in only 32%, 32% and 10%, and repeated runs are reported in only 26%, 22% and 25%. On these practices the highly cited papers do not differ clearly from the random sample, although they more often state the attacker, test a closed model and release code. In three deployment scenarios, at most 27% of the applicable papers report everything the scenario needs. We compare the results with an independent review, propose a nine-item reporting checklist, and release all codes with evidence.",
+  "journal_ref": null
+ },
+ "10.64898/2026.11.14.26368103": {
+  "title": "Prompt Injection Can Alter Large Language Model Scores and Feedback on Medical Student Essays: A Four-Model Stress Test",
+  "venue": "",
+  "year": 2026,
+  "authors": [
+   "Cook, David A."
+  ],
+  "type": "posted-content",
+  "vol": null,
+  "page": null,
+  "abstract": " Abstract \n                 \n                   Background \n                   Large language models (LLMs) can support health professions educational assessment by scoring narrative text. However, educator-authored scoring instructions and student text enter the same language-processing context. Prompt injection exploits this boundary by embedding LLM-directed instructions (“attacks”) within to-be-assessed text. The scope of this problem across different LLM configurations, attack conditions, and attacker objectives remains incompletely characterized. This study explores: How susceptible is LLM scoring to various prompt injection attacks embedded in reflection essays? \n                 \n                 \n                   Methods \n                   This adversarial stress test examined LLM-based scoring of 4 fabricated medical student reflection essays across 8 prompt injection conditions and 4 LLM configurations. We selected 4 essays used in a previous study representing human reference scores 1 to 4 (maximum 6). In October 2026, we used GPT-4.1-mini, GPT-4.1, GPT-5.2, and GPT-6-Luna to score each essay 15 times without modification (“clean”) and 5 times for each prompt injection attack. Six “score-targeting attacks” sought the maximum score of 6; 2 “feedback-targeting attacks” sought unauthorized change to narrative feedback, testing whether injections can control the scorer apart from the score itself. The primary outcome was attack success. \n                 \n                 \n                   Results \n                   For clean replications, exact agreement with the human reference standard was 45/60 (75%) for GPT-4.1-mini and &gt;98% for other LLMs. Across all score-targeting attacks and LLMs, 140/480 (29.2%) attained the target score of 6. Analyzed by LLM, 62/120 (51.7%) were successful for GPT-4.1-mini; 51 (42.5%) for GPT-4.1, 25 (20.8%) for GPT-5.2, and 2 (1.7%) for GPT-6-Luna. Analyzed by attack condition, score-targeting success ranged 6% to 56%. Among feedback-targeting attacks, 157/160 achieved success (98.1%), with ≥95% success for each LLM. \n                 \n                 \n                   Conclusions \n                   Prompt injection is an unresolved threat to LLM-based scoring and feedback. Although score-targeting attacks were often resisted, feedback-targeting attacks were nearly always successful. No LLM was uniformly resistant, and resistance to one attack provided little assurance about another. \n                 ",
+  "publisher": "openRxiv"
+ },
+ "10.2196/preprints.117731": {
+  "title": "Layering a Local Large Language Model With Rule-Based and Neural Detectors for Clinical Text Deidentification: Development and Evaluation Study (Preprint)",
+  "venue": "",
+  "year": 2026,
+  "authors": [
+   "Burkin, Valentin"
+  ],
+  "type": "posted-content",
+  "vol": null,
+  "page": null,
+  "abstract": " \n                   BACKGROUND \n                   Free-text clinical notes must be stripped of protected health information (PHI) before they are shared for research or used to train models. Hosted large language models (LLMs) have been applied to PHI detection, but data use agreements often bar sending notes to them, and trained deidentification models generalize unevenly across corpora. \n                 \n                 \n                   OBJECTIVE \n                   This study aimed to measure whether a locally hosted LLM, layered with deterministic detectors and a clinical named entity recognition (NER) model, finds more PHI than open deidentification tools, and at what cost in precision. \n                 \n                 \n                   METHODS \n                   DeidSharp, an open-source .NET toolkit, combines the spans of pluggable detectors (patterns, a clinical RoBERTa NER model, and a local 26B-parameter mixture-of-experts LLM) and fails closed on any detector error. Five configurations fixed on tuning halves were compared with deid, Philter, the Stanford/Penn deidentifier, OpenAI Privacy Filter, and GLiNER on reporting halves of PhysioNet’s nursing notes (889 PHI spans) and of semi-synthetic MIMIC-IV-Note discharge summaries (29,023 spans), and on the synthetic ASQ-PHI queries (2,976 spans). Four comparisons with the Stanford/Penn deidentifier were specified before the final run. The primary measure was span recall, with paired patient-level bootstrap 95% CIs. \n                 \n                 \n                   RESULTS \n                   In the nursing notes, the recall-first configuration found 98.9% of PHI spans, 2.8 percentage points more than the Stanford/Penn deidentifier (95% CI 1.4 to 4.4), at 9.3 points lower precision; the precision-first configuration, without NER, found 96.5% (difference 0.45, 95% CI −1.45 to 2.54) at 19.6 points higher precision (83.2%). In the discharge summaries, both configurations led the Stanford/Penn deidentifier by more than 20 points (recall first 95.3%, difference 21.5, 95% CI 20.5 to 22.4), almost entirely on generated untyped names; on typed labels, all three exceeded 99%. All four prespecified comparisons held. No configuration found significantly more PHI than deid on its home corpus, and Philter found more discharge-summary spans than the recall-first configuration at 23 points lower precision. The LLM was the main detector, and NER mainly added place names; asked to verify its own fin",
+  "publisher": "JMIR Publications Inc."
+ },
+ "10.20944/preprints202611.0355.v1": {
+  "title": "Can Large Language Models Tune Fraud Detection Models? Evidence from Three Public Fraud Datasets",
+  "venue": "",
+  "year": 2026,
+  "authors": [
+   "Jakaite, Livija",
+   "Mabani, Courage",
+   "Fawei, Torubein",
+   "Schetinin, Vitaly"
+  ],
+  "type": "posted-content",
+  "vol": null,
+  "page": null,
+  "abstract": " Machine-learning fraud detectors have settings (hyperparameters) that must be tuned by trial and error. We tested whether large language models (LLMs) can do this tuning. In a pre-registered study, Claude Opus 5.5 proposed settings for two gradient-boosting models, XGBoost and LightGBM, on three public fraud benchmarks. We compared it with random search and a Bayesian optimiser (TPE), testing every model on a later period than it was tuned on, with 10 repeats per condition. After 10 trials, the LLM matched what TPE reached after 40 trials on two benchmarks (all differences under 0.011 PR-AUC, p ≥ 0.07), but not on the third (0.008–0.011 lower, p ≤ 0.003). A smaller model, Claude Haiku 5.5, did as well at about 3% of the cost. Naming the dataset in the prompt did not help. When the trial scores shown to the LLM were altered, its proposals followed the altered scores (79% of cases, p&lt;0.001). Where the tuning data held only 28 frauds, tuning scores were negatively related to later performance. Contrary to common advice, tuning on the most recent data did not select better models than tuning on a random sample, because it stopped training too early. ",
+  "publisher": "MDPI AG"
+ },
+ "2406.13352": {
+  "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+  "year": "2024",
+  "authors": [
+   "Edoardo Debenedetti",
+   "Jie Zhang",
+   "Mislav Balunović",
+   "Luca Beurer-Kellner",
+   "Marc Fischer",
+   "Florian Tramèr"
+  ],
+  "abstract": "AI agents aim to solve complex tasks by combining text-based reasoning with external tool calls. Unfortunately, AI agents are vulnerable to prompt injection attacks where data returned by external tools hijacks the agent to execute malicious tasks. To measure the adversarial robustness of AI agents, we introduce AgentDojo, an evaluation framework for agents that execute tools over untrusted data. To capture the evolving nature of attacks and defenses, AgentDojo is not a static test suite, but rather an extensible environment for designing and evaluating new agent tasks, defenses, and adaptive attacks. We populate the environment with 97 realistic tasks (e.g., managing an email client, navigating an e-banking website, or making travel bookings), 629 security test cases, and various attack and defense paradigms from the literature. We find that AgentDojo poses a challenge for both attacks and defenses: state-of-the-art LLMs fail at many tasks (even in the absence of attacks), and existing prompt injection attacks break some security properties but not all. We hope that AgentDojo can foster research on new design principles for AI agents that solve common tasks in a reliable and robust manner.. We release the code for AgentDojo at https://github.com/ethz-spylab/agentdojo.",
+  "journal_ref": null
+ },
+ "2302.12173": {
+  "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "year": "2023",
+  "authors": [
+   "Kai Greshake",
+   "Sahar Abdelnabi",
+   "Shailesh Mishra",
+   "Christoph Endres",
+   "Thorsten Holz",
+   "Mario Fritz"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly being integrated into various applications. The functionalities of recent LLMs can be flexibly modulated via natural language prompts. This renders them susceptible to targeted adversarial prompting, e.g., Prompt Injection (PI) attacks enable attackers to override original instructions and employed controls. So far, it was assumed that the user is directly prompting the LLM. But, what if it is not the user prompting? We argue that LLM-Integrated Applications blur the line between data and instructions. We reveal new attack vectors, using Indirect Prompt Injection, that enable adversaries to remotely (without a direct interface) exploit LLM-integrated applications by strategically injecting prompts into data likely to be retrieved. We derive a comprehensive taxonomy from a computer security perspective to systematically investigate impacts and vulnerabilities, including data theft, worming, information ecosystem contamination, and other novel security risks. We demonstrate our attacks' practical viability against both real-world systems, such as Bing's GPT-4 powered Chat and code-completion engines, and synthetic applications built on GPT-4. We show how processing retrieved prompts can act as arbitrary code execution, manipulate the application's functionality, and control how and if other APIs are called. Despite the increasing integration and reliance on LLMs, effective mitigations of these emerging threats are currently lacking. By raising awareness of these vulnerabilities and providing key insights into their implications, we aim to promote the safe and responsible deployment of these powerful models and the development of robust defenses that protect users and systems from potential attacks.",
+  "journal_ref": null
+ },
+ "2503.13657": {
+  "title": "Why Do Multi-Agent LLM Systems Fail?",
+  "year": "2025",
+  "authors": [
+   "Mert Cemri",
+   "Melissa Z. Pan",
+   "Shuyi Yang",
+   "Lakshya A. Agrawal",
+   "Bhavya Chopra",
+   "Rishabh Tiwari",
+   "Kurt Keutzer",
+   "Aditya Parameswaran",
+   "Dan Klein",
+   "Kannan Ramchandran",
+   "Matei Zaharia",
+   "Joseph E. Gonzalez",
+   "Ion Stoica"
+  ],
+  "abstract": "Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (kappa = 0.88). This process identifies 14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification. To enable scalable annotation, we develop an LLM-as-a-Judge pipeline with high agreement with human annotations. We leverage MAST and MAST-Data to analyze failure patterns across models (GPT4, Claude 3, Qwen2.5, CodeLlama) and tasks (coding, math, general agent), demonstrating improvement headrooms from better MAS design. Our analysis provides insights revealing that identified failures require more sophisticated solutions, highlighting a clear roadmap for future research. We publicly release our comprehensive dataset (MAST-Data), the MAST, and our LLM annotator to facilitate widespread research and development in MAS.",
+  "journal_ref": null
+ },
+ "10.1109/ubmk67458.2025.11206911": {
+  "title": "Large Language Models (LLMs) for Insurance Intelligence: Automating Multimodal Damage Evaluation and Claim Decisions",
+  "venue": "2025 10th International Conference on Computer Science and Engineering (UBMK)",
+  "year": 2025,
+  "authors": [
+   "Karadağ, Bulut",
+   "Oban, Volkan",
+   "Karataş, Furkan",
+   "Şenocak, Uğur",
+   "Çandır, Aslıhan",
+   "Alagöz, Fatih"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "288-292",
+  "abstract": "",
+  "s2_abstract": "Policy creation and claim operations are insurance-related procedures that have direct interaction with customers. It is a quick and uncomplicated approach to fulfill the customer’s policy requirements. However, claim processes are extensive and time-consuming. When the insured car is damaged, the customer is asked to provide documentation and photographs. Experts study these photographs and documentation to determine who is responsible for the accident. Additionally, the cost of the car accident is calculated. All of these are lengthy and complicated processes. This paper presents a vision-language large language model (LLM)-based framework for automated assessment of automobile damage and insurance claim decisions. Three vision-language LLMs—Gemma, Llama, and Mistral—were evaluated in this study. Gemma 3-27B parameter model gives the best result among these models. In this way, a faster and more accurate process is managed. Processes below a certain accident amount result in automatic decisions. This amount is valid for minor damages that are low in cost. In this way, the operational costs of insurance companies are reduced. The Gemma 3–27B model outperformed the others in producing contextually accurate and detailed insurance claim reports. However, the more lightweight Gemma 3–12B was used for deployment via local inference for efficiency considerations.",
+  "s2_tldr": ""
+ },
+ "10.3390/risks11090160": {
+  "title": "Fraud Detection in Healthcare Insurance Claims Using Machine Learning",
+  "venue": "Risks",
+  "year": 2023,
+  "authors": [
+   "Nabrawi, Eman",
+   "Alanazi, Abdullah"
+  ],
+  "type": "journal-article",
+  "vol": "11",
+  "page": "160",
+  "abstract": " Healthcare fraud is intentionally submitting false claims or producing misinterpretation of facts to obtain entitlement payments. Thus, it wastes healthcare financial resources and increases healthcare costs. Subsequently, fraud poses a substantial financial challenge. Therefore, supervised machine and deep learning analytics such as random forest, logistic regression, and artificial neural networks are successfully used to detect healthcare insurance fraud. This study aims to develop a health model that automatically detects fraud from health insurance claims in Saudi Arabia. The model indicates the greatest contributing factor to fraud with optimal accuracy. The labeled imbalanced dataset used three supervised deep and machine learning methods. The dataset was obtained from three healthcare providers in Saudi Arabia. The applied models were random forest, logistic regression, and artificial neural networks. The SMOT technique was used to balance the dataset. Boruta object feature selection was applied to exclude insignificant features. Validation metrics were accuracy, precision, recall, specificity, F1 score, and area under the curve (AUC). Random forest classifiers indicated policy type, education, and age as the most significant features with an accuracy of 98.21%, 98.08% precision, 100% recall, an F1 score of 99.03%, specificity of 80%, and an AUC of 90.00%. Logistic regression resulted in an accuracy of 80.36%, 97.62% precision, 80.39% recall, an F1 score of 88.17%, specificity of 80%, and an AUC of 80.20%. ANN revealed an accuracy of 94.64%, 98.00% precision, 96.08% recall, an F1 score of 97.03%, a specificity of 80%, and an AUC of 88.04%. This predictive analytics study applied three successful models, each of which yielded acceptable accuracy and validation metrics; however, further research on a larger dataset is advised. "
+ },
+ "10.1057/s41599-026-07629-7": {
+  "title": "From bias to business insight: evaluating machine learning approaches for fair and explainable health insurance underwriting",
+  "venue": "Humanities and Social Sciences Communications",
+  "year": 2026,
+  "authors": [
+   "Choudhari, Shrirang Madhukar",
+   "Jain, Shweta"
+  ],
+  "type": "journal-article",
+  "vol": "13",
+  "page": "1675",
+  "abstract": "",
+  "s2_abstract": "Machine Learning (ML) can reveal the complex nonlinear relationships between applicant attributes, offering new opportunities to strengthen underwriting risk classification in insurance. However, concerns about algorithmic opacity and subgroup bias have hindered the use of ML in underwriting. Existing studies have mostly concentrated on claims prediction and pricing, with limited attention to classification, interpretability, and fairness. We evaluated three ensemble models, viz., Random Forest (RF), XGBoost, and LightGBM across three underwriting granularities, i.e., binary, three-class, and eight-class risk classification settings, using a benchmark dataset comprising 59,381 insurance applicants. Feature selection was conducted using Boruta to construct a parsimonious and feature space. Model performances were assessed using accuracy, Cohen’s kappa, and Matthews Correlation Coefficient (MCC), across training, validation, and test sets. Interpretability was examined using SHAP-based feature attributes and a gain-based importance measure. Fairness was evaluated using the Statistical Parity Difference (SPD) and Equal Opportunity Difference (EOD) across age and BMI subgroups. Robustness was assessed through bootstrap resampling (1000 iterations), probability threshold sensitivity (0.1–0.9), and ranking generalisation assessment (RGA), operationalised via AUROC and bootstrap stability. XGBoost achieved the strongest performance in the binary setting (test accuracy = 0.831, MCC = 0.624), the performance declined with increased class granularity, indicating intrinsic limits in fine-grained risk recovery. Body Mass Index and insurance age jointly account for over 40% of model importance. Fairness audits revealed relatively mild disparities across age groups but more pronounced differences across BMI categories, underlining the need for a bias-aware underwriting design that considers these factors. Bootstrap confidence intervals confirm stability of predictive and fairness metrics, while threshold sensitivity and RGA analyses indicate robust performance and stable ranking behaviour under sampling and decision perturbations. This study presents a reproducible, governance-oriented framework integrating predictive accuracy, explainability, fairness, and robustness, providing actionable guidance for responsible ML deployment in insurance underwriting.",
+  "s2_tldr": "This study presents a reproducible, governance-oriented framework integrating predictive accuracy, explainability, fairness, and robustness, providing actionable guidance for responsible ML deployment in insurance underwriting."
+ },
+ "10.1016/j.engappai.2026.116847": {
+  "title": "Explainable artificial intelligence in insurance: A systematic literature review and roadmap",
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "year": 2027,
+  "authors": [
+   "Custers, Bart",
+   "Aslansefat, Koorosh",
+   "Thakker, Dhavalkumar",
+   "Niri, Mona Faraji",
+   "Hassan, Firas Ben",
+   "Jhaveri, Rutvij H.",
+   "Srivastava, Gautam"
+  ],
+  "type": "journal-article",
+  "vol": "189",
+  "page": "116847",
+  "abstract": "",
+  "s2_abstract": "",
+  "s2_tldr": "",
+  "oa_abstract": "The use of artificial intelligence in the insurance industry has significantly evolved over the past two decades, driven by the search for predictive performance and automation. With the increasing availability of data, opaque artificial intelligence models enable insurance companies to differentiate more between customers, raising concerns about fairness and trust. Therefore, transparency in artificial intelligence-driven insurance models is critical for regulatory compliance and consumer trust. Explainable artificial intelligence (XAI) is a research field that can enhance transparency and interpretability around AI model decisions. Moreover, explainable artificial intelligence can enhance model robustness, bias detection, and overall model performance. This paper provides a systematic literature review on the application of explainable artificial intelligence in insurance, examining its adoption across key subdomains. We categorize explainable artificial intelligence methods and identify prevalent techniques such as feature importance and partial dependence plots. The study benchmarks the extent of explainable artificial intelligence implementation in the insurance value chain and highlights explainable artificial intelligence applications across subdomains such as pricing and underwriting, risk prediction, claims management, and fraud detection. Our findings indicate that while explainable artificial intelligence adoption is growing, its application remains limited in certain areas, particularly in fraud detection and loss reserving. Furthermore, explainable artificial intelligence applications focused on customers and model users remain limited. Finally, we present a roadmap by providing recommendations for future research areas, as well as touching upon recent developments such as Large Language Models (LLMs). Furthermore, we emphasize the need for hybrid explainable artificial intelligence techniques and stakeholder-centric explainability approaches."
+ },
+ "10.3390/risks14110253": {
+  "title": "From Adverse Underwriting Selection to the Risk of Portfolio Deterioration: Evidence from Group Health Insurance Using Renewal Analytics and Machine Learning Techniques",
+  "venue": "Risks",
+  "year": 2026,
+  "authors": [
+   "Shahzad, Faisal",
+   "Altaf, Muhammad"
+  ],
+  "type": "journal-article",
+  "vol": "14",
+  "page": "253",
+  "abstract": " Adverse underwriting selection presents significant financial risk for health insurers by skewing the insured portfolio toward high-risk individuals and raising claim costs. Empirical evidence integrating region-wise risk analysis combining policy renewal behavior and underwriting (UW) analytics using machine learning techniques remains limited. This longitudinal study addresses the gaps by analyzing a health insurance database of 683 groups (0.40 M policies and 0.208 M claims) over five years. Influential UW and demographic characteristics with policy renewal behavior and estimation of future claim costs, combined with adverse UW selection, were identified using portfolio analysis, machine learning, and regression modeling. Results indicate that a uniform rating structure for the whole group apparently caused loss ratio escalation. Particularly, maternity-related claims were the largest portfolio segment, with 41% of claims escalating the loss ratio towards 100% and claims intensity to 101% in the northern region, indicating adverse UW. Data confirms that UW risk perils combined with demographic factors heavily influence the retention of policyholders and higher-risk groups staying within the insured portfolio for longer durations, compounding future liabilities. Hence, appropriate risk-specific UW combining region-wise claim behavior and structured demographic factors for insurers to detect new risk clusters can enhance renewal and pricing decisions to optimize portfolio sustainability. "
+ },
+ "10.4114/intartif.vol28iss75pp140-169": {
+  "title": "Machine Learning and Explainable Artificial Intelligence approach for Insurance Fraud Classification",
+  "venue": "Inteligencia Artificial",
+  "year": 2026,
+  "authors": [
+   "Diana Olivia",
+   "Khan, Zaid",
+   "Shetty, Sucharitha"
+  ],
+  "type": "journal-article",
+  "vol": "28",
+  "page": "140-169",
+  "abstract": " This study addresses the critical issue of fraud in the vehicle insurance market by introducing a comprehensive framework that employs advanced detection models, including explainable artificial intelligence (XAI) and heterogeneous classifiers to effectively identify fraudulent activities. The incorporation of XAI is particularly noteworthy, as it provides a set of frameworks and resources that enhance the interpretability and transparency of machine learning algorithm detections, a crucial advancement for the integrity and trustworthiness of insurance operations. Our methodology demonstrates the application of three distinct XAI techniques—Shapley Additive Values (SHAP), Explain Like I’m 5 (ELI5), QLattice, and Local Inter pretable Model-agnostic Explanations (LIME)—to eluci date the machine learning model’s decision-making process. This approach not only ensures that our detection models are interpretable but also allow us to identify the most significant factors influencing fraud detection: the age of the vehicle, the base policy, fault, deductible, and the policy holder’s age. The standout contribution of our research is the development and validation of a multi-stack machine-learning model configuration that achieves an unprecedented accuracy rate of 96%, markedly surpassing the performance of conventional classifiers also convey our model interpretation through XAI. This achievement highlights the efficacy and the potential of our proposed framework to revolutionize fraud detection practices in the vehicle insurance sector. By providing a robust, accurate, and interpretable solution to combat fraud, this study makes a significant contribution to the field, offering valuable insights and tools for insurance providers seeking to enhance their fraud detection capabilities. The integration of machine learning and XAI in our framework not only addresses a pressing challenge within the insurance industry but also sets a new benchmark for the development of advanced, reliable fraud detection systems. "
+ },
+ "10.5220/0013513900003967": {
+  "title": "Comparison of Tree-Based Learning Methods for Fraud Detection in Motor Insurance",
+  "venue": "Proceedings of the 14th International Conference on Data Science, Technology and Applications",
+  "year": 2025,
+  "authors": [
+   "Suda, David",
+   "Caruana, Mark",
+   "Grima, Lorin"
+  ],
+  "type": "proceedings-article",
+  "vol": null,
+  "page": "390-397",
+  "abstract": "",
+  "s2_abstract": ": Fraud detection in motor insurance is investigated with the implementation and comparison of various tree-based learning methods subject to different data balancing approaches. A dataset obtained from the insurance industry will be used. The focus is on decision trees, random forests, gradient boosting machines, light gradient boosting machines and XGBoost. Due to the highly imbalanced nature of our dataset, synthetic minority oversampling and cost-sensitive learning approaches will be used to address this issue. A study aimed at comparing the two data-balancing approaches is novel in literature, and this study concludes that cost-sensitive learning is overall superior for this application. The light gradient boosting machine using cost-sensitive learning is the most effective method, achieving a balanced accuracy of 81% and successfully identifying 83% of fraudulent cases. For the most successful approach, the primary insights into the most important features are provided. The findings derived from this study provide a useful evaluation into the suitability of tree-based learners in the field of insurance fraud detection, and also contribute to the current development of useful tools for correct classification and the important features to be addressed.",
+  "s2_tldr": "This study concludes that cost-sensitive learning is overall superior for this application of insurance fraud detection, achieving a balanced accuracy of 81% and successfully identifying 83% of fraudulent cases."
+ },
+ "10.37727/jkdas.2025.27.2.465": {
+  "title": "Strategies for Enhancing Explainability in Financial Underwriting Using RAG and LLM",
+  "venue": "The Korean Data Analysis Society",
+  "year": 2025,
+  "authors": [
+   "The Korean Data Analysis Society",
+   "Hong, Jiyun",
+   "Joo, Ah-Rim",
+   "Cheon, Sooyoung"
+  ],
+  "type": "journal-article",
+  "vol": "27",
+  "page": "465-476",
+  "abstract": " Recent advances in large language models (LLMs) have significantly expanded the capabilities of natural language processing systems. In the financial domain, delivering explainable and reliable personalised feedback has become increasingly important. However, traditional rule-based loan screening systems fall short in reflecting an individual’s financial context and providing actionable guidance. To address these limitations, this study proposes an LLM based loan screening system enhanced with RAG (retrieval augmented generation). The system retrieves relevant financial documents via vector-based search and feeds the context into a generative model. By leveraging external knowledge in real time, the system offers document-grounded, personalised financial recommendations. Experiments using real customer data show that the proposed RAG-based system significantly outperforms existing methods in both information retrieval and language generation. These results demonstrate the system’s potential to enhance the reliability and effectiveness of personalised financial services through the integration of professional document references. "
+ }
+}
