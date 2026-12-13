@@ -42,7 +42,10 @@ const add = (...xs) => xs.forEach(x => C.push(x));
 // ── 표제 ─────────────────────────────────────────────
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, children: runs('폐쇄망 보험 심사에서 로컬 LLM은 규칙에 무엇을 더하는가: 체계적 문헌고찰과 청약·청구를 구분한 합성 치과보험 평가', { size: 30, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 }, children: runs('What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims', { size: 21, italics: true }) }));
-add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('[기입: 저자명, 소속, 교신저자 이메일·ORCID]', { size: 20 }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('이종재, 고다운, 이기재, 전병하', { size: 22, bold: true }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('연세대학교 정보대학원', { size: 20 }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('지도교수  이준기 교수 (연세대학교 정보대학원, zlee@yonsei.ac.kr)', { size: 18, color: '444444' }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('교신저자  이종재 · privat@naver.com · ORCID 0009-0001-2693-1482', { size: 18, color: '444444' }) }));
 
 // ── 초록 ─────────────────────────────────────────────
 add(H2('국문 초록'));
