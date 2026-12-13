@@ -7,7 +7,8 @@ V_IT_01 재현성 검증 스크립트. 모델 호출 없음. 저장소 루트에
   V2 코드 고정: 실행·규칙·분석 코드가 첫 평가 실행 커밋 이후 바뀌지 않았다(git 필요).
   V3 실행 기록 일관성: 모델별 manifest의 입력·프롬프트 해시, 사전 고정 모델 목록, 단위별 건수, 판정 불가, 사고 출력.
   V4 사례 집합 일치: 같은 세트의 모든 실행 단위가 같은 사례 ID 집합을 판정했다.
-  V5 분석 결정성: runs/로 분석을 임시 폴더에 다시 실행하면 저장된 results/it01_results.json과 바이트 단위로 같다.
+  V5 분석 결정성: runs/로 분석을 임시 폴더에 다시 실행하면 저장된 results/it01_results.json과 내용이 같다(키 정렬 정규형 비교;
+     실행 기록 목록의 키 순서는 폴더를 읽는 순서라 운영체제마다 다를 수 있음).
   V6 시간 순서: 사전 고정 커밋 시각이 각 모델의 첫 실행 시각보다 앞선다(git 커밋 시각 기준).
      GitHub 서버 기록(push 시각)은 RUN_LOG.md 4절에 따로 적는다.
 """
@@ -202,9 +203,13 @@ def v5(rep):
         if r.returncode != 0 or not new.exists():
             rep.add("V5", "분석 재실행", "FAIL", (r.stderr or "")[-300:])
             return
-        same = new.read_bytes() == saved.read_bytes()
-        rep.add("V5", "분석 재실행 결과 = 저장된 결과", "PASS" if same else "FAIL",
-                f"SHA-256 {sha(new)[:16]}… / 저장본 {sha(saved)[:16]}…")
+        # 실행 기록 목록(n_records, unparsed)의 키 순서는 runs/ 폴더를 읽는 순서(운영체제·파일시스템마다 다름)를 따르므로,
+        # 키를 정렬한 정규형으로 비교한다. 값이 하나라도 다르면 FAIL이다.
+        canon = lambda p: json.dumps(json.loads(Path(p).read_text(encoding="utf-8")), ensure_ascii=False, sort_keys=True)
+        same = canon(new) == canon(saved)
+        h = lambda t: hashlib.sha256(t.encode("utf-8")).hexdigest()[:16]
+        rep.add("V5", "분석 재실행 결과 = 저장된 결과(키 정렬 정규형)", "PASS" if same else "FAIL",
+                f"정규형 SHA-256 {h(canon(new))}… / 저장본 {h(canon(saved))}…; 파일 바이트 {sha(new)[:12]}… / {sha(saved)[:12]}…")
 
 
 def v6(rep, summary):
