@@ -1,5 +1,5 @@
 {
- "generated_at_head": "1c60889",
+ "generated_at_head": "cf0e9b3",
  "items": [
   {
    "check": "V1",
@@ -29,7 +29,13 @@
    "check": "V2",
    "name": "평가 입력 데이터(dev 원본 포함)가 2692581 이후 무변경",
    "status": "PASS",
-   "detail": "변경 없음; inputs/ 추가·수정 커밋: e155f1c 2026-12-09T20:37:43+09:00"
+   "detail": "변경 없음; inputs/ 추가·수정 커밋: ffc75ae 2026-12-13T09:10:58+09:00, e155f1c 2026-12-09T20:37:43+09:00"
+  },
+  {
+   "check": "V2",
+   "name": "확인 실험 입력 inj2가 매니페스트 해시와 일치",
+   "status": "PASS",
+   "detail": "일치; 추가 커밋: ffc75ae 2026-12-13T09:10:58+09:00"
   },
   {
    "check": "V2",
@@ -107,7 +113,7 @@
    "check": "V5",
    "name": "분석 재실행 결과 = 저장된 결과",
    "status": "PASS",
-   "detail": "SHA-256 790a58c36bd8e008… / 저장본 790a58c36bd8e008…"
+   "detail": "SHA-256 e37a1debd4f3db0e… / 저장본 e37a1debd4f3db0e…"
   },
   {
    "check": "V6",

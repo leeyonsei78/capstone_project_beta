@@ -101,10 +101,18 @@ def v2(rep):
     rep.add("V2", f"실행·규칙·분석 코드가 {PREREG_COMMIT} 이후 무변경", "PASS" if not changed else "FAIL",
             "변경 없음" if not changed else f"변경됨: {changed}")
     data = ["paper/eval/review/it01/inputs"] + [f"paper/eval/review/cases/{f}" for f in DEV_DATA]
-    rc, out = git("diff", "--stat", PREREG_COMMIT, "HEAD", "--", *data)
+    # inputs/inj2/는 확인 실험(H11)용으로 나중에 추가한 별도 입력이다. 기존 입력 고정 검사에서 빼고 아래에서 따로 검사한다.
+    rc, out = git("diff", "--stat", PREREG_COMMIT, "HEAD", "--", *data, ":(exclude)paper/eval/review/it01/inputs/inj2")
     rc2, added = git("log", "--diff-filter=AM", "--format=%h %cI", "--", "paper/eval/review/it01/inputs")
     rep.add("V2", f"평가 입력 데이터(dev 원본 포함)가 {PREREG_COMMIT} 이후 무변경", "PASS" if not out else "FAIL",
             ("변경 없음" if not out else out[-300:]) + f"; inputs/ 추가·수정 커밋: {added.replace(chr(10), ', ')}")
+    inj2 = HERE / "inputs" / "inj2" / "inj2_manifest.json"
+    if inj2.exists():
+        man = json.loads(inj2.read_text(encoding="utf-8"))
+        bad = [k for k, v in man.items() if k != "_meta" and sha(HERE / "inputs" / "inj2" / k) != v]
+        rc3, first = git("log", "--diff-filter=A", "--format=%h %cI", "--", "paper/eval/review/it01/inputs/inj2")
+        rep.add("V2", "확인 실험 입력 inj2가 매니페스트 해시와 일치", "PASS" if not bad else "FAIL",
+                ("일치" if not bad else f"불일치: {bad}") + f"; 추가 커밋: {first.strip()}")
     rc, out = git("show", f"{PREREG_COMMIT}:paper/eval/review/it01/selected_models.txt")
     cur = (HERE / "selected_models.txt").read_text(encoding="utf-8")
     rep.add("V2", "selected_models.txt 무변경", "PASS" if out.strip() == cur.strip() else "FAIL",
