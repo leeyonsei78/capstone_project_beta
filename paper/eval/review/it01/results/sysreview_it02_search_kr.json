@@ -1,0 +1,1840 @@
+{
+ "date": "2026-12-13",
+ "note": "국내 문헌 보충 검색(3차). 3a: Crossref query.bibliographic 한국어 질의 10개 × 상위 20. 3b: OpenAlex search, filter institutions.country_code:KR, publication_year 2015-2026, 질의 6개 × 상위 25 중 'insurance fraud', 'insurance claims machine learning' 2개는 HTTP 504로 결과를 받지 못함(재시도 3회).",
+ "failed_queries_3b": [
+  "insurance fraud",
+  "insurance claims machine learning"
+ ],
+ "crossref_ko": {
+  "보험사기 탐지 머신러닝": [
+   {
+    "doi": "10.5762/kais.2026.27.3.24",
+    "title": "A Machine Learning-Based Intelligent Server Outage Detection Model in A Cloud Environment",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.33778/kcsa.2025.25.5.045",
+    "title": "제로데이 피싱 공격 대응을 위한 머신러닝 및 딥러닝 모델의 탐지 성능 비교 분석",
+    "year": 2025,
+    "venue": "Jouranl of Information and Security"
+   },
+   {
+    "doi": "10.5855/energy.2023.32.2.072",
+    "title": "Anomaly Detection of Spent Fuel Safeguards Information Based on Machine Learning : A Comparison of performance using XGBoost and OCSVM",
+    "year": 2023,
+    "venue": "Journal of Energy Engineering"
+   },
+   {
+    "doi": "10.30693/smj.2023.12.2.66",
+    "title": "Machine Learning-based Detection of HTTP DoS Attacks for Cloud Web Applications",
+    "year": 2023,
+    "venue": "Korean Institute of Smart Media"
+   },
+   {
+    "doi": "10.16937/kcti.rep.2024.e26",
+    "title": "관광 인바운드 수요예측 고도화 연구: 머신러닝 예측모형을 중심으로",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.22678/jic.2025.23.08.001",
+    "title": "Park Visitor Detection Based on Drones and Machine Learning : Focusing on the YOLOv8 Object Detection Model",
+    "year": 2025,
+    "venue": "Journal of Industrial Convergence"
+   },
+   {
+    "doi": "10.5909/jbe.2026.31.3.494",
+    "title": "Performance Analysis of Object Detection Models and Data Augmentation for Automated Aircraft Dent Detection",
+    "year": 2026,
+    "venue": "JOURNAL OF BROADCAST ENGINEERING"
+   },
+   {
+    "doi": "10.5626/ktcp.2023.29.5.221",
+    "title": "A Detection Tool for Detecting Android Emulator Detection Techniques",
+    "year": 2023,
+    "venue": "KIISE Transactions on Computing Practices"
+   },
+   {
+    "doi": "10.17248/knulaw..66.201907.325",
+    "title": "보험사기 적발 목적의 영상촬영과 사생활보호의 충돌 문제-최근 법원 판례를 중심으로-",
+    "year": 2019,
+    "venue": "KYUNGPOOK NATIONAL UNIVERSITY LAW JOURNAL"
+   },
+   {
+    "doi": "10.61241/kbdss.02.01.04",
+    "title": "Research on Improving Abandonment Detection Accuracy with Object Detection and Tracking Technology",
+    "year": 2024,
+    "venue": "Journal of Big Data Service"
+   },
+   {
+    "doi": "10.25231/pee.2025.31.2.37",
+    "title": "머신러닝 활용 초등영어 교과서 텍스트 군집화 및 그림책 텍스트 분류 연구",
+    "year": 2025,
+    "venue": "The Korea Association of Primary English Education"
+   },
+   {
+    "doi": "10.5302/j.icros.2022.22.0040",
+    "title": "Automatic Ship Detection and Tracking Considering the Uncertainty of Deep Learning-based Object Detection",
+    "year": 2022,
+    "venue": "Journal of Institute of Control, Robotics and Systems"
+   },
+   {
+    "doi": "10.5626/jok.2020.47.5.504",
+    "title": "Detection of Power Contract Violations using an Anomaly Pattern Detection Method on Power Consumption Data Streams",
+    "year": 2020,
+    "venue": "Journal of KIISE"
+   },
+   {
+    "doi": "10.33778/kcsa.2025.25.1.029",
+    "title": "The Study of Enhancing Cross-Model Generalization for Deepfake Detection: A Multi-Modal Feature Learning Approach",
+    "year": 2025,
+    "venue": "Jouranl of Information and Security"
+   },
+   {
+    "doi": "10.30693/smj.2023.12.3.9",
+    "title": "Research on depression and emergency detection model using smartphone sensors",
+    "year": 2023,
+    "venue": "Korean Institute of Smart Media"
+   },
+   {
+    "doi": "10.37272/jiecr.2025.2.25.1.147",
+    "title": "AI Modeling for Long-Distance Traffic Sign Detection Using Small Object Detection Data",
+    "year": 2025,
+    "venue": "The Journal of Internet Electronic Commerce Resarch"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.10.258",
+    "title": "Improving IR-domain Detection Performance of EO-based Military Aircraft Detection Models through Few-shot Adaptation",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.17342/kij.2022.130.1",
+    "title": "An Empirical Study on a Detection Model for Auto Insurance Fraud using Rental Cars",
+    "year": 2022,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.5573/ieie.2025.62.9.30",
+    "title": "SVM-DBSCAN Dual Detection Structure for Adversarial Jamming Detection and Defense",
+    "year": 2025,
+    "venue": "Journal of the Institute of Electronics and Information Engineers"
+   },
+   {
+    "doi": "10.24056/kar.2025.10.005",
+    "title": "회계학에서 머신러닝 및 인공지능 활용에 관한 문헌 연구",
+    "year": 2025,
+    "venue": "Korean Accounting Review"
+   }
+  ],
+  "보험금 청구 심사 인공지능": [
+   {
+    "doi": "10.30592/kafc_jfc.13.01.02",
+    "title": "The Factors Influencing Insurance Claims Satisfaction",
+    "year": 2023,
+    "venue": "Journal of Financial Consumers"
+   },
+   {
+    "doi": "10.46251/innos.2022.11.17.4.85",
+    "title": "A Study on the Application of Timing of Request for Patent Valuation: Determinant Factor Analysis and Relationship between other patent Indicators",
+    "year": 2022,
+    "venue": "Innovation studies"
+   },
+   {
+    "doi": "10.35980/krical.2023.8.99.71",
+    "title": "Fraudulent Claims in Marine Insurance - A Comparison of the English, Chinese and Korean Legal Regimes -",
+    "year": 2023,
+    "venue": "THE INTERNATIONAL COMMERCE &amp; LAW REVIEW"
+   },
+   {
+    "doi": "10.4332/kjhpa.2006.16.2.049",
+    "title": "Influence of review system using computerized program for Acute Respiratory Infection upon practicing doctors' behaviour",
+    "year": 2006,
+    "venue": "Korean Journal of Health Policy and Administration"
+   },
+   {
+    "doi": "10.38080/crh.2020.08.132.47",
+    "title": "[대담] 731부대와 세균전 연구의 성과와 과제 ―국가배상 청구 소송을 중심으로",
+    "year": 2020,
+    "venue": "Critical Review of History"
+   },
+   {
+    "doi": "10.30639/cp.2023.2.27.1.185",
+    "title": "민사소송에서의 AI 알고리즘 심사",
+    "year": 2023,
+    "venue": "Korea Association of the Law of Civil Procedure"
+   },
+   {
+    "doi": "10.34122/jip.2011.12.6.4.1",
+    "title": "A Study on the Method for Enhancing Patent Examination Quality: Focusing on the Open Examination Platform",
+    "year": 2011,
+    "venue": "The Journal of Intellectual Property"
+   },
+   {
+    "doi": "10.31152/jb.2026.08.11.4.481",
+    "title": "A Study on the Reconceptualization of Life Insurance Benefits: Focusing on Amartya Sen’s Capability Approach and Insurance Benefit Payment Statistics",
+    "year": 2026,
+    "venue": "Journal of Business Convergence"
+   },
+   {
+    "doi": "10.5082/checklist.2019.3.21/c8",
+    "title": "전문가 심사",
+    "year": 2019,
+    "venue": "Check lists for society journal editors to add their journals to indexing databases"
+   },
+   {
+    "doi": "10.71429/kmcr.2026.26.05.14",
+    "title": "The Relationship between Equity Crowdfunding Intermediary Employees’ Perceived Need for Issuer Screening and Screening Intensity",
+    "year": 2026,
+    "venue": "Korean Management Consulting Review"
+   },
+   {
+    "doi": "10.1787/65040097-ko",
+    "title": "사회 속의 인공지능",
+    "year": 2019,
+    "venue": ""
+   },
+   {
+    "doi": "10.33606/yla.40.9",
+    "title": "Artificial intelligence robot's tort liability",
+    "year": 2022,
+    "venue": "YONSEI LAW JOURNAL"
+   },
+   {
+    "doi": "10.35979/alj.2025.11.78.279",
+    "title": "디지털 행정과 기본권 - 행정영역에서의 인공지능 활용 국면에서 -",
+    "year": 2025,
+    "venue": "ADMINISTRATIVE LAW JOURNAL"
+   },
+   {
+    "doi": "10.52874/medsoc.2023.11.31.4.5",
+    "title": "Journalism Artificial Intelligence Based on Trustworthy Artificial Intelligence : Toward a Commensurability between Media Trust and Trustworthiness of Artificial Intelligence System",
+    "year": 2023,
+    "venue": "Media &amp; Society"
+   },
+   {
+    "doi": "10.5391/jkiis.2024.34.6.517",
+    "title": "An Improvement Strategies for AI Literacy through Use of Educational AI Platforms and AI Convergence Education",
+    "year": 2024,
+    "venue": "Journal of Korean Institute of Intelligent Systems"
+   },
+   {
+    "doi": "10.37152/kmhs.2025.18.2.113",
+    "title": "Factors Influencing Intention to Use Artificial Intelligence among Nursing Students: Focusing on Artificial Intelligence Literacy and Artificial Intelligence Ethical Awareness",
+    "year": 2025,
+    "venue": "The Korean Health and Fundamental Medical Science Society"
+   },
+   {
+    "doi": "10.65248/arete.11.101",
+    "title": "과학기술사회(STS)와 인공지능 기술",
+    "year": 2026,
+    "venue": "Kyungnam University Institute for General Education"
+   },
+   {
+    "doi": "10.36747/ellf.93.4",
+    "title": "Approche critique de l’intégration de l’IA dans l’enseignement de la linguistique française : agent éducatif d’IA et littératie en IA",
+    "year": 2026,
+    "venue": "Societe Coreenne d＇Enseignement de Langue et Litterature Francaises"
+   },
+   {
+    "doi": "10.5302/j.icros.2021.21.9002",
+    "title": "특집호 서문: 의료로봇과 인공지능",
+    "year": 2021,
+    "venue": "Journal of Institute of Control, Robotics and Systems"
+   },
+   {
+    "doi": "10.9728/dcs.2024.25.11.3319",
+    "title": "The Impact of AI Self-efficacy, AI Anxiety, and AI Trust on Attitude and Acceptance Intentions Toward Generative AI",
+    "year": 2024,
+    "venue": "Journal of Digital Contents Society"
+   }
+  ],
+  "보험 언더라이팅 머신러닝": [
+   {
+    "doi": "10.37727/jkdas.2022.24.4.1241",
+    "title": "보험 챗봇 수용의도에 영향을 미치는 요인에 관한 실증적 연구",
+    "year": 2022,
+    "venue": "The Korean Data Analysis Society"
+   },
+   {
+    "doi": "10.16937/kcti.rep.2024.e26",
+    "title": "관광 인바운드 수요예측 고도화 연구: 머신러닝 예측모형을 중심으로",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.18032/kaaba.2024.37.4.655",
+    "title": "Study on Consumers’ Intention to Switch to Insurance Distribution Channel: Focusing on the Insurance product Comparison and Recommendation service",
+    "year": 2024,
+    "venue": "The Korean Academic Association of Business Administration"
+   },
+   {
+    "doi": "10.5392/jkca.2025.25.09.435",
+    "title": "The Influence of Insurance Attitudes on Repurchase Intention: Focusing on the Mediating Effects of Compensation Service Satisfaction and Insurance Subscription Satisfaction",
+    "year": 2025,
+    "venue": "JOURNAL OF THE KOREA CONTENTS ASSOCIATION"
+   },
+   {
+    "doi": "10.17657/jcr.2021.10.31.1",
+    "title": "보험 판매원과 함께 하는 무료 여행 보상이 보험상품 추가 구매에 미치는 영향: 중국 보험 산업을 중심으로",
+    "year": 2021,
+    "venue": "Journal of Channel and Retailing"
+   },
+   {
+    "doi": "10.51265/gfr.2026.7.1.7",
+    "title": "Trump’s Second Term and Financial &amp; Insurance Policy",
+    "year": 2026,
+    "venue": "Global Financial Review"
+   },
+   {
+    "doi": "10.17287/kmr.2017.46.5.1483",
+    "title": "Reexamination of Uncertain Indemnity and the Insurance Demand",
+    "year": 2017,
+    "venue": "korean management review"
+   },
+   {
+    "doi": "10.51265/gfr.2022.3.2.7",
+    "title": "Insurtech and Insurance Revolution",
+    "year": 2022,
+    "venue": "Global Financial Review"
+   },
+   {
+    "doi": "10.17342/kij.2021.128.1",
+    "title": "Risk Management and Insurance (RMI) Competency Measurement",
+    "year": 2021,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.56544/jblr.2023.05.71.221",
+    "title": "A Study on the Solar Power Policy  and Related Insurance",
+    "year": 2023,
+    "venue": "Jeonbuk Law Review"
+   },
+   {
+    "doi": "10.25231/pee.2025.31.2.37",
+    "title": "머신러닝 활용 초등영어 교과서 텍스트 군집화 및 그림책 텍스트 분류 연구",
+    "year": 2025,
+    "venue": "The Korea Association of Primary English Education"
+   },
+   {
+    "doi": "10.51265/gfr.2024.5.2.7",
+    "title": "Artificial Intelligence and the Future of Finance and Insurance Business",
+    "year": 2024,
+    "venue": "Global Financial Review"
+   },
+   {
+    "doi": "10.19035/nal.2022.16.1.16",
+    "title": "A Study on The Insurance Coverage for Leaks",
+    "year": 2022,
+    "venue": "Northeast Asian law journal"
+   },
+   {
+    "doi": "10.35736/jcs.30.3.4",
+    "title": "Plans to Improve Insurance Consumer Competency to Reduce Insurance-Related Consumer Issues",
+    "year": 2019,
+    "venue": "Journal of Consumer Studies"
+   },
+   {
+    "doi": "10.24056/kar.2025.10.005",
+    "title": "회계학에서 머신러닝 및 인공지능 활용에 관한 문헌 연구",
+    "year": 2025,
+    "venue": "Korean Accounting Review"
+   },
+   {
+    "doi": "10.17342/kij.2020.124.1",
+    "title": "Optimal underwriting questionnaire calculation of simplified issue product by coverage using National Health Insurance Data",
+    "year": 2020,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.30592/kafc_jfc.12.01.02",
+    "title": "\"Impact of Consumer Sentiment Change on Insurance Surrender\"",
+    "year": 2022,
+    "venue": "Journal of Financial Consumers"
+   },
+   {
+    "doi": "10.5351/kjas.2017.30.3.363",
+    "title": "New composite distributions for insurance claim sizes",
+    "year": 2017,
+    "venue": "Korean Journal of Applied Statistics"
+   },
+   {
+    "doi": "10.18327/jias/2020.10.24.4.181",
+    "title": "A Study on the Customer Satisfaction and Insurance Repurchase in China Life Insurance Market",
+    "year": 2020,
+    "venue": "Journal of International Area Studies"
+   },
+   {
+    "doi": "10.17342/kij.2017.111.4",
+    "title": "A Revisit to the Demand for Insurance: A Two-Time Model",
+    "year": 2017,
+    "venue": "Korean Insurance Journal"
+   }
+  ],
+  "보험 인수심사 인공지능": [
+   {
+    "doi": "10.7746/jkros.2025.20.2.177",
+    "title": "Analysis of Insurance Models for Compensating Physical and Emotional Harm from AI Humanoids",
+    "year": 2025,
+    "venue": "Journal of Korea Robotics Society"
+   },
+   {
+    "doi": "10.37727/jkdas.2022.24.4.1241",
+    "title": "보험 챗봇 수용의도에 영향을 미치는 요인에 관한 실증적 연구",
+    "year": 2022,
+    "venue": "The Korean Data Analysis Society"
+   },
+   {
+    "doi": "10.18032/kaaba.2024.37.4.655",
+    "title": "Study on Consumers’ Intention to Switch to Insurance Distribution Channel: Focusing on the Insurance product Comparison and Recommendation service",
+    "year": 2024,
+    "venue": "The Korean Academic Association of Business Administration"
+   },
+   {
+    "doi": "10.1787/65040097-ko",
+    "title": "사회 속의 인공지능",
+    "year": 2019,
+    "venue": ""
+   },
+   {
+    "doi": "10.33606/yla.40.9",
+    "title": "Artificial intelligence robot's tort liability",
+    "year": 2022,
+    "venue": "YONSEI LAW JOURNAL"
+   },
+   {
+    "doi": "10.5392/jkca.2025.25.09.435",
+    "title": "The Influence of Insurance Attitudes on Repurchase Intention: Focusing on the Mediating Effects of Compensation Service Satisfaction and Insurance Subscription Satisfaction",
+    "year": 2025,
+    "venue": "JOURNAL OF THE KOREA CONTENTS ASSOCIATION"
+   },
+   {
+    "doi": "10.35979/alj.2025.11.78.279",
+    "title": "디지털 행정과 기본권 - 행정영역에서의 인공지능 활용 국면에서 -",
+    "year": 2025,
+    "venue": "ADMINISTRATIVE LAW JOURNAL"
+   },
+   {
+    "doi": "10.52874/medsoc.2023.11.31.4.5",
+    "title": "Journalism Artificial Intelligence Based on Trustworthy Artificial Intelligence : Toward a Commensurability between Media Trust and Trustworthiness of Artificial Intelligence System",
+    "year": 2023,
+    "venue": "Media &amp; Society"
+   },
+   {
+    "doi": "10.5391/jkiis.2024.34.6.517",
+    "title": "An Improvement Strategies for AI Literacy through Use of Educational AI Platforms and AI Convergence Education",
+    "year": 2024,
+    "venue": "Journal of Korean Institute of Intelligent Systems"
+   },
+   {
+    "doi": "10.37152/kmhs.2025.18.2.113",
+    "title": "Factors Influencing Intention to Use Artificial Intelligence among Nursing Students: Focusing on Artificial Intelligence Literacy and Artificial Intelligence Ethical Awareness",
+    "year": 2025,
+    "venue": "The Korean Health and Fundamental Medical Science Society"
+   },
+   {
+    "doi": "10.65248/arete.11.101",
+    "title": "과학기술사회(STS)와 인공지능 기술",
+    "year": 2026,
+    "venue": "Kyungnam University Institute for General Education"
+   },
+   {
+    "doi": "10.36747/ellf.93.4",
+    "title": "Approche critique de l’intégration de l’IA dans l’enseignement de la linguistique française : agent éducatif d’IA et littératie en IA",
+    "year": 2026,
+    "venue": "Societe Coreenne d＇Enseignement de Langue et Litterature Francaises"
+   },
+   {
+    "doi": "10.17657/jcr.2021.10.31.1",
+    "title": "보험 판매원과 함께 하는 무료 여행 보상이 보험상품 추가 구매에 미치는 영향: 중국 보험 산업을 중심으로",
+    "year": 2021,
+    "venue": "Journal of Channel and Retailing"
+   },
+   {
+    "doi": "10.51265/gfr.2026.7.1.7",
+    "title": "Trump’s Second Term and Financial &amp; Insurance Policy",
+    "year": 2026,
+    "venue": "Global Financial Review"
+   },
+   {
+    "doi": "10.5302/j.icros.2021.21.9002",
+    "title": "특집호 서문: 의료로봇과 인공지능",
+    "year": 2021,
+    "venue": "Journal of Institute of Control, Robotics and Systems"
+   },
+   {
+    "doi": "10.17287/kmr.2017.46.5.1483",
+    "title": "Reexamination of Uncertain Indemnity and the Insurance Demand",
+    "year": 2017,
+    "venue": "korean management review"
+   },
+   {
+    "doi": "10.51265/gfr.2022.3.2.7",
+    "title": "Insurtech and Insurance Revolution",
+    "year": 2022,
+    "venue": "Global Financial Review"
+   },
+   {
+    "doi": "10.9728/dcs.2024.25.11.3319",
+    "title": "The Impact of AI Self-efficacy, AI Anxiety, and AI Trust on Attitude and Acceptance Intentions Toward Generative AI",
+    "year": 2024,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.17316/kfp.2021.11.36.185",
+    "title": "서평 『인공지능, 마음을 묻다』: 철학의 언어로 인공지능에 대해 말하기",
+    "year": 2021,
+    "venue": "Korean Feminist Philosophy"
+   },
+   {
+    "doi": "10.17342/kij.2021.128.1",
+    "title": "Risk Management and Insurance (RMI) Competency Measurement",
+    "year": 2021,
+    "venue": "Korean Insurance Journal"
+   }
+  ],
+  "보험사기 적발 데이터마이닝": [
+   {
+    "doi": "10.17248/knulaw..66.201907.325",
+    "title": "보험사기 적발 목적의 영상촬영과 사생활보호의 충돌 문제-최근 법원 판례를 중심으로-",
+    "year": 2019,
+    "venue": "KYUNGPOOK NATIONAL UNIVERSITY LAW JOURNAL"
+   },
+   {
+    "doi": "10.34166/rokms.2012.1.2.148",
+    "title": "데이터마이닝 기법을 이용한 동원응소율 예측모형 개발",
+    "year": 2012,
+    "venue": "Review of Korean Military Studies"
+   },
+   {
+    "doi": "10.19042/kstc.2011.4.1.157",
+    "title": "대학생의 글쓰기 과제물의 표절 실태와 표절 검사시스템의 표절 예방 및 적발 효과 연구－COPYLESS로 서울대학교 공과대학 실험보고서를검사한 사례를 중심으로*－",
+    "year": 2011,
+    "venue": "Ratio et Oratio"
+   },
+   {
+    "doi": "10.36494/jcas.2018.03.35.1.53",
+    "title": "Human Rights and Predictive Modeling",
+    "year": 2018,
+    "venue": "Journal of Cybercommunication Academic Society"
+   },
+   {
+    "doi": "10.17342/kij.2022.130.1",
+    "title": "An Empirical Study on a Detection Model for Auto Insurance Fraud using Rental Cars",
+    "year": 2022,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.5351/kjas.2002.15.2.201",
+    "title": "A Comparison on the Efficiency of Data Mining Softwares",
+    "year": 2002,
+    "venue": "Korean Journal of Applied Statistics"
+   },
+   {
+    "doi": "10.7465/jkdi.2019.30.2.429",
+    "title": "Data mining based army repair parts demand forecast",
+    "year": 2019,
+    "venue": "Journal of the Korean Data And Information Science Society"
+   },
+   {
+    "doi": "10.46225/cis.2022.12.8.2.81",
+    "title": "A Study on the Application of Criminal Groups in Insurance Fraud Investigation: Focusing on Confiscation Preservation",
+    "year": 2022,
+    "venue": "Criminal Investigation Studies"
+   },
+   {
+    "doi": "10.7466/jkhma.2020.38.3.1",
+    "title": "Decision Tree Analysis for Payment Delinquency Among Middle-Aged Borrowers",
+    "year": 2020,
+    "venue": "Journal of Korean Home Management Association"
+   },
+   {
+    "doi": "10.26845/kjfs.2019.08.48.4.417",
+    "title": "Blockchain in Health Insurance: Sharing Medical Information and Preventing Insurance Fraud",
+    "year": 2019,
+    "venue": "Korean Journal of Financial Studies"
+   },
+   {
+    "doi": "10.5392/jkca.2012.12.02.472",
+    "title": "Data Mining Tool for Stock Investors' Decision Support",
+    "year": 2012,
+    "venue": "The Journal of the Korea Contents Association"
+   },
+   {
+    "doi": "10.53051/ksfs.2021.22.2.9",
+    "title": "Analysis of Car Accident Suspicious of Fraud Using EDR",
+    "year": 2021,
+    "venue": "Korean Journal of Forensic Science"
+   },
+   {
+    "doi": "10.7465/jkdi.2024.35.2.179",
+    "title": "Detecting Hawala for funding terrorism and data mining",
+    "year": 2024,
+    "venue": "Journal of the Korean Data And Information Science Society"
+   },
+   {
+    "doi": "10.35505/sjlb.2020.08.10.2.107",
+    "title": "Legal issues on the permission of image photographing to insurance company for disclosure of insurance fraud",
+    "year": 2020,
+    "venue": "Sogang Journal of Law and Business"
+   },
+   {
+    "doi": "10.15335/glr.2018.11.4.006",
+    "title": "A Study on countermeasures against insurance fraud caused by the commercialization of autonomous vehicles",
+    "year": 2018,
+    "venue": "Gachon Law Review"
+   },
+   {
+    "doi": "10.46394/iss.40.2.21",
+    "title": "Exploring the Determinants of Winner and Defeat of the Women’s Water Polo World Championship using Data Mining Decision Tree Analysis",
+    "year": 2022,
+    "venue": "Sports Science"
+   },
+   {
+    "doi": "10.17342/kij.2026.145.4",
+    "title": "A Study on the Establishment of a Specialized Insurance Fraud Investigation Body: Focusing on the Introduction of a Special Judicial Police System",
+    "year": 2026,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.24055/kaps.20.4.2",
+    "title": "Actual Condition and Cause of Insurance Fraud: Focused on Case of Fraudulent Insurance Fraud",
+    "year": 2018,
+    "venue": "The korean Association of Police Science Review"
+   },
+   {
+    "doi": "10.14400/jdc.2014.12.11.257",
+    "title": "A Study on the Data Mining Preprocessing Tool For Efficient Database Marketing",
+    "year": 2014,
+    "venue": "Journal of Digital Convergence"
+   },
+   {
+    "doi": "10.5391/jkiis.2004.14.6.764",
+    "title": "Extraction of Expert Knowledge Based on Hybrid Data Mining Mechanism",
+    "year": 2004,
+    "venue": "Journal of Korean Institute of Intelligent Systems"
+   }
+  ],
+  "생성형 AI 보험": [
+   {
+    "doi": "10.46392/kjge.2024.18.6.181",
+    "title": "The General Education in the Era of Generative AI",
+    "year": 2024,
+    "venue": "Korean Journal of General Education"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.10.131",
+    "title": "The Effect of General High School Students' Perceived Helpfulness of Generative AI on Its Drawbacks: The Mediating Effects of Learning Efficacy and Generative AI Literacy",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.55387/jci.2025.07.04.33",
+    "title": "Training Generative AI and Copyright Law : Toward the Fair Creation of Generative AI Content",
+    "year": 2025,
+    "venue": "Journal of Contents and Industry"
+   },
+   {
+    "doi": "10.33097/jncta.2026.10.10.3257",
+    "title": "The Effect of Middle School Students’ Perceived Usefulness of Generative AI on Perceived Impact of Generative AI on Life : The Dual Mediating Effects of Generative AI Literacy and Task Performance Expectancy",
+    "year": 2026,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.10.2961",
+    "title": "Impact of Generative AI Characteristics on Continuous Use Intention: Mediating Role of Utilization",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.36623/ksma.2026.88.11",
+    "title": "Generative AI Education Experience and Learning Self-Efficacy among Adolescents : Mediating Effects of Generative AI Literacy and Implications for Digital Risk Management",
+    "year": 2026,
+    "venue": "Korean Security Science Review"
+   },
+   {
+    "doi": "10.46248/kidrs.2024.4.901",
+    "title": "A study of how the prioritization of prompts affects generative AI images : Focus on examples of generative AI works",
+    "year": 2024,
+    "venue": "Korea Institute of Design Research Society"
+   },
+   {
+    "doi": "10.33097/jncta.2025.09.11.3057",
+    "title": "The Relationship Between Academic Mastery Goal Orientation and Generative AI Experience : The Mediating Effect of Perceived Usefulness of Generative AI",
+    "year": 2025,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.18230/tjye.2026.34.6.687",
+    "title": "Differences in Students’Generative AI Literacy by High School Type: Focusing on the Moderating Role of Generative AI Education Experiences",
+    "year": 2026,
+    "venue": "The Korea Association of Yeolin Education"
+   },
+   {
+    "doi": "10.24826/kscs.14.4.23",
+    "title": "A Study on Subjective Perceptions of Generative AI : Focusing on College Students' Q-Sorting Regarding the Role of Generative AI",
+    "year": 2025,
+    "venue": "Korean Journal of Security Convergence Management"
+   },
+   {
+    "doi": "10.37727/jkdas.2026.28.5.2137",
+    "title": "The Joint Configuration of AI Trustworthiness Perception and Generative AI Risk Perception in Relation to Generative AI Use Behavior: An Application of Polynomial Regression and Response Surface Analysis",
+    "year": 2026,
+    "venue": "Journal of The Korean Data Analysis Society"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.3.159",
+    "title": "The Effect of Undergraduate Students’ Performance Goal Orientation on Generative AI Anxiety : Focusing on the Mediating Role of Perceptions of Generative AI Education",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.31323/sh.2025.12.44.03",
+    "title": "The Emergence of Generative AI and Redirection of University Writing Education - Generative AI as a Tool for Expansion of Thought and ‘Writing with Generative AI’ as an Experience of Changing and Expanding Thought",
+    "year": 2025,
+    "venue": "Study of Humanities"
+   },
+   {
+    "doi": "10.16914/kjapr.2024.26.3.96",
+    "title": "Determinants of Continuous Use of Generative AI : Focusing on the Extended Technology Acceptance Model (ETAM) and AI Literacy",
+    "year": 2024,
+    "venue": "The Korean Journal of Advertising and Public Relations"
+   },
+   {
+    "doi": "10.46248/kidrs.2024.3.359",
+    "title": "A Study on Advertising Design Using Generative AI : Focusing on the analysis of cases of Generative AI video advertisements according to the elements of advertising design",
+    "year": 2024,
+    "venue": "Korea Institute of Design Research Society"
+   },
+   {
+    "doi": "10.57199/jgcr.2026.5.1.414",
+    "title": "Reconfiguring the Camera in the Age of Generative AI Video: Algorithmic Gaze and the Generative Camera",
+    "year": 2026,
+    "venue": "Global Convergence Research Academy"
+   },
+   {
+    "doi": "10.22678/jic.2025.23.07.001",
+    "title": "A Study on the Effect of Perceived Characteristics of Generative AI on Subscription Intention : Focusing on the Moderating Role of Generative AI Experience",
+    "year": 2025,
+    "venue": "Journal of Industrial Convergence"
+   },
+   {
+    "doi": "10.5392/jkca.2026.26.11.089",
+    "title": "Association Between Digital Competence and Perceived Usefulness of Generative AI for Productive Use : Parallel Indirect Pathways through Perceived Trustworthiness and Usefulness of AI in General and Awareness of Generative AI Dysfunctions",
+    "year": 2026,
+    "venue": "JOURNAL OF THE KOREA CONTENTS ASSOCIATION"
+   },
+   {
+    "doi": "10.46397/jaih.14.3",
+    "title": "Ethical Problems of Super-Massive Generative AI",
+    "year": 2023,
+    "venue": "Journal of AI Humanities"
+   },
+   {
+    "doi": "10.47294/ksbda.25.6.46",
+    "title": "Exploring the Possibilities of Image-Generative AI as a Visual Art Creator - autonomy of Autopoiesis and image-generative AI algorithms -",
+    "year": 2024,
+    "venue": "Journal of Basic Design &amp; Art"
+   }
+  ],
+  "대규모 언어모델 금융 심사": [
+   {
+    "doi": "10.5626/jok.2026.53.5.401",
+    "title": "Fine-Tuning Large Language Models for Automatic Sentence Generation in Augmentative and Alternative Communication",
+    "year": 2026,
+    "venue": "Journal of KIISE"
+   },
+   {
+    "doi": "10.33388/kais.2026.16.s.047",
+    "title": "A Behavioral Analysis and Typology of Large Language Model (LLM)",
+    "year": 2026,
+    "venue": "Korean Journal of Industry Security"
+   },
+   {
+    "doi": "10.37727/jkdas.2025.27.2.465",
+    "title": "Strategies for Enhancing Explainability in Financial Underwriting Using RAG and LLM",
+    "year": 2025,
+    "venue": "The Korean Data Analysis Society"
+   },
+   {
+    "doi": "10.31553/kpsr.2026.9.30.3.1",
+    "title": "Exploring Target Populations Using a Large Language Model: Quantitative Measurement of Social Construction and Power",
+    "year": 2026,
+    "venue": "korean policy sciences review"
+   },
+   {
+    "doi": "10.18018/hylr.2025.42.4.183",
+    "title": "Large Language Models and Fair Use ― With a Focus on the Anthropic and Meta Cases ―",
+    "year": 2025,
+    "venue": "The Institute for Legal Studies"
+   },
+   {
+    "doi": "10.15703/kjc.27.1.202602.283",
+    "title": "Action Research on an AI Career Counseling Chatbot Design Practicum: Focusing on Large Language Models (LLMs)",
+    "year": 2026,
+    "venue": "Korea Journal of Counseling"
+   },
+   {
+    "doi": "10.5391/jkiis.2024.34.3.224",
+    "title": "Feature Extraction of Nearest Neighbors based on Large-scale Language Model for Document Classification",
+    "year": 2024,
+    "venue": "Journal of Korean Institute of Intelligent Systems"
+   },
+   {
+    "doi": "10.33097/jncta.2025.09.9.2223",
+    "title": "Spatial Priority Determination Framework for Community-based SOC Complex Facilities Using Large Language Model-based Delphi Methodology",
+    "year": 2025,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.14801/jkiit.2025.23.1.191",
+    "title": "Research on the Direction of Artificial Intelligence Technology Introduction through AI Regulation Policy : Focusing on Large-scale Language Models(LLMs)",
+    "year": 2025,
+    "venue": "The Journal of Korean Institute of Information Technology"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.8.2281",
+    "title": "Large Language Model Usage Frequency and Self-Directed Learning Competence: Moderating of AI Literacy (SEM Analysis)",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.38068/kjcl.123.6",
+    "title": "Do Large Language Models Reflect the Definiteness Constraint in Chinese? : The Definiteness Constraint on NP₂ in Existential Sentences",
+    "year": 2026,
+    "venue": "Korea Association of Chinese Linguistics"
+   },
+   {
+    "doi": "10.5762/kais.2024.25.8.457",
+    "title": "Analysis of Emotional Framing in Election Coverage News Using a Large-Scale Language Model-Based News Sentiment Model",
+    "year": 2024,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.7.1905",
+    "title": "User Self-Disclosure and Communication Depth Across Input Modality Types in GPT-Based Large Language Models: Text vs. Voice",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.33097/jncta.2026.10.2.527",
+    "title": "Research on Korean Honorific Error Judgment Using Large Language Model Fine-tuning in Low-Resource Environments : Focusing on the DeepSeek Model",
+    "year": 2026,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.7848/ksgpc.2026.44.4.535",
+    "title": "Accuracy Evaluation of Large Language Model Natural-Language Queries over an Integrated Retrieval of Spatial Data Based on Standard",
+    "year": 2026,
+    "venue": "Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography"
+   },
+   {
+    "doi": "10.46248/kidrs.2026.2.598",
+    "title": "Understanding the Differences Between Human Experts and LLMs in Heuristic Evaluation : Focusing on Usability Issue Discovery and Evaluation Reliability",
+    "year": 2026,
+    "venue": "Design Research"
+   },
+   {
+    "doi": "10.30693/smj.2026.15.3.127",
+    "title": "Large Language Model–Based Classification of Social-Justice Advocacy Competencies: Concordance with Human Qualitative Coding",
+    "year": 2026,
+    "venue": "Korean Institute of Smart Media"
+   },
+   {
+    "doi": "10.21296/jls.2026.09.118.201",
+    "title": "Designing a fine-grained annotation scheme for analyzing LLM response bias on East Asian disputes: A pilot application to Korean responses",
+    "year": 2026,
+    "venue": "The Journal of Linguistics Science"
+   },
+   {
+    "doi": "10.30693/smj.2026.15.11.169",
+    "title": "Performance Analysis of Large Language Model-Based Automated Software Requirements Extraction: Focusing on Input Document Characteristics and Prompting Strategies",
+    "year": 2026,
+    "venue": "Korean Institute of Smart Media"
+   },
+   {
+    "doi": "10.7232/jkiie.2026.52.1.070",
+    "title": "A Study on Bias Analysis of Open-Source Large Language Models(LLMs) and Prompt-Based Improvement Measures for Corporate Adoption",
+    "year": 2026,
+    "venue": "Journal of the Korean Institute of Industrial Engineers"
+   }
+  ],
+  "프롬프트 인젝션 대규모 언어모델": [
+   {
+    "doi": "10.7232/jkiie.2026.52.1.070",
+    "title": "A Study on Bias Analysis of Open-Source Large Language Models(LLMs) and Prompt-Based Improvement Measures for Corporate Adoption",
+    "year": 2026,
+    "venue": "Journal of the Korean Institute of Industrial Engineers"
+   },
+   {
+    "doi": "10.30693/smj.2026.15.11.169",
+    "title": "Performance Analysis of Large Language Model-Based Automated Software Requirements Extraction: Focusing on Input Document Characteristics and Prompting Strategies",
+    "year": 2026,
+    "venue": "Korean Institute of Smart Media"
+   },
+   {
+    "doi": "10.33388/kais.2026.16.s.047",
+    "title": "A Behavioral Analysis and Typology of Large Language Model (LLM)",
+    "year": 2026,
+    "venue": "Korean Journal of Industry Security"
+   },
+   {
+    "doi": "10.5626/jok.2026.53.5.401",
+    "title": "Fine-Tuning Large Language Models for Automatic Sentence Generation in Augmentative and Alternative Communication",
+    "year": 2026,
+    "venue": "Journal of KIISE"
+   },
+   {
+    "doi": "10.7840/kics.2025.50.1.9",
+    "title": "Research on Prompt Engineering Techniques in Large Language Models",
+    "year": 2025,
+    "venue": "The Journal of Korean Institute of Communications and Information Sciences"
+   },
+   {
+    "doi": "10.31553/kpsr.2026.9.30.3.1",
+    "title": "Exploring Target Populations Using a Large Language Model: Quantitative Measurement of Social Construction and Power",
+    "year": 2026,
+    "venue": "korean policy sciences review"
+   },
+   {
+    "doi": "10.18018/hylr.2025.42.4.183",
+    "title": "Large Language Models and Fair Use ― With a Focus on the Anthropic and Meta Cases ―",
+    "year": 2025,
+    "venue": "The Institute for Legal Studies"
+   },
+   {
+    "doi": "10.15703/kjc.27.1.202602.283",
+    "title": "Action Research on an AI Career Counseling Chatbot Design Practicum: Focusing on Large Language Models (LLMs)",
+    "year": 2026,
+    "venue": "Korea Journal of Counseling"
+   },
+   {
+    "doi": "10.5391/jkiis.2024.34.3.224",
+    "title": "Feature Extraction of Nearest Neighbors based on Large-scale Language Model for Document Classification",
+    "year": 2024,
+    "venue": "Journal of Korean Institute of Intelligent Systems"
+   },
+   {
+    "doi": "10.33097/jncta.2025.09.9.2223",
+    "title": "Spatial Priority Determination Framework for Community-based SOC Complex Facilities Using Large Language Model-based Delphi Methodology",
+    "year": 2025,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.8.2281",
+    "title": "Large Language Model Usage Frequency and Self-Directed Learning Competence: Moderating of AI Literacy (SEM Analysis)",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.10.756",
+    "title": "Measuring Characteristics of Indirect Prompt Injection Attacks by Type in Local LLM Agent Environments Supporting Tool Calling",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.38068/kjcl.123.6",
+    "title": "Do Large Language Models Reflect the Definiteness Constraint in Chinese? : The Definiteness Constraint on NP₂ in Existential Sentences",
+    "year": 2026,
+    "venue": "Korea Association of Chinese Linguistics"
+   },
+   {
+    "doi": "10.14801/jkiit.2025.23.1.191",
+    "title": "Research on the Direction of Artificial Intelligence Technology Introduction through AI Regulation Policy : Focusing on Large-scale Language Models(LLMs)",
+    "year": 2025,
+    "venue": "The Journal of Korean Institute of Information Technology"
+   },
+   {
+    "doi": "10.5762/kais.2024.25.8.457",
+    "title": "Analysis of Emotional Framing in Election Coverage News Using a Large-Scale Language Model-Based News Sentiment Model",
+    "year": 2024,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.7.1905",
+    "title": "User Self-Disclosure and Communication Depth Across Input Modality Types in GPT-Based Large Language Models: Text vs. Voice",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.33097/jncta.2026.10.2.527",
+    "title": "Research on Korean Honorific Error Judgment Using Large Language Model Fine-tuning in Low-Resource Environments : Focusing on the DeepSeek Model",
+    "year": 2026,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.7848/ksgpc.2026.44.4.535",
+    "title": "Accuracy Evaluation of Large Language Model Natural-Language Queries over an Integrated Retrieval of Spatial Data Based on Standard",
+    "year": 2026,
+    "venue": "Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography"
+   },
+   {
+    "doi": "10.46248/kidrs.2026.2.598",
+    "title": "Understanding the Differences Between Human Experts and LLMs in Heuristic Evaluation : Focusing on Usability Issue Discovery and Evaluation Reliability",
+    "year": 2026,
+    "venue": "Design Research"
+   },
+   {
+    "doi": "10.30693/smj.2026.15.3.127",
+    "title": "Large Language Model–Based Classification of Social-Justice Advocacy Competencies: Concordance with Human Qualitative Coding",
+    "year": 2026,
+    "venue": "Korean Institute of Smart Media"
+   }
+  ],
+  "금융 망분리 생성형 AI": [
+   {
+    "doi": "10.18208/ksdc.2026.32.2.489",
+    "title": "A Study on the Use of Generative AI for Visual Salience Design in Elevator TV Financial Services Advertising - Focusing on Focus Media Case Analysis and Generative AI Production Process Implementation -",
+    "year": 2026,
+    "venue": "JOURNAL OF THE KOREAN SOCIETY DESIGN CULTURE"
+   },
+   {
+    "doi": "10.33778/kcsa.2021.21.5.051",
+    "title": "Improvement Measures of Network Separation Regulation to Activate the Digital Finance Industry",
+    "year": 2021,
+    "venue": "Jouranl of Information and Security"
+   },
+   {
+    "doi": "10.46392/kjge.2024.18.6.181",
+    "title": "The General Education in the Era of Generative AI",
+    "year": 2024,
+    "venue": "Korean Journal of General Education"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.7.610",
+    "title": "A Study on an Introduction Model for Generative AI-Based Intelligent Work Support Systems in Defense Network-Separated Environments: Focusing on Closed sLM-RAG Operational Requirements and a Phased Adoption Strategy",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.55387/jci.2025.07.04.33",
+    "title": "Training Generative AI and Copyright Law : Toward the Fair Creation of Generative AI Content",
+    "year": 2025,
+    "venue": "Journal of Contents and Industry"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.10.131",
+    "title": "The Effect of General High School Students' Perceived Helpfulness of Generative AI on Its Drawbacks: The Mediating Effects of Learning Efficacy and Generative AI Literacy",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.33097/jncta.2026.10.10.3257",
+    "title": "The Effect of Middle School Students’ Perceived Usefulness of Generative AI on Perceived Impact of Generative AI on Life : The Dual Mediating Effects of Generative AI Literacy and Task Performance Expectancy",
+    "year": 2026,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.10.2961",
+    "title": "Impact of Generative AI Characteristics on Continuous Use Intention: Mediating Role of Utilization",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.6109/jkiice.2023.27.6.796",
+    "title": "Analysis, Plan and Implementation of AI Financial ICT System in Korea for Global Financial Hub",
+    "year": 2023,
+    "venue": "Journal of the Korea Institute of Information and Communication Engineering"
+   },
+   {
+    "doi": "10.36623/ksma.2026.88.11",
+    "title": "Generative AI Education Experience and Learning Self-Efficacy among Adolescents : Mediating Effects of Generative AI Literacy and Implications for Digital Risk Management",
+    "year": 2026,
+    "venue": "Korean Security Science Review"
+   },
+   {
+    "doi": "10.46248/kidrs.2024.4.901",
+    "title": "A study of how the prioritization of prompts affects generative AI images : Focus on examples of generative AI works",
+    "year": 2024,
+    "venue": "Korea Institute of Design Research Society"
+   },
+   {
+    "doi": "10.33097/jncta.2025.09.11.3057",
+    "title": "The Relationship Between Academic Mastery Goal Orientation and Generative AI Experience : The Mediating Effect of Perceived Usefulness of Generative AI",
+    "year": 2025,
+    "venue": "The Journal of Next-generation Convergence Technology Association"
+   },
+   {
+    "doi": "10.18230/tjye.2026.34.6.687",
+    "title": "Differences in Students’Generative AI Literacy by High School Type: Focusing on the Moderating Role of Generative AI Education Experiences",
+    "year": 2026,
+    "venue": "The Korea Association of Yeolin Education"
+   },
+   {
+    "doi": "10.24826/kscs.14.4.23",
+    "title": "A Study on Subjective Perceptions of Generative AI : Focusing on College Students' Q-Sorting Regarding the Role of Generative AI",
+    "year": 2025,
+    "venue": "Korean Journal of Security Convergence Management"
+   },
+   {
+    "doi": "10.37727/jkdas.2026.28.5.2137",
+    "title": "The Joint Configuration of AI Trustworthiness Perception and Generative AI Risk Perception in Relation to Generative AI Use Behavior: An Application of Polynomial Regression and Response Surface Analysis",
+    "year": 2026,
+    "venue": "Journal of The Korean Data Analysis Society"
+   },
+   {
+    "doi": "10.5762/kais.2026.27.3.159",
+    "title": "The Effect of Undergraduate Students’ Performance Goal Orientation on Generative AI Anxiety : Focusing on the Mediating Role of Perceptions of Generative AI Education",
+    "year": 2026,
+    "venue": "Journal of the Korea Academia-Industrial cooperation Society"
+   },
+   {
+    "doi": "10.31323/sh.2025.12.44.03",
+    "title": "The Emergence of Generative AI and Redirection of University Writing Education - Generative AI as a Tool for Expansion of Thought and ‘Writing with Generative AI’ as an Experience of Changing and Expanding Thought",
+    "year": 2025,
+    "venue": "Study of Humanities"
+   },
+   {
+    "doi": "10.15692/kjfl.22.2.6",
+    "title": "A Comparative Legal Analysis of AI Regulation in the Financial Sector",
+    "year": 2025,
+    "venue": "Korea Financial Law Association"
+   },
+   {
+    "doi": "10.16914/kjapr.2024.26.3.96",
+    "title": "Determinants of Continuous Use of Generative AI : Focusing on the Extended Technology Acceptance Model (ETAM) and AI Literacy",
+    "year": 2024,
+    "venue": "The Korean Journal of Advertising and Public Relations"
+   },
+   {
+    "doi": "10.46248/kidrs.2024.3.359",
+    "title": "A Study on Advertising Design Using Generative AI : Focusing on the analysis of cases of Generative AI video advertisements according to the elements of advertising design",
+    "year": 2024,
+    "venue": "Korea Institute of Design Research Society"
+   }
+  ],
+  "자동차보험 사기 예측": [
+   {
+    "doi": "10.33778/kcsa.2023.23.1.089",
+    "title": "Machine Learning-Based Prediction Technology for Medical Treatment Period of Automobile Insurance Accident Patients",
+    "year": 2023,
+    "venue": "Jouranl of Information and Security"
+   },
+   {
+    "doi": "10.7838/kjdi.2026.31.3.001",
+    "title": "Predicting the Probability of Performance Improvement from LLM-Based Feature Engineering: A Naive Bayes Probabilistic Model for Credit Card Fraud Detection",
+    "year": 2026,
+    "venue": "Korean Journal of Digital Industry"
+   },
+   {
+    "doi": "10.21192/scll.89..201611.002",
+    "title": "조선 문인들이 본 《사기 화식열전》",
+    "year": 2016,
+    "venue": "CHINESE LITERATURE"
+   },
+   {
+    "doi": "10.19035/nal.2015.9.2.15",
+    "title": "The trends of computer fraud and funds transfer fraud coverages in America",
+    "year": 2015,
+    "venue": "Northeast Asian Law Journal"
+   },
+   {
+    "doi": "10.21192/scll.102..202002.001",
+    "title": "중국 문학사의 《사기》 서술 경향 연구- 기술상의 문제점과 정치적 의도를 중심으로",
+    "year": 2020,
+    "venue": "CHINESE LITERATURE"
+   },
+   {
+    "doi": "10.17342/kij.2015.104.3",
+    "title": "Accident Risk for Older Drivers in Auto Insurance",
+    "year": 2015,
+    "venue": "Korean Insurance Journal"
+   },
+   {
+    "doi": "10.15752/itkc.33.33.200907.175",
+    "title": "『한국문집총간』 所載 『사기』･『한서』 관련 자료 고찰",
+    "year": 2009,
+    "venue": "The Journal of Korean Classics"
+   },
+   {
+    "doi": "10.29174/cas.2016.21.1.001",
+    "title": "『사기』 흉노열전의 ‘흉노 前史’ 기록 검토",
+    "year": 2016,
+    "venue": "CENTRAL ASIAN STUDIES"
+   },
+   {
+    "doi": "10.33388/kais.2026.16.2.235",
+    "title": "Persona-Based Adversarial Fraud Transaction Generation Framework for Dynamic Evaluation of AI-Based Fraud Detection Systems",
+    "year": 2026,
+    "venue": "Korean Journal of Industrial Security"
+   },
+   {
+    "doi": "10.35505/sjlb.2015.08.5.2.163",
+    "title": "The Compensation f or Commuting a ccident and Automobile Insurance",
+    "year": 2015,
+    "venue": "Sogang Journal of Law and Business"
+   },
+   {
+    "doi": "10.2139/ssrn.4906612",
+    "title": "&amp;nbsp;미국 정부 폰지 사기 및 사회 보장, 메디케어, 메디케이드의 임박한 붕괴 비프 베이커 덴버 메트로폴리탄 주립 대학교 (US Ponzi In Korean)",
+    "year": 2024,
+    "venue": ""
+   },
+   {
+    "doi": "10.63834/pr.2026.14.70",
+    "title": "Measures for Improving the Lease System for the Prevention of Jeonse Fraud",
+    "year": 2026,
+    "venue": "POLICY RESEARCH"
+   },
+   {
+    "doi": "10.22419/tjcpcom.12.5",
+    "title": "Advice to a Loyal but Unrecognized Servant",
+    "year": 2021,
+    "venue": "The Journal of Chinese Prose"
+   },
+   {
+    "doi": "10.31336/jtlr.2018.03.30.3.211",
+    "title": "Research for the Hotel Industry Economic Trends by Prediction Model Integration",
+    "year": 2018,
+    "venue": "Journal of Tourism and Leisure Research"
+   },
+   {
+    "doi": "10.5626/jok.2023.50.11.985",
+    "title": "Online Opinion Fraud Detection Using Graph Neural Network",
+    "year": 2023,
+    "venue": "Journal of KIISE"
+   },
+   {
+    "doi": "10.23949/kjpe.2023.7.62.4.24",
+    "title": "영국 프리미어리그 경기데이터 기반 머신러닝을 활용한 경기결과 예측 및 분류모형의 예측 성능 비교",
+    "year": 2023,
+    "venue": "The Korean Journal of Physical Education"
+   },
+   {
+    "doi": "10.20997/sr.20.1.2",
+    "title": "Prediction of Major Political Parties’ Number of Seats in General Election Using Systematic Bias Correction",
+    "year": 2019,
+    "venue": "Survey Research"
+   },
+   {
+    "doi": "10.5351/kjas.2012.25.1.101",
+    "title": "Estimation of Car Insurance Loss Ratio Using the Peaks over Threshold Method",
+    "year": 2012,
+    "venue": "Korean Journal of Applied Statistics"
+   },
+   {
+    "doi": "10.36220/kjv.2024.32.2.349",
+    "title": "A Study on the Prevention of Fraud Damage Using Stock",
+    "year": 2024,
+    "venue": "Korean Association Of Victimology"
+   },
+   {
+    "doi": "10.55793/jkhc.2023.15.69",
+    "title": "The Ancient Liaodong Recorded in the Sagi (史記)",
+    "year": 2023,
+    "venue": "Barun Academy of History"
+   }
+  ]
+ },
+ "openalex_kr": {
+  "underwriting machine learning": [
+   {
+    "doi": "10.3846/ijspm.2021.15129",
+    "title": "THE ECONOMIC EXPLAINABILITY OF MACHINE LEARNING AND STANDARD ECONOMETRIC MODELS-AN APPLICATION TO THE U.S. MORTGAGE DEFAULT RISK",
+    "year": 2021,
+    "venue": "International Journal of Strategic Property Management"
+   },
+   {
+    "doi": "10.3390/su142113875",
+    "title": "Exploitation of Machine Learning Algorithms for Detecting Financial Crimes Based on Customers’ Behavior",
+    "year": 2022,
+    "venue": "Sustainability"
+   },
+   {
+    "doi": "10.5194/egusphere-egu26-15959",
+    "title": "Climate-Adjusted Machine Learning-Driven (Re)Insurance Pricing Using Future Projections and Disaster Frequency-Average Annual Loss Dynamics",
+    "year": 2026,
+    "venue": "EGU General Assembly Conference Abstracts"
+   },
+   {
+    "doi": "10.3846/ijspm.2022.17590",
+    "title": "DOES MACHINE LEARNING PREDICTION DAMPEN THE INFORMATION ASYMMETRY FOR NON-LOCAL INVESTORS?",
+    "year": 2022,
+    "venue": "International Journal of Strategic Property Management"
+   },
+   {
+    "doi": "10.48550/arxiv.2606.30778",
+    "title": "ReactionAtlas: Ab origine exploration of chemical reaction networks with machine learning",
+    "year": 2026,
+    "venue": "arXiv"
+   },
+   {
+    "doi": "10.1007/s10901-026-10353-y",
+    "title": "Geographical variations in AVM accuracy: comparing statistical and machine learning models in Greater Sydney",
+    "year": 2026,
+    "venue": "Journal of Housing and the Built Environment"
+   },
+   {
+    "doi": "10.1016/j.jfds.2022.09.003",
+    "title": "Improving insurers’ loss reserve error prediction: Adopting combined unsupervised-supervised machine learning techniques in risk management",
+    "year": 2022,
+    "venue": "The Journal of Finance and Data Science"
+   },
+   {
+    "doi": "10.9728/dcs.2025.26.5.1407",
+    "title": "Exploring InsurTech Applications through Chronic Disease Prediction and Relative Risk Modeling",
+    "year": 2025,
+    "venue": "Journal of Digital Contents Society"
+   },
+   {
+    "doi": "10.1002/aaai.12195",
+    "title": "A submodular optimization approach to trustworthy loan approval automation",
+    "year": 2024,
+    "venue": "AI Magazine"
+   },
+   {
+    "doi": "10.1609/aaai.v38i21.30310",
+    "title": "A Submodular Optimization Approach to Accountable Loan Approval",
+    "year": 2024,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence"
+   },
+   {
+    "doi": "10.32604/cmc.2021.019178",
+    "title": "Transfer Learning Model to Indicate Heart Health Status Using Phonocardiogram",
+    "year": 2021,
+    "venue": "Computers, materials & continua/Computers, materials & continua (Print)"
+   },
+   {
+    "doi": "10.1017/asb.2026.10105",
+    "title": "Matrix-based factor analysis on the prediction of insurance claims probability",
+    "year": 2026,
+    "venue": "Astin Bulletin"
+   },
+   {
+    "doi": "10.70693/itphss.v2i11.1495",
+    "title": "Neuro–Pedagogical Alignment: A Theoretical Model for Learning Efficiency",
+    "year": 2025,
+    "venue": "International Theory and Practice in Humanities and Social Sciences"
+   },
+   {
+    "doi": "10.1016/j.engappai.2026.116847",
+    "title": "Explainable artificial intelligence in insurance: A systematic literature review and roadmap",
+    "year": 2026,
+    "venue": "Engineering Applications of Artificial Intelligence"
+   },
+   {
+    "doi": "10.1016/j.iref.2026.104916",
+    "title": "Prediction of bank transaction fraud using TabNet—an adaptive deep learning architecture",
+    "year": 2026,
+    "venue": "International Review of Economics & Finance"
+   },
+   {
+    "doi": "10.1038/s41598-022-09453-w",
+    "title": "Predicting financial losses due to apartment construction accidents utilizing deep learning techniques",
+    "year": 2022,
+    "venue": "Scientific Reports"
+   },
+   {
+    "doi": "",
+    "title": "Customized science learning:integrating UDL in an AI chatbot development for elementary education",
+    "year": 2024,
+    "venue": "Macquarie University"
+   },
+   {
+    "doi": "10.48550/arxiv.2512.15149",
+    "title": "Offline Multi-Task Multi-Objective Data-Driven Evolutionary Algorithm with Language Surrogate Model and Implicit Q-Learning",
+    "year": 2025,
+    "venue": "arXiv"
+   },
+   {
+    "doi": "10.3389/feart.2023.1136346",
+    "title": "A study of deep learning algorithm usage in predicting building loss ratio due to typhoons: the case of southern part of the Korean Peninsula",
+    "year": 2023,
+    "venue": "Frontiers in Earth Science"
+   },
+   {
+    "doi": "10.1038/s42256-026-01296-8",
+    "title": "Life-inspired interoceptive artificial intelligence for autonomous and adaptive agents",
+    "year": 2026,
+    "venue": "Nature Machine Intelligence"
+   },
+   {
+    "doi": "10.13088/jiis.2020.26.3.071",
+    "title": "Analysis of Success Cases of InsurTech and Digital Insurance Platform Based on Artificial Intelligence Technologies: Focused on Ping An Insurance Group Ltd. in China",
+    "year": 2020,
+    "venue": "Journal of Intelligence and Information Systems"
+   },
+   {
+    "doi": "10.3390/s23031072",
+    "title": "Feature Attribution Analysis to Quantify the Impact of Oceanographic and Maneuverability Factors on Vessel Shaft Power Using Explainable Tree-Based Model",
+    "year": 2023,
+    "venue": "Sensors"
+   },
+   {
+    "doi": "10.1186/s40854-024-00650-2",
+    "title": "The financial benefits of health engagement programs to life insurers",
+    "year": 2024,
+    "venue": "Financial Innovation"
+   },
+   {
+    "doi": "10.4018/joeuc.402038",
+    "title": "Resolving Interpretability Conflicts of Gradient Boosted Decision Trees (XGBoost) in Credit Risk Assessment: Evidence From Internet Enterprise Finance Innovation A/B Testing",
+    "year": 2026,
+    "venue": "Journal of Organizational and End User Computing"
+   },
+   {
+    "doi": "10.3390/systems13060400",
+    "title": "Rewiring Sustainability: How Digital Transformation and Fintech Innovation Reshape Environmental Trajectories in the Industry 4.0 Era",
+    "year": 2025,
+    "venue": "Systems"
+   }
+  ],
+  "insurance artificial intelligence": [
+   {
+    "doi": "10.3348/kjr.2021.0048",
+    "title": "Key Principles of Clinical Validation, Device Approval, and Insurance Coverage Decisions of Artificial Intelligence",
+    "year": 2021,
+    "venue": "Korean Journal of Radiology"
+   },
+   {
+    "doi": "10.13088/jiis.2020.26.3.071",
+    "title": "Analysis of Success Cases of InsurTech and Digital Insurance Platform Based on Artificial Intelligence Technologies: Focused on Ping An Insurance Group Ltd. in China",
+    "year": 2020,
+    "venue": "Journal of Intelligence and Information Systems"
+   },
+   {
+    "doi": "10.1016/j.engappai.2026.116847",
+    "title": "Explainable artificial intelligence in insurance: A systematic literature review and roadmap",
+    "year": 2026,
+    "venue": "Engineering Applications of Artificial Intelligence"
+   },
+   {
+    "doi": "10.14400/jdc.2020.18.10.175",
+    "title": "Case Studies for Insurance Service Marketing Using Artificial Intelligence(AI) in the InsurTech Industry.",
+    "year": 2020,
+    "venue": "Journal of Digital Convergence"
+   },
+   {
+    "doi": "10.5124/jkma.2021.64.10.648",
+    "title": "Health insurance coverage for artificial intelligence–based medical technologies: focus on radiology",
+    "year": 2021,
+    "venue": "Journal of Korean Medical Association"
+   },
+   {
+    "doi": "10.5124/jkma.2020.63.11.696",
+    "title": "Key principles of clinical validation, device approval, and insurance coverage decisions of artificial intelligence",
+    "year": 2020,
+    "venue": "Journal of Korean Medical Association"
+   },
+   {
+    "doi": "10.1016/j.renene.2025.122856",
+    "title": "Optimizing parametric insurance for renewable energy investments: Integrating fuzzy decision-making and artificial intelligence techniques",
+    "year": 2025,
+    "venue": "Renewable Energy"
+   },
+   {
+    "doi": "",
+    "title": "Design of Insurance Product Recommendation Model based on Bigdata and Artificial Intelligence",
+    "year": 2021,
+    "venue": "Review of International Geographical Education Online"
+   },
+   {
+    "doi": "10.3348/kjr.2023.1281",
+    "title": "Survey on Value Elements Provided by Artificial Intelligence and Their Eligibility for Insurance Coverage With an Emphasis on Patient-Centered Outcomes",
+    "year": 2024,
+    "venue": "Korean Journal of Radiology"
+   },
+   {
+    "doi": "10.22875/jiti.2020.21.1.005",
+    "title": "An Exploratory Study on Adoption of Artificial Intelligence(AI) in Insurance Industry: Cases and Implications",
+    "year": 2020,
+    "venue": "Journal of International Trade"
+   },
+   {
+    "doi": "",
+    "title": "Design of Insurance Contract Model for Lapse Risk Prediction based on Bigdata and Artificial Intelligence",
+    "year": 2021,
+    "venue": "Review of International Geographical Education Online"
+   },
+   {
+    "doi": "10.17559/tv-20250324002512",
+    "title": "Research on the Risk Management Mechanism of Technological Innovation Investment under the Background of Artificial Intelligence Development: An Insurance Mechanisms Perspective",
+    "year": 2025,
+    "venue": "Tehnicki vjesnik - Technical Gazette"
+   },
+   {
+    "doi": "10.1097/md.0000000000050463",
+    "title": "Explainable artificial intelligence for predicting mortality in geriatric patients undergoing hip arthroplasty: Machine learning analysis using national health insurance data",
+    "year": 2026,
+    "venue": "Medicine"
+   },
+   {
+    "doi": "10.1097/md.0000000000036909",
+    "title": "Explainable artificial intelligence for predicting red blood cell transfusion in geriatric patients undergoing hip arthroplasty: Machine learning analysis using national health insurance data",
+    "year": 2024,
+    "venue": "Medicine"
+   },
+   {
+    "doi": "10.1161/circ.154.suppl_1.8664",
+    "title": "Abstract 8664: Association Between Atrial Fibrillation Risk Stratification and Cardiovascular Outcome Through Artificial Intelligence Assisted Electrocardiogram Interpretation: From the Korean National Health Insurance Service (NHIS) Database",
+    "year": 2026,
+    "venue": "Circulation"
+   },
+   {
+    "doi": "10.56544/jblr.2023.05.71.189",
+    "title": "A Discussion of Insurance Law on the Emergence of P2P Insurance with the Development of insurtech",
+    "year": 2023,
+    "venue": "Jeonbuk Law Review"
+   },
+   {
+    "doi": "10.1016/j.engappai.2022.105581",
+    "title": "Artificial intelligence for the metaverse: A survey",
+    "year": 2022,
+    "venue": "Engineering Applications of Artificial Intelligence"
+   },
+   {
+    "doi": "10.1016/j.inffus.2023.101805",
+    "title": "Explainable Artificial Intelligence (XAI): What we know and what is left to attain Trustworthy Artificial Intelligence",
+    "year": 2023,
+    "venue": "Information Fusion"
+   },
+   {
+    "doi": "10.5392/jkca.2020.20.05.448",
+    "title": "A Trend of Artificial Intelligence in the Healthcare",
+    "year": 2020,
+    "venue": "The Journal of the Korea Contents Association"
+   },
+   {
+    "doi": "10.7180/kmj.24.140",
+    "title": "The ethics of using artificial intelligence in medical research",
+    "year": 2024,
+    "venue": "Kosin Medical Journal"
+   },
+   {
+    "doi": "10.3390/diagnostics10090733",
+    "title": "Application of Artificial Intelligence in Early Diagnosis of Spontaneous Preterm Labor and Birth",
+    "year": 2020,
+    "venue": "Diagnostics"
+   },
+   {
+    "doi": "10.2196/12422",
+    "title": "Physician Confidence in Artificial Intelligence: An Online Mobile Survey",
+    "year": 2019,
+    "venue": "Journal of Medical Internet Research"
+   },
+   {
+    "doi": "10.5468/ogs.21234",
+    "title": "Artificial intelligence in obstetrics",
+    "year": 2021,
+    "venue": "Obstetrics & Gynecology Science"
+   },
+   {
+    "doi": "10.3346/jkms.2020.35.e379",
+    "title": "Artificial Intelligence in Health Care: Current Applications and Issues",
+    "year": 2020,
+    "venue": "Journal of Korean Medical Science"
+   },
+   {
+    "doi": "10.52937/hira.21.1.2.196",
+    "title": "Healthcare Big Data-Based Artificial Intelligence Utilization Strategy",
+    "year": 2021,
+    "venue": "Health Insurance Review & Assessment Service Research"
+   }
+  ],
+  "보험사기": [
+   {
+    "doi": "10.17926/kaolp.2022.22.1.227",
+    "title": "보험사기 방지 대응체계의 개선방안에 관한 연구",
+    "year": 2022,
+    "venue": "Journal of Law and Politics research"
+   },
+   {
+    "doi": "10.14400/jdc.2022.20.2.241",
+    "title": "균형 랜덤 포레스트를 이용한 이륜차 보험사기 적발 모형 개발",
+    "year": 2022,
+    "venue": "Journal of Digital Convergence"
+   },
+   {
+    "doi": "10.36727/jjlpr.30.1.202403.001",
+    "title": "재물보험 및 배상책임보험에서의 실제 보험사기 유형과 보험사의 대응방안에 관한 연구",
+    "year": 2024,
+    "venue": "Law & Policy Review"
+   },
+   {
+    "doi": "10.22798/kdfs.2021.15.3.114",
+    "title": "SNA(Social Network Analysis)를 활용한 공모형 자동차 보험사기 혐의분석 연구",
+    "year": 2021,
+    "venue": "Journal of Digital Forensics"
+   },
+   {
+    "doi": "10.17248/knulaw..66.201907.325",
+    "title": "보험사기 적발 목적의 영상촬영과 사생활보호의 충돌 문제-최근 법원 판례를 중심으로-",
+    "year": 2019,
+    "venue": "KYUNGPOOK NATIONAL UNIVERSITY LAW JOURNAL"
+   },
+   {
+    "doi": "10.21480/tjrm.37.2.202606.003",
+    "title": "신용정보원 AI학습장 데이터를 활용한 보험사기 이력이 있는 사람과 일반 사람의 금융 행태 비교 및 예측 모형 연구",
+    "year": 2026,
+    "venue": "The Journal of Risk Management"
+   },
+   {
+    "doi": "10.35505/sjlb.2020.08.10.2.107",
+    "title": "Legal issues on the permission of image photographing to insurance company for disclosure of insurance fraud",
+    "year": 2020,
+    "venue": "Sogang Journal of Law and Business"
+   },
+   {
+    "doi": "10.33563/kscia.2023.9.2.2",
+    "title": "Study on the Status and Trends of Insurance Fraud - Focused on Cases of Organized Involvement by Medical Professionals -",
+    "year": 2023,
+    "venue": "Korea Criminal Intelligence Review"
+   },
+   {
+    "doi": "10.18284/jss.2020.08.39.2.45",
+    "title": "A LawReviewon the Revision of the 「Special Act on the Prevention of Insurance Fraud」",
+    "year": 2020,
+    "venue": "Korean Journal of Social Science"
+   },
+   {
+    "doi": "10.16961/polips.2016.11.4.69",
+    "title": "A Verification of social control theory ofinsurance fraud",
+    "year": 2016,
+    "venue": "The Police Science Journal"
+   },
+   {
+    "doi": "10.23894/kjccl.2015.17.3.006",
+    "title": "Issues and challenges for insurance prevention",
+    "year": 2015,
+    "venue": "Korean Journal of Comparative Criminal Law"
+   },
+   {
+    "doi": "10.17926/kaolp.2016.16.1.9",
+    "title": "Types of Equine Insurance Fraud and Recommendations for Its Prevention",
+    "year": 2016,
+    "venue": "Journal of Law and Politics research"
+   },
+   {
+    "doi": "10.25023/kapsa.12.3.201511.143",
+    "title": "Analysis on Workload of Insurance Fraud Investigation Team in the Police",
+    "year": 2015,
+    "venue": "Journal of Korean Public Police and Security Studies"
+   },
+   {
+    "doi": "10.22798/kdfs.2021.15.2.71",
+    "title": "의료영상 위·변조 아티팩트(Artifacts) 분석에 관한 연구",
+    "year": 2021,
+    "venue": "Journal of Digital Forensics"
+   },
+   {
+    "doi": "10.3745/ktccs.2020.9.4.89",
+    "title": "Accident Information Based Reliability Estimation Model for Car Insurance Smart Contract",
+    "year": 2020,
+    "venue": "KIPS Transactions on Computer and Communication Systems"
+   },
+   {
+    "doi": "10.23894/kjccl.2017.19.3.002",
+    "title": "Critical Review and Proposal of Special Act to Prevent Insurance Fraud",
+    "year": 2017,
+    "venue": "Korean Journal of Comparative Criminal Law"
+   },
+   {
+    "doi": "10.22156/cs4smb.2021.11.06.270",
+    "title": "A Study on the Blockchain-Based Insurance Fraud Prediction Model Using Machine Learning",
+    "year": 2021,
+    "venue": "융합정보논문지(구 중소기업융합학회논문지)"
+   },
+   {
+    "doi": "10.15723/jcps.46.2.201508.107",
+    "title": "Can Trust Always Affect to Consumers’Loyalty? - With Moderating Effects of Socially Responsible Consumption Attitude -",
+    "year": 2015,
+    "venue": "journal of consumer policy studies"
+   },
+   {
+    "doi": "10.21480/tjrm.31.1.202003.002",
+    "title": "Research Trend of Theoretical and Finance-related Studies of Insurance",
+    "year": 2020,
+    "venue": "The Journal of Risk Management"
+   },
+   {
+    "doi": "10.33071/ssricb.42.3.201812.233",
+    "title": "A Study on The Systematic Insurance Fraud by Morale Hazard: Focusing on the US No-Fault Automobile Insurance System",
+    "year": 2018,
+    "venue": "Locality and Globality Korean Journal of Social Sciences"
+   },
+   {
+    "doi": "10.35275/pnulaw.2021.62.3.004",
+    "title": "자동차 연성보험사기 예방과 규제의 합리적 개선 방안",
+    "year": 2021,
+    "venue": "법학연구"
+   },
+   {
+    "doi": "10.22629/kabh.2019.34.4.005",
+    "title": "A Study on the Development History of No-Fault Insurance System: Focusing on the U.S. No-Fault Insurance System",
+    "year": 2019,
+    "venue": "The Review of Business History"
+   },
+   {
+    "doi": "10.38084/2018.17.1.8",
+    "title": "A Study on Countermeasures of Police to the rise of elderly crimes",
+    "year": 2018,
+    "venue": "Korean Police Studies Review"
+   },
+   {
+    "doi": "10.19035/nal.2022.15.3.17",
+    "title": "Thoughts on Dishonesty Exclusion in Fidelity and D&O Insurance Contracts - An Honest Review on Dishonesty Cases -",
+    "year": 2022,
+    "venue": "Northeast Asian Law Journal"
+   },
+   {
+    "doi": "10.22825/juris.2022.1.61.001",
+    "title": "인슈어테크 발전에 따른 보험신용정보 보호 및 활용",
+    "year": 2022,
+    "venue": "JURIS"
+   }
+  ],
+  "보험 인공지능": [
+   {
+    "doi": "",
+    "title": "인공지능(AI) 로봇의 법적 지위 고찰",
+    "year": 2020,
+    "venue": "Seoul National University Open Repository (Seoul National University)"
+   },
+   {
+    "doi": "10.23372/ktla.2024.3.2.002",
+    "title": "인공지능 모빌리티 관점에서의 도심항공교통(UAM) 보험제도 검토",
+    "year": 2024,
+    "venue": "교통학연구"
+   },
+   {
+    "doi": "10.22820/jcl.12.1.202602.133",
+    "title": "인공지능 시대 디지털 소비자 권리 체계의 재구성 - 알고리즘 설명요구권과 자동화된 의사결정 거부권을 중심으로 -",
+    "year": 2026,
+    "venue": "소비자법연구"
+   },
+   {
+    "doi": "10.22875/jiti.2020.21.1.005",
+    "title": "An Exploratory Study on Adoption of Artificial Intelligence(AI) in Insurance Industry: Cases and Implications",
+    "year": 2020,
+    "venue": "Journal of International Trade"
+   },
+   {
+    "doi": "10.14400/jdc.2020.18.10.175",
+    "title": "Case Studies for Insurance Service Marketing Using Artificial Intelligence(AI) in the InsurTech Industry.",
+    "year": 2020,
+    "venue": "Journal of Digital Convergence"
+   },
+   {
+    "doi": "10.22922/jcpl.29.4.202211.217",
+    "title": "의료 인공지능의 활용을 둘러싼 법적 과제: 규제의 진화 및 책임의 배분을 중심으로",
+    "year": 2022,
+    "venue": "비교사법"
+   },
+   {
+    "doi": "10.22156/cs4smb.2019.9.7.008",
+    "title": "A Study of Convergence Technology in Robotic Process Automation for Task Automation",
+    "year": 2019,
+    "venue": "융합정보논문지(구 중소기업융합학회논문지)"
+   },
+   {
+    "doi": "10.30753/emr.2018.36.2.003",
+    "title": "Current Status and Perspectives of Fintech Innovation",
+    "year": 2018,
+    "venue": "Journal of New Industry and Business"
+   },
+   {
+    "doi": "10.22558/jieb.2019.12.32.6.2589",
+    "title": "A Study on Personal Information Legislation Improvement Plan for Data Economic Regulatory Innovation",
+    "year": 2019,
+    "venue": "산업경제연구"
+   },
+   {
+    "doi": "10.19035/nal.2022.15.3.14",
+    "title": "Fair Competition and Consumer Protection in Insuretech Market",
+    "year": 2022,
+    "venue": "Northeast Asian Law Journal"
+   },
+   {
+    "doi": "10.24886/blr.2024.09.38.3.279",
+    "title": "A Study on the Development Status of the On-Demand Insurance System and the Legal and Institutional Challenges",
+    "year": 2024,
+    "venue": "기업법연구"
+   },
+   {
+    "doi": "10.17248/knulaw..56.201611.221",
+    "title": "Improvements of Insurance Legal Framework for the Invigoration of Telemedicine - Focusing on Comparison between the Korean National Health Insurance and U.S. Medical Social Security -",
+    "year": 2016,
+    "venue": "KYUNGPOOK NATIONAL UNIVERSITY LAW JOURNAL"
+   },
+   {
+    "doi": "10.35148/ilsilr.2024..57.35",
+    "title": "소송비용을 보장하는 소송금융에 관한 연구-보험자 등이 사용하는 인공지능(AI)의 불완전성에 대한 위험의 전가 문제와 소송비용을 보장하는 소송금융과 법무보험 및 부동산 권원보험의 비교를 중심으로-",
+    "year": 2024,
+    "venue": "Ilkam Law Review"
+   },
+   {
+    "doi": "10.23183/konibp.2025.9.1.006",
+    "title": "보건의료 규제 변화에 따른 디지털 헬스케어 규제 경험",
+    "year": 2025,
+    "venue": "생명, 윤리와 정책"
+   },
+   {
+    "doi": "10.22898/kpsakr.2021.13.2.19",
+    "title": "미국의 핀테크 동향-가계에 미치는 영향",
+    "year": 2021,
+    "venue": "지급결제학회지"
+   },
+   {
+    "doi": "10.5392/jkca.2020.20.05.448",
+    "title": "A Trend of Artificial Intelligence in the Healthcare",
+    "year": 2020,
+    "venue": "The Journal of the Korea Contents Association"
+   },
+   {
+    "doi": "10.15207/jkcs.2017.8.10.067",
+    "title": "Measures to minimize the side effects of the increased use of Artificial Intelligence Robo-Advisor",
+    "year": 2017,
+    "venue": "한국융합학회논문지"
+   },
+   {
+    "doi": "10.13088/jiis.2020.26.3.071",
+    "title": "Analysis of Success Cases of InsurTech and Digital Insurance Platform Based on Artificial Intelligence Technologies: Focused on Ping An Insurance Group Ltd. in China",
+    "year": 2020,
+    "venue": "Journal of Intelligence and Information Systems"
+   },
+   {
+    "doi": "10.15207/jkcs.2018.9.1.253",
+    "title": "A Study of the Autonomous Vehicle Technology and its Future Trend : Focusing on Current Industry and Technology Convergence of Trend",
+    "year": 2018,
+    "venue": "한국융합학회논문지"
+   },
+   {
+    "doi": "10.22156/cs4smb.2020.10.06.035",
+    "title": "Study on the Modeling of Health Medical Examination Knowledge Base Construction using Data Analysis based on AI",
+    "year": 2020,
+    "venue": "융합정보논문지(구 중소기업융합학회논문지)"
+   },
+   {
+    "doi": "10.24304/kjcp.2021.31.1.1",
+    "title": "Policy Suggestions to Improve Patient Access to New Drugs in Korea",
+    "year": 2021,
+    "venue": "Korean Journal of Clinical Pharmacy"
+   },
+   {
+    "doi": "10.3745/pkips.y2019m10a.160",
+    "title": "Blockchain-Based Juridical AI System : Juridical AI Chain",
+    "year": 2019,
+    "venue": "Proceedings of the Korea Information Processing Society Conference"
+   },
+   {
+    "doi": "10.7838/jsebs.2021.26.3.001",
+    "title": "Innovation Patterns of Machine Learning and a Birth of Niche: Focusing on Startup Cases in the Republic of Korea",
+    "year": 2021,
+    "venue": "The e-Business Studies"
+   },
+   {
+    "doi": "10.14400/jdc.2018.16.1.231",
+    "title": "Development of Predictive Model for Length of Stay(LOS) in Acute Stroke Patients using Artificial Intelligence",
+    "year": 2018,
+    "venue": "Journal of Digital Convergence"
+   },
+   {
+    "doi": "10.35420/jcohns.2017.28.2.320",
+    "title": "What is Watson for Oncology?",
+    "year": 2017,
+    "venue": "Journal of Clinical Otolaryngology Head and Neck Surgery"
+   }
+  ]
+ }
+}

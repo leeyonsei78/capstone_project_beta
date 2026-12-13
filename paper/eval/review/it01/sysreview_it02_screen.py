@@ -10,6 +10,7 @@ import json, re, collections, pathlib
 HERE = pathlib.Path(__file__).parent
 W1 = HERE.parent / 'results' / 'systematic_review_search_20261206.md'
 W2 = HERE / 'results' / 'sysreview_it02_search.json'
+W3 = HERE / 'results' / 'sysreview_it02_search_kr.json'   # 국내 보충(3차)
 
 def norm(x):
     x = (x or '').strip().lower()
@@ -38,6 +39,11 @@ def load():
         for q, items in r[src].items():
             for n, it in enumerate(items, 1):
                 recs.append(dict(wave=2, src=src, query=q, rank=n, year=str(it.get('year')), title=it['title'], id=norm(it.get('doi') or it.get('url'))))
+    r3 = json.loads(W3.read_text(encoding='utf-8'))
+    for src, key in (('crossref_ko', 'crossref_ko'), ('openalex_kr', 'openalex_kr')):
+        for q, items in r3[key].items():
+            for n, it in enumerate(items, 1):
+                recs.append(dict(wave=3, src=src, query=q, rank=n, year=str(it.get('year')), title=it.get('title') or '', id=norm(it.get('doi'))))
     for x in recs:
         x['role'] = 'aux' if x['query'] in AUX_QUERIES else 'core'
     return recs
@@ -79,6 +85,12 @@ INCLUDED = {
  'doi:10.1016/j.engappai.2026.116847': ('F', 'Custers 등 2027'),
  'doi:10.15396/eres2025_75': ('G', 'Stein 등 2025'),
  'doi:10.37727/jkdas.2025.27.2.465': ('G', '홍지윤 등 2025'),
+ 'doi:10.22798/kdfs.2021.15.3.114': ('A', '김태호·임종인 2021'),
+ 'doi:10.14400/jdc.2022.20.2.241': ('B', 'Kim 등 2022'),
+ 'doi:10.17342/kij.2022.130.1': ('B', 'Hur & Lee 2022'),
+ 'doi:10.21480/tjrm.37.2.202606.003': ('B', 'Yun 등 2026'),
+ 'doi:10.17342/kij.2020.124.1': ('C', 'Hwang 2020'),
+ 'doi:10.33388/kais.2026.16.2.235': ('G', 'Yoo 등 2026'),
 }
 # 같은 연구의 다른 버전(검색 유입을 포함 연구로 연결)
 VERSIONS = {'arxiv:2602.13213': 'doi:10.1109/mcna69896.2026.11574363', 'doi:10.2139/ssrn.6463647': 'arxiv:2602.16836', 'doi:10.2139/ssrn.4088029': 'doi:10.3390/risks10120230'}
@@ -106,9 +118,12 @@ CAND = {
  'doi:10.2139/ssrn.5789023': 'I', 'doi:10.2139/ssrn.5755202': 'I', 'doi:10.21203/rs.3.rs-3577750/v1': 'P',
  'doi:10.21203/rs.3.rs-5012877/v1': 'P', 'doi:10.1201/9781042001446-13': 'I',
  'doi:10.14711/thesis-b1514655': 'P', 'doi:10.2139/ssrn.2459343': 'P', 'doi:10.2139/ssrn.377740': 'P', 'doi:10.1201/b12747-10': 'G',
+ 'doi:10.22156/cs4smb.2021.11.06.270': 'G', 'doi:10.3745/ktccs.2020.9.4.89': 'G', 'doi:10.13088/jiis.2020.26.3.071': 'G',
+ 'doi:10.22875/jiti.2020.21.1.005': 'G', 'doi:10.33778/kcsa.2023.23.1.089': 'X', 'doi:10.53051/ksfs.2021.22.2.9': 'G',
+ 'doi:10.26845/kjfs.2019.08.48.4.417': 'G', 'doi:10.9728/dcs.2025.26.5.1407': 'I', 'doi:10.14400/jdc.2020.18.10.175': 'G',
  'arxiv:1806.06169': 'I', 'arxiv:2511.07818': 'I', 'arxiv:2008.04713': 'G',
 }
-REASON = {'P': '전통적 기계학습 연구의 프리프린트·학위논문', 'I': '서지·초록으로 과제·데이터·평가 확인 불가', 'G': '평가 없는 개관·설문·개념틀', 'X': '집계 예측(가격·손해액·리스크 측정)만 다룸'}
+REASON = {'P': '전통적 기계학습 연구의 프리프린트·학위논문', 'I': '서지·초록으로 과제·데이터·평가 확인 불가', 'G': '평가 없는 개관·설문·개념틀', 'X': '심사 판정이 아닌 예측(가격·손해액·리스크·치료기간)만 다룸'}
 
 # 검색 밖에서 들어온 포함 연구(이전 판 참고문헌·인용 추적, 국내 문헌 보충)
 OTHER_SOURCE_NOTE = {
@@ -151,7 +166,7 @@ def main():
     L = ['# V_IT_02 체계적 문헌고찰 선별 기록 (자동 생성: sysreview_it02_screen.py)', '',
          '선별자 1인, 제목·초록·서지 수준 판정. 목록에 명시하지 않은 레코드는 제목 확인 후 범위 외로 두었다.', '',
          '## PRISMA 흐름 수치', '',
-         f"- 검색 히트: 1차(2026-12-06) 핵심 {hits[(1,'core')]} + 보조 {hits[(1,'aux')]}, 2차(2026-12-13) 핵심 {hits[(2,'core')]} + 보조 {hits[(2,'aux')]} = {len(recs)}",
+         f"- 검색 히트: 1차(2026-12-06) 핵심 {hits[(1,'core')]} + 보조 {hits[(1,'aux')]}, 2차(2026-12-13) 핵심 {hits[(2,'core')]} + 보조 {hits[(2,'aux')]}, 3차 국내 보충(2026-12-13) {hits[(3,'core')]} = {len(recs)}",
          f"- 식별자 기준 중복 제거 후 고유 레코드 {len(uniq)} (핵심 질의에 나온 레코드 {core_unique}, 보조 질의에만 나온 레코드 {aux_only})",
          f"- 보조 질의 레코드는 방법 근거로만 쓰고 포함 집합에서 제외: {cnt.get('보조 질의(방법 근거)',0)}",
          f"- 핵심 레코드 중 제목·초록 선별에서 범위 외: {cnt.get('범위 외',0)}",

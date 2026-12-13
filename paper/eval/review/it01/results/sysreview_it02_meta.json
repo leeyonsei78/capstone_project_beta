@@ -680,5 +680,193 @@
   "vol": "27",
   "page": "465-476",
   "abstract": " Recent advances in large language models (LLMs) have significantly expanded the capabilities of natural language processing systems. In the financial domain, delivering explainable and reliable personalised feedback has become increasingly important. However, traditional rule-based loan screening systems fall short in reflecting an individual’s financial context and providing actionable guidance. To address these limitations, this study proposes an LLM based loan screening system enhanced with RAG (retrieval augmented generation). The system retrieves relevant financial documents via vector-based search and feeds the context into a generative model. By leveraging external knowledge in real time, the system offers document-grounded, personalised financial recommendations. Experiments using real customer data show that the proposed RAG-based system significantly outperforms existing methods in both information retrieval and language generation. These results demonstrate the system’s potential to enhance the reliability and effectiveness of personalised financial services through the integration of professional document references. "
+ },
+ "10.14400/jdc.2022.20.2.241": {
+  "src": "openalex",
+  "title": [
+   "균형 랜덤 포레스트를 이용한 이륜차 보험사기 적발 모형 개발"
+  ],
+  "venue": "Journal of Digital Convergence",
+  "year": 2022,
+  "authors": [
+   "Seunghoon Kim",
+   "Soo Il Lee",
+   "Tae ho Kim"
+  ],
+  "vol": "20",
+  "issue": "2",
+  "page": "241-250",
+  "abstract": "COVID-19 여파로 인한 비대면 서비스와 가정 재정 불안정성의 증가로 이륜차 보험사기 발생이 예상되고 있다. 이와 함께 보험사기 수법도 갈수록 교묘해지고 있다. 하지만 비대면 배달 수요와 연관된 이륜차 교통사고와 보험사기 적발 모형 관련 연구는 매우 미흡한 실정이다. 이에 본 연구는 보험사기의 표본 편중문제를 해결하기 위해 균형 랜덤포레스트 알고리즘을 이용하고 보험사기 조사 전문가의 정성적인 판단 기준을 반영한 변수를 모델에 포함하여 적용성을 향상시키며 적발력 높은 이륜차 보험사기 모형을 개발하고자 한다. 보험사기 적발 모형 개발 결과, 기존의 비균형 랜덤포레스트 모형에 비해 균형 랜덤 포레스트가 보험 사기혐의자를 분류하는 데 있어 통계적으로 우수한 점을 확인할 수 있었다. 특히, 총 26개의 변수를 토대로 탐색적 변수 조합을 적용한 모형의 예측 성능이 가장 높았지만 일부 변수만을 사용한 확인적 모형의 예측 성능도 크게 떨어지지 않은 와중에, 정성적인 보험사기 전문가가 선정한 변수만을 사용한 확인적 모형은 예측력이 떨어지는 것을 확인하였다. 또한, 총 26개의 변수 중 운전자 성별, 연령, 운전자 피보험자 일치여부, 미수선 청구금액, 대인보험금 등이 중요한 변수로 확인되어 이를 활용해 이륜차 보험사기 혐의자 선별을 위한 적극적인 대처가 필요해 보인다."
+ },
+ "10.21480/tjrm.37.2.202606.003": {
+  "src": "openalex",
+  "title": [
+   "신용정보원 AI학습장 데이터를 활용한 보험사기 이력이 있는 사람과 일반 사람의 금융 행태 비교 및 예측 모형 연구"
+  ],
+  "venue": "The Journal of Risk Management",
+  "year": 2026,
+  "authors": [
+   "Duckju Yun",
+   "Hyunoo Shim",
+   "Yang Ho Choi"
+  ],
+  "vol": "37",
+  "issue": "2",
+  "page": "61-89",
+  "abstract": "보험사기는 보험료 인상을 유도하여 선의의 가입자에게 부담을 전가할 뿐만 아니라, 금융 시스템 전반의 신뢰와 안정성을 저해하는 심각한 사회적 리스크이다. 2023년 기준 국내 보험사기 적발 금액은 1조 1천억 원을 상회하며 고도화·지능화되는 추세이나, 사기 행위자의 금융적 특성에 주목한 실증 연구는 여전히 부족한 실정이다. 이에 본 연구는 한국신용정보원의 AI 학습장 데이터를 활용하여 보험사기 이력자와 일반 고객 간의 금융행태 차이를 분석하고, 이를 바탕으로 보험사기 예측 모형을 구축·검증하였다. 분석 결과, 대출 구조 및 신용카드 이용 패턴 등 주요 신용지표에서 두 집단 간의 통계적으로 유의미한 차이가 확인되었으며, 이를 활용해 구축한 예측 모형은 우수한 변별력을 나타내어 실무적 활용 가능성을 입증하였다. 본 연구는 기존의 사고 정보 중심 탐지 체계를 넘어 신용정보 기반의 다차원적 리스크 관리 패러다임을 제시했다는 점에서 차별성을 갖는다. 본 연구의 결과는 금융기관의 리스크 관리 고도화와 선제적 보험사기 예방 체계 수립을 위한 정책적 기초자료로 활용될 수 있으며, 나아가 금융시장의 투명성과 안정성 제고에 기여할 것으로 기대된다."
+ },
+ "10.22798/kdfs.2021.15.3.114": {
+  "src": "openalex",
+  "title": [
+   "SNA(Social Network Analysis)를 활용한 공모형 자동차 보험사기 혐의분석 연구"
+  ],
+  "venue": "Journal of Digital Forensics",
+  "year": 2021,
+  "authors": [
+   "김태호",
+   "Lim Jong In"
+  ],
+  "vol": "15",
+  "issue": "3",
+  "page": "114-126",
+  "abstract": "본 연구는 기존 연구에서 제안한 “SNA(Social Network Analysis)를 활용한 공모형 보험사기 혐의분석 모델 연구” 중에서 자동차 보험사기 혐의 분석 모델을 적용하여 3년간의 보험사 자동차 사고정보를 대상으로 데이터 마트 등을 구성한 후 SNA를 활용한 혐의 분석을 실시하여 그 효과성을 살펴보았다. SNA 분석 방법은 사고정보에 대한 개체간의 관계 구조를 분석하여 공모 혐의그룹 축출이 가능하므로 조직적인 공모형태의 보험사기 적발에 효과적으로 대응이 가능한 분석기법이며 기존의 통계적 분석 방법이 제공할 수 없는 새로운 분석 결과를 얻을 수 있었다. 최근 빈발하고 있는 조직적 공모형태의 보험사기에 대해 효과적으로 대응하기 위해서는 SNA 분석 기법에 대한 연구가 중요함을 인식하고 이를 발전시킬 필요가 있다."
+ },
+ "10.22156/cs4smb.2021.11.06.270": {
+  "src": "openalex",
+  "title": [
+   "A Study on the Blockchain-Based Insurance Fraud Prediction Model Using Machine Learning"
+  ],
+  "venue": "융합정보논문지(구 중소기업융합학회논문지)",
+  "year": 2021,
+  "authors": [
+   "YongJoo Lee"
+  ],
+  "vol": "11",
+  "issue": "6",
+  "page": "270-281",
+  "abstract": "정보기술의 발달로 보험사기의 규모는 매년 급증하고 있고, 그 방법도 공모 형태로 조직화되고 고도화되고 있다. 이를 예측하고 검출하기 위한 다양한 형태의 예측모델이 연구되고 있지만 보험관련 정보는 매우 민감하여 공유와 접근에 위험이 높고 법적인 혹은 기술적인 제약이 많다. 이 논문에서는 최근 4차 산업 혁명의 등장으로 가장 각광받는 기술 중 하나인 블록체인을 기반으로 한 기계학습 보험사기 예측모델을 제안한다. 블록체인 기술을 활용하여 안전하고 신뢰받는 보험청구 정보 공유시스템을 실현하고, 보다 효율적이고 정확한 사기예측을 위하여 사회관계분석이론을 적용하여 각 관계에 가중치를 부여하고 기계학습 사기 예측패턴을 4단계로 나누어 제안하였다. 사기 가능성이 높은 보험청구건은 보다 앞선 단계에서 높은 예측 율로 검출되는 효과를 가지며 가능성이 낮은 청구 건은 사후에 참고하여 관리할 수 있도록 차등 적용하였다. 제안하는 모델의 중요 매커니즘은 이더리움(Ethereum) 로컬 네트워크를 구성하여 검증 하였고, 향후 보다 정교한 성능평가가 요구된다."
+ },
+ "10.13088/jiis.2020.26.3.071": {
+  "src": "openalex",
+  "title": [
+   "Analysis of Success Cases of InsurTech and Digital Insurance Platform Based on Artificial Intelligence Technologies: Focused on Ping An Insurance Group Ltd. in China"
+  ],
+  "venue": "Journal of Intelligence and Information Systems",
+  "year": 2020,
+  "authors": [
+   "Jae Wook Lee",
+   "Sang Jin Oh"
+  ],
+  "vol": "26",
+  "issue": "3",
+  "page": "71-90",
+  "abstract": "최근 전 세계 보험업계에도 기계학습, 자연어 처리, 딥러닝 등의 인공지능 기술 활용을 통한 디지털 전환이 급속도로 확산하고 있다. 이에 따라 인공지능 기술을 기반으로 한 인슈어테크와 플랫폼 비즈니스 성공을 이룬 해외 보험사들도 증가하고 있다. 대표적으로 중국 최대 민영기업인 평안보험그룹은 '금융과 기술', '금융과 생태계'를 기업의 핵심 키워드로 내세우며 끊임없는 혁신에 도전한 결과, 인슈어테크와 디지털플랫폼 분야에서 괄목할만한 성과를 보이며 중국의 글로벌 4차 산업혁명을 선도하고 있다. 이에 본 연구는 평안보험그룹 인슈어테크와 플랫폼 비즈니스 활동을 ser-M 분석 모델을 통해 분석하여 국내 보험사들의 인공지능 기술기반 비즈니스 활성화를 위한 전략적 시사점을 제공하고자 했다. ser-M 분석 모델은 기업의 경영전략을 주체, 환경, 자원, 메커니즘 관점에서 통합적으로 해석이 가능한 프레임으로, 최고경영자의 비전과 리더십, 기업의 역사적 환경, 다양한 자원 활용, 독특한 메커니즘 관계가 통합적으로 해석되도록 연구하였다. 사례분석 결과, 평안보험은 안면·음성·표정 인식 등 핵심 인공지능 기술을 활용하여 세일즈, 보험인수, 보험금 청구, 대출 서비스 등 업무 전 영역을 디지털로 혁신함으로써 경비 절감과 고객서비스 발전을 이루었다. 또한 '중국 내 온라인 데이터'와 '회사가 축적한 방대한 오프라인 데이터 및 통찰력'을 인공지능, 빅데이터 분석 등 신기술과 결합하여 금융 서비스와 디지털 서비스 사업이 통합된 디지털 플랫폼을 구축하였다. 이러한 평안보험그룹의 성공 배경을 ser-M 관점에서 분석해 보면, 창업자 마밍즈 회장은 4차 산업혁명 시대의 디지털 기술발전, 시장경쟁 및 인구 구조의 변화를 빠르게 포착하여 새로운 비전을 수립하고 디지털 기술중시의 민첩한 리더십을 발휘하였다. 환경변화에 대응한 창업자 주도의 강력한 리더십을 바탕으로 인공지능 기술 투자, 우수 전문인력 확보, 빅데이터 역량 강화 등 내부자원을 혁신하고, 외부 흡수역량의 결합, 다양한 업종 간의 전략적 제휴를 통해 인슈어테크와 플랫폼 비즈니스를 성공적으로 끌어냈다. 이와 같은 성공사례 분석을 통하여 인슈어테크와 디지털플랫폼 도입을 본격 준비하고 있는 국내 보험사들에게 디지털 시대에 필요한 경영 전략과 리더십에 대한 시사점을 줄 수 있다. Recently, the global insurance industry is rapidly developing digital transformation through the use of artificial intelligence technologies such as machine learning, natural language processing, and deep learning. As a result, more and more foreign insurers have achieved the success of artificial intelligence technology-based InsurTech and platform business, and Ping An Insurance Group Ltd., China's largest private company, is leading China's global fourth industrial revolution with remarkable achievements in InsurTech and Digital Platform as a result of its constant innovation, using 'finance and technology' and 'finance and ecosystem' as keywords for companies. In response, this study analyzed the InsurTech and platform business activities of Ping An Insurance Group Ltd. through the ser-M analysis model to provide strategic implications for revitalizi"
+ },
+ "10.9728/dcs.2025.26.5.1407": {
+  "src": "crossref",
+  "title": [
+   "Exploring InsurTech Applications through Chronic Disease Prediction and Relative Risk Modeling"
+  ],
+  "venue": "Journal of Digital Contents Society",
+  "year": 2025,
+  "authors": [
+   "Ryu, Beom-Sang",
+   "Sung, Ji-Min"
+  ],
+  "vol": "26",
+  "issue": "5",
+  "page": "1407-1419",
+  "abstract": ""
+ },
+ "10.3745/ktccs.2020.9.4.89": {
+  "src": "openalex",
+  "title": [
+   "Accident Information Based Reliability Estimation Model for Car Insurance Smart Contract"
+  ],
+  "venue": "KIPS Transactions on Computer and Communication Systems",
+  "year": 2020,
+  "authors": [
+   "Soo‐Jin Lee",
+   "Aeyoung Kim",
+   "Seung-Hyun Se"
+  ],
+  "vol": "9",
+  "issue": "4",
+  "page": "89-100",
+  "abstract": "최근 보험 처리과정에서 소용되는 시간과 비용을 절감하고자, 자동차 보험에 블록체인 스마트 컨트랙트 기술을 도입하는 연구들이 활발하다. 그러나 기존의 연구들은 사고를 입증하기에 미흡한 수준의 교통 사고관련 데이터의 활용으로 악의적인 보험자의 사고 위조, 손상 확대 등의 보험사기 위협에 노출되어 있다. 이를 해결하고자, 본 논문에서는 자동차에 탑재된 센서, RSU, IoT 기기 등을 통한 다양한 종류의 데이터와 차량용 스마트 컨트랙트를 이용하여 사고데이터 기반 신뢰도 산정 모델을 제안한다. 특히 교통사고 데이터의 종류 및 상태에 따라 가중치를 달리하고, 다양한 사고 상황에 따라 학습되는 신뢰도 산정 모델을 고려하여 회귀모델을 적용했다. 제안 모델은 보험 처리과정의 투명성, 보험 처리 과정의 간소화와 같은 기존 장점을 유지하며 효과적인 보험사기 차단, 보험 소송의 감소의 효과를 보일 것으로 기대된다."
+ },
+ "10.22875/jiti.2020.21.1.005": {
+  "src": "openalex",
+  "title": [
+   "An Exploratory Study on Adoption of Artificial Intelligence(AI) in Insurance Industry: Cases and Implications"
+  ],
+  "venue": "Journal of International Trade",
+  "year": 2020,
+  "authors": [
+   "Chung Yong Kyun"
+  ],
+  "vol": "21",
+  "issue": "1",
+  "page": "69-88",
+  "abstract": "최근 세계 각 보험회사들은 적극적으로 인공지능 기술을 보험 상품 개발과 보험회사 가치사슬 각 단계에 도입하고 있다. 본 연구의 사례분석 결과, 인공지능 기술의 도입은 보험 산업에 파괴적 혁신으로 작용할 가능성이 큰 것으로 나타나고 있다. 자동차보험의, 텔레매틱스, 건강보험의 웨어러블 기기, 로보어드바이저를 통한 보험 상품 판매 등 인슈어테크(InsurTech)기술 도입으로, 인공지능은 보험 산업의 생산성향상에 도움이 될 것으로 전망된다. 이와 아울러 본 연구는 인공지능 도입의 부작용에 대해서도 살펴본 결과는 다음과 같다. 첫째, 보험 산업의 디지털 전환으로 말미암아 인간 직관이 배제당할 위험성이 존재한다. 둘째, 웨어러블 기기의 확산으로 인하여 개인정보가 유출될 위험이 존재한다. 셋째, 보험 산업의 탈인간화로 말미암아 고객충성도가 약화될 위험이 존재한다. 한편 여타 지역에 비하여 아시아-태평양지역에서의 인슈어테크에 대한 투자는 상대적으로 약한 것으로 나타나서 이에 대한 대비책이 필요한 것으로 보인다."
+ },
+ "10.17342/kij.2022.130.1": {
+  "title": "An Empirical Study on a Detection Model for Auto Insurance Fraud using Rental Cars",
+  "venue": "Korean Insurance Journal",
+  "year": 2022,
+  "authors": [
+   "Hur Yeon",
+   "Lee Jin-yeong"
+  ],
+  "vol": "130",
+  "issue": null,
+  "page": "1-34",
+  "abstract": "As in other countries, there are many insurance frauds using rental cars in Korea, too. However, there are few studies on the detection of insurance fraud using rental vehicles. This study is to present an insurance fraud detection model using 81,728 cases received for rental car accidents during the period 2019-2020. Of the 80,866 samples classified as normal auto accidents and 862 ones detected as insurance fraud by the Korea Rental Car Mutual Aid Association, 60,000 and 600 samples, respectively, were used to construct an insurance fraud detection model and tested the model with the rest of the data. We compared the results of a logistic model with that of a random forest technique, however, the prediction powers from both methods were not as high. The reasons may be the observational variables are limited and/or many cases of insurance fraud might be included in the case of normal auto accidents. In this study, we figured out 14 variables indicating insurance fraud symptoms using rental cars and 4 characteristics that were not revealed in the previous studies were found. We propose that more variables that represent the characteristics of the victims, of the perpetrators, of the injuries, and the treatment of the victims, which we have not collected, should be specifically observed and continuously accumulated."
+ },
+ "10.17342/kij.2020.124.1": {
+  "title": "Optimal underwriting questionnaire calculation of simplified issue product by coverage using National Health Insurance Data",
+  "venue": "Korean Insurance Journal",
+  "year": 2020,
+  "authors": [
+   "Hwang Ji Yeon"
+  ],
+  "vol": "124",
+  "issue": null,
+  "page": "1-34",
+  "abstract": "In this paper, we calculate the optimal underwriting criteria by coverage of simplified issue product by using National Health Insurance Service Sample Cohort 2.0 dataset. This dataset enable us to trace comprehensive prehistory of each pateints in the long term period. This can make more detailed anaysis than existing simplified risk rate with experience data. For analysis, we generate around 92 thousand vitural underwriting questionnaires and underwrite virtually 1 mil candidates. By using this result, we optimized underwriting questionnaires to minimize the cost function signifying trade-off between market size and risk rate. The analysis proves that the optimal questionnaires consis of major disease prehistory in 5 years not treatment records in 5 years. Especially cancer question can enhance efficiency of questionnaire of products covering stroke and acute myocardial infarction. For comprehensive health product, major disease prehistory is the effective questions. On contrast, simplifed issue products in non-life insurers only questioning treatment history within 1 and 2 year shows higher risk than expected market growth."
+ },
+ "10.33388/kais.2026.16.2.235": {
+  "title": "Persona-Based Adversarial Fraud Transaction Generation Framework for Dynamic Evaluation of AI-Based Fraud Detection Systems",
+  "venue": "Korean Journal of Industrial Security",
+  "year": 2026,
+  "authors": [
+   "",
+   "Yoo Jae-Yoon",
+   "Lee Jun-Hak",
+   "Kang Byeong-Min",
+   "Lee Seon-Hak",
+   "Kim Geon-Sik",
+   "Shin Jung-Min",
+   "Lee Yoon-Ji"
+  ],
+  "vol": "16",
+  "issue": "2",
+  "page": "235-278",
+  "abstract": "금융거래 사기 탐지 시스템(FDS)은 진화하는 적대적 공격에 대응하기 위해 새로운 공격 데이터를 반영하며 반복적으로 재학습된다. 그러나 이러한 과정은 새 공격 유형에 적응하는 동시에 기존 공격 방어 능력을 잃는 치명적 망각(Catastrophic Forgetting)을 유발할 수 있으며, 이는 오탐과 미탐의 교차 증가와 장기적 탐지 성능 저하로 이어진다. 기존 금융 사기 탐지 벤치마크는 대부분 정적 데이터셋과 단일 시점 평가에 머물러, 반복적 공격-재학습 환경에서의 망각과 공격유형별 취약점을 효과적으로 평가하지 못한다. 본 연구는 이러한 한계를 해결하기 위해 공격자 페르소나 기반 적대적 거래 데이터셋 생성과 반복적 공격-재학습 과정을 결합한 동적 FDS 평가벤치마크를 제안한다. 임곗값 회피 분할결제, 동일 카드 반복 사용 등 6가지 공격 원형(Attack Archetype)을 기반으로 사기 행위자의 공격 시나리오를 페르소나로 정의하고, 이를 LLM과 실제 금융거래 분포를 결합해 현실적인 공격 거래 데이터로 생성하며, 공격 유형 정보를 유지한 채 재학습을 수행하여 기존 벤치마크가 다루지 못한 공격 유형별 취약점에 대한 방어 능력과 치명적 망각을 정량 평가할 수 있다. 실험 결과, 제안하는 페르소나 기반 생성 데이터셋을 학습에 사용한 경우의 분류 성능은 원본 실제 사기 거래로 학습한 경우보다 낮았으나, 공격 유형 라벨을 통해 유형별 취약점 진단(RDAP), 미학습 유형 일반화(LOTO), 유형-선택적 망각 분석등 공격유형에 대한 보다 구체적인 해석가능성을 보였다. 또한 피처 공간만을 이용한 유형 예측의 경우 기준선과 유사한 성능을 보였으며, 유형 신호는 LLM이 생성한 문제 공간에서 6개 공격 유형 중 4개에 한해 확인되었다."
+ },
+ "10.33778/kcsa.2023.23.1.089": {
+  "title": "Machine Learning-Based Prediction Technology for Medical Treatment Period of Automobile Insurance Accident Patients",
+  "venue": "Jouranl of Information and Security",
+  "year": 2023,
+  "authors": [
+   "",
+   "Byun Kyung-Keun",
+   "Lee Doeg-Gyu",
+   "Lee Hyung-Dong"
+  ],
+  "vol": "23",
+  "issue": "1",
+  "page": "89-95",
+  "abstract": "자동차보험 사고 환자의 진료비 감소를 위한 대책 마련에 도움을 주기 위해 본 연구에서는 자동차보험 사고 40대～50대 경상 환자들의 진료비에 가장 핵심 요소인 진료 기간을 예측하고 진료 기간에 영향을 미치는 요인을 분석하였다. 이를 위해 Decision Tree 등 5개 알고리즘을 활용한 머신러닝 모델을 생성하고 모델간에 그 성능을 비교·분석하였다. 진료 기간 예측에 정밀도, 재현율, FI 점수 등 3가지 평가 지표에서 좋은 성능을 나타낸 알고리즘은 Decision Tree, Gradient Boosting 및 XGBoost 등 3가지였다. 그리고 진료 기간 예측에 영향을 미치는 요인 분석 결과, 병원의 종류, 진료 지역, 나이, 성별 등으로 나타났다. 본 연구를 통해 AutoML을 활용한 손쉬운 연구 방법을 제시하였으며, 본 연구 결과가 자동차보험 사고 진료비 경감 을 위한 정책에 도움이 되기를 기대한다."
  }
 }
