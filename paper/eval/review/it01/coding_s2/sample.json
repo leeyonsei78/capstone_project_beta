@@ -1,0 +1,116 @@
+{
+ "seed": 20261213,
+ "alloc": {
+  "A": 1,
+  "B": 2,
+  "C": 1,
+  "D": 2,
+  "E": 2,
+  "G": 1
+ },
+ "pool_sizes": {
+  "A": 3,
+  "B": 8,
+  "C": 3,
+  "D": 7,
+  "E": 4,
+  "G": 2
+ },
+ "items": [
+  {
+   "sid": "S01",
+   "no": 22,
+   "citation": "Hoang, M.L.; Shunmugam, N. ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication. Future Internet 2026, 18, 465. https://doi.org/10.3390/fi18090465",
+   "url": "https://doi.org/10.3390/fi18090465",
+   "abstract": "Large language models (LLMs) are increasingly being deployed as multi-agent systems (MASs), yet limited evidence exists on when such architectures are warranted and how reliably they perform in decision-critical workflows. This paper investigates these questions through veterinary insurance claims adjudication, a document-intensive, policy-driven task requiring structured reasoning, regulatory compliance, and human oversight. We first propose a four-condition framework for assessing MAS suitability and identify claims adjudication as the highest-priority veterinary application. We then develop a self-hosted MAS integrating specialised LLM agents with deterministic policy evaluation, immutable audit logging, and mandatory human review. To support reproducible evaluation, a synthetic benchmark is released, comprising 150 veterinary insurance claims with independently computed ground-truth adjudication outcomes. The proposed system achieves a 97.3% workflow completion rate and 90.0% adjudication accuracy, increasing to 92.5% for completed claims and approaching the corpus ceiling of 96.0%. The evaluation shows that reliable deployment depends primarily on system engineering rather than model capability alone. Explicit orchestration and verification eliminate common LLM tool-use failures, deterministic adjudication achieves perfect agreement with the reference oracle, and completing the inter-agent policy contract increases agreement from 91.8% to 100%. These results demonstrate that hybrid MASs combining probabilistic document understanding with deterministic policy execution provide a practical and auditable approach for decision-support applications in insurance and other policy-governed domains."
+  },
+  {
+   "sid": "S02",
+   "no": 40,
+   "citation": "Hwang, J.Y. Optimal Underwriting Questionnaire Calculation of Simplified Issue Product by Coverage Using National Health Insurance Data. Korean Insurance Journal 2020, 124, 1–34. https://doi.org/10.17342/kij.2020.124.1",
+   "url": "https://doi.org/10.17342/kij.2020.124.1",
+   "abstract": "In this paper, we calculate the optimal underwriting criteria by coverage of simplified issue product by using National Health Insurance Service Sample Cohort 2.0 dataset. This dataset enable us to trace comprehensive prehistory of each pateints in the long term period. This can make more detailed anaysis than existing simplified risk rate with experience data. For analysis, we generate around 92 thousand vitural underwriting questionnaires and underwrite virtually 1 mil candidates. By using this result, we optimized underwriting questionnaires to minimize the cost function signifying trade-off between market size and risk rate. The analysis proves that the optimal questionnaires consis of major disease prehistory in 5 years not treatment records in 5 years. Especially cancer question can enhance efficiency of questionnaire of products covering stroke and acute myocardial infarction. For comprehensive health product, major disease prehistory is the effective questions. On contrast, simplifed issue products in non-life insurers only questioning treatment history within 1 and 2 year shows higher risk than expected market growth."
+  },
+  {
+   "sid": "S03",
+   "no": 19,
+   "citation": "Karadağ, B.; Oban, V.; Karataş, F.; Şenocak, U.; Çandır, A.; Alagöz, F. Large Language Models (LLMs) for Insurance Intelligence: Automating Multimodal Damage Evaluation and Claim Decisions. Proc. 10th International Conference on Computer Science and Engineering (UBMK), 2025, 288–292. https://doi.org/10.1109/UBMK67458.2025.11206911",
+   "url": "https://doi.org/10.1109/UBMK67458.2025.11206911",
+   "abstract": "Policy creation and claim operations are insurance-related procedures that have direct interaction with customers. It is a quick and uncomplicated approach to fulfill the customer’s policy requirements. However, claim processes are extensive and time-consuming. When the insured car is damaged, the customer is asked to provide documentation and photographs. Experts study these photographs and documentation to determine who is responsible for the accident. Additionally, the cost of the car accident is calculated. All of these are lengthy and complicated processes. This paper presents a vision-language large language model (LLM)-based framework for automated assessment of automobile damage and insurance claim decisions. Three vision-language LLMs—Gemma, Llama, and Mistral—were evaluated in this study. Gemma 3-27B parameter model gives the best result among these models. In this way, a faster and more accurate process is managed. Processes below a certain accident amount result in automatic decisions. This amount is valid for minor damages that are low in cost. In this way, the operational costs of insurance companies are reduced. The Gemma 3–27B model outperformed the others in producing contextually accurate and detailed insurance claim reports. However, the more lightweight Gemma 3–12B was used for deployment via local inference for efficiency considerations."
+  },
+  {
+   "sid": "S04",
+   "no": 6,
+   "citation": "Nabrawi, E.; Alanazi, A. Fraud Detection in Healthcare Insurance Claims Using Machine Learning. Risks 2023, 11, 160. https://doi.org/10.3390/risks11090160",
+   "url": "https://doi.org/10.3390/risks11090160",
+   "abstract": "Healthcare fraud is intentionally submitting false claims or producing misinterpretation of facts to obtain entitlement payments. Thus, it wastes healthcare financial resources and increases healthcare costs. Subsequently, fraud poses a substantial financial challenge. Therefore, supervised machine and deep learning analytics such as random forest, logistic regression, and artificial neural networks are successfully used to detect healthcare insurance fraud. This study aims to develop a health model that automatically detects fraud from health insurance claims in Saudi Arabia. The model indicates the greatest contributing factor to fraud with optimal accuracy. The labeled imbalanced dataset used three supervised deep and machine learning methods. The dataset was obtained from three healthcare providers in Saudi Arabia. The applied models were random forest, logistic regression, and artificial neural networks. The SMOT technique was used to balance the dataset. Boruta object feature selection was applied to exclude insignificant features. Validation metrics were accuracy, precision, recall, specificity, F1 score, and area under the curve (AUC). Random forest classifiers indicated policy type, education, and age as the most significant features with an accuracy of 98.21%, 98.08% precision, 100% recall, an F1 score of 99.03%, specificity of 80%, and an AUC of 90.00%. Logistic regression resulted in an accuracy of 80.36%, 97.62% precision, 80.39% recall, an F1 score of 88.17%, specificity of 80%, and an AUC of 80.20%. ANN revealed an accuracy of 94.64%, 98.00% precision, 96.08% recall, an F1 score of 97.03%, a specificity of 80%, and an AUC of 88.04%. This predictive analytics study applied three successful models, each of which yielded acceptable accuracy and validation metrics; however, further research on a larger dataset is advised."
+  },
+  {
+   "sid": "S05",
+   "no": 23,
+   "citation": "Dsouza, A.; Ramakrishnan, R.; Dickens, C.; Pohani, B.; et al. Benchmarking Agents in Insurance Underwriting Environments. Preprint, arXiv:2602.00456, 2026. https://arxiv.org/abs/2602.00456",
+   "url": "https://arxiv.org/abs/2602.00456",
+   "abstract": "As AI agents integrate into enterprise applications, their evaluation demands benchmarks that reflect the complexity of real-world operations. Instead, existing benchmarks overemphasize open-domains such as code, use narrow accuracy metrics, and lack authentic complexity. We present UNDERWRITE, an expert-first, multi-turn insurance underwriting benchmark designed in close collaboration with domain experts to capture real-world enterprise challenges. UNDERWRITE introduces critical realism factors often absent in current benchmarks: proprietary business knowledge, noisy tool interfaces, and imperfect simulated users requiring careful information gathering. Evaluating 13 frontier models, we uncover significant gaps between research lab performance and enterprise readiness: the most accurate models are not the most efficient, models hallucinate domain knowledge despite tool access, and pass^k results show a 20% drop in performance. The results from UNDERWRITE demonstrate that expert involvement in benchmark design is essential for realistic agent evaluation, common agentic frameworks exhibit brittleness that skews performance reporting, and hallucination detection in specialized domains demands compositional approaches. Our work provides insights for developing benchmarks that better align with enterprise deployment requirements."
+  },
+  {
+   "sid": "S06",
+   "no": 20,
+   "citation": "Huang, F.; Shamim, M.M.I. Gender Bias in AI-Assisted Insurance Claim Processing: A Counterfactual Audit of Large Language Models. SSRN preprint, 2026. https://doi.org/10.2139/ssrn.6324800",
+   "url": "https://doi.org/10.2139/ssrn.6324800",
+   "abstract": "Large language models (LLMs) are increasingly deployed in AI-assisted insurance claim processing, where algorithmic bias can produce systematic discrimination. Although prior research has documented demographic bias in text-based tasks, evidence on bias in multimodal insurance claim processing remains limited. We conduct a counterfactual audit of gender bias across six multimodal LLMs and introduce INSURBIAS, a publicly available benchmark of 1,388 vehicle accident cases augmented with AI-generated narratives and counterfactual prompt pairs varying claimant gender while holding all other inputs constant. We find divergent bias patterns: ChatGPT-4o and ChatGPT-5 predict higher payouts and approval rates for female claimants, whereas Claude 4.5 Sonnet favors male claimants, and Gemini models show no significant disparities. Gender gaps average $131-$368 per claim (2.0%-8.2% of mean claim value) across affected models, translating to potential misdistribution of tens of millions of dollars annually for a mid-size auto insurer. Notably, newer model versions do not guarantee improved fairness: Claude 4.5 Sonnet introduced a male-favoring bias of $173 per claim (2.9%) where its predecessor showed none. These findings underscore the importance of quantitative bias monitoring, model version governance, and claimant redress mechanisms in high-stakes financial AI."
+  },
+  {
+   "sid": "S07",
+   "no": 5,
+   "citation": "Yankol-Schalck, M. Auto Insurance Fraud Detection: Machine Learning and Deep Learning Applications. Journal of Risk and Insurance 2026, 93, 534–568. https://doi.org/10.1111/jori.70046",
+   "url": "https://doi.org/10.1111/jori.70046",
+   "abstract": "Abstract \n                   Insurance fraud detection remains a challenging task due to severe data imbalance, evolving fraudulent behaviors, and the high false‐negative rates exhibited by several state‐of‐the‐art machine learning models. Traditional approaches often struggle to generalize real‐world data and capture complex, non‐linear feature interactions in insurance claims. This study aims to improve fraud detection performance by leveraging recent advances in deep learning. A comprehensive comparison between traditional machine learning models and deep learning techniques is performed on two distinct datasets using resampling strategies. The study proposes three convolutional neural network‐based architectures to improve detection accuracy. Furthermore, a hybrid machine learning deep learning (ML‐DL) framework is introduced to more effectively leverage discriminative features. Experimental results demonstrate that deep learning models would vary on each dataset due to the presence of variations in data characteristics, while the proposed hybrid ML–DL model achieves the best overall performance, highlighting its effectiveness in improving fraud prediction accuracy."
+  },
+  {
+   "sid": "S08",
+   "no": 2,
+   "citation": "Rayan, N. Framework for Analysis and Detection of Fraud in Health Insurance. Proc. 2019 IEEE 6th International Conference on Cloud Computing and Intelligence Systems (CCIS), 2019, 47–56. https://doi.org/10.1109/CCIS48116.2019.9073700",
+   "url": "https://doi.org/10.1109/CCIS48116.2019.9073700",
+   "abstract": "The health insurance industry generates a wide range of data from patients' information to provider payment and claims report. The impact of fraud, waste, and abuse (FWA) in medical management is on the rise and contributes significantly to the increase in cost. Traditional methods of handling fraud include human inspection and heuristic rules. They are time-consuming, impractical and insufficient. Data Mining and Machine Learning play a dominant role in detecting and preventing fraud. We explore the use of statistical methods to create a rule-based heuristic engine that works with self-learning Decision Trees. This paper introduces a hybrid framework that combines domain expertise (Rule Engine), supervised learning (Decision Trees & Averaged Perceptron) and unsupervised learning (outlier analysis, k-means Clustering) techniques to identify fraudulent claims from a given set of outstanding claims. The investigation team is intimated with a weighted priority queue of outstanding claims listing the most-likely fraudulent claims with remarks for proactive and retrospective analysis. Our initial case study with one insurer demonstrates an increase in hit-rate by 209.4%."
+  },
+  {
+   "sid": "S09",
+   "no": 35,
+   "citation": "홍지윤; 주아림; 전수영. RAG와 LLM을 활용한 금융 심사 설명력 향상 방안. 한국자료분석학회지 2025, 27(2), 465–476. https://doi.org/10.37727/jkdas.2025.27.2.465",
+   "url": "https://doi.org/10.37727/jkdas.2025.27.2.465",
+   "abstract": "Recent advances in large language models (LLMs) have significantly expanded the capabilities of natural language processing systems. In the financial domain, delivering explainable and reliable personalised feedback has become increasingly important. However, traditional rule-based loan screening systems fall short in reflecting an individual’s financial context and providing actionable guidance. To address these limitations, this study proposes an LLM based loan screening system enhanced with RAG (retrieval augmented generation). The system retrieves relevant financial documents via vector-based search and feeds the context into a generative model. By leveraging external knowledge in real time, the system offers document-grounded, personalised financial recommendations. Experiments using real customer data show that the proposed RAG-based system significantly outperforms existing methods in both information retrieval and language generation. These results demonstrate the system’s potential to enhance the reliability and effectiveness of personalised financial services through the integration of professional document references."
+  }
+ ],
+ "practice": [
+  {
+   "sid": "P1",
+   "no": 7,
+   "citation": "Suda, D.; Caruana, M.; Grima, L. Comparison of Tree-Based Learning Methods for Fraud Detection in Motor Insurance. Proc. 14th International Conference on Data Science, Technology and Applications (DATA), 2025, 390–397. https://doi.org/10.5220/0013513900003967",
+   "url": "https://doi.org/10.5220/0013513900003967",
+   "abstract": "Fraud detection in motor insurance is investigated with the implementation and comparison of various tree-based learning methods subject to different data balancing approaches. A dataset obtained from the insurance industry will be used. The focus is on decision trees, random forests, gradient boosting machines, light gradient boosting machines and XGBoost. Due to the highly imbalanced nature of our dataset, synthetic minority oversampling and cost-sensitive learning approaches will be used to address this issue. A study aimed at comparing the two data-balancing approaches is novel in literature, and this study concludes that cost-sensitive learning is overall superior for this application. The light gradient boosting machine using cost-sensitive learning is the most effective method, achieving a balanced accuracy of 81% and successfully identifying 83% of fraudulent cases. For the most successful approach, the primary insights into the most important features are provided. The findings derived from this study provide a useful evaluation into the suitability of tree-based learners in the field of insurance fraud detection, and also contribute to the current development of useful tools for correct classification and the important features to be addressed.",
+   "primary": {
+    "rule": "N",
+    "multi": "Y",
+    "err": "Y",
+    "deploy": "-",
+    "adv": "N",
+    "human": "?"
+   }
+  },
+  {
+   "sid": "P2",
+   "no": 17,
+   "citation": "Miao, J.; Su, Z.; Xiao, X. MMLM-CA: A Multimodal Large Language Model Framework for Automated Insurance Claims Adjudication Integrating Policy Document Understanding and Visual Damage Assessment. Proc. 2025 3rd International Conference on Artificial Intelligence, Systems and Network Security, 2025, 57–62. https://doi.org/10.1145/3797161.3797170",
+   "url": "https://doi.org/10.1145/3797161.3797170",
+   "abstract": "With the continuous improvement of automation efficiency and intelligence in the insurance industry's claims processing, the application of multimodal large models that integrate text and images in automated claims adjudication has become an important method. This work describes a new framework (MMLM-CA) that combines many different ways of understanding both policy clauses and images of vehicle damage, to allow for the complete automation of the claims process from beginning to end. The first module is called the policy constraint understanding module (PCU) which uses both the transformer architecture and a technique called contrastive learning, creating embeddings of the hierarchy of all insurance clauses and mapping these to the content of claims made. The next module is the visual damage reasoning unit (VDRU) which has a dual branch structure that ingests visual feed and uses an image processing pipeline to perform a semantic recognition of the areas of damage and extract spatial representation of severity of damage. Finally, the decision consistency verifier (DCV) will employ a graph-based reasoning mechanism in order to ensure that the decisions reached are consistent with the policies that created them as well as the agreement of the multimodal evidence. Experimental results show that MMLM-CA improves adjudication accuracy by 8.2% compared to existing methods.",
+   "primary": {
+    "rule": "N",
+    "multi": "△",
+    "err": "?",
+    "deploy": "?",
+    "adv": "N",
+    "human": "?"
+   }
+  }
+ ]
+}
