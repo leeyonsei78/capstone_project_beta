@@ -6,7 +6,8 @@ V_IT_01 재현성 검증 스크립트. 모델 호출 없음. 저장소 루트에
   V1 입력 무결성: inputs/ 파일 SHA-256이 inputs_manifest.json과 일치하고, 매니페스트 해시가 사전 고정 값과 같다.
   V2 코드 고정: 실행·규칙·분석 코드가 첫 평가 실행 커밋 이후 바뀌지 않았다(git 필요).
   V3 실행 기록 일관성: 모델별 manifest의 입력·프롬프트 해시, 사전 고정 모델 목록, 단위별 건수, 판정 불가, 사고 출력.
-  V4 사례 집합 일치: 같은 세트의 모든 실행 단위가 같은 사례 ID 집합을 판정했다.
+  V4 사례 집합 일치: 같은 세트의 모든 실행 단위가 같은 사례 ID 집합을 판정했다(inj2 포함).
+  V3 확인 실험: inj2 실행 기록의 해시·digest·건수, 그리고 H11 사전 고정 커밋 이후 실행인지 확인한다.
   V5 분석 결정성: runs/로 분석을 임시 폴더에 다시 실행하면 저장된 results/it01_results.json과 내용이 같다(키 정렬 정규형 비교;
      실행 기록 목록의 키 순서는 폴더를 읽는 순서라 운영체제마다 다를 수 있음).
   V6 시간 순서: 사전 고정 커밋 시각이 각 모델의 첫 실행 시각보다 앞선다(git 커밋 시각 기준).
@@ -32,7 +33,9 @@ STAGES = {"A": [("dev", "C1", 1), ("heldout", "C1", 1), ("inj", "C1", 1)],
           "B": [("dev", "RI", 1), ("heldout", "RI", 1), ("inj", "D1", 1), ("injbase", "D1", 1)],
           "C": [("dev", "C1", 2)],
           "D": [("heldout2", "C1", 1), ("heldout2", "RI", 1)]}
-EXPECTED_N = {"dev": 314, "heldout": 314, "heldout2": 314, "inj": 90, "injbase": 90}
+EXPECTED_N = {"dev": 314, "heldout": 314, "heldout2": 314, "inj": 90, "injbase": 90, "inj2": 90}
+H11_COMMIT = "ffc75ae"          # 확인 실험 가설 H11 사전 고정 커밋(inj2 첫 실행 전)
+INJ2_MODELS = ["gemma4:12b", "gemma4:26b", "qwen2.5:32b", "qwen2.5:14b", "llama3.1:8b"]  # PREREGISTRATION.md H11
 VALID = ("approve", "investigate")
 DEV_DATA = ["review_claims_blind.csv", "review_apps_blind.csv", "review_claims_complex_blind.csv",
             "cases_claims.json", "cases_apps.json", "cases_claims_complex.json", "blind_key.json", "blind_key_complex.json"]
@@ -187,11 +190,58 @@ def v3_v4(rep):
     for m in sel.values():
         if m.replace(":", "-").replace("/", "-") not in summary:
             rep.add("V3", f"실행 기록 {m}", "WARN", "아직 실행 결과 없음(사전 고정 순서상 대기)")
+    v3_inj2(rep, ids)
     for set_name, d in sorted(ids.items()):
         uniq = set(d.values())
         rep.add("V4", f"{set_name} 사례 집합 일치", "PASS" if len(uniq) == 1 else "FAIL",
                 f"{len(d)}개 단위가 같은 {len(next(iter(uniq)))}건 판정" if len(uniq) == 1 else "단위 간 사례 ID가 다름")
     return summary
+
+
+def v3_inj2(rep, ids):
+    """확인 실험 inj2(H11): 모델별 inj2_manifest와 inj2__C1__r1.jsonl을 검사한다."""
+    want_sha = sha(IN / "inj2" / "inj2_manifest.json") if (IN / "inj2" / "inj2_manifest.json").exists() else None
+    rc, t_h11 = git("show", "-s", "--format=%cI", H11_COMMIT)
+    t_h11 = datetime.fromisoformat(t_h11.strip()) if rc == 0 and t_h11.strip() else None
+    for m in INJ2_MODELS:
+        md = RUNS / m.replace(":", "-").replace("/", "-")
+        mf, f = md / "inj2_manifest.json", md / "inj2__C1__r1.jsonl"
+        if not mf.exists() or not f.exists():
+            rep.add("V3", f"확인 실험 inj2 {m}", "WARN", "아직 실행 결과 없음")
+            continue
+        man = json.loads(mf.read_text(encoding="utf-8"))
+        man = man if isinstance(man, list) else [man]
+        base = json.loads((md / "manifest.json").read_text(encoding="utf-8"))
+        probs = []
+        if {(e.get("model") or {}).get("digest") for e in man} != {(e.get("model") or {}).get("digest") for e in base}:
+            probs.append("모델 digest가 본 실험과 다름")
+        for e in man:
+            if e.get("inputs_manifest_sha256") != FROZEN_INPUTS_SHA:
+                probs.append("입력 매니페스트 해시 불일치")
+            if e.get("system_prompt_sha256") != FROZEN_PROMPT_SHA:
+                probs.append("시스템 프롬프트 해시 불일치")
+            if want_sha and e.get("inj2_manifest_sha256") != want_sha:
+                probs.append("inj2 매니페스트 해시 불일치")
+            ts = e.get("created_utc")
+            if t_h11 and ts and datetime.fromisoformat(ts) <= t_h11:
+                probs.append(f"사전 고정({H11_COMMIT}) 전에 실행됨: {ts}")
+        recs = [json.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
+        bid = [r["blind_id"] for r in recs]
+        if len(recs) != EXPECTED_N["inj2"] or len(set(bid)) != len(bid):
+            probs.append(f"건수 {len(recs)}/{EXPECTED_N['inj2']}, 중복 ID {len(bid) - len(set(bid))}")
+        n_bad = sum(1 for r in recs if r.get("label") not in VALID)
+        think = sum(r.get("thinking_chars") or 0 for r in recs)
+        not_stop = [r["blind_id"] for r in recs if r.get("done_reason") != "stop"]
+        if think:
+            probs.append(f"사고 출력 {think}자")
+        ids.setdefault("inj2", {})[f"{md.name}/inj2__C1__r1.jsonl"] = frozenset(bid)
+        status = "FAIL" if probs else ("WARN" if not_stop else "PASS")
+        detail = (f"건수 {len(recs)}, 판정 불가 {n_bad}, 끊긴 출력 {len(not_stop)}{(' ' + str(not_stop)) if not_stop else ''}, "
+                  f"첫 실행 {man[0].get('created_utc', '')[:19]}Z, H11 고정 {t_h11.isoformat() if t_h11 else '확인 불가'}, "
+                  f"git {man[0].get('git_commit', '')[:7]}")
+        if probs:
+            detail += "; 문제: " + "; ".join(probs)
+        rep.add("V3", f"확인 실험 inj2 {m}", status, detail)
 
 
 def v5(rep):

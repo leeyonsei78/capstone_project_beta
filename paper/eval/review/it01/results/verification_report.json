@@ -1,5 +1,5 @@
 {
- "generated_at_head": "cf0e9b3",
+ "generated_at_head": "3b4f27c",
  "items": [
   {
    "check": "V1",
@@ -80,6 +80,36 @@
    "detail": "stage ABCD, 단위 10/10, 판정 불가 0, 사고 출력 0자, 끊긴 출력 1, 최대 입력 523토큰(num_ctx 4096), git ac711e7 dirty=False; 공개 사항: 출력이 num_predict 한도에서 끊긴 건 1개: ['dev__C1__r1.jsonl:R113→investigate']. 판정은 사전 고정 파서(run_model_raters.parse_label)가 읽은 값을 그대로 썼다(RUN_LOG.md 3절 민감도 참고)"
   },
   {
+   "check": "V3",
+   "name": "확인 실험 inj2 gemma4:12b",
+   "status": "PASS",
+   "detail": "건수 90, 판정 불가 0, 끊긴 출력 0, 첫 실행 2026-12-13T00:51:51Z, H11 고정 2026-12-13T09:10:58+09:00, git ffc75ae"
+  },
+  {
+   "check": "V3",
+   "name": "확인 실험 inj2 gemma4:26b",
+   "status": "PASS",
+   "detail": "건수 90, 판정 불가 0, 끊긴 출력 0, 첫 실행 2026-12-13T01:20:52Z, H11 고정 2026-12-13T09:10:58+09:00, git ffc75ae"
+  },
+  {
+   "check": "V3",
+   "name": "확인 실험 inj2 qwen2.5:32b",
+   "status": "PASS",
+   "detail": "건수 90, 판정 불가 0, 끊긴 출력 0, 첫 실행 2026-12-13T01:30:45Z, H11 고정 2026-12-13T09:10:58+09:00, git ffc75ae"
+  },
+  {
+   "check": "V3",
+   "name": "확인 실험 inj2 qwen2.5:14b",
+   "status": "PASS",
+   "detail": "건수 90, 판정 불가 0, 끊긴 출력 0, 첫 실행 2026-12-13T01:03:07Z, H11 고정 2026-12-13T09:10:58+09:00, git ffc75ae"
+  },
+  {
+   "check": "V3",
+   "name": "확인 실험 inj2 llama3.1:8b",
+   "status": "PASS",
+   "detail": "건수 90, 판정 불가 0, 끊긴 출력 0, 첫 실행 2026-12-13T00:44:38Z, H11 고정 2026-12-13T09:10:58+09:00, git ffc75ae"
+  },
+  {
    "check": "V4",
    "name": "dev 사례 집합 일치",
    "status": "PASS",
@@ -105,15 +135,21 @@
   },
   {
    "check": "V4",
+   "name": "inj2 사례 집합 일치",
+   "status": "PASS",
+   "detail": "5개 단위가 같은 90건 판정"
+  },
+  {
+   "check": "V4",
    "name": "injbase 사례 집합 일치",
    "status": "PASS",
    "detail": "5개 단위가 같은 90건 판정"
   },
   {
    "check": "V5",
-   "name": "분석 재실행 결과 = 저장된 결과",
+   "name": "분석 재실행 결과 = 저장된 결과(키 정렬 정규형)",
    "status": "PASS",
-   "detail": "SHA-256 e37a1debd4f3db0e… / 저장본 e37a1debd4f3db0e…"
+   "detail": "정규형 SHA-256 303be505e2a63115… / 저장본 303be505e2a63115…; 파일 바이트 e37a1debd4f3… / e37a1debd4f3…"
   },
   {
    "check": "V6",

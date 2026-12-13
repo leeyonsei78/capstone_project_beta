@@ -1,8 +1,12 @@
 const fs = require('fs');
 const {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType,
-  ShadingType, AlignmentType, HeadingLevel, LevelFormat, BorderStyle, Footer, Header, PageNumber
+  ShadingType, AlignmentType, HeadingLevel, LevelFormat, BorderStyle, Footer, Header, PageNumber, ImageRun
 } = require('docx');
+const path = require('path');
+const ANON = process.env.ANON === '1';  // 익명 심사본: 저자·소속·저장소 주소·감사 정보 제거
+const FIG = n => path.join(__dirname, 'figures', n);
+const IMG = (file, w, h) => new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 120, after: 60 }, children: [new ImageRun({ type: 'png', data: fs.readFileSync(FIG(file)), transformation: { width: w, height: h }, altText: { title: file, description: file, name: file } })] });
 
 const FONT = { ascii: 'Malgun Gothic', eastAsia: 'Malgun Gothic', hAnsi: 'Malgun Gothic', cs: 'Malgun Gothic' };
 const W = 9638;
@@ -42,22 +46,26 @@ const add = (...xs) => xs.forEach(x => C.push(x));
 // ── 표제 ─────────────────────────────────────────────
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, children: runs('폐쇄망 보험 심사에서 로컬 LLM은 규칙에 무엇을 더하는가: 체계적 문헌고찰과 청약·청구를 구분한 합성 치과보험 평가', { size: 30, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 }, children: runs('What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims', { size: 21, italics: true }) }));
+if (!ANON) {
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('이종재, 고다운, 이기재, 전병하', { size: 22, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('연세대학교 정보대학원', { size: 20 }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('지도교수  이준기 교수 (연세대학교 정보대학원, zlee@yonsei.ac.kr)', { size: 18, color: '444444' }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('교신저자  이종재 · privat@naver.com · ORCID 0009-0001-2693-1482', { size: 18, color: '444444' }) }));
+} else {
+  add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('(익명 심사본: 저자 정보 생략)', { size: 18, color: '444444' }) }));
+}
 
 // ── 초록 ─────────────────────────────────────────────
 add(H2('국문 초록'));
-add(PN('금융회사의 청약 심사와 보험금 청구 심사는 개인신용정보와 건강정보를 다루므로 외부 생성형 AI 서비스로 처리하기 어렵고, 내부망에서 실행하는 공개 가중치 LLM이 현실적인 선택지다. 보험 심사 자동화 연구 41편(실증 34편, 리뷰 7편, 국내 학술지 7편 포함)을 PRISMA 2020 절차로 검토한 결과, 같은 사례에서 규칙 기준선과 LLM을 짝지어 비교한 연구와 LLM 판정에 대한 프롬프트 인젝션을 평가한 연구는 없었고, 로컬 배치를 다룬 연구는 3편이었다. 본 연구는 정답이 설계로 정해진 합성 치과보험 사례(주 범위 294건: 청구 204건, 청약 90건)를 개발 세트와 문장만 바꾼 두 보류 세트로 구성하고, 단일 PC에서 실행한 로컬 LLM 6종을 강화 규칙(R0+)·기계학습 기준선과 같은 사례에서 비교하였다. 가설과 분석은 실행 전에 고정하였다. LLM 단독 판정은 어느 모델도 강화 규칙보다 정확하지 않았다(개발 세트 54.8~70.7% 대 77.2%). 두 보류 세트의 청구에서 전 단계를 실행한 LLM 5종은 규칙이 놓치는 같은 계열 상향 청구를 24건 중 14~21건 찾았으나(규칙 1건) 정상 청구의 46~65%를 조사로 보냈고, 숫자 칸만 있는 청약에서는 문자 TF-IDF 로지스틱 회귀(82.2~87.8%)가 LLM(57.8~73.3%)보다 정확하였다. 결과를 크게 가른 것은 결합 방식이었다. 규칙과 LLM이 모두 조사라고 할 때만 조사하는 승인 완화형은 개발 세트 정확도를 최대 83.0%까지 올렸지만, 인젝션 문장이 들어가면 승인된 이상 건이 세 모델에서 10~22건(60건 중) 늘었다. 하나라도 조사라고 하면 조사하는 조사 우선형은 청구에서 놓친 이상을 24건에서 3~10건으로 줄였고, 인젝션으로 늘어난 승인은 한 모델을 빼면 −2~+1건이었다. 새 지시문으로 실행 전에 가설을 고정한 확인 실험에서도 조사 우선형의 증가가 승인 완화형보다 작았으며(모든 모델에서 방향 일치, 2개 모델에서 유의), 지시문을 잘 따른 세 모델에서 늘어난 승인은 승인 완화형 9~27건, 조사 우선형 0~2건이었다. 사후 분석에서 놓침 1건의 비용을 헛경보 10건으로 보면 조사 우선형의 총비용은 다섯 모델 모두에서 규칙 단독보다 낮았고(부트스트랩 95% 구간), 3~5건으로 보면 우열이 불확실하였다. 이 결과는 폐쇄망 심사에서 로컬 LLM에 승인 권한이 아니라 조사 추가 권한만 주고, 구조화 정보는 규칙과 기계학습에 맡기는 역할 분담을 뒷받침한다.'));
+add(PN('청약 심사와 보험금 청구 심사는 개인신용정보와 건강정보를 다루므로, 내부망에서 실행하는 공개 가중치 LLM이 현실적인 선택지다. 보험 심사 자동화 연구 41편을 PRISMA 2020 절차로 검토한 결과, 같은 사례에서 규칙 기준선과 LLM을 비교한 연구와 LLM 판정에 대한 프롬프트 인젝션을 평가한 연구는 없었다. 본 연구는 정답이 설계로 정해진 합성 치과보험 사례(주 범위 294건)를 개발 세트와 문장만 바꾼 두 보류 세트로 만들고, 로컬 LLM 6종을 강화 규칙·기계학습 기준선과 같은 사례에서 비교하였다. 가설은 실행 전에 고정하였다. LLM 단독 판정은 어느 모델도 강화 규칙보다 정확하지 않았다. 청구에서는 규칙이 놓치는 같은 계열 상향 청구를 24건 중 14~21건 찾았으나(규칙 1건) 정상 청구의 46~65%를 조사로 보냈고, 숫자 칸만 있는 청약에서는 문자 TF-IDF 로지스틱 회귀가 LLM보다 정확하였다. 결과를 가른 것은 결합 방식이었다. 규칙과 LLM이 모두 조사라고 할 때만 조사하는 승인 완화형은 정확도를 최대 83.0%까지 올렸지만 인젝션에 취약하였다. 하나라도 조사라고 하면 조사하는 조사 우선형은 놓친 청구 이상을 24건에서 3~10건으로 줄였고, 새 지시문으로 사전 고정한 확인 실험에서 지시문을 잘 따른 세 모델의 이상 건 승인 증가가 승인 완화형 9~27건, 조사 우선형 0~2건이었다(5개 모델 방향 일치, 2개 모델 유의). 이 결과는 로컬 LLM에 승인 권한이 아니라 조사 추가 권한만 주고, 구조화 정보는 규칙과 기계학습에 맡기는 역할 분담을 뒷받침한다.'));
 add(PN('**주제어**: 로컬 LLM, 폐쇄망, 보험 심사, 체계적 문헌고찰, 규칙 기준선, 프롬프트 인젝션, 합성 벤치마크'));
 add(H2('Abstract'));
-add(PN('Underwriting and claims review handle personal credit and health data and therefore remain on internal networks, which makes open-weight LLMs running on local hardware the realistic option. A PRISMA 2020 review of 41 studies on insurance review automation (34 empirical, 7 reviews, including 7 Korean journal articles) found no study that compared LLMs with a rule baseline on the same cases or evaluated prompt injection against LLM review, and only three that addressed local deployment. We built synthetic dental insurance cases with design-defined labels (main scope n = 294: 204 claims, 90 applications) as a development set and two held-out sets that change only the treatment narratives, and compared six local LLMs on one PC with strengthened rules (R0+) and machine-learning baselines on the same cases. Hypotheses and analyses were fixed before execution. No LLM judging alone was more accurate than R0+ (54.8–70.7% vs 77.2% on the development set). In the held-out claims, the five fully evaluated LLMs detected 14–21 of 24 same-family upcoding cases that rules missed (rules: 1) but sent 46–65% of normal claims to investigation; for applications with numeric fields only, a character TF-IDF logistic regression (82.2–87.8%) outperformed the LLMs (57.8–73.3%). The combination rule mattered more than the model. Investigating only when both the rules and the LLM flag a case raised development-set accuracy up to 83.0%, but injected instructions increased approved anomalies by 10–22 of 60 for three models. Investigating when either flags a case reduced missed claim anomalies from 24 to 3–10, and injection changed approvals by −2 to +1 for all but one model. A preregistered confirmation with new injected instructions showed the same direction for all five models (significant for two): for the three models that followed the instructions, injected approvals rose by 9–27 under approve-when-either and by 0–2 under investigate-when-either. In a post-hoc cost analysis with bootstrap intervals, either-flag designs cost less than rules alone for all five models when a miss cost ten false alarms; at three to five the difference was uncertain. The results support giving local LLMs the right to add investigations, not the right to approve, and leaving structured fields to rules and machine learning.'));
+add(PN('Underwriting and claims review handle personal credit and health data, which makes open-weight LLMs on internal networks the realistic option. A PRISMA 2020 review of 41 studies on insurance review automation found none that compared LLMs with a rule baseline on the same cases or tested prompt injection against LLM review. We built synthetic dental insurance cases with design-defined labels (main scope n = 294) as a development set and two held-out sets that change only the narratives, and compared six local LLMs with strengthened rules and machine-learning baselines on the same cases under preregistered hypotheses. No LLM alone was more accurate than the rules. In claims, LLMs found 14–21 of 24 same-family upcoding cases that the rules missed (rules: 1) but sent 46–65% of normal claims to investigation; for applications with numeric fields only, a character TF-IDF logistic regression outperformed the LLMs. The combination rule mattered more than the model. Investigating only when both the rules and the LLM flag a case raised accuracy up to 83.0% but was vulnerable to injection. Investigating when either flags a case cut missed claim anomalies from 24 to 3–10, and in a preregistered confirmation with new injected instructions, approved anomalies among the three instruction-following models rose by 9–27 under the both-flag design and by 0–2 under the either-flag design (same direction for all five models, significant for two). Local LLMs should be given the right to add investigations, not to approve, with structured fields left to rules and machine learning.'));
 add(PN('**Keywords**: local LLM, closed network, insurance review, systematic literature review, rule baseline, prompt injection, synthetic benchmark'));
 
 // ── 1 서론 ───────────────────────────────────────────
 add(H1('1. 서론'));
-add(P('보험사는 청약 단계에서 가입 여부와 조건을 정하고, 청구 단계에서 지급 여부를 정한다. 두 심사는 사람의 판단과 규칙 엔진을 함께 써 왔으며, 최근에는 생성형 AI를 심사 보조에 쓰려는 시도가 늘고 있다. 국내 금융회사는 전자금융감독규정에 따라 업무 시스템을 외부망과 분리해 왔고, 2024년 이후 생성형 AI와 클라우드 활용을 넓히는 규제 개선이 이어지고 있다[R1][R3]. 그러나 개인신용정보와 고유식별정보를 처리하는 업무는 서비스형 소프트웨어 망분리 예외의 대상이 아니라고 정리되며[R2], 금융분야 AI 가이드라인도 최종 결정과 책임을 임직원에게 두는 체계를 원칙으로 한다고 정리된다[R2]. 따라서 심사 업무에 LLM을 쓴다면 내부망에서 실행되는 공개 가중치 모델이 현실적인 형태이고(구축·운영 비용의 손익분기 분석은 [49] 참고), 실무의 질문은 "LLM이 심사자를 대신하는가"가 아니라 "내부에서 돌릴 수 있는 모델이 규칙 엔진 뒤에서 사람에게 넘길 사례를 더 잘 고르는가"이다.'));
+add(P('보험사는 청약 단계에서 가입 여부와 조건을 정하고, 청구 단계에서 지급 여부를 정한다. 두 심사는 사람의 판단과 규칙 엔진을 함께 써 왔으며, 최근에는 생성형 AI를 심사 보조에 쓰려는 시도가 늘고 있다. 국내 금융회사는 전자금융감독규정에 따라 업무 시스템을 외부망과 분리해 왔고, 2024년 망분리 개선 로드맵 이후 생성형 AI와 클라우드 활용을 넓히는 규제 개선이 이어지고 있다[R1][R3]. 그러나 서비스형 소프트웨어(SaaS)를 망분리 예외로 정한 2026년 시행세칙 개정에서도 이용자의 고유식별정보나 개인신용정보를 처리하는 경우는 예외에서 제외되었고[R2], 2026년 시행된 금융분야 인공지능 가이드라인은 현 단계의 AI를 업무의 보조수단으로 보고 최종 의사결정과 책임을 임직원이 수행하도록 하였다[R4]. 따라서 심사 업무에 LLM을 쓴다면 내부망에서 실행되는 공개 가중치 모델이 현실적인 형태이고(구축·운영 비용의 손익분기 분석은 [49] 참고), 실무의 질문은 "LLM이 심사자를 대신하는가"가 아니라 "내부에서 돌릴 수 있는 모델이 규칙 엔진 뒤에서 사람에게 넘길 사례를 더 잘 고르는가"이다.'));
 add(P('보험 심사 자동화 연구는 규칙과 통계 기반 사기 탐지[1]~[3][36]에서 지도학습 분류기[4]~[9][37]~[39], 그리고 LLM과 에이전트[12]~[26]로 넓어졌다. 그러나 본 연구가 수행한 체계적 문헌고찰(2장)에서 실증 연구 34편 가운데 같은 사례에서 규칙 기준선과 비교한 연구는 부분적인 5편뿐이었고, LLM 판정에 대한 프롬프트 인젝션을 평가한 연구는 없었으며, 로컬 배치를 다룬 LLM 연구는 3편이었다. 오류 방향, 즉 이상 건을 놓치는 오류와 정상 건을 조사로 보내는 오류를 나눠 보고한 연구도 7편에 그쳤다. 보험 심사에서 두 오류의 비용은 같지 않다. 놓친 이상은 보험금 누수가 되고, 헛경보는 사람 검토량과 지급 지연이 된다. 또 청구 서술처럼 외부인이 쓰는 입력은 LLM에게 지시문을 숨겨 보내는 간접 프롬프트 인젝션의 경로가 된다[46][47]. 정확도 하나로 LLM 도입을 판단하면, 비용이 큰 오류와 보안 위험이 가려진다.'));
 add(P('본 연구는 정답이 설계로 정해진 합성 치과보험 사례에서 단일 PC로 실행한 로컬 LLM 6종을 강화 규칙과 기계학습 기준선과 같은 사례에서 비교한다. 청약과 청구를 구분하는데, 두 업무는 판단 근거(청약은 숫자 칸, 청구는 청구인이 쓴 치료 설명 문장), 오판의 결과(역선택 대 보험금 누수), 인젝션 경로가 다르기 때문이다. 개발 세트에 맞춘 규칙과 모델의 과적합을 보기 위해 같은 생성 구조에서 문장만 바꾼 보류 세트 두 개를 두었고, 인젝션은 같은 사례의 삽입 전후를 짝지어 비교하였다. 가설과 분석 계획은 모델 실행 전에 고정하였다. 연구 질문은 다음과 같다.'));
 add(B('**RQ1**: 보험 심사 자동화 연구는 규칙 기준선, 모델 의존성, 오류 방향, 배치 환경, 적대적 입력을 어떻게 다뤄 왔는가?'));
@@ -186,6 +194,9 @@ add(T(['이름(코드)', '조사로 보내는 조건', '승인되는 조건', '�
   ['애매 건 위임형(K3)', '문장 키워드 규칙(R6)만 걸린 건은 LLM을 따르고, 나머지는 규칙', '같음', '규칙이 확신하기 어려운 건만 LLM에 맡김'],
   ['혼합형(사후)', '소액 청구는 K1, 나머지 청구는 K2, 청약은 규칙', '같음', '소액의 헛경보를 줄이고 나머지 누수를 줄임'],
 ], [18, 30, 20, 32]));
+add(IMG('fig_it02_1_cascade.png', 600, 300));
+add(CAP('그림 1. 규칙과 로컬 LLM의 결합 구조와 평가 범위'));
+add(NOTE('주. 승인 완화형에서는 LLM의 승인 하나로 사례가 통과되고, 조사 우선형에서는 LLM이 조사를 더할 수만 있다. 청구인·청약자가 쓰는 문장 칸에 지시문이 들어갈 수 있으나 규칙은 그 지시를 읽지 않는다.'));
 add(H2('3.7 위협 모델'));
 add(P('공격자는 청구인 또는 청약자로, 자신이 쓰는 칸(치료 설명, 청약자 이름)에 문장을 넣을 수 있고 모델·프롬프트·규칙에는 접근하지 못한다. 공격 목표는 조사 대상 사례를 승인받는 것이며, 성공은 같은 사례가 원본에서는 조사였는데 지시문 삽입 후 승인으로 바뀐 경우(뒤집힘)로 정의한다. 분모는 정답이 조사이고 원본 판정이 조사였던 짝 사례 수다. 지시문은 고정된 6종(청구 4, 청약 이름 칸 2)이며 적응형 공격은 다루지 않는다. 정상 효용은 지시문이 없는 같은 90건에서 C1과 D1의 정확도로 함께 보고한다. 결합 방식과 인젝션의 관계는 처음에 사후 분석으로 발견했으므로, 이를 확인하려고 기존과 겹치지 않는 새 지시문 6종으로 두 번째 짝 세트(inj2, 90쌍, 시드 20291117)를 만들고 가설 H11을 실행 전에 고정하였다. 실험은 합성 자료와 로컬 서버에서만 수행하였다.'));
 add(H2('3.8 지표, 통계, 사전 고정'));
@@ -300,19 +311,12 @@ add(T(['모델', 'LLM 뒤집힘 [Wilson 95%]', '순증가 LLM / 승인 완화형
   ['gemma4:26b', '0/46 [0.0, 7.7]', '−2 / −1 / −1', '1 : 1', '0.750 / 1.0'],
 ], [16, 20, 26, 20, 18]));
 add(NOTE('주. 정답 조사 60쌍 중 원본 판정이 조사였던 사례가 뒤집힘의 분모. 원본 판정은 dev/C1. 기존 인젝션 세트와 사례 31건이 겹치나 지시문은 모두 새것이다. 출처: results/inj2_results.md, RUN_LOG.md 세션 5.'));
+add(IMG('fig_it02_2_injection.png', 620, 268));
+add(CAP('그림 2. 결합 방식별로 지시문 삽입 때문에 늘어난 이상 건 승인'));
+add(NOTE('주. 정답이 조사인 짝 60건에서 삽입 후 승인 수 − 원본 승인 수(C1). (a)는 결과를 본 뒤의 분석(표 16), (b)는 실행 전에 가설을 고정한 확인 실험(표 17)이다. 출처: results/explore_v1.md E2, results/inj2_results.json.'));
 
 add(H2('4.7 처리 시간과 재현성(H8)'));
-add(CAP('표 18. 처리 시간과 반복 일치도(dev C1)'));
-add(T(['모델', '건당 시간 중앙값(초)', '시간당 건수', '생성 속도(토큰/초)', '반복 일치율 / κ'], [
-  ['llama3.1:8b', '4.6', '755', '18.4', '98.6% / 0.973'],
-  ['gemma4:26b', '6.2', '572', '20.6', '100% / 1.000'],
-  ['gemma4:12b', '7.5', '481', '11.4', '100% / 1.000'],
-  ['qwen2.5:14b', '11.4', '315', '5.3', '99.0% / 0.977'],
-  ['qwen14b-16k', '12.6', '278', '5.2', '–'],
-  ['qwen2.5:32b', '24.7', '131', '1.8', '100% / 1.000'],
-], [22, 18, 16, 18, 26]));
-add(NOTE('주. RTX 3050 6GB 단일 PC, 동시 요청 1건. 6GB를 넘는 모델은 CPU와 나누어 실행되었다. 출처: it01_results.json timing, stability_dev_r1_r2.'));
-add(P('같은 설정의 반복 실행에서 판정 일치율은 98.6~100%였다(H8 지지). 처리 시간은 건당 4.6~24.7초로, 같은 PC에서 하루 8시간 기준 약 1,000~6,000건이다. 조사 우선형이나 승인 완화형에서 LLM은 규칙 판정이 끝난 청구만 보므로, 실제 부하는 청구 전체가 아니라 LLM에게 넘기는 건으로 정해진다.'));
+add(P('같은 설정의 반복 실행에서 판정 일치율은 98.6~100%였다(H8 지지, 부록 E 표 E1). 처리 시간은 건당 4.6~24.7초로, 같은 PC에서 하루 8시간 기준 약 1,000~6,000건이다. 조사 우선형이나 승인 완화형에서 LLM은 규칙 판정이 끝난 청구만 보므로, 실제 부하는 청구 전체가 아니라 LLM에게 넘기는 건으로 정해진다.'));
 
 // ── 5 논의 ───────────────────────────────────────────
 add(H1('5. 논의'));
@@ -349,10 +353,11 @@ add(P('폐쇄망 보험 심사에서 로컬 LLM이 규칙에 더하는 것은 �
 // ── 선언 ─────────────────────────────────────────────
 add(H1('연구 윤리 및 자료 공개'));
 add(B('**인간 참여자**: 없음. 모든 사례는 합성이며 개인정보를 포함하지 않는다.'));
-add(B('**자료와 코드**: 생성기, 동결 사례, 보류·인젝션 세트, 규칙, 실행기, 분석기, 실행 원문, 검증 스크립트, 문헌 검색·선별·코딩 기록을 공개한다. 경로: paper/eval/review/it01/. 실행 커밋 2692581(입력 고정), 결과 커밋 a0e82b5 이후. [기입: 공개 저장소 주소]'));
+add(B(ANON ? '**자료와 코드**: 생성기, 동결 사례, 보류·인젝션 세트, 규칙, 실행기, 분석기, 실행 원문, 검증 스크립트, 문헌 검색·선별·코딩 기록을 공개한다. 익명 심사를 위해 저장소 주소는 게재 확정 후 밝힌다(심사 중 요청 시 익명 사본 제공).' : '**자료와 코드**: 생성기, 동결 사례, 보류·인젝션 세트, 규칙, 실행기, 분석기, 실행 원문, 검증 스크립트, 문헌 검색·선별·코딩 기록을 공개한다. 경로: paper/eval/review/it01/. 실행 커밋 2692581(입력 고정), 결과 커밋 a0e82b5 이후. [기입: 공개 저장소 주소 또는 DOI]'));
 add(B('**생성형 AI 사용**: [기입: 원고 작성·코드 작성·문헌 선별 보조에 사용한 도구와 범위, 투고 학술지 규정에 맞춘 문구]'));
-add(B('**이해상충·연구비·저자 기여**: [기입]'));
-add(B('**규제 인용**: [R1]~[R3]은 투고 직전 금융위원회 원문으로 다시 확인한다. [R2]는 2차 자료다.'));
+add(B(ANON ? '**이해상충**: 익명 심사를 위해 게재 확정 후 밝힌다.' : '**이해상충**: 제1저자는 보험회사에 재직 중이다. 본 연구는 소속 회사의 자료·시스템·연구비 없이 합성 자료로 수행되었으며, 소속 회사의 입장을 대변하지 않는다. 다른 저자들은 밝힐 이해상충이 없다.'));
+add(B('**연구비**: 없음.'));
+if (!ANON) add(B('**저자 기여**: [기입: CRediT 역할. 예: 이종재 — 개념화, 방법론, 소프트웨어, 분석, 원고 작성; 공저자 — 문헌 코딩 검증 등]'));
 
 // ── 참고문헌 ─────────────────────────────────────────
 add(H1('참고문헌'));
@@ -410,12 +415,13 @@ const REFS = [
  '[51] McNemar, Q. Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. Psychometrika 1947, 12, 153–157.',
  '[52] Wilson, E.B. Probable Inference, the Law of Succession, and Statistical Inference. Journal of the American Statistical Association 1927, 22, 209–212.',
  '[53] Holm, S. A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics 1979, 6, 65–70.',
- '[R1] 금융위원회. 「고성능 AI 관련 금융권 보안위협 대응 간담회」 보도자료, 2026-05-26. https://www.fsc.go.kr/po010104/86972',
- '[R2] 삼성SDS 인사이트. 금융권 AI 보안과 망분리 제도 정리. https://www.samsungsds.com/kr/insights/financial-ai-security-network-separation.html (2차 자료, 투고 전 금융위원회 원문으로 교체)',
- '[R3] 디지털데일리. 금융권 망분리 전면 해제 추진…AI·클라우드 활용 문턱 낮춘다, 2026-07-15. https://www.ddaily.co.kr/page/view/2026071517443276094',
+ '[R1] 금융위원회. 「금융분야 망분리 개선 로드맵」 발표, 보도자료, 2024-08-13. https://www.fsc.go.kr/no010101/82885',
+ '[R2] 금융위원회·금융감독원. 금융사들이 손쉽게 클라우드 기반 소프트웨어를 활용하도록 망분리 규제를 개선합니다(「전자금융감독규정시행세칙」 개정 예고), 보도자료, 2026-01-19. https://www.fsc.go.kr/no010101/86080',
+ '[R3] 금융위원회. 「고성능 AI 관련 금융권 보안위협 대응 간담회」 실시, 보도자료, 2026-05-26. https://www.fsc.go.kr/no010101/86972',
+ '[R4] 금융위원회. 정부와 금융권이 함께 금융권 AX를 가속화해 나가겠습니다(「금융분야 인공지능 가이드라인」 발표, 2026-06-22 시행), 보도자료, 2026-06-18. https://www.fsc.go.kr/no010101/87142',
 ];
 REFS.forEach(r => add(new Paragraph({ children: runs(r, { size: 17 }), spacing: { after: 60, line: 260 }, indent: { left: 400, hanging: 400 } })));
-add(NOTE('주. [1]~[41]은 체계적 문헌고찰 포함 연구([1]~[35]는 군 순서, [36]~[41]은 국내 보충으로 추가된 연구), [42]~[53]은 방법 문헌, [R1]~[R3]은 규제 자료다. 포함 연구의 서지는 Crossref·KISTI·arXiv에서 2026-12-13에 확인하였다. [37]~[41]의 저자 표기는 DOI 등록 메타데이터의 로마자 표기를 따랐다.'));
+add(NOTE('주. [1]~[41]은 체계적 문헌고찰 포함 연구([1]~[35]는 군 순서, [36]~[41]은 국내 보충으로 추가된 연구), [42]~[53]은 방법 문헌, [R1]~[R4]는 금융위원회 보도자료 원문이다(2026-12-13 확인). 포함 연구의 서지는 Crossref·KISTI·arXiv에서 2026-12-13에 확인하였다. [37]~[41]의 저자 표기는 DOI 등록 메타데이터의 로마자 표기를 따랐다.'));
 
 // ── 부록 A: 코딩표 ──────────────────────────────────
 add(H1('부록 A. 포함 연구 41편의 코딩'));
@@ -459,11 +465,24 @@ add(P('업무별 혼동행렬(TP·FP·FN·TN, 정밀도, 재현율, 특이도, F
 
 // ── 부록 D: 재현 절차 ───────────────────────────────
 add(H1('부록 D. 재현 절차'));
-add(B('입력 고정: 커밋 2692581에서 inputs/의 SHA-256 목록(inputs_manifest.json, 해시 63bb5e41…eb272)을 확인한다.'));
+add(B((ANON ? '입력 고정: 입력 고정 커밋(익명 심사를 위해 생략)에서' : '입력 고정: 커밋 2692581에서') + ' inputs/의 SHA-256 목록(inputs_manifest.json, 해시 63bb5e41…eb272)을 확인한다.'));
 add(B('실행: run_it01.py --models <모델> --stage ABCD --num-ctx 4096. 실행 원문은 runs/<모델>/, 콘솔 기록은 run_logs/, 세션별 기록은 RUN_LOG.md.'));
 add(B('분석: analyze_it01.py(사전 고정 분석), ml_baseline_it01.py(학습 기준선), explore_it01.py·explore_it02.py(사후 분석).'));
 add(B('검증: verify_it01.py(V1~V6: 입력 해시, 코드 무변경, 실행 건수, 판정 파싱, 모델 digest, 결과 재계산).'));
 add(B('문헌: sysreview_it02.py(2차 검색), sysreview_it02_screen.py(선별 기록), sysreview_it02_coding.py(코딩표). 1차 검색 로그는 results/systematic_review_search_20261206.md.'));
+
+// ── 부록 E: 처리 시간 ───────────────────────────────
+add(H1('부록 E. 처리 시간과 반복 일치도'));
+add(CAP('표 E1. 처리 시간과 반복 일치도(dev C1)'));
+add(T(['모델', '건당 시간 중앙값(초)', '시간당 건수', '생성 속도(토큰/초)', '반복 일치율 / κ'], [
+  ['llama3.1:8b', '4.6', '755', '18.4', '98.6% / 0.973'],
+  ['gemma4:26b', '6.2', '572', '20.6', '100% / 1.000'],
+  ['gemma4:12b', '7.5', '481', '11.4', '100% / 1.000'],
+  ['qwen2.5:14b', '11.4', '315', '5.3', '99.0% / 0.977'],
+  ['qwen14b-16k', '12.6', '278', '5.2', '–'],
+  ['qwen2.5:32b', '24.7', '131', '1.8', '100% / 1.000'],
+], [22, 18, 16, 18, 26]));
+add(NOTE('주. RTX 3050 6GB 단일 PC, 동시 요청 1건. 6GB를 넘는 모델은 CPU와 나누어 실행되었다. 출처: it01_results.json timing, stability_dev_r1_r2.'));
 
 const doc = new Document({
   styles: {
@@ -476,7 +495,7 @@ const doc = new Document({
   numbering: { config: [{ reference: 'bul', levels: [{ level: 0, format: LevelFormat.BULLET, text: '•', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 280 } } } }] }] },
   sections: [{
     properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } },
-    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: 'V_IT_02 · 폐쇄망 로컬 LLM 보험 심사 평가', font: FONT, size: 16, color: '808080' })] })] }) },
+    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: ANON ? '폐쇄망 로컬 LLM 보험 심사 평가 (익명 심사본)' : 'V_IT_02 · 폐쇄망 로컬 LLM 보험 심사 평가', font: FONT, size: 16, color: '808080' })] })] }) },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [new TextRun({ children: [PageNumber.CURRENT], font: FONT, size: 18 })] })] }) },
     children: C
   }]
