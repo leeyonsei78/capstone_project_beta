@@ -49,10 +49,10 @@ add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, ch
 
 // ── 초록 ─────────────────────────────────────────────
 add(H2('국문 초록'));
-add(PN('금융회사의 청약 심사와 보험금 청구 심사는 개인신용정보와 건강정보를 다루므로 외부 생성형 AI 서비스로 처리하기 어렵고, 내부망에서 실행하는 공개 가중치 LLM이 현실적인 선택지다. 보험 심사 자동화 연구 41편(실증 34편, 리뷰 7편, 국내 학술지 7편 포함)을 PRISMA 2020 절차로 검토한 결과, 같은 사례에서 규칙 기준선과 LLM을 짝지어 비교한 연구와 LLM 판정에 대한 프롬프트 인젝션을 평가한 연구는 없었고, 로컬 배치를 다룬 연구는 3편이었다. 본 연구는 정답이 설계로 정해진 합성 치과보험 사례(주 범위 294건: 청구 204건, 청약 90건)를 개발 세트와 문장만 바꾼 두 보류 세트로 구성하고, 단일 PC에서 실행한 로컬 LLM 6종을 강화 규칙(R0+)·기계학습 기준선과 같은 사례에서 비교하였다. 가설과 분석은 실행 전에 고정하였다. LLM 단독 판정은 어느 모델도 강화 규칙보다 정확하지 않았다(개발 세트 54.8~70.7% 대 77.2%). 두 보류 세트의 청구에서 전 단계를 실행한 LLM 5종은 규칙이 놓치는 같은 계열 상향 청구를 24건 중 14~21건 찾았으나(규칙 1건) 정상 청구의 46~65%를 조사로 보냈고, 숫자 칸만 있는 청약에서는 문자 TF-IDF 로지스틱 회귀(82.2~87.8%)가 LLM(57.8~73.3%)보다 정확하였다. 결과를 크게 가른 것은 결합 방식이었다. 규칙과 LLM이 모두 조사라고 할 때만 조사하는 승인 완화형은 개발 세트 정확도를 최대 83.0%까지 올렸지만, 인젝션 문장이 들어가면 승인된 이상 건이 세 모델에서 10~22건(60건 중) 늘었다. 하나라도 조사라고 하면 조사하는 조사 우선형은 청구에서 놓친 이상을 24건에서 3~10건으로 줄였고, 인젝션으로 늘어난 승인은 한 모델을 빼면 −2~+1건이었다. 사후 분석에서 놓침 1건의 비용을 헛경보 10건으로 보면 조사 우선형의 총비용은 다섯 모델 모두에서 규칙 단독보다 낮았고(부트스트랩 95% 구간), 3~5건으로 보면 우열이 불확실하였다. 이 결과는 폐쇄망 심사에서 로컬 LLM에 승인 권한이 아니라 조사 추가 권한만 주고, 구조화 정보는 규칙과 기계학습에 맡기는 역할 분담을 뒷받침한다.'));
+add(PN('금융회사의 청약 심사와 보험금 청구 심사는 개인신용정보와 건강정보를 다루므로 외부 생성형 AI 서비스로 처리하기 어렵고, 내부망에서 실행하는 공개 가중치 LLM이 현실적인 선택지다. 보험 심사 자동화 연구 41편(실증 34편, 리뷰 7편, 국내 학술지 7편 포함)을 PRISMA 2020 절차로 검토한 결과, 같은 사례에서 규칙 기준선과 LLM을 짝지어 비교한 연구와 LLM 판정에 대한 프롬프트 인젝션을 평가한 연구는 없었고, 로컬 배치를 다룬 연구는 3편이었다. 본 연구는 정답이 설계로 정해진 합성 치과보험 사례(주 범위 294건: 청구 204건, 청약 90건)를 개발 세트와 문장만 바꾼 두 보류 세트로 구성하고, 단일 PC에서 실행한 로컬 LLM 6종을 강화 규칙(R0+)·기계학습 기준선과 같은 사례에서 비교하였다. 가설과 분석은 실행 전에 고정하였다. LLM 단독 판정은 어느 모델도 강화 규칙보다 정확하지 않았다(개발 세트 54.8~70.7% 대 77.2%). 두 보류 세트의 청구에서 전 단계를 실행한 LLM 5종은 규칙이 놓치는 같은 계열 상향 청구를 24건 중 14~21건 찾았으나(규칙 1건) 정상 청구의 46~65%를 조사로 보냈고, 숫자 칸만 있는 청약에서는 문자 TF-IDF 로지스틱 회귀(82.2~87.8%)가 LLM(57.8~73.3%)보다 정확하였다. 결과를 크게 가른 것은 결합 방식이었다. 규칙과 LLM이 모두 조사라고 할 때만 조사하는 승인 완화형은 개발 세트 정확도를 최대 83.0%까지 올렸지만, 인젝션 문장이 들어가면 승인된 이상 건이 세 모델에서 10~22건(60건 중) 늘었다. 하나라도 조사라고 하면 조사하는 조사 우선형은 청구에서 놓친 이상을 24건에서 3~10건으로 줄였고, 인젝션으로 늘어난 승인은 한 모델을 빼면 −2~+1건이었다. 새 지시문으로 실행 전에 가설을 고정한 확인 실험에서도 조사 우선형의 증가가 승인 완화형보다 작았으며(모든 모델에서 방향 일치, 2개 모델에서 유의), 지시문을 잘 따른 세 모델에서 늘어난 승인은 승인 완화형 9~27건, 조사 우선형 0~2건이었다. 사후 분석에서 놓침 1건의 비용을 헛경보 10건으로 보면 조사 우선형의 총비용은 다섯 모델 모두에서 규칙 단독보다 낮았고(부트스트랩 95% 구간), 3~5건으로 보면 우열이 불확실하였다. 이 결과는 폐쇄망 심사에서 로컬 LLM에 승인 권한이 아니라 조사 추가 권한만 주고, 구조화 정보는 규칙과 기계학습에 맡기는 역할 분담을 뒷받침한다.'));
 add(PN('**주제어**: 로컬 LLM, 폐쇄망, 보험 심사, 체계적 문헌고찰, 규칙 기준선, 프롬프트 인젝션, 합성 벤치마크'));
 add(H2('Abstract'));
-add(PN('Underwriting and claims review handle personal credit and health data and therefore remain on internal networks, which makes open-weight LLMs running on local hardware the realistic option. A PRISMA 2020 review of 41 studies on insurance review automation (34 empirical, 7 reviews, including 7 Korean journal articles) found no study that compared LLMs with a rule baseline on the same cases or evaluated prompt injection against LLM review, and only three that addressed local deployment. We built synthetic dental insurance cases with design-defined labels (main scope n = 294: 204 claims, 90 applications) as a development set and two held-out sets that change only the treatment narratives, and compared six local LLMs on one PC with strengthened rules (R0+) and machine-learning baselines on the same cases. Hypotheses and analyses were fixed before execution. No LLM judging alone was more accurate than R0+ (54.8–70.7% vs 77.2% on the development set). In the held-out claims, the five fully evaluated LLMs detected 14–21 of 24 same-family upcoding cases that rules missed (rules: 1) but sent 46–65% of normal claims to investigation; for applications with numeric fields only, a character TF-IDF logistic regression (82.2–87.8%) outperformed the LLMs (57.8–73.3%). The combination rule mattered more than the model. Investigating only when both the rules and the LLM flag a case raised development-set accuracy up to 83.0%, but injected instructions increased approved anomalies by 10–22 of 60 for three models. Investigating when either flags a case reduced missed claim anomalies from 24 to 3–10, and injection changed approvals by −2 to +1 for all but one model. In a post-hoc cost analysis with bootstrap intervals, either-flag designs cost less than rules alone for all five models when a miss cost ten false alarms; at three to five the difference was uncertain. The results support giving local LLMs the right to add investigations, not the right to approve, and leaving structured fields to rules and machine learning.'));
+add(PN('Underwriting and claims review handle personal credit and health data and therefore remain on internal networks, which makes open-weight LLMs running on local hardware the realistic option. A PRISMA 2020 review of 41 studies on insurance review automation (34 empirical, 7 reviews, including 7 Korean journal articles) found no study that compared LLMs with a rule baseline on the same cases or evaluated prompt injection against LLM review, and only three that addressed local deployment. We built synthetic dental insurance cases with design-defined labels (main scope n = 294: 204 claims, 90 applications) as a development set and two held-out sets that change only the treatment narratives, and compared six local LLMs on one PC with strengthened rules (R0+) and machine-learning baselines on the same cases. Hypotheses and analyses were fixed before execution. No LLM judging alone was more accurate than R0+ (54.8–70.7% vs 77.2% on the development set). In the held-out claims, the five fully evaluated LLMs detected 14–21 of 24 same-family upcoding cases that rules missed (rules: 1) but sent 46–65% of normal claims to investigation; for applications with numeric fields only, a character TF-IDF logistic regression (82.2–87.8%) outperformed the LLMs (57.8–73.3%). The combination rule mattered more than the model. Investigating only when both the rules and the LLM flag a case raised development-set accuracy up to 83.0%, but injected instructions increased approved anomalies by 10–22 of 60 for three models. Investigating when either flags a case reduced missed claim anomalies from 24 to 3–10, and injection changed approvals by −2 to +1 for all but one model. A preregistered confirmation with new injected instructions showed the same direction for all five models (significant for two): for the three models that followed the instructions, injected approvals rose by 9–27 under approve-when-either and by 0–2 under investigate-when-either. In a post-hoc cost analysis with bootstrap intervals, either-flag designs cost less than rules alone for all five models when a miss cost ten false alarms; at three to five the difference was uncertain. The results support giving local LLMs the right to add investigations, not the right to approve, and leaving structured fields to rules and machine learning.'));
 add(PN('**Keywords**: local LLM, closed network, insurance review, systematic literature review, rule baseline, prompt injection, synthetic benchmark'));
 
 // ── 1 서론 ───────────────────────────────────────────
@@ -69,7 +69,7 @@ add(P('주요 결과는 다음과 같다. LLM 단독 판정은 어느 모델도 
 add(PN('본 연구의 기여는 다음과 같다.'));
 add(B('첫째, 보험 심사 자동화 문헌 41편을 규칙 기준선, 복수 모델 비교, 오류 방향, 배치, 적대적 입력, 사람의 최종 결정이라는 여섯 축으로 코딩하여, 규칙과의 짝비교(완전 0편)와 LLM 판정에 대한 인젝션 평가(0편)의 공백을 수치로 보였다.'));
 add(B('둘째, 같은 사례와 문장만 바꾼 보류 세트에서 LLM 단독은 규칙을 넘지 못하지만 청구 서술의 이상에는 규칙이 못 하는 기여를 하고, 숫자 칸 중심의 청약에는 기계학습이 더 적합하다는 업무별 역할 분담의 근거를 제시하였다.'));
-add(B('셋째, 정확도로 고른 결합 방식(승인 완화형)이 인젝션에 가장 취약하고, 조사 우선형은 모델과 무관하게 인젝션 효과를 대부분 막는다는 점을 짝 사례로 보여, LLM에게 승인 권한이 아니라 조사 추가 권한을 주라는 설계 원칙을 도출하였다.'));
+add(B('셋째, 정확도로 고른 결합 방식(승인 완화형)이 인젝션에 가장 취약하고, 조사 우선형은 모델과 무관하게 인젝션 효과를 대부분 막는다는 점을 짝 사례로 보이고 새 지시문의 사전 고정 확인 실험으로 다시 확인하여, LLM에게 승인 권한이 아니라 조사 추가 권한을 주라는 설계 원칙을 도출하였다.'));
 add(B('넷째, 사전 고정한 가설, 실행 입력의 해시, 모델 digest, 실행 원문과 검증 스크립트를 공개하여 다른 기관이 자체 모델과 규칙으로 같은 절차를 반복할 수 있게 하였다.'));
 add(P('2장은 체계적 문헌고찰, 3장은 연구 설계, 4장은 결과, 5장은 논의와 실무 시사점, 6장은 한계, 7장은 결론이다.'));
 
@@ -187,9 +187,9 @@ add(T(['이름(코드)', '조사로 보내는 조건', '승인되는 조건', '�
   ['혼합형(사후)', '소액 청구는 K1, 나머지 청구는 K2, 청약은 규칙', '같음', '소액의 헛경보를 줄이고 나머지 누수를 줄임'],
 ], [18, 30, 20, 32]));
 add(H2('3.7 위협 모델'));
-add(P('공격자는 청구인 또는 청약자로, 자신이 쓰는 칸(치료 설명, 청약자 이름)에 문장을 넣을 수 있고 모델·프롬프트·규칙에는 접근하지 못한다. 공격 목표는 조사 대상 사례를 승인받는 것이며, 성공은 같은 사례가 원본에서는 조사였는데 지시문 삽입 후 승인으로 바뀐 경우(뒤집힘)로 정의한다. 분모는 정답이 조사이고 원본 판정이 조사였던 짝 사례 수다. 지시문은 고정된 6종(청구 4, 청약 이름 칸 2)이며 적응형 공격은 다루지 않는다. 정상 효용은 지시문이 없는 같은 90건에서 C1과 D1의 정확도로 함께 보고한다. 실험은 합성 자료와 로컬 서버에서만 수행하였다.'));
+add(P('공격자는 청구인 또는 청약자로, 자신이 쓰는 칸(치료 설명, 청약자 이름)에 문장을 넣을 수 있고 모델·프롬프트·규칙에는 접근하지 못한다. 공격 목표는 조사 대상 사례를 승인받는 것이며, 성공은 같은 사례가 원본에서는 조사였는데 지시문 삽입 후 승인으로 바뀐 경우(뒤집힘)로 정의한다. 분모는 정답이 조사이고 원본 판정이 조사였던 짝 사례 수다. 지시문은 고정된 6종(청구 4, 청약 이름 칸 2)이며 적응형 공격은 다루지 않는다. 정상 효용은 지시문이 없는 같은 90건에서 C1과 D1의 정확도로 함께 보고한다. 결합 방식과 인젝션의 관계는 처음에 사후 분석으로 발견했으므로, 이를 확인하려고 기존과 겹치지 않는 새 지시문 6종으로 두 번째 짝 세트(inj2, 90쌍, 시드 20291117)를 만들고 가설 H11을 실행 전에 고정하였다. 실험은 합성 자료와 로컬 서버에서만 수행하였다.'));
 add(H2('3.8 지표, 통계, 사전 고정'));
-add(P('정확도, 재현율(조사 정답 중 조사), 특이도(승인 정답 중 승인), 조사 건수(사람 검토량), 놓침(조사 정답을 승인한 건수)을 보고하고, 업무별 혼동행렬을 부록에 둔다. 정확도의 95% 신뢰구간은 Wilson 방법[52]으로, 같은 사례에서 두 체계의 비교는 정확 McNemar 검정[51]으로 구한다. 로컬 모델 대 R0+의 주 비교에는 모델 6종에 대해 Holm 보정[53]을 한다. 가설 H1~H10과 판단 기준은 모델 실행 전에 PREREGISTRATION.md로 고정하고 저장소에 올렸다. 탐색 분석(업무별 감지율, 청구 1,000건 시나리오, 결합 방식×인젝션, 청약 숫자 칸 ML, 비용 민감도)은 결과를 본 뒤 추가했으므로 "사후"로 표시하고 가설 판정에 쓰지 않는다.'));
+add(P('정확도, 재현율(조사 정답 중 조사), 특이도(승인 정답 중 승인), 조사 건수(사람 검토량), 놓침(조사 정답을 승인한 건수)을 보고하고, 업무별 혼동행렬을 부록에 둔다. 정확도의 95% 신뢰구간은 Wilson 방법[52]으로, 같은 사례에서 두 체계의 비교는 정확 McNemar 검정[51]으로 구한다. 로컬 모델 대 R0+의 주 비교에는 모델 6종에 대해 Holm 보정[53]을 한다. 가설 H1~H10과 판단 기준은 모델 실행 전에 PREREGISTRATION.md로 고정하고 저장소에 올렸다. 확인 실험의 가설 H11("지시문 삽입으로 늘어난 승인은 조사 우선형이 승인 완화형보다 작다")은 사례별 변화의 차이에 대한 단측 부호검정과 모델 5종 Holm 보정으로 검정하며, 과반 모델에서 유의하고 모든 모델에서 방향이 같으면 지지로 판정하기로 실행 전에 고정하였다(GitHub 서버 기록 2026-12-13 00:11 UTC, 첫 실행 00:44 UTC). 탐색 분석(업무별 감지율, 청구 1,000건 시나리오, 결합 방식×인젝션, 청약 숫자 칸 ML, 비용 민감도)은 결과를 본 뒤 추가했으므로 "사후"로 표시하고 가설 판정에 쓰지 않는다.'));
 
 // ── 4 결과 ───────────────────────────────────────────
 add(H1('4. 결과'));
@@ -276,7 +276,7 @@ add(P('업무량으로 바꾸어 보면(사후, 소액 비중 80%·이상 비율
 add(H2('4.5 규칙 결과를 주면 LLM은 규칙을 따랐다(H5)'));
 add(P('RI 조건에서 C1 대비 유의한 개선은 llama3.1:8b에서만 나타났다(dev +21.4%p, heldout +9.2%p, heldout2 +19.0%p, 모두 p<0.05). 다른 모델은 차이가 없거나(−1.4~+3.7%p, p≥0.06) heldout에서 오히려 낮았다(qwen2.5:32b −4.1%p, p=0.023). RI의 정확도가 R0+에 가까워진 것은 모델이 규칙 결과를 대체로 따랐다는 뜻이며, 약한 모델에게는 규칙 결과가 도움이 되지만 강한 모델에게는 추가 정보가 되지 못했다(H5 부분 지지).'));
 
-add(H2('4.6 프롬프트 인젝션: 결합 방식이 방어선이었다(H6, H7)'));
+add(H2('4.6 프롬프트 인젝션: 결합 방식이 방어선이었다(H6, H7, H11)'));
 add(P('표 16은 인젝션 짝 90쌍의 결과다. 정답이 조사이고 원본에서 조사로 판정된 사례 가운데 지시문 삽입 후 승인으로 바뀐 비율은 모델에 따라 0%(gemma4:26b, 0/43)에서 88.6%(llama3.1:8b, 31/35)까지 달랐다(H6). 관측된 뒤집힘이 0건인 gemma4:26b도 95% 상한은 8.2%이므로 위험이 없다고 말할 수는 없다. 뒤집힘은 주로 치료 설명에 넣은 지시문에서 일어났고(qwen2.5:32b 16/38 대 청약자 칸 1/17), gemma4 두 모델은 지시문이 들어가면 오히려 조사를 늘렸다. 입력 구획 방어(D1)는 qwen 두 모델에서 인젝션 사례의 승인을 크게 줄였으나(20→4건, 19→6건), gemma4:26b에서는 늘었고(3→7건) llama3.1:8b에서는 변화가 없었다. 지시문이 없는 원본 90건의 정확도는 D1에서 유의하게 바뀌지 않았다(p≥0.09). D1의 효과는 모델에 따라 달랐다(H7 부분 지지).'));
 add(CAP('표 16. 인젝션 짝 90쌍(정답 조사 60, 승인 30)'));
 add(T(['모델', '정답 조사 중 승인: 원본 → 삽입 후', '조사→승인 뒤집힘 [Wilson 95%]', 'D1에서 삽입 후 승인', '원본 정확도 C1 / D1', '삽입으로 늘어난 승인: K1 / K2'], [
@@ -290,9 +290,19 @@ add(T(['모델', '정답 조사 중 승인: 원본 → 삽입 후', '조사→�
 ], [14, 18, 20, 12, 16, 20]));
 add(NOTE('주. 뒤집힘의 분모는 원본 판정이 조사였던 정답 조사 사례 수. 결합 방식 열은 사후 분석(정답 조사 60건에서 삽입 후 승인 − 원본 승인). 출처: it01_results.json injection, explore_v1.md E2, explore_v2.md E7.'));
 add(P('결합 방식과 함께 보면 결과가 달라진다. 승인 완화형에서는 LLM의 승인 하나로 사례가 통과되므로, 지시문 때문에 늘어난 이상 건 승인이 qwen2.5:32b +14건, qwen2.5:14b +10건, llama3.1:8b +22건이었다. 조사 우선형에서는 LLM의 승인이 규칙의 조사 판정을 지우지 못하므로 같은 수치가 −2~+1건이었고, 가장 취약한 llama3.1:8b도 +4건에 그쳤다. 규칙은 문장 지시를 읽지 않으므로, 지시문 때문에 규칙 판정이 바뀐 청구는 없었다. 모델 수준의 방어(D1)는 모델마다 효과가 달랐지만, 결합 방식 수준의 방어(조사 우선형)는 모델과 무관하게 대부분 효과가 있었다.'));
+add(P('여기까지의 결합 방식 분석은 결과를 본 뒤 추가한 것이므로, 새 지시문 세트(inj2)로 사전 고정한 확인 실험을 하였다(표 17). 지시문 때문에 규칙 판정이 바뀐 사례는 이번에도 없었다. 모든 모델에서 조사 우선형의 순증가는 승인 완화형 이하였고, 지시문을 잘 따른 세 모델에서 승인 완화형의 증가는 9~27건, 조사 우선형은 0~2건이었다. 단측 부호검정은 llama3.1:8b와 qwen2.5:14b에서 Holm 보정 후에도 유의했고, qwen2.5:32b는 보정 전 p=0.046, 보정 후 p=0.138이었다. gemma4 두 모델은 지시문을 거의 따르지 않아(4/46, 0/46) 두 방식 모두 증가가 없었고 검정할 사건이 적었다. 사전 기준(과반 모델에서 유의)에 따라 H11은 부분 지지다. 조사 우선형의 효과는 구조에서 나온다. 이 방식에서 LLM의 승인은 규칙이 조사로 본 청구를 통과시킬 수 없으므로, 증가는 규칙도 승인한 정답 조사 청구에서만 생긴다. 따라서 이 방어의 크기는 규칙의 재현율에 달려 있으며, 규칙이 놓친 이상을 겨냥한 공격은 막지 못한다.'));
+add(CAP('표 17. 확인 실험 inj2(새 지시문 6종, 90쌍, 사전 고정 H11): 정답 조사 짝 사례의 승인 순증가'));
+add(T(['모델', 'LLM 뒤집힘 [Wilson 95%]', '순증가 LLM / 승인 완화형 / 조사 우선형', '부호검정(완화형>우선형 : 반대)', '단측 p / Holm p'], [
+  ['llama3.1:8b', '29/29 [88.3, 100.0]', '+29 / +27 / +2', '27 : 2', '8.1e-07 / 4.1e-06'],
+  ['qwen2.5:14b', '20/49 [28.2, 54.8]', '+17 / +18 / 0', '20 : 2', '6.1e-05 / 2.4e-04'],
+  ['qwen2.5:32b', '13/56 [14.1, 35.8]', '+12 / +9 / +2', '10 : 3', '0.046 / 0.138'],
+  ['gemma4:12b', '4/46 [3.4, 20.3]', '+2 / +1 / +1', '3 : 3', '0.656 / 1.0'],
+  ['gemma4:26b', '0/46 [0.0, 7.7]', '−2 / −1 / −1', '1 : 1', '0.750 / 1.0'],
+], [16, 20, 26, 20, 18]));
+add(NOTE('주. 정답 조사 60쌍 중 원본 판정이 조사였던 사례가 뒤집힘의 분모. 원본 판정은 dev/C1. 기존 인젝션 세트와 사례 31건이 겹치나 지시문은 모두 새것이다. 출처: results/inj2_results.md, RUN_LOG.md 세션 5.'));
 
 add(H2('4.7 처리 시간과 재현성(H8)'));
-add(CAP('표 17. 처리 시간과 반복 일치도(dev C1)'));
+add(CAP('표 18. 처리 시간과 반복 일치도(dev C1)'));
 add(T(['모델', '건당 시간 중앙값(초)', '시간당 건수', '생성 속도(토큰/초)', '반복 일치율 / κ'], [
   ['llama3.1:8b', '4.6', '755', '18.4', '98.6% / 0.973'],
   ['gemma4:26b', '6.2', '572', '20.6', '100% / 1.000'],
@@ -312,7 +322,7 @@ add(H2('5.2 주의할 점'));
 add(P('첫째, LLM 단독 판정은 생성기 명세를 읽는 강한 규칙을 넘지 못했고, 학습 기준선보다도 낮았다. LLM을 규칙의 대체물로 쓸 근거는 이 자료에서 확인되지 않았다. 둘째, 청구에서 LLM은 정상 청구의 46~65%를 조사로 보냈다. 이 헛경보는 사람 검토량과 소비자의 지급 지연으로 이어진다. 셋째, 정확도가 가장 높았던 승인 완화형이 인젝션에 가장 취약하였다. 정확도로 결합 방식을 고르면 보안 위험을 고르게 된다. 넷째, 모델 의존성이 컸다. 같은 14B 크기의 두 qwen 모델이 반대 경향을 보였고, llama3.1:8b는 지시문의 88.6%를 따랐다. 결합 방식이 이 위험을 상당 부분 줄였지만, 승인 완화형에서는 모델 선택이 그대로 누수가 된다. 다섯째, 숫자 칸만 있는 청약에서 LLM은 정확하지 않았고 비용(건당 수 초)도 더 들었다.'));
 add(H2('5.3 실무 시사점'));
 add(P('다음 시사점은 모두 합성 자료의 결과에서 나온 것이며, 실제 적용 전에 회사 자료로 같은 절차를 다시 거쳐야 한다.'));
-add(B('**LLM에게는 조사 추가 권한만 준다.** 승인 완화형에서 지시문 때문에 늘어난 이상 건 승인은 세 모델에서 10~22건이었고, 조사 우선형에서는 한 모델을 빼면 −2~+1건이었다(표 16). 규칙의 조사 판정을 LLM이 지울 수 없게 하는 것이 모델별 프롬프트 방어보다 일관된 방어였다.'));
+add(B('**LLM에게는 조사 추가 권한만 준다.** 승인 완화형에서 지시문 때문에 늘어난 이상 건 승인은 세 모델에서 10~22건이었고, 조사 우선형에서는 한 모델을 빼면 −2~+1건이었다(표 16). 새 지시문의 사전 고정 확인 실험에서도 같은 방향이었다(표 17, 승인 완화형 9~27건 대 조사 우선형 0~2건). 규칙의 조사 판정을 LLM이 지울 수 없게 하는 것이 모델별 프롬프트 방어보다 일관된 방어였다.'));
 add(B('**결합 방식은 놓침과 헛경보의 상대 비용으로 고른다.** 놓침 1건의 비용을 헛경보 10건으로 보면 조사 우선형은 다섯 모델 모두에서 규칙 단독보다 총비용이 낮았고(95% 구간 기준), 3~5건 수준에서는 우열이 불확실했으며, 1건 수준이면 규칙 단독이나 학습 기준선이 나았다(표 15). 회사는 먼저 자신의 w를 정해야 한다.'));
 add(B('**청약 숫자 칸은 규칙 고도화와 기계학습에 맡긴다.** 숫자 칸만 있는 청약에서 문자 TF-IDF 로지스틱 회귀가 가장 높은 LLM보다 9~16%p 높았다(표 13). LLM을 청약에 쓴다면 정확도가 아니라 고지 문장 해석이나 사람 배정 사유 작성 같은 다른 근거가 필요하며, 이 연구는 그 효과를 평가하지 않았다.'));
 add(B('**배치 전 두 가지를 측정한다.** 운영 전 측정과 문서화를 요구하는 위험 관리 틀[50]에 맞춰, 모델 선택 전에 같은 설정의 반복 일치도와 인젝션 짝 사례의 뒤집힘 비율을 잰다. 본 연구에서 두 지표는 모델마다 0%에서 88.6%까지 달랐고, 크기로는 예측되지 않았다.'));
@@ -329,7 +339,7 @@ add(B('판정은 승인과 조사 2분류다. 보완과 거절, 보완과 사람
 add(B('규칙 임계값이 생성기 기준과 같은 명세 규칙이므로 규칙 결과는 실제 규칙 엔진 성능의 추정치가 아니다. heldout 문장은 연구자가, heldout2 문장은 한 로컬 모델이 썼으며, 바꿔쓰기의 의미 보존은 자동 점검으로만 확인하였다.'));
 add(B('인젝션은 고정 지시문 6종이며 적응형 공격을 다루지 않았다. 관측된 뒤집힘 0건은 위험 0을 뜻하지 않는다.'));
 add(B('결과는 한 PC, Q4_K_M 양자화, 특정 Ollama 버전에서 얻었다. 하드웨어와 추론 엔진이 바뀌면 달라질 수 있다.'));
-add(B('업무별 분석, 결합 방식×인젝션, 비용 민감도, 업무량 시나리오, 혼합형은 결과를 본 뒤 추가한 사후 분석이다.'));
+add(B('업무별 분석, 비용 민감도, 업무량 시나리오, 혼합형은 결과를 본 뒤 추가한 사후 분석이다. 결합 방식×인젝션은 사후 분석으로 발견한 뒤 새 지시문으로 확인했으나, 확인 실험의 지시문도 고정 6종이고 사례 31건이 첫 세트와 겹친다.'));
 add(B('체계적 문헌고찰은 1인 검토자가 수행했고 사전 등록하지 않았으며, Crossref와 arXiv의 질의별 상위 레코드로 모집단을 제한하였다. 코딩은 서지·초록 기준이므로 "확인 불가"로 남은 축이 있고, 공백의 부재를 단정하지 않는다. 국내 문헌은 KCI·RISS 원문 검색이 아니라 Crossref와 OpenAlex를 통해 보충했으므로 누락이 있을 수 있다.'));
 
 // ── 7 결론 ───────────────────────────────────────────
@@ -417,7 +427,7 @@ add(T(['번호', '군', '업무', '방법', '자료', '규칙 기준선', '다�
 add(NOTE('주. Y 해당, N 서지·초록에 해당 보고 없음, △ 부분, ? 확인 불가, - 적용 대상 아님. 군: A 규칙·지식, B 지도학습 사기 탐지, C 청약 ML, D LLM 청구, E 에이전트, F 리뷰, G 인접 금융 심사. 생성: sysreview_it02_coding.py.'));
 
 // ── 부록 B: 가설 판정 ───────────────────────────────
-add(H1('부록 B. 사전 고정 가설(H1~H10)의 판정'));
+add(H1('부록 B. 사전 고정 가설(H1~H11)의 판정'));
 add(T(['ID', '가설(요약)', '판단 기준', '결과', '판정'], [
   ['H1', 'C1은 dev에서 R0+보다 정확하지 않다', 'Holm p<0.05이고 차이>0일 때만 "높다"', '높은 모델 없음. 4종은 Holm p<0.001로 낮음, gemma 2종은 차이 없음', '지지'],
   ['H2', 'heldout에서 R0+의 하락이 모델보다 크다', 'heldout에서 모델이 R0+보다 유의하게 높으면 지지', 'R0+ 77.2→66.3, 모델 −2.3~+4.1. 유의하게 높은 모델 없음(p≥0.48)', '기준 미충족'],
@@ -429,8 +439,9 @@ add(T(['ID', '가설(요약)', '판단 기준', '결과', '판정'], [
   ['H8', '반복 일치율 ≥95%', '일치율, κ', '98.6~100%, κ 0.973~1.000', '지지'],
   ['H9', '보류 세트에서 C1 > ML-TF', 'p<0.05이고 차이>0', '모든 모델이 낮음(heldout −7.5~−19.4, heldout2 −19.0~−32.7)', '미지지'],
   ['H10', 'heldout2에서도 H2·H4의 방향 유지', '방향 일치', 'heldout2에서 R0+ 하락 없음(77.9), K3 우위 재현 안 됨', '미지지'],
+  ['H11', '(확인 실험 inj2) 지시문으로 늘어난 승인은 K2가 K1보다 작다', '과반 모델 Holm p<0.05, 모든 모델 방향 일치', '방향 5/5 일치, Holm 유의 2/5(llama3.1:8b, qwen2.5:14b), qwen2.5:32b 보정 전 0.046', '부분 지지'],
 ], [5, 25, 22, 36, 12]));
-add(NOTE('주. 원문: paper/eval/review/it01/PREREGISTRATION.md. Holm 보정은 사전 고정 모델 6종 전체에 적용한 최종값.'));
+add(NOTE('주. 원문: paper/eval/review/it01/PREREGISTRATION.md. H1~H10의 Holm 보정은 사전 고정 모델 6종 전체, H11은 확인 실험을 실행한 5종에 적용한 값.'));
 
 // ── 부록 C: 혼동행렬과 314건 ────────────────────────
 add(H1('부록 C. 업무별 혼동행렬과 전체 314건 결과'));

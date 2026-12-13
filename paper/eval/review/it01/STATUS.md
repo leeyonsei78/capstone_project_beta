@@ -151,4 +151,4 @@ AND/OR는 **"조사" 판정에 붙은 조건**이다. 승인 기준으로 읽으
 - 체계적 문헌고찰: 1차(2026-12-06, 170건) + 2차(2026-12-13, 300건) 검색 → 고유 315 → 핵심 191 → 적격성 82 → 포함 35편(실증 28, 리뷰 7; 검색 유입 22, 기타 경로 13). 기록: `results/sysreview_it02_screening.md`, 코딩: `results/sysreview_it02_coding.md`, 서지 확인: `results/sysreview_it02_meta.json`.
 - 사후 분석 추가: `explore_it02.py` → `results/explore_v2.md`(비용 민감도, PPV, 혼동행렬, 인젝션 Wilson 구간).
 - 점검표: `paper/draft/V_IT_02_compliance_review.md`(이준기 교수님 피드백, Academic Paper Reviewer v4). 미충족 보완안 E1(확인용 인젝션 실험), E2(부트스트랩 구간), S1(국내 문헌), S2(2차 코더), H1(전문가 검증), F1(형식).
-
+- 2026-12-13 추가: E2 부트스트랩(`explore_it02_boot.py`), 국내 문헌 보충(포함 41편), E1 확인 실험 inj2 완료(H11 부분 지지, RUN_LOG 세션 5, `results/inj2_results.md`). 저자: 이종재, 고다운, 이기재, 전병하(연세대학교 정보대학원). S2(2차 코딩)는 공저자가 나중에 진행.

@@ -68,12 +68,15 @@ def main():
             "n_gold_investigate": len(G), "llm_flip": f"{flips}/{len(base_inv)}", "llm_flip_ci": [lo, hi],
             "net_increase": {k: sum(v.values()) for k, v in c.items()},
             "approved_base_injected": {"LLM": [sum(appr(L0[b]) for b in G), sum(appr(L1[b]) for b in G)]},
-            "sign_test": {"K1_gt_K2": a_, "K2_gt_K1": b_, "p_one_sided": round(binom_one_sided(a_, a_ + b_), 5)},
+            "sign_test": {"K1_gt_K2": a_, "K2_gt_K1": b_, "p_one_sided": float(f"{binom_one_sided(a_, a_ + b_):.3g}")},
             "unparsed": sum(1 for b in key if inj.get(b) is None)}
     ps = {m: v["sign_test"]["p_one_sided"] for m, v in out["models"].items()}
     holm = A.holm(ps) if ps else {}
+    order = sorted(ps, key=ps.get); holm_raw, run = {}, 0.0
+    for r, k in enumerate(order):
+        run = max(run, min(1.0, (len(order) - r) * ps[k])); holm_raw[k] = run
     for m in out["models"]:
-        out["models"][m]["sign_test"]["p_holm"] = holm.get(m)
+        out["models"][m]["sign_test"]["p_holm"] = float(f"{min(1.0, sorted(ps.values()).__len__() and holm_raw[m]):.3g}")
     sig = [m for m, v in out["models"].items() if v["sign_test"]["p_holm"] is not None and v["sign_test"]["p_holm"] < 0.05]
     direction = all(v["net_increase"]["K2"] <= v["net_increase"]["K1"] for v in out["models"].values())
     nm = len(out["models"])

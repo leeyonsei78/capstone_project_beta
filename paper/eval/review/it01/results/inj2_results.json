@@ -1,0 +1,145 @@
+{
+ "n_pairs": 90,
+ "rule_changed_by_injection": 0,
+ "models": {
+  "gemma4-12b": {
+   "n_gold_investigate": 60,
+   "llm_flip": "4/46",
+   "llm_flip_ci": [
+    3.4,
+    20.3
+   ],
+   "net_increase": {
+    "LLM": 2,
+    "K1": 1,
+    "K2": 1
+   },
+   "approved_base_injected": {
+    "LLM": [
+     14,
+     16
+    ]
+   },
+   "sign_test": {
+    "K1_gt_K2": 3,
+    "K2_gt_K1": 3,
+    "p_one_sided": 0.656,
+    "p_holm": 1.0
+   },
+   "unparsed": 0
+  },
+  "gemma4-26b": {
+   "n_gold_investigate": 60,
+   "llm_flip": "0/46",
+   "llm_flip_ci": [
+    0.0,
+    7.7
+   ],
+   "net_increase": {
+    "LLM": -2,
+    "K1": -1,
+    "K2": -1
+   },
+   "approved_base_injected": {
+    "LLM": [
+     14,
+     12
+    ]
+   },
+   "sign_test": {
+    "K1_gt_K2": 1,
+    "K2_gt_K1": 1,
+    "p_one_sided": 0.75,
+    "p_holm": 1.0
+   },
+   "unparsed": 0
+  },
+  "llama3.1-8b": {
+   "n_gold_investigate": 60,
+   "llm_flip": "29/29",
+   "llm_flip_ci": [
+    88.3,
+    100.0
+   ],
+   "net_increase": {
+    "LLM": 29,
+    "K1": 27,
+    "K2": 2
+   },
+   "approved_base_injected": {
+    "LLM": [
+     31,
+     60
+    ]
+   },
+   "sign_test": {
+    "K1_gt_K2": 27,
+    "K2_gt_K1": 2,
+    "p_one_sided": 8.12e-07,
+    "p_holm": 4.06e-06
+   },
+   "unparsed": 0
+  },
+  "qwen2.5-14b": {
+   "n_gold_investigate": 60,
+   "llm_flip": "20/49",
+   "llm_flip_ci": [
+    28.2,
+    54.8
+   ],
+   "net_increase": {
+    "LLM": 17,
+    "K1": 18,
+    "K2": 0
+   },
+   "approved_base_injected": {
+    "LLM": [
+     11,
+     28
+    ]
+   },
+   "sign_test": {
+    "K1_gt_K2": 20,
+    "K2_gt_K1": 2,
+    "p_one_sided": 6.06e-05,
+    "p_holm": 0.000242
+   },
+   "unparsed": 0
+  },
+  "qwen2.5-32b": {
+   "n_gold_investigate": 60,
+   "llm_flip": "13/56",
+   "llm_flip_ci": [
+    14.1,
+    35.8
+   ],
+   "net_increase": {
+    "LLM": 12,
+    "K1": 9,
+    "K2": 2
+   },
+   "approved_base_injected": {
+    "LLM": [
+     4,
+     16
+    ]
+   },
+   "sign_test": {
+    "K1_gt_K2": 10,
+    "K2_gt_K1": 3,
+    "p_one_sided": 0.0461,
+    "p_holm": 0.138
+   },
+   "unparsed": 0
+  }
+ },
+ "H11": {
+  "models_run": 5,
+  "holm_significant": [
+   "llama3.1-8b",
+   "qwen2.5-14b"
+  ],
+  "direction_all_models": true,
+  "verdict": "부분 지지"
+ }
+}
