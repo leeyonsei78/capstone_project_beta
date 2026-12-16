@@ -11,3 +11,5 @@ rater_results/*
 !rater_results/rerun_gpt-6-astra_3x/
 !rater_results/rater_R02_202611270628.json
 !rater_results/rater_R03_202611270656.json
+# V9.1 supplementary arm: predictions + raw responses only (no answer key, no human labels).
+!rater_results/v9_1_supp_models/
