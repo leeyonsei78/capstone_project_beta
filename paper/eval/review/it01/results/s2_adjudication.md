@@ -37,9 +37,10 @@
 - **multi**: 같은 시스템의 구성 변형(ablation)은 △; 이름 없는 "기존보다 개선"은 △.
 - **human**: 현행 절차 배경("Experts study…")은 사람 구조 아님 → ?; 업무 흐름 없는 벤치마크는 -.
 
-## 다음 작업
+## 반영 결과 (2026-12-17)
 
-1. 위 14건을 `sysreview_it02_coding.py`에 반영 → `results/sysreview_it02_coding.{json,md}` 재생성(빈도 변화: multi △+4·N−2·?−2, err ?+3·△−2·Y−1, human ?−1·-+2·△−1).
-2. 원고 2장 표(표 3·부록 A1)와 빈도 서술 숫자 재확인.
-3. `score_second_coding.py` 재실행(합의 후 일치도) → `results/s2_agreement.*`.
-4. `s2_adjudication.md`를 저자 확인 후 확정본으로.
+- `sysreview_it02_coding.py` 14건 반영 → `results/sysreview_it02_coding.{json,md}` 재생성.
+  빈도: multi Y19·△5·?6·N4 / err Y6·△8·?16·N4 / human Y8·?21·-5.
+- `score_second_coding.py` 재실행 → 9편×6축 54/54 일치, κ 1.0 (합의 전: 40/54, κ 0.671 — `results/s2_agreement_pre_adjudication.{md,json}`에 보존).
+- `main_draft_V_IT_03_ko.docx` 표 3(축별 빈도)과 부록 A1(행별 코드) 갱신, `build_it03.js`의 빈도 숫자도 동일하게 수정.
+- 남은 것: 저자 확인 후 이 파일을 확정본으로.
