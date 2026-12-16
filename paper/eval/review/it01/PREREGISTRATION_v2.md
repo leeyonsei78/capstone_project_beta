@@ -138,7 +138,7 @@ v1 원자료만 사용해 이번 작업에서 계산했고, 원고에서는 "탐
 
 ## 9. 고정 기록 (실행 전 기입)
 
-- v2 사전 고정 커밋 해시: ______________________ (PC 실행 전 이 칸을 채워 두 번째 커밋)
+- v2 사전 고정 커밋 해시: `e08ed0c` (사전 고정 입력·생성기·실행기·분석기·테스트·탐색 분석 초판, 이 두 번째 커밋은 위 해시를 이 칸에 적기만 함 — PC의 첫 v2 모델 실행은 이 커밋 이후)
 - `inputs_frozen_manifest.json` SHA-256: `069d1bc90ccfca5d89aeae69fb33acc84d85ed60f6d8e933070330ff071d6084`
 - 실행 PC: v1과 같음 — Windows, NVIDIA GeForce RTX 3050(VRAM 6GB), RAM 32GB, Ollama 0.40.21, Python 3.13.3
 - 실행 시각·명령·콘솔 출력·입력 스냅샷 해시는 `q1v2/runs/<모델>/manifest.json`과 `q1v2/README.md` 실행 순서에 남긴다.
