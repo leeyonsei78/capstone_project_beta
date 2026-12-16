@@ -49,7 +49,7 @@ add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 }, ch
 if (!ANON) {
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40 }, children: runs('이종재*', { size: 22, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('Jongjae Lee*', { size: 18, italics: true }) }));
-add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('연세대학교 정보대학원 (Graduate School of Information, Yonsei University)', { size: 19 }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('독립 연구자 (Independent Researcher, Seoul, Republic of Korea)', { size: 19 }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('* 교신저자: 이종재 (privat@naver.com, ORCID 0009-0001-2693-1482)', { size: 17, color: '444444' }) }));
 } else {
   add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('(익명 심사본: 저자 정보 생략)', { size: 18, color: '444444' }) }));

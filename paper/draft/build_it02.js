@@ -48,7 +48,7 @@ add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, ch
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 }, children: runs('What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims', { size: 21, italics: true }) }));
 if (!ANON) {
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('이종재', { size: 22, bold: true }) }));
-add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('연세대학교 정보대학원', { size: 20 }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('독립 연구자(Independent Researcher)', { size: 20 }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('교신저자  이종재 · privat@naver.com · ORCID 0009-0001-2693-1482', { size: 18, color: '444444' }) }));
 } else {
   add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('(익명 심사본: 저자 정보 생략)', { size: 18, color: '444444' }) }));
