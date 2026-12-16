@@ -2,7 +2,7 @@
 ## 치아보험 심사에서 LLM은 언제 규칙을 보완하는가: 합성 사례 짝비교와 에이전트 실행 감사
 
 Jongjae Lee; Daun Koh; Gijae Lee; Byungha Jeon
-Graduate School of Information, Yonsei University, Seoul, Republic of Korea
+Independent Researcher, Seoul, Republic of Korea
 
 ### Abstract
 

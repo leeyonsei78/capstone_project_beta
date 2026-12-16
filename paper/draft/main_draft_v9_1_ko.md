@@ -2,7 +2,7 @@
 ## When Does an LLM Add Value Beyond Rules in Dental Insurance Review? A Paired Synthetic Benchmark and Agent Execution Audit
 
 이종재 · 고다운 · 이기재 · 전병하
-연세대학교 정보대학원
+독립 연구자 (Independent Researcher)
 
 ### 국문 초록
 
