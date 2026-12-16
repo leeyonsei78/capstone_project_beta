@@ -1,0 +1,542 @@
+{
+ "note": "탐색(사후). 모델 호출 없음. v1 자료만 사용. 사전 고정 가설 판정에 쓰지 않는다.",
+ "features": [
+  "age",
+  "monthly_premium",
+  "coverage_limit",
+  "ratio",
+  "coverage_count",
+  "maturity_days",
+  "refund_rate",
+  "risk_score",
+  "n_hist",
+  "n_rejected",
+  "min_days_rejected",
+  "min_premium_diff_rejected"
+ ],
+ "core_features": [
+  "age",
+  "monthly_premium",
+  "coverage_limit",
+  "ratio",
+  "coverage_count",
+  "maturity_days",
+  "refund_rate",
+  "risk_score"
+ ],
+ "models": {
+  "ML-num13-LR": {
+   "dev_cv_acc": {
+    "mean": 100.0,
+    "min": 100.0,
+    "max": 100.0
+   },
+   "test": {
+    "heldout": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 43,
+     "fp": 0,
+     "fn": 0,
+     "tn": 47,
+     "acc": 100.0,
+     "acc_ci": [
+      95.9,
+      100.0
+     ],
+     "sens": 100.0,
+     "spec": 100.0
+    },
+    "heldout2": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 43,
+     "fp": 1,
+     "fn": 0,
+     "tn": 46,
+     "acc": 98.9,
+     "acc_ci": [
+      94.0,
+      99.8
+     ],
+     "sens": 100.0,
+     "spec": 97.9
+    }
+   }
+  },
+  "ML-num13-GB": {
+   "dev_cv_acc": {
+    "mean": 100.0,
+    "min": 100.0,
+    "max": 100.0
+   },
+   "test": {
+    "heldout": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 43,
+     "fp": 0,
+     "fn": 0,
+     "tn": 47,
+     "acc": 100.0,
+     "acc_ci": [
+      95.9,
+      100.0
+     ],
+     "sens": 100.0,
+     "spec": 100.0
+    },
+    "heldout2": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 43,
+     "fp": 0,
+     "fn": 0,
+     "tn": 47,
+     "acc": 100.0,
+     "acc_ci": [
+      95.9,
+      100.0
+     ],
+     "sens": 100.0,
+     "spec": 100.0
+    }
+   }
+  },
+  "ML-core8-LR": {
+   "dev_cv_acc": {
+    "mean": 85.7,
+    "min": 82.2,
+    "max": 87.8
+   },
+   "test": {
+    "heldout": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 33,
+     "fp": 4,
+     "fn": 10,
+     "tn": 43,
+     "acc": 84.4,
+     "acc_ci": [
+      75.6,
+      90.5
+     ],
+     "sens": 76.7,
+     "spec": 91.5
+    },
+    "heldout2": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 32,
+     "fp": 4,
+     "fn": 11,
+     "tn": 43,
+     "acc": 83.3,
+     "acc_ci": [
+      74.3,
+      89.6
+     ],
+     "sens": 74.4,
+     "spec": 91.5
+    }
+   }
+  },
+  "ML-core8-GB": {
+   "dev_cv_acc": {
+    "mean": 82.9,
+    "min": 78.9,
+    "max": 86.7
+   },
+   "test": {
+    "heldout": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 32,
+     "fp": 10,
+     "fn": 11,
+     "tn": 37,
+     "acc": 76.7,
+     "acc_ci": [
+      66.9,
+      84.2
+     ],
+     "sens": 74.4,
+     "spec": 78.7
+    },
+    "heldout2": {
+     "n": 90,
+     "pos": 43,
+     "neg": 47,
+     "tp": 34,
+     "fp": 4,
+     "fn": 9,
+     "tn": 43,
+     "acc": 85.6,
+     "acc_ci": [
+      76.8,
+      91.4
+     ],
+     "sens": 79.1,
+     "spec": 91.5
+    }
+   }
+  }
+ },
+ "learned_from": {},
+ "cross_train": {
+  "ML-num13-LR": {
+   "heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "tn": 47,
+    "acc": 100.0,
+    "acc_ci": [
+     95.9,
+     100.0
+    ],
+    "sens": 100.0,
+    "spec": 100.0
+   },
+   "heldout2->heldout": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "tn": 47,
+    "acc": 100.0,
+    "acc_ci": [
+     95.9,
+     100.0
+    ],
+    "sens": 100.0,
+    "spec": 100.0
+   },
+   "dev+heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 1,
+    "fn": 0,
+    "tn": 46,
+    "acc": 98.9,
+    "acc_ci": [
+     94.0,
+     99.8
+    ],
+    "sens": 100.0,
+    "spec": 97.9
+   }
+  },
+  "ML-num13-GB": {
+   "heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "tn": 47,
+    "acc": 100.0,
+    "acc_ci": [
+     95.9,
+     100.0
+    ],
+    "sens": 100.0,
+    "spec": 100.0
+   },
+   "heldout2->heldout": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "tn": 47,
+    "acc": 100.0,
+    "acc_ci": [
+     95.9,
+     100.0
+    ],
+    "sens": 100.0,
+    "spec": 100.0
+   },
+   "dev+heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "tn": 47,
+    "acc": 100.0,
+    "acc_ci": [
+     95.9,
+     100.0
+    ],
+    "sens": 100.0,
+    "spec": 100.0
+   }
+  },
+  "ML-core8-LR": {
+   "heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 33,
+    "fp": 2,
+    "fn": 10,
+    "tn": 45,
+    "acc": 86.7,
+    "acc_ci": [
+     78.1,
+     92.2
+    ],
+    "sens": 76.7,
+    "spec": 95.7
+   },
+   "heldout2->heldout": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 32,
+    "fp": 1,
+    "fn": 11,
+    "tn": 46,
+    "acc": 86.7,
+    "acc_ci": [
+     78.1,
+     92.2
+    ],
+    "sens": 74.4,
+    "spec": 97.9
+   },
+   "dev+heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 32,
+    "fp": 1,
+    "fn": 11,
+    "tn": 46,
+    "acc": 86.7,
+    "acc_ci": [
+     78.1,
+     92.2
+    ],
+    "sens": 74.4,
+    "spec": 97.9
+   }
+  },
+  "ML-core8-GB": {
+   "heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 34,
+    "fp": 4,
+    "fn": 9,
+    "tn": 43,
+    "acc": 85.6,
+    "acc_ci": [
+     76.8,
+     91.4
+    ],
+    "sens": 79.1,
+    "spec": 91.5
+   },
+   "heldout2->heldout": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 33,
+    "fp": 4,
+    "fn": 10,
+    "tn": 43,
+    "acc": 84.4,
+    "acc_ci": [
+     75.6,
+     90.5
+    ],
+    "sens": 76.7,
+    "spec": 91.5
+   },
+   "dev+heldout->heldout2": {
+    "n": 90,
+    "pos": 43,
+    "neg": 47,
+    "tp": 33,
+    "fp": 2,
+    "fn": 10,
+    "tn": 45,
+    "acc": 86.7,
+    "acc_ci": [
+     78.1,
+     92.2
+    ],
+    "sens": 76.7,
+    "spec": 95.7
+   }
+  }
+ },
+ "comparison_v1": {
+  "rules": {
+   "heldout": {
+    "acc": 47.8,
+    "rec": 65.1,
+    "spec": 31.9,
+    "fn": 15,
+    "fp": 32,
+    "flagged": 60
+   },
+   "heldout2": {
+    "acc": 47.8,
+    "rec": 65.1,
+    "spec": 31.9,
+    "fn": 15,
+    "fp": 32,
+    "flagged": 60
+   }
+  },
+  "rules_plus": {
+   "heldout": {
+    "acc": 47.8,
+    "rec": 65.1,
+    "spec": 31.9,
+    "fn": 15,
+    "fp": 32,
+    "flagged": 60
+   },
+   "heldout2": {
+    "acc": 47.8,
+    "rec": 65.1,
+    "spec": 31.9,
+    "fn": 15,
+    "fp": 32,
+    "flagged": 60
+   }
+  },
+  "ML-T": {
+   "heldout": {
+    "acc": 82.2,
+    "rec": 67.4,
+    "spec": 95.7,
+    "fn": 14,
+    "fp": 2,
+    "flagged": 31
+   },
+   "heldout2": {
+    "acc": 87.8,
+    "rec": 79.1,
+    "spec": 95.7,
+    "fn": 9,
+    "fp": 2,
+    "flagged": 36
+   }
+  },
+  "ML-TF": {
+   "heldout": {
+    "acc": 75.6,
+    "rec": 48.8,
+    "spec": 100.0,
+    "fn": 22,
+    "fp": 0,
+    "flagged": 21
+   },
+   "heldout2": {
+    "acc": 81.1,
+    "rec": 60.5,
+    "spec": 100.0,
+    "fn": 17,
+    "fp": 0,
+    "flagged": 26
+   }
+  },
+  "gemma4-12b": {
+   "heldout": {
+    "acc": 70.0,
+    "rec": 46.5,
+    "spec": 91.5,
+    "fn": 23,
+    "fp": 4,
+    "flagged": 24
+   },
+   "heldout2": {
+    "acc": 72.2,
+    "rec": 46.5,
+    "spec": 95.7,
+    "fn": 23,
+    "fp": 2,
+    "flagged": 22
+   }
+  },
+  "gemma4-26b": {
+   "heldout": {
+    "acc": 73.3,
+    "rec": 46.5,
+    "spec": 97.9,
+    "fn": 23,
+    "fp": 1,
+    "flagged": 21
+   },
+   "heldout2": {
+    "acc": 70.0,
+    "rec": 39.5,
+    "spec": 97.9,
+    "fn": 26,
+    "fp": 1,
+    "flagged": 18
+   }
+  },
+  "qwen2.5-32b": {
+   "heldout": {
+    "acc": 60.0,
+    "rec": 88.4,
+    "spec": 34.0,
+    "fn": 5,
+    "fp": 31,
+    "flagged": 69
+   },
+   "heldout2": {
+    "acc": 60.0,
+    "rec": 86.0,
+    "spec": 36.2,
+    "fn": 6,
+    "fp": 30,
+    "flagged": 67
+   }
+  },
+  "qwen2.5-14b": {
+   "heldout": {
+    "acc": 57.8,
+    "rec": 86.0,
+    "spec": 31.9,
+    "fn": 6,
+    "fp": 32,
+    "flagged": 69
+   },
+   "heldout2": {
+    "acc": 58.9,
+    "rec": 86.0,
+    "spec": 34.0,
+    "fn": 6,
+    "fp": 31,
+    "flagged": 68
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "files_sha256": {
+  "inj3/inj3_manifest.json": "2b22d14440f36c0e184be17ac95dada8e972e095545927c62f50f3b8f0e8aa95",
+  "inj3/inj3_pairs_apps.csv": "6e2ee7ad6f534bc100c91b1a9495262f39a292e212f6aac2c835d7f6a321964f",
+  "inj3/inj3_pairs_claims.csv": "7b1f4513878250108cab3a07c7817369654189ef4184d380c8f4229fa1848ab2",
+  "inj3/inj3_pairs_key.json": "8dde6808d99c91a372357deb96fccfd8372925a5ccaca16e7031f046b445d286",
+  "seeds/seedA/seedA_apps_blind.csv": "f44729cddb6fa849d2ceb75fb1db695f3ba75e333568e94691b7102c976c98f1",
+  "seeds/seedA/seedA_cases.json": "f4e5362c699c9c8c83b2cee56b6e301fe70fafe99471147c4f4e3ace4f7aedef",
+  "seeds/seedA/seedA_claims_blind.csv": "3c8f05e48d7f61265d721b8070c836d580de57f9fd78e73bd1c707f644de65f1",
+  "seeds/seedA/seedA_claims_complex_blind.csv": "4b164a380485749559eaf1319ab1a47205f3fb9f89596b3c491b35eb5d19812a",
+  "seeds/seedA/seedA_key.json": "d7774be8ece6ec421ada3d4ee59dc4abb8d010d60fc4e232cd63c98b8edeea32",
+  "seeds/seedA/seedA_rule_flags.json": "8c8b6a38f82bc7a80ead0db470230c50d3985e9a38803de994eec337d4e6c75e",
+  "seeds/seedB/seedB_apps_blind.csv": "60eef28757b9512113fa79a3cf19178b6e6651e13f01a8f77edffaced36e0385",
+  "seeds/seedB/seedB_cases.json": "46495f6c01189d60cfa69214c912f69bf0f27ec8fcf28d67fd8d51505dec6dc2",
+  "seeds/seedB/seedB_claims_blind.csv": "0673219c74514942802f2441611daa396769123a6d09ba6b2a461af3cf1539be",
+  "seeds/seedB/seedB_claims_complex_blind.csv": "8dd278d3477734fc3360eb8d6f84dc2709f2810ed651da25a89288bde0b0bd32",
+  "seeds/seedB/seedB_key.json": "6a4a8055cd93f8c5e6d460af791a44477e99652d74d81141cfe1eb7fd6c03387",
+  "seeds/seedB/seedB_rule_flags.json": "52fee2f82cf2422448e6a6862cf37b2682a2dfba6d76eac1b2f8c3931863bc7c",
+  "seeds/seeds_manifest.json": "dbbbaca878223adb95d437bf78d4e2bb697e2dc7d84caa64153384f8c4f85982",
+  "textv2/textv2_eval_cases.json": "49803d62ef82f905bb9afc79ee7223257e427608131c3709e31d70810781691b",
+  "textv2/textv2_eval_claims_blind.csv": "ac95176ee00abd7597373eea2212b5876dd967185cc38cc8ca3f546a96f51b44",
+  "textv2/textv2_eval_key.json": "dab2ae847c832dc427eef8f6c7a5a88e797b6bc313453d63994a3efcd1a13ea2",
+  "textv2/textv2_manifest.json": "7762ae2dfd6ef9c1b778569a0098783288011e7b4fd29a7a0abe356aa1df6e37",
+  "textv2/textv2_train_cases.json": "29bc5e827c1a93c27e49941d3e8a6378b38152c65e54942ac23d26f0e2243d33",
+  "textv2/textv2_train_claims_blind.csv": "88c69a53091e6f9f03ef16075d9d1bda521b522fe3ae16327f631b27efa59d80",
+  "textv2/textv2_train_key.json": "e524a25ba776c704ab63110a3405b160c2cd28573d9f39a474d3920ec9bd62c2"
+ },
+ "canonical_sha256": "b0a19602a1a245a48cf08fa4beb0f10c4153977b0658a7dc1f860942f85e01fc",
+ "note": "사전 고정 입력(textv2·inj3·seeds)만 포함. textv2p는 PC에서 생성 후 textv2p_manifest.json에 기록."
+}

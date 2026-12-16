@@ -1,0 +1,3480 @@
+{
+ "note": "탐색(사후). v1 원자료만 사용, 모델 호출 없음. heldout+heldout2 합산 비율. 사전 고정 가설 판정에 쓰지 않는다.",
+ "definitions": {
+  "N": 1000,
+  "prevalence_grid": [
+   0.01,
+   0.03,
+   0.05,
+   0.1
+  ],
+  "small_share_grid": [
+   0.6,
+   0.8,
+   0.9
+  ],
+  "leak_to_review_cost_ratio_w": [
+   1,
+   3,
+   5,
+   10,
+   20,
+   50
+  ],
+  "cost": "C = 검토 건수 R + w × 놓친 이상 건 M (검토 1건 비용=1, 놓친 이상 1건 비용=w)",
+  "claims": "소액/그 외(고액+복잡 합산)에 같은 이상 비율을 가정. 소액 비중 s로 가중.",
+  "apps": "청약 90건의 감지율·오탐률(heldout+heldout2 합산)에 이상 비율만 적용.",
+  "pareto": "(검토 건수 R, 놓친 이상 건 M) 둘 다 최소화하는 비지배 정책."
+ },
+ "rates_used": {
+  "R0+": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.1833
+    },
+    "other": {
+     "sens": 0.8605,
+     "fpr": 0.2734
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "ML-T": {
+   "claims": {
+    "small": {
+     "sens": 0.5833,
+     "fpr": 0.5
+    },
+    "other": {
+     "sens": 0.7965,
+     "fpr": 0.7734
+    }
+   },
+   "apps": {
+    "sens": 0.7326,
+    "fpr": 0.0426
+   }
+  },
+  "ML-TF": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.1833
+    },
+    "other": {
+     "sens": 0.8605,
+     "fpr": 0.2109
+    }
+   },
+   "apps": {
+    "sens": 0.5465,
+    "fpr": 0.0
+   }
+  },
+  "gemma4-12b|K1": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.05
+    },
+    "other": {
+     "sens": 0.8488,
+     "fpr": 0.2578
+    }
+   },
+   "apps": {
+    "sens": 0.3488,
+    "fpr": 0.0638
+   }
+  },
+  "gemma4-12b|K2": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.35
+    },
+    "other": {
+     "sens": 0.9477,
+     "fpr": 0.8203
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-12b|K3": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.05
+    },
+    "other": {
+     "sens": 0.8488,
+     "fpr": 0.2656
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-12b|MIX": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.05
+    },
+    "other": {
+     "sens": 0.9477,
+     "fpr": 0.8203
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-26b|K1": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.15
+    },
+    "other": {
+     "sens": 0.843,
+     "fpr": 0.2344
+    }
+   },
+   "apps": {
+    "sens": 0.314,
+    "fpr": 0.0213
+   }
+  },
+  "gemma4-26b|K2": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.5333
+    },
+    "other": {
+     "sens": 0.9535,
+     "fpr": 0.7422
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-26b|K3": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.15
+    },
+    "other": {
+     "sens": 0.843,
+     "fpr": 0.25
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-26b|MIX": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.15
+    },
+    "other": {
+     "sens": 0.9535,
+     "fpr": 0.7422
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-32b|K1": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.8488,
+     "fpr": 0.2578
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6489
+   }
+  },
+  "qwen2.5-32b|K2": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.4
+    },
+    "other": {
+     "sens": 0.9826,
+     "fpr": 0.7578
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-32b|K3": {
+   "claims": {
+    "small": {
+     "sens": 0.9792,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.8488,
+     "fpr": 0.2578
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-32b|MIX": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.9826,
+     "fpr": 0.7578
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-14b|K1": {
+   "claims": {
+    "small": {
+     "sens": 0.9375,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.8198,
+     "fpr": 0.2422
+    }
+   },
+   "apps": {
+    "sens": 0.6395,
+    "fpr": 0.6702
+   }
+  },
+  "qwen2.5-14b|K2": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.3333
+    },
+    "other": {
+     "sens": 0.9419,
+     "fpr": 0.625
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-14b|K3": {
+   "claims": {
+    "small": {
+     "sens": 0.9583,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.843,
+     "fpr": 0.2422
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-14b|MIX": {
+   "claims": {
+    "small": {
+     "sens": 0.9375,
+     "fpr": 0.0333
+    },
+    "other": {
+     "sens": 0.9419,
+     "fpr": 0.625
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "llama3.1-8b|K1": {
+   "claims": {
+    "small": {
+     "sens": 0.3333,
+     "fpr": 0.1
+    },
+    "other": {
+     "sens": 0.7267,
+     "fpr": 0.2656
+    }
+   },
+   "apps": {
+    "sens": 0.2326,
+    "fpr": 0.0532
+   }
+  },
+  "llama3.1-8b|K2": {
+   "claims": {
+    "small": {
+     "sens": 1.0,
+     "fpr": 0.3667
+    },
+    "other": {
+     "sens": 0.9651,
+     "fpr": 0.8281
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "llama3.1-8b|K3": {
+   "claims": {
+    "small": {
+     "sens": 0.8333,
+     "fpr": 0.1
+    },
+    "other": {
+     "sens": 0.7849,
+     "fpr": 0.2656
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "llama3.1-8b|MIX": {
+   "claims": {
+    "small": {
+     "sens": 0.3333,
+     "fpr": 0.1
+    },
+    "other": {
+     "sens": 0.9651,
+     "fpr": 0.8281
+    }
+   },
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-12b|C1": {
+   "apps": {
+    "sens": 0.4651,
+    "fpr": 0.0638
+   }
+  },
+  "gemma4-12b|APPS_OR": {
+   "apps": {
+    "sens": 0.7674,
+    "fpr": 0.6809
+   }
+  },
+  "gemma4-26b|C1": {
+   "apps": {
+    "sens": 0.4302,
+    "fpr": 0.0213
+   }
+  },
+  "gemma4-26b|APPS_OR": {
+   "apps": {
+    "sens": 0.7674,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-32b|C1": {
+   "apps": {
+    "sens": 0.8721,
+    "fpr": 0.6489
+   }
+  },
+  "qwen2.5-32b|APPS_OR": {
+   "apps": {
+    "sens": 0.8721,
+    "fpr": 0.6809
+   }
+  },
+  "qwen2.5-14b|C1": {
+   "apps": {
+    "sens": 0.8605,
+    "fpr": 0.6702
+   }
+  },
+  "qwen2.5-14b|APPS_OR": {
+   "apps": {
+    "sens": 0.8721,
+    "fpr": 0.6809
+   }
+  },
+  "llama3.1-8b|C1": {
+   "apps": {
+    "sens": 0.2326,
+    "fpr": 0.0532
+   }
+  },
+  "llama3.1-8b|APPS_OR": {
+   "apps": {
+    "sens": 0.6512,
+    "fpr": 0.6809
+   }
+  }
+ },
+ "claims": {
+  "by_scenario": {
+   "s60_p1": {
+    "policies": {
+     "R0+": {
+      "review": 226.6,
+      "miss": 0.56,
+      "miss_small": 0.0,
+      "miss_other": 0.56
+     },
+     "ML-T": {
+      "review": 610.0,
+      "miss": 3.31,
+      "miss_small": 2.5,
+      "miss_other": 0.81
+     },
+     "ML-TF": {
+      "review": 201.9,
+      "miss": 0.56,
+      "miss_small": 0.0,
+      "miss_other": 0.56
+     },
+     "gemma4-12b|K1": {
+      "review": 141.2,
+      "miss": 0.6,
+      "miss_small": 0.0,
+      "miss_other": 0.6
+     },
+     "gemma4-12b|K2": {
+      "review": 542.5,
+      "miss": 0.21,
+      "miss_small": 0.0,
+      "miss_other": 0.21
+     },
+     "gemma4-12b|K3": {
+      "review": 144.3,
+      "miss": 0.6,
+      "miss_small": 0.0,
+      "miss_other": 0.6
+     },
+     "gemma4-12b|MIX": {
+      "review": 364.3,
+      "miss": 0.21,
+      "miss_small": 0.0,
+      "miss_other": 0.21
+     },
+     "gemma4-26b|K1": {
+      "review": 191.0,
+      "miss": 0.88,
+      "miss_small": 0.25,
+      "miss_other": 0.63
+     },
+     "gemma4-26b|K2": {
+      "review": 620.5,
+      "miss": 0.19,
+      "miss_small": 0.0,
+      "miss_other": 0.19
+     },
+     "gemma4-26b|K3": {
+      "review": 197.2,
+      "miss": 0.88,
+      "miss_small": 0.25,
+      "miss_other": 0.63
+     },
+     "gemma4-26b|MIX": {
+      "review": 392.6,
+      "miss": 0.44,
+      "miss_small": 0.25,
+      "miss_other": 0.19
+     },
+     "qwen2.5-32b|K1": {
+      "review": 131.0,
+      "miss": 0.85,
+      "miss_small": 0.25,
+      "miss_other": 0.6
+     },
+     "qwen2.5-32b|K2": {
+      "review": 547.6,
+      "miss": 0.07,
+      "miss_small": 0.0,
+      "miss_other": 0.07
+     },
+     "qwen2.5-32b|K3": {
+      "review": 131.2,
+      "miss": 0.73,
+      "miss_small": 0.13,
+      "miss_other": 0.6
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 329.6,
+      "miss": 0.32,
+      "miss_small": 0.25,
+      "miss_other": 0.07
+     },
+     "qwen2.5-14b|K1": {
+      "review": 124.6,
+      "miss": 1.1,
+      "miss_small": 0.38,
+      "miss_other": 0.72
+     },
+     "qwen2.5-14b|K2": {
+      "review": 455.3,
+      "miss": 0.23,
+      "miss_small": 0.0,
+      "miss_other": 0.23
+     },
+     "qwen2.5-14b|K3": {
+      "review": 124.8,
+      "miss": 0.88,
+      "miss_small": 0.25,
+      "miss_other": 0.63
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 276.7,
+      "miss": 0.61,
+      "miss_small": 0.38,
+      "miss_other": 0.23
+     },
+     "llama3.1-8b|K1": {
+      "review": 169.5,
+      "miss": 5.09,
+      "miss_small": 4.0,
+      "miss_other": 1.09
+     },
+     "llama3.1-8b|K2": {
+      "review": 555.6,
+      "miss": 0.14,
+      "miss_small": 0.0,
+      "miss_other": 0.14
+     },
+     "llama3.1-8b|K3": {
+      "review": 172.7,
+      "miss": 1.86,
+      "miss_small": 1.0,
+      "miss_other": 0.86
+     },
+     "llama3.1-8b|MIX": {
+      "review": 393.2,
+      "miss": 4.14,
+      "miss_small": 4.0,
+      "miss_other": 0.14
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "qwen2.5-32b|MIX",
+     "gemma4-12b|MIX",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 125.7,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 127.4,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 129.2,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 133.6,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "20": {
+      "cost": 142.4,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "50": {
+      "cost": 167.7,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     }
+    }
+   },
+   "s60_p3": {
+    "policies": {
+     "R0+": {
+      "review": 241.1,
+      "miss": 1.67,
+      "miss_small": 0.0,
+      "miss_other": 1.67
+     },
+     "ML-T": {
+      "review": 611.2,
+      "miss": 9.94,
+      "miss_small": 7.5,
+      "miss_other": 2.44
+     },
+     "ML-TF": {
+      "review": 216.9,
+      "miss": 1.67,
+      "miss_small": 0.0,
+      "miss_other": 1.67
+     },
+     "gemma4-12b|K1": {
+      "review": 157.3,
+      "miss": 1.81,
+      "miss_small": 0.0,
+      "miss_other": 1.81
+     },
+     "gemma4-12b|K2": {
+      "review": 551.4,
+      "miss": 0.63,
+      "miss_small": 0.0,
+      "miss_other": 0.63
+     },
+     "gemma4-12b|K3": {
+      "review": 160.3,
+      "miss": 1.81,
+      "miss_small": 0.0,
+      "miss_other": 1.81
+     },
+     "gemma4-12b|MIX": {
+      "review": 376.8,
+      "miss": 0.63,
+      "miss_small": 0.0,
+      "miss_other": 0.63
+     },
+     "gemma4-26b|K1": {
+      "review": 205.6,
+      "miss": 2.63,
+      "miss_small": 0.75,
+      "miss_other": 1.88
+     },
+     "gemma4-26b|K2": {
+      "review": 627.8,
+      "miss": 0.56,
+      "miss_small": 0.0,
+      "miss_other": 0.56
+     },
+     "gemma4-26b|K3": {
+      "review": 211.7,
+      "miss": 2.63,
+      "miss_small": 0.75,
+      "miss_other": 1.88
+     },
+     "gemma4-26b|MIX": {
+      "review": 404.0,
+      "miss": 1.31,
+      "miss_small": 0.75,
+      "miss_other": 0.56
+     },
+     "qwen2.5-32b|K1": {
+      "review": 146.9,
+      "miss": 2.56,
+      "miss_small": 0.75,
+      "miss_other": 1.81
+     },
+     "qwen2.5-32b|K2": {
+      "review": 556.6,
+      "miss": 0.21,
+      "miss_small": 0.0,
+      "miss_other": 0.21
+     },
+     "qwen2.5-32b|K3": {
+      "review": 147.2,
+      "miss": 2.19,
+      "miss_small": 0.38,
+      "miss_other": 1.81
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 342.5,
+      "miss": 0.96,
+      "miss_small": 0.75,
+      "miss_other": 0.21
+     },
+     "qwen2.5-14b|K1": {
+      "review": 140.1,
+      "miss": 3.29,
+      "miss_small": 1.12,
+      "miss_other": 2.16
+     },
+     "qwen2.5-14b|K2": {
+      "review": 465.8,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "qwen2.5-14b|K3": {
+      "review": 140.7,
+      "miss": 2.63,
+      "miss_small": 0.75,
+      "miss_other": 1.88
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 290.1,
+      "miss": 1.82,
+      "miss_small": 1.12,
+      "miss_other": 0.7
+     },
+     "llama3.1-8b|K1": {
+      "review": 176.0,
+      "miss": 15.28,
+      "miss_small": 12.0,
+      "miss_other": 3.28
+     },
+     "llama3.1-8b|K2": {
+      "review": 564.3,
+      "miss": 0.42,
+      "miss_small": 0.0,
+      "miss_other": 0.42
+     },
+     "llama3.1-8b|K3": {
+      "review": 185.7,
+      "miss": 5.58,
+      "miss_small": 3.0,
+      "miss_other": 2.58
+     },
+     "llama3.1-8b|MIX": {
+      "review": 397.1,
+      "miss": 12.42,
+      "miss_small": 12.0,
+      "miss_other": 0.42
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "qwen2.5-32b|MIX",
+     "gemma4-12b|MIX",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 143.3,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 148.6,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 153.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 167.0,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "20": {
+      "cost": 191.0,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "50": {
+      "cost": 247.8,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s60_p5": {
+    "policies": {
+     "R0+": {
+      "review": 255.6,
+      "miss": 2.79,
+      "miss_small": 0.0,
+      "miss_other": 2.79
+     },
+     "ML-T": {
+      "review": 612.3,
+      "miss": 16.57,
+      "miss_small": 12.5,
+      "miss_other": 4.07
+     },
+     "ML-TF": {
+      "review": 231.9,
+      "miss": 2.79,
+      "miss_small": 0.0,
+      "miss_other": 2.79
+     },
+     "gemma4-12b|K1": {
+      "review": 173.4,
+      "miss": 3.02,
+      "miss_small": 0.0,
+      "miss_other": 3.02
+     },
+     "gemma4-12b|K2": {
+      "review": 560.2,
+      "miss": 1.05,
+      "miss_small": 0.0,
+      "miss_other": 1.05
+     },
+     "gemma4-12b|K3": {
+      "review": 176.4,
+      "miss": 3.02,
+      "miss_small": 0.0,
+      "miss_other": 3.02
+     },
+     "gemma4-12b|MIX": {
+      "review": 389.2,
+      "miss": 1.05,
+      "miss_small": 0.0,
+      "miss_other": 1.05
+     },
+     "gemma4-26b|K1": {
+      "review": 220.2,
+      "miss": 4.39,
+      "miss_small": 1.25,
+      "miss_other": 3.14
+     },
+     "gemma4-26b|K2": {
+      "review": 635.1,
+      "miss": 0.93,
+      "miss_small": 0.0,
+      "miss_other": 0.93
+     },
+     "gemma4-26b|K3": {
+      "review": 226.1,
+      "miss": 4.39,
+      "miss_small": 1.25,
+      "miss_other": 3.14
+     },
+     "gemma4-26b|MIX": {
+      "review": 415.4,
+      "miss": 2.18,
+      "miss_small": 1.25,
+      "miss_other": 0.93
+     },
+     "qwen2.5-32b|K1": {
+      "review": 162.7,
+      "miss": 4.27,
+      "miss_small": 1.25,
+      "miss_other": 3.02
+     },
+     "qwen2.5-32b|K2": {
+      "review": 565.6,
+      "miss": 0.35,
+      "miss_small": 0.0,
+      "miss_other": 0.35
+     },
+     "qwen2.5-32b|K3": {
+      "review": 163.3,
+      "miss": 3.65,
+      "miss_small": 0.63,
+      "miss_other": 3.02
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 355.4,
+      "miss": 1.6,
+      "miss_small": 1.25,
+      "miss_other": 0.35
+     },
+     "qwen2.5-14b|K1": {
+      "review": 155.6,
+      "miss": 5.48,
+      "miss_small": 1.88,
+      "miss_other": 3.6
+     },
+     "qwen2.5-14b|K2": {
+      "review": 476.3,
+      "miss": 1.16,
+      "miss_small": 0.0,
+      "miss_other": 1.16
+     },
+     "qwen2.5-14b|K3": {
+      "review": 156.6,
+      "miss": 4.39,
+      "miss_small": 1.25,
+      "miss_other": 3.14
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 303.5,
+      "miss": 3.04,
+      "miss_small": 1.88,
+      "miss_other": 1.16
+     },
+     "llama3.1-8b|K1": {
+      "review": 182.5,
+      "miss": 25.47,
+      "miss_small": 20.0,
+      "miss_other": 5.47
+     },
+     "llama3.1-8b|K2": {
+      "review": 573.0,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "llama3.1-8b|K3": {
+      "review": 198.6,
+      "miss": 9.3,
+      "miss_small": 5.0,
+      "miss_other": 4.3
+     },
+     "llama3.1-8b|MIX": {
+      "review": 401.0,
+      "miss": 20.7,
+      "miss_small": 20.0,
+      "miss_other": 0.7
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "qwen2.5-32b|MIX",
+     "gemma4-12b|MIX",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 161.0,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 169.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 178.5,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 199.8,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 233.8,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 324.4,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s60_p10": {
+    "policies": {
+     "R0+": {
+      "review": 291.9,
+      "miss": 5.58,
+      "miss_small": 0.0,
+      "miss_other": 5.58
+     },
+     "ML-T": {
+      "review": 615.3,
+      "miss": 33.14,
+      "miss_small": 25.0,
+      "miss_other": 8.14
+     },
+     "ML-TF": {
+      "review": 269.4,
+      "miss": 5.58,
+      "miss_small": 0.0,
+      "miss_other": 5.58
+     },
+     "gemma4-12b|K1": {
+      "review": 213.8,
+      "miss": 6.05,
+      "miss_small": 0.0,
+      "miss_other": 6.05
+     },
+     "gemma4-12b|K2": {
+      "review": 582.2,
+      "miss": 2.09,
+      "miss_small": 0.0,
+      "miss_other": 2.09
+     },
+     "gemma4-12b|K3": {
+      "review": 216.6,
+      "miss": 6.05,
+      "miss_small": 0.0,
+      "miss_other": 6.05
+     },
+     "gemma4-12b|MIX": {
+      "review": 420.2,
+      "miss": 2.09,
+      "miss_small": 0.0,
+      "miss_other": 2.09
+     },
+     "gemma4-26b|K1": {
+      "review": 256.6,
+      "miss": 8.78,
+      "miss_small": 2.5,
+      "miss_other": 6.28
+     },
+     "gemma4-26b|K2": {
+      "review": 653.3,
+      "miss": 1.86,
+      "miss_small": 0.0,
+      "miss_other": 1.86
+     },
+     "gemma4-26b|K3": {
+      "review": 262.2,
+      "miss": 8.78,
+      "miss_small": 2.5,
+      "miss_other": 6.28
+     },
+     "gemma4-26b|MIX": {
+      "review": 443.8,
+      "miss": 4.36,
+      "miss_small": 2.5,
+      "miss_other": 1.86
+     },
+     "qwen2.5-32b|K1": {
+      "review": 202.3,
+      "miss": 8.55,
+      "miss_small": 2.5,
+      "miss_other": 6.05
+     },
+     "qwen2.5-32b|K2": {
+      "review": 588.1,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "qwen2.5-32b|K3": {
+      "review": 203.5,
+      "miss": 7.3,
+      "miss_small": 1.25,
+      "miss_other": 6.05
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 387.6,
+      "miss": 3.2,
+      "miss_small": 2.5,
+      "miss_other": 0.7
+     },
+     "qwen2.5-14b|K1": {
+      "review": 194.2,
+      "miss": 10.96,
+      "miss_small": 3.75,
+      "miss_other": 7.21
+     },
+     "qwen2.5-14b|K2": {
+      "review": 502.7,
+      "miss": 2.33,
+      "miss_small": 0.0,
+      "miss_other": 2.33
+     },
+     "qwen2.5-14b|K3": {
+      "review": 196.4,
+      "miss": 8.78,
+      "miss_small": 2.5,
+      "miss_other": 6.28
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 336.9,
+      "miss": 6.08,
+      "miss_small": 3.75,
+      "miss_other": 2.33
+     },
+     "llama3.1-8b|K1": {
+      "review": 198.7,
+      "miss": 50.93,
+      "miss_small": 40.0,
+      "miss_other": 10.93
+     },
+     "llama3.1-8b|K2": {
+      "review": 594.7,
+      "miss": 1.4,
+      "miss_small": 0.0,
+      "miss_other": 1.4
+     },
+     "llama3.1-8b|K3": {
+      "review": 231.0,
+      "miss": 18.6,
+      "miss_small": 10.0,
+      "miss_other": 8.6
+     },
+     "llama3.1-8b|MIX": {
+      "review": 410.7,
+      "miss": 41.4,
+      "miss_small": 40.0,
+      "miss_other": 1.4
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "qwen2.5-32b|MIX",
+     "gemma4-12b|MIX",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 205.2,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 222.7,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 240.0,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 274.3,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "20": {
+      "cost": 334.8,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 516.3,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s80_p1": {
+    "policies": {
+     "R0+": {
+      "review": 209.1,
+      "miss": 0.28,
+      "miss_small": 0.0,
+      "miss_other": 0.28
+     },
+     "ML-T": {
+      "review": 555.4,
+      "miss": 3.74,
+      "miss_small": 3.33,
+      "miss_other": 0.41
+     },
+     "ML-TF": {
+      "review": 196.7,
+      "miss": 0.28,
+      "miss_small": 0.0,
+      "miss_other": 0.28
+     },
+     "gemma4-12b|K1": {
+      "review": 100.3,
+      "miss": 0.3,
+      "miss_small": 0.0,
+      "miss_other": 0.3
+     },
+     "gemma4-12b|K2": {
+      "review": 449.5,
+      "miss": 0.1,
+      "miss_small": 0.0,
+      "miss_other": 0.1
+     },
+     "gemma4-12b|K3": {
+      "review": 101.9,
+      "miss": 0.3,
+      "miss_small": 0.0,
+      "miss_other": 0.3
+     },
+     "gemma4-12b|MIX": {
+      "review": 211.9,
+      "miss": 0.1,
+      "miss_small": 0.0,
+      "miss_other": 0.1
+     },
+     "gemma4-26b|K1": {
+      "review": 174.6,
+      "miss": 0.65,
+      "miss_small": 0.33,
+      "miss_other": 0.31
+     },
+     "gemma4-26b|K2": {
+      "review": 579.3,
+      "miss": 0.09,
+      "miss_small": 0.0,
+      "miss_other": 0.09
+     },
+     "gemma4-26b|K3": {
+      "review": 177.7,
+      "miss": 0.65,
+      "miss_small": 0.33,
+      "miss_other": 0.31
+     },
+     "gemma4-26b|MIX": {
+      "review": 275.3,
+      "miss": 0.43,
+      "miss_small": 0.33,
+      "miss_other": 0.09
+     },
+     "qwen2.5-32b|K1": {
+      "review": 86.8,
+      "miss": 0.64,
+      "miss_small": 0.33,
+      "miss_other": 0.3
+     },
+     "qwen2.5-32b|K2": {
+      "review": 476.8,
+      "miss": 0.03,
+      "miss_small": 0.0,
+      "miss_other": 0.03
+     },
+     "qwen2.5-32b|K3": {
+      "review": 87.0,
+      "miss": 0.47,
+      "miss_small": 0.17,
+      "miss_other": 0.3
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 186.1,
+      "miss": 0.37,
+      "miss_small": 0.33,
+      "miss_other": 0.03
+     },
+     "qwen2.5-14b|K1": {
+      "review": 83.5,
+      "miss": 0.86,
+      "miss_small": 0.5,
+      "miss_other": 0.36
+     },
+     "qwen2.5-14b|K2": {
+      "review": 397.6,
+      "miss": 0.12,
+      "miss_small": 0.0,
+      "miss_other": 0.12
+     },
+     "qwen2.5-14b|K3": {
+      "review": 83.7,
+      "miss": 0.65,
+      "miss_small": 0.33,
+      "miss_other": 0.31
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 159.5,
+      "miss": 0.62,
+      "miss_small": 0.5,
+      "miss_other": 0.12
+     },
+     "llama3.1-8b|K1": {
+      "review": 135.9,
+      "miss": 5.88,
+      "miss_small": 5.33,
+      "miss_other": 0.55
+     },
+     "llama3.1-8b|K2": {
+      "review": 464.3,
+      "miss": 0.07,
+      "miss_small": 0.0,
+      "miss_other": 0.07
+     },
+     "llama3.1-8b|K3": {
+      "review": 140.0,
+      "miss": 1.76,
+      "miss_small": 1.33,
+      "miss_other": 0.43
+     },
+     "llama3.1-8b|MIX": {
+      "review": 247.8,
+      "miss": 5.4,
+      "miss_small": 5.33,
+      "miss_other": 0.07
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 84.4,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 85.7,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 87.0,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 90.2,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "20": {
+      "cost": 96.4,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "50": {
+      "cost": 110.5,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     }
+    }
+   },
+   "s80_p3": {
+    "policies": {
+     "R0+": {
+      "review": 224.5,
+      "miss": 0.84,
+      "miss_small": 0.0,
+      "miss_other": 0.84
+     },
+     "ML-T": {
+      "review": 556.8,
+      "miss": 11.22,
+      "miss_small": 10.0,
+      "miss_other": 1.22
+     },
+     "ML-TF": {
+      "review": 212.4,
+      "miss": 0.84,
+      "miss_small": 0.0,
+      "miss_other": 0.84
+     },
+     "gemma4-12b|K1": {
+      "review": 117.9,
+      "miss": 0.91,
+      "miss_small": 0.0,
+      "miss_other": 0.91
+     },
+     "gemma4-12b|K2": {
+      "review": 460.4,
+      "miss": 0.31,
+      "miss_small": 0.0,
+      "miss_other": 0.31
+     },
+     "gemma4-12b|K3": {
+      "review": 119.4,
+      "miss": 0.91,
+      "miss_small": 0.0,
+      "miss_other": 0.91
+     },
+     "gemma4-12b|MIX": {
+      "review": 227.6,
+      "miss": 0.31,
+      "miss_small": 0.0,
+      "miss_other": 0.31
+     },
+     "gemma4-26b|K1": {
+      "review": 189.9,
+      "miss": 1.94,
+      "miss_small": 1.0,
+      "miss_other": 0.94
+     },
+     "gemma4-26b|K2": {
+      "review": 587.6,
+      "miss": 0.28,
+      "miss_small": 0.0,
+      "miss_other": 0.28
+     },
+     "gemma4-26b|K3": {
+      "review": 193.0,
+      "miss": 1.94,
+      "miss_small": 1.0,
+      "miss_other": 0.94
+     },
+     "gemma4-26b|MIX": {
+      "review": 289.1,
+      "miss": 1.28,
+      "miss_small": 1.0,
+      "miss_other": 0.28
+     },
+     "qwen2.5-32b|K1": {
+      "review": 104.0,
+      "miss": 1.91,
+      "miss_small": 1.0,
+      "miss_other": 0.91
+     },
+     "qwen2.5-32b|K2": {
+      "review": 487.3,
+      "miss": 0.1,
+      "miss_small": 0.0,
+      "miss_other": 0.1
+     },
+     "qwen2.5-32b|K3": {
+      "review": 104.5,
+      "miss": 1.41,
+      "miss_small": 0.5,
+      "miss_other": 0.91
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 201.8,
+      "miss": 1.1,
+      "miss_small": 1.0,
+      "miss_other": 0.1
+     },
+     "qwen2.5-14b|K1": {
+      "review": 100.3,
+      "miss": 2.58,
+      "miss_small": 1.5,
+      "miss_other": 1.08
+     },
+     "qwen2.5-14b|K2": {
+      "review": 409.6,
+      "miss": 0.35,
+      "miss_small": 0.0,
+      "miss_other": 0.35
+     },
+     "qwen2.5-14b|K3": {
+      "review": 100.9,
+      "miss": 1.94,
+      "miss_small": 1.0,
+      "miss_other": 0.94
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 175.3,
+      "miss": 1.85,
+      "miss_small": 1.5,
+      "miss_other": 0.35
+     },
+     "llama3.1-8b|K1": {
+      "review": 141.5,
+      "miss": 17.64,
+      "miss_small": 16.0,
+      "miss_other": 1.64
+     },
+     "llama3.1-8b|K2": {
+      "review": 475.0,
+      "miss": 0.21,
+      "miss_small": 0.0,
+      "miss_other": 0.21
+     },
+     "llama3.1-8b|K3": {
+      "review": 153.8,
+      "miss": 5.29,
+      "miss_small": 4.0,
+      "miss_other": 1.29
+     },
+     "llama3.1-8b|MIX": {
+      "review": 252.0,
+      "miss": 16.21,
+      "miss_small": 16.0,
+      "miss_other": 0.21
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 102.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 106.7,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 110.6,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 118.6,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 132.7,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "50": {
+      "cost": 163.4,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s80_p5": {
+    "policies": {
+     "R0+": {
+      "review": 239.9,
+      "miss": 1.4,
+      "miss_small": 0.0,
+      "miss_other": 1.4
+     },
+     "ML-T": {
+      "review": 558.3,
+      "miss": 18.7,
+      "miss_small": 16.67,
+      "miss_other": 2.03
+     },
+     "ML-TF": {
+      "review": 228.0,
+      "miss": 1.4,
+      "miss_small": 0.0,
+      "miss_other": 1.4
+     },
+     "gemma4-12b|K1": {
+      "review": 135.5,
+      "miss": 1.51,
+      "miss_small": 0.0,
+      "miss_other": 1.51
+     },
+     "gemma4-12b|K2": {
+      "review": 471.3,
+      "miss": 0.52,
+      "miss_small": 0.0,
+      "miss_other": 0.52
+     },
+     "gemma4-12b|K3": {
+      "review": 137.0,
+      "miss": 1.51,
+      "miss_small": 0.0,
+      "miss_other": 1.51
+     },
+     "gemma4-12b|MIX": {
+      "review": 243.3,
+      "miss": 0.52,
+      "miss_small": 0.0,
+      "miss_other": 0.52
+     },
+     "gemma4-26b|K1": {
+      "review": 205.3,
+      "miss": 3.24,
+      "miss_small": 1.67,
+      "miss_other": 1.57
+     },
+     "gemma4-26b|K2": {
+      "review": 595.9,
+      "miss": 0.47,
+      "miss_small": 0.0,
+      "miss_other": 0.47
+     },
+     "gemma4-26b|K3": {
+      "review": 208.3,
+      "miss": 3.24,
+      "miss_small": 1.67,
+      "miss_other": 1.57
+     },
+     "gemma4-26b|MIX": {
+      "review": 302.9,
+      "miss": 2.13,
+      "miss_small": 1.67,
+      "miss_other": 0.47
+     },
+     "qwen2.5-32b|K1": {
+      "review": 121.1,
+      "miss": 3.18,
+      "miss_small": 1.67,
+      "miss_other": 1.51
+     },
+     "qwen2.5-32b|K2": {
+      "review": 497.8,
+      "miss": 0.17,
+      "miss_small": 0.0,
+      "miss_other": 0.17
+     },
+     "qwen2.5-32b|K3": {
+      "review": 122.0,
+      "miss": 2.34,
+      "miss_small": 0.83,
+      "miss_other": 1.51
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 217.5,
+      "miss": 1.84,
+      "miss_small": 1.67,
+      "miss_other": 0.17
+     },
+     "qwen2.5-14b|K1": {
+      "review": 117.0,
+      "miss": 4.3,
+      "miss_small": 2.5,
+      "miss_other": 1.8
+     },
+     "qwen2.5-14b|K2": {
+      "review": 421.5,
+      "miss": 0.58,
+      "miss_small": 0.0,
+      "miss_other": 0.58
+     },
+     "qwen2.5-14b|K3": {
+      "review": 118.1,
+      "miss": 3.24,
+      "miss_small": 1.67,
+      "miss_other": 1.57
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 191.0,
+      "miss": 3.08,
+      "miss_small": 2.5,
+      "miss_other": 0.58
+     },
+     "llama3.1-8b|K1": {
+      "review": 147.1,
+      "miss": 29.4,
+      "miss_small": 26.67,
+      "miss_other": 2.73
+     },
+     "llama3.1-8b|K2": {
+      "review": 485.7,
+      "miss": 0.35,
+      "miss_small": 0.0,
+      "miss_other": 0.35
+     },
+     "llama3.1-8b|K3": {
+      "review": 167.7,
+      "miss": 8.82,
+      "miss_small": 6.67,
+      "miss_other": 2.15
+     },
+     "llama3.1-8b|MIX": {
+      "review": 256.3,
+      "miss": 27.02,
+      "miss_small": 26.67,
+      "miss_other": 0.35
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 121.3,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 127.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 133.7,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 145.4,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 165.7,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 211.0,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s80_p10": {
+    "policies": {
+     "R0+": {
+      "review": 278.4,
+      "miss": 2.79,
+      "miss_small": 0.0,
+      "miss_other": 2.79
+     },
+     "ML-T": {
+      "review": 561.8,
+      "miss": 37.4,
+      "miss_small": 33.33,
+      "miss_other": 4.07
+     },
+     "ML-TF": {
+      "review": 267.2,
+      "miss": 2.79,
+      "miss_small": 0.0,
+      "miss_other": 2.79
+     },
+     "gemma4-12b|K1": {
+      "review": 179.4,
+      "miss": 3.02,
+      "miss_small": 0.0,
+      "miss_other": 3.02
+     },
+     "gemma4-12b|K2": {
+      "review": 498.6,
+      "miss": 1.05,
+      "miss_small": 0.0,
+      "miss_other": 1.05
+     },
+     "gemma4-12b|K3": {
+      "review": 180.8,
+      "miss": 3.02,
+      "miss_small": 0.0,
+      "miss_other": 3.02
+     },
+     "gemma4-12b|MIX": {
+      "review": 282.6,
+      "miss": 1.05,
+      "miss_small": 0.0,
+      "miss_other": 1.05
+     },
+     "gemma4-26b|K1": {
+      "review": 243.7,
+      "miss": 6.47,
+      "miss_small": 3.33,
+      "miss_other": 3.14
+     },
+     "gemma4-26b|K2": {
+      "review": 616.7,
+      "miss": 0.93,
+      "miss_small": 0.0,
+      "miss_other": 0.93
+     },
+     "gemma4-26b|K3": {
+      "review": 246.5,
+      "miss": 6.47,
+      "miss_small": 3.33,
+      "miss_other": 3.14
+     },
+     "gemma4-26b|MIX": {
+      "review": 337.3,
+      "miss": 4.26,
+      "miss_small": 3.33,
+      "miss_other": 0.93
+     },
+     "qwen2.5-32b|K1": {
+      "review": 164.0,
+      "miss": 6.36,
+      "miss_small": 3.33,
+      "miss_other": 3.02
+     },
+     "qwen2.5-32b|K2": {
+      "review": 524.1,
+      "miss": 0.35,
+      "miss_small": 0.0,
+      "miss_other": 0.35
+     },
+     "qwen2.5-32b|K3": {
+      "review": 165.7,
+      "miss": 4.69,
+      "miss_small": 1.67,
+      "miss_other": 3.02
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 256.7,
+      "miss": 3.68,
+      "miss_small": 3.33,
+      "miss_other": 0.35
+     },
+     "qwen2.5-14b|K1": {
+      "review": 159.0,
+      "miss": 8.6,
+      "miss_small": 5.0,
+      "miss_other": 3.6
+     },
+     "qwen2.5-14b|K2": {
+      "review": 451.3,
+      "miss": 1.16,
+      "miss_small": 0.0,
+      "miss_other": 1.16
+     },
+     "qwen2.5-14b|K3": {
+      "review": 161.1,
+      "miss": 6.47,
+      "miss_small": 3.33,
+      "miss_other": 3.14
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 230.3,
+      "miss": 6.16,
+      "miss_small": 5.0,
+      "miss_other": 1.16
+     },
+     "llama3.1-8b|K1": {
+      "review": 161.0,
+      "miss": 58.8,
+      "miss_small": 53.33,
+      "miss_other": 5.47
+     },
+     "llama3.1-8b|K2": {
+      "review": 512.4,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "llama3.1-8b|K3": {
+      "review": 202.2,
+      "miss": 17.64,
+      "miss_small": 13.33,
+      "miss_other": 4.3
+     },
+     "llama3.1-8b|MIX": {
+      "review": 267.0,
+      "miss": 54.03,
+      "miss_small": 53.33,
+      "miss_other": 0.7
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "ML-TF",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 167.6,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 179.8,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "5": {
+      "cost": 189.1,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 209.6,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "20": {
+      "cost": 239.8,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 330.4,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s90_p1": {
+    "policies": {
+     "R0+": {
+      "review": 200.3,
+      "miss": 0.14,
+      "miss_small": 0.0,
+      "miss_other": 0.14
+     },
+     "ML-T": {
+      "review": 528.1,
+      "miss": 3.95,
+      "miss_small": 3.75,
+      "miss_other": 0.2
+     },
+     "ML-TF": {
+      "review": 194.1,
+      "miss": 0.14,
+      "miss_small": 0.0,
+      "miss_other": 0.14
+     },
+     "gemma4-12b|K1": {
+      "review": 79.9,
+      "miss": 0.15,
+      "miss_small": 0.0,
+      "miss_other": 0.15
+     },
+     "gemma4-12b|K2": {
+      "review": 403.0,
+      "miss": 0.05,
+      "miss_small": 0.0,
+      "miss_other": 0.05
+     },
+     "gemma4-12b|K3": {
+      "review": 80.7,
+      "miss": 0.15,
+      "miss_small": 0.0,
+      "miss_other": 0.15
+     },
+     "gemma4-12b|MIX": {
+      "review": 135.7,
+      "miss": 0.05,
+      "miss_small": 0.0,
+      "miss_other": 0.05
+     },
+     "gemma4-26b|K1": {
+      "review": 166.3,
+      "miss": 0.53,
+      "miss_small": 0.37,
+      "miss_other": 0.16
+     },
+     "gemma4-26b|K2": {
+      "review": 558.6,
+      "miss": 0.05,
+      "miss_small": 0.0,
+      "miss_other": 0.05
+     },
+     "gemma4-26b|K3": {
+      "review": 167.9,
+      "miss": 0.53,
+      "miss_small": 0.37,
+      "miss_other": 0.16
+     },
+     "gemma4-26b|MIX": {
+      "review": 216.7,
+      "miss": 0.42,
+      "miss_small": 0.37,
+      "miss_other": 0.05
+     },
+     "qwen2.5-32b|K1": {
+      "review": 64.7,
+      "miss": 0.53,
+      "miss_small": 0.37,
+      "miss_other": 0.15
+     },
+     "qwen2.5-32b|K2": {
+      "review": 441.4,
+      "miss": 0.02,
+      "miss_small": 0.0,
+      "miss_other": 0.02
+     },
+     "qwen2.5-32b|K3": {
+      "review": 64.9,
+      "miss": 0.34,
+      "miss_small": 0.19,
+      "miss_other": 0.15
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 114.3,
+      "miss": 0.39,
+      "miss_small": 0.37,
+      "miss_other": 0.02
+     },
+     "qwen2.5-14b|K1": {
+      "review": 62.9,
+      "miss": 0.74,
+      "miss_small": 0.56,
+      "miss_other": 0.18
+     },
+     "qwen2.5-14b|K2": {
+      "review": 368.8,
+      "miss": 0.06,
+      "miss_small": 0.0,
+      "miss_other": 0.06
+     },
+     "qwen2.5-14b|K3": {
+      "review": 63.1,
+      "miss": 0.53,
+      "miss_small": 0.37,
+      "miss_other": 0.16
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 101.0,
+      "miss": 0.62,
+      "miss_small": 0.56,
+      "miss_other": 0.06
+     },
+     "llama3.1-8b|K1": {
+      "review": 119.1,
+      "miss": 6.27,
+      "miss_small": 6.0,
+      "miss_other": 0.27
+     },
+     "llama3.1-8b|K2": {
+      "review": 418.6,
+      "miss": 0.03,
+      "miss_small": 0.0,
+      "miss_other": 0.03
+     },
+     "llama3.1-8b|K3": {
+      "review": 123.7,
+      "miss": 1.72,
+      "miss_small": 1.5,
+      "miss_other": 0.22
+     },
+     "llama3.1-8b|MIX": {
+      "review": 175.0,
+      "miss": 6.03,
+      "miss_small": 6.0,
+      "miss_other": 0.03
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 63.6,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 64.7,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 65.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "10": {
+      "cost": 68.3,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 71.7,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "50": {
+      "cost": 81.9,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     }
+    }
+   },
+   "s90_p3": {
+    "policies": {
+     "R0+": {
+      "review": 216.2,
+      "miss": 0.42,
+      "miss_small": 0.0,
+      "miss_other": 0.42
+     },
+     "ML-T": {
+      "review": 529.7,
+      "miss": 11.86,
+      "miss_small": 11.25,
+      "miss_other": 0.61
+     },
+     "ML-TF": {
+      "review": 210.1,
+      "miss": 0.42,
+      "miss_small": 0.0,
+      "miss_other": 0.42
+     },
+     "gemma4-12b|K1": {
+      "review": 98.2,
+      "miss": 0.45,
+      "miss_small": 0.0,
+      "miss_other": 0.45
+     },
+     "gemma4-12b|K2": {
+      "review": 415.0,
+      "miss": 0.16,
+      "miss_small": 0.0,
+      "miss_other": 0.16
+     },
+     "gemma4-12b|K3": {
+      "review": 99.0,
+      "miss": 0.45,
+      "miss_small": 0.0,
+      "miss_other": 0.45
+     },
+     "gemma4-12b|MIX": {
+      "review": 153.1,
+      "miss": 0.16,
+      "miss_small": 0.0,
+      "miss_other": 0.16
+     },
+     "gemma4-26b|K1": {
+      "review": 182.1,
+      "miss": 1.6,
+      "miss_small": 1.12,
+      "miss_other": 0.47
+     },
+     "gemma4-26b|K2": {
+      "review": 567.5,
+      "miss": 0.14,
+      "miss_small": 0.0,
+      "miss_other": 0.14
+     },
+     "gemma4-26b|K3": {
+      "review": 183.6,
+      "miss": 1.6,
+      "miss_small": 1.12,
+      "miss_other": 0.47
+     },
+     "gemma4-26b|MIX": {
+      "review": 231.7,
+      "miss": 1.26,
+      "miss_small": 1.12,
+      "miss_other": 0.14
+     },
+     "qwen2.5-32b|K1": {
+      "review": 82.5,
+      "miss": 1.58,
+      "miss_small": 1.12,
+      "miss_other": 0.45
+     },
+     "qwen2.5-32b|K2": {
+      "review": 452.7,
+      "miss": 0.05,
+      "miss_small": 0.0,
+      "miss_other": 0.05
+     },
+     "qwen2.5-32b|K3": {
+      "review": 83.1,
+      "miss": 1.02,
+      "miss_small": 0.56,
+      "miss_other": 0.45
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 131.4,
+      "miss": 1.18,
+      "miss_small": 1.12,
+      "miss_other": 0.05
+     },
+     "qwen2.5-14b|K1": {
+      "review": 80.4,
+      "miss": 2.23,
+      "miss_small": 1.69,
+      "miss_other": 0.54
+     },
+     "qwen2.5-14b|K2": {
+      "review": 381.5,
+      "miss": 0.17,
+      "miss_small": 0.0,
+      "miss_other": 0.17
+     },
+     "qwen2.5-14b|K3": {
+      "review": 81.0,
+      "miss": 1.6,
+      "miss_small": 1.12,
+      "miss_other": 0.47
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 117.9,
+      "miss": 1.86,
+      "miss_small": 1.69,
+      "miss_other": 0.17
+     },
+     "llama3.1-8b|K1": {
+      "review": 124.2,
+      "miss": 18.82,
+      "miss_small": 18.0,
+      "miss_other": 0.82
+     },
+     "llama3.1-8b|K2": {
+      "review": 430.3,
+      "miss": 0.1,
+      "miss_small": 0.0,
+      "miss_other": 0.1
+     },
+     "llama3.1-8b|K3": {
+      "review": 137.9,
+      "miss": 5.15,
+      "miss_small": 4.5,
+      "miss_other": 0.65
+     },
+     "llama3.1-8b|MIX": {
+      "review": 179.5,
+      "miss": 18.1,
+      "miss_small": 18.0,
+      "miss_other": 0.1
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 82.6,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 85.8,
+      "policies": [
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "5": {
+      "cost": 88.2,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 93.3,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 103.5,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "50": {
+      "cost": 120.7,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s90_p5": {
+    "policies": {
+     "R0+": {
+      "review": 232.0,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "ML-T": {
+      "review": 531.2,
+      "miss": 19.77,
+      "miss_small": 18.75,
+      "miss_other": 1.02
+     },
+     "ML-TF": {
+      "review": 226.1,
+      "miss": 0.7,
+      "miss_small": 0.0,
+      "miss_other": 0.7
+     },
+     "gemma4-12b|K1": {
+      "review": 116.5,
+      "miss": 0.76,
+      "miss_small": 0.0,
+      "miss_other": 0.76
+     },
+     "gemma4-12b|K2": {
+      "review": 426.9,
+      "miss": 0.26,
+      "miss_small": 0.0,
+      "miss_other": 0.26
+     },
+     "gemma4-12b|K3": {
+      "review": 117.2,
+      "miss": 0.76,
+      "miss_small": 0.0,
+      "miss_other": 0.76
+     },
+     "gemma4-12b|MIX": {
+      "review": 170.4,
+      "miss": 0.26,
+      "miss_small": 0.0,
+      "miss_other": 0.26
+     },
+     "gemma4-26b|K1": {
+      "review": 197.9,
+      "miss": 2.66,
+      "miss_small": 1.87,
+      "miss_other": 0.78
+     },
+     "gemma4-26b|K2": {
+      "review": 576.3,
+      "miss": 0.23,
+      "miss_small": 0.0,
+      "miss_other": 0.23
+     },
+     "gemma4-26b|K3": {
+      "review": 199.3,
+      "miss": 2.66,
+      "miss_small": 1.87,
+      "miss_other": 0.78
+     },
+     "gemma4-26b|MIX": {
+      "review": 246.7,
+      "miss": 2.11,
+      "miss_small": 1.87,
+      "miss_other": 0.23
+     },
+     "qwen2.5-32b|K1": {
+      "review": 100.4,
+      "miss": 2.63,
+      "miss_small": 1.87,
+      "miss_other": 0.76
+     },
+     "qwen2.5-32b|K2": {
+      "review": 463.9,
+      "miss": 0.09,
+      "miss_small": 0.0,
+      "miss_other": 0.09
+     },
+     "qwen2.5-32b|K3": {
+      "review": 101.3,
+      "miss": 1.69,
+      "miss_small": 0.94,
+      "miss_other": 0.76
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 148.5,
+      "miss": 1.96,
+      "miss_small": 1.87,
+      "miss_other": 0.09
+     },
+     "qwen2.5-14b|K1": {
+      "review": 97.8,
+      "miss": 3.71,
+      "miss_small": 2.81,
+      "miss_other": 0.9
+     },
+     "qwen2.5-14b|K2": {
+      "review": 394.1,
+      "miss": 0.29,
+      "miss_small": 0.0,
+      "miss_other": 0.29
+     },
+     "qwen2.5-14b|K3": {
+      "review": 98.8,
+      "miss": 2.66,
+      "miss_small": 1.87,
+      "miss_other": 0.78
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 134.8,
+      "miss": 3.1,
+      "miss_small": 2.81,
+      "miss_other": 0.29
+     },
+     "llama3.1-8b|K1": {
+      "review": 129.4,
+      "miss": 31.37,
+      "miss_small": 30.0,
+      "miss_other": 1.37
+     },
+     "llama3.1-8b|K2": {
+      "review": 442.0,
+      "miss": 0.17,
+      "miss_small": 0.0,
+      "miss_other": 0.17
+     },
+     "llama3.1-8b|K3": {
+      "review": 152.2,
+      "miss": 8.58,
+      "miss_small": 7.5,
+      "miss_other": 1.08
+     },
+     "llama3.1-8b|MIX": {
+      "review": 184.0,
+      "miss": 30.17,
+      "miss_small": 30.0,
+      "miss_other": 0.17
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 101.5,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 106.4,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "5": {
+      "cost": 109.8,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 118.2,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "20": {
+      "cost": 131.7,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 154.5,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   },
+   "s90_p10": {
+    "policies": {
+     "R0+": {
+      "review": 271.7,
+      "miss": 1.4,
+      "miss_small": 0.0,
+      "miss_other": 1.4
+     },
+     "ML-T": {
+      "review": 535.1,
+      "miss": 39.53,
+      "miss_small": 37.5,
+      "miss_other": 2.03
+     },
+     "ML-TF": {
+      "review": 266.1,
+      "miss": 1.4,
+      "miss_small": 0.0,
+      "miss_other": 1.4
+     },
+     "gemma4-12b|K1": {
+      "review": 162.2,
+      "miss": 1.51,
+      "miss_small": 0.0,
+      "miss_other": 1.51
+     },
+     "gemma4-12b|K2": {
+      "review": 456.8,
+      "miss": 0.52,
+      "miss_small": 0.0,
+      "miss_other": 0.52
+     },
+     "gemma4-12b|K3": {
+      "review": 162.9,
+      "miss": 1.51,
+      "miss_small": 0.0,
+      "miss_other": 1.51
+     },
+     "gemma4-12b|MIX": {
+      "review": 213.8,
+      "miss": 0.52,
+      "miss_small": 0.0,
+      "miss_other": 0.52
+     },
+     "gemma4-26b|K1": {
+      "review": 237.3,
+      "miss": 5.32,
+      "miss_small": 3.75,
+      "miss_other": 1.57
+     },
+     "gemma4-26b|K2": {
+      "review": 598.3,
+      "miss": 0.47,
+      "miss_small": 0.0,
+      "miss_other": 0.47
+     },
+     "gemma4-26b|K3": {
+      "review": 238.7,
+      "miss": 5.32,
+      "miss_small": 3.75,
+      "miss_other": 1.57
+     },
+     "gemma4-26b|MIX": {
+      "review": 284.1,
+      "miss": 4.22,
+      "miss_small": 3.75,
+      "miss_other": 0.47
+     },
+     "qwen2.5-32b|K1": {
+      "review": 144.9,
+      "miss": 5.26,
+      "miss_small": 3.75,
+      "miss_other": 1.51
+     },
+     "qwen2.5-32b|K2": {
+      "review": 492.0,
+      "miss": 0.17,
+      "miss_small": 0.0,
+      "miss_other": 0.17
+     },
+     "qwen2.5-32b|K3": {
+      "review": 146.8,
+      "miss": 3.39,
+      "miss_small": 1.88,
+      "miss_other": 1.51
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 191.3,
+      "miss": 3.92,
+      "miss_small": 3.75,
+      "miss_other": 0.17
+     },
+     "qwen2.5-14b|K1": {
+      "review": 141.4,
+      "miss": 7.43,
+      "miss_small": 5.62,
+      "miss_other": 1.8
+     },
+     "qwen2.5-14b|K2": {
+      "review": 425.7,
+      "miss": 0.58,
+      "miss_small": 0.0,
+      "miss_other": 0.58
+     },
+     "qwen2.5-14b|K3": {
+      "review": 143.5,
+      "miss": 5.32,
+      "miss_small": 3.75,
+      "miss_other": 1.57
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 177.0,
+      "miss": 6.21,
+      "miss_small": 5.62,
+      "miss_other": 0.58
+     },
+     "llama3.1-8b|K1": {
+      "review": 142.2,
+      "miss": 62.73,
+      "miss_small": 60.0,
+      "miss_other": 2.73
+     },
+     "llama3.1-8b|K2": {
+      "review": 471.2,
+      "miss": 0.35,
+      "miss_small": 0.0,
+      "miss_other": 0.35
+     },
+     "llama3.1-8b|K3": {
+      "review": 187.8,
+      "miss": 17.15,
+      "miss_small": 15.0,
+      "miss_other": 2.15
+     },
+     "llama3.1-8b|MIX": {
+      "review": 195.2,
+      "miss": 60.35,
+      "miss_small": 60.0,
+      "miss_other": 0.35
+     }
+    },
+    "pareto": [
+     "qwen2.5-14b|K1",
+     "qwen2.5-14b|K3",
+     "qwen2.5-32b|K1",
+     "qwen2.5-32b|K3",
+     "gemma4-12b|K1",
+     "gemma4-12b|MIX",
+     "llama3.1-8b|K2",
+     "qwen2.5-32b|K2"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 148.8,
+      "policies": [
+       "qwen2.5-14b|K1",
+       "qwen2.5-14b|K3"
+      ]
+     },
+     "3": {
+      "cost": 157.0,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "5": {
+      "cost": 163.8,
+      "policies": [
+       "qwen2.5-32b|K3"
+      ]
+     },
+     "10": {
+      "cost": 177.3,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "20": {
+      "cost": 192.4,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     },
+     "50": {
+      "cost": 237.7,
+      "policies": [
+       "gemma4-12b|K1"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "apps": {
+  "by_scenario": {
+   "p1": {
+    "policies": {
+     "R0+": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "ML-T": {
+      "review": 49.5,
+      "miss": 2.67
+     },
+     "ML-TF": {
+      "review": 5.5,
+      "miss": 4.53
+     },
+     "gemma4-12b|K1": {
+      "review": 66.7,
+      "miss": 6.51
+     },
+     "gemma4-12b|K2": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-12b|K3": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-12b|MIX": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-12b|C1": {
+      "review": 67.8,
+      "miss": 5.35
+     },
+     "gemma4-12b|APPS_OR": {
+      "review": 681.7,
+      "miss": 2.33
+     },
+     "gemma4-26b|K1": {
+      "review": 24.2,
+      "miss": 6.86
+     },
+     "gemma4-26b|K2": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-26b|K3": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-26b|MIX": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "gemma4-26b|C1": {
+      "review": 25.4,
+      "miss": 5.7
+     },
+     "gemma4-26b|APPS_OR": {
+      "review": 681.7,
+      "miss": 2.33
+     },
+     "qwen2.5-32b|K1": {
+      "review": 649.0,
+      "miss": 3.49
+     },
+     "qwen2.5-32b|K2": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-32b|K3": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-32b|C1": {
+      "review": 651.2,
+      "miss": 1.28
+     },
+     "qwen2.5-32b|APPS_OR": {
+      "review": 682.8,
+      "miss": 1.28
+     },
+     "qwen2.5-14b|K1": {
+      "review": 669.9,
+      "miss": 3.6
+     },
+     "qwen2.5-14b|K2": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-14b|K3": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "qwen2.5-14b|C1": {
+      "review": 672.1,
+      "miss": 1.4
+     },
+     "qwen2.5-14b|APPS_OR": {
+      "review": 682.8,
+      "miss": 1.28
+     },
+     "llama3.1-8b|K1": {
+      "review": 55.0,
+      "miss": 7.67
+     },
+     "llama3.1-8b|K2": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "llama3.1-8b|K3": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "llama3.1-8b|MIX": {
+      "review": 680.6,
+      "miss": 3.49
+     },
+     "llama3.1-8b|C1": {
+      "review": 55.0,
+      "miss": 7.67
+     },
+     "llama3.1-8b|APPS_OR": {
+      "review": 680.6,
+      "miss": 3.49
+     }
+    },
+    "pareto": [
+     "ML-TF",
+     "ML-T",
+     "qwen2.5-32b|C1"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 10.0,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "3": {
+      "cost": 19.1,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "5": {
+      "cost": 28.2,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "10": {
+      "cost": 50.8,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "20": {
+      "cost": 96.1,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "50": {
+      "cost": 183.0,
+      "policies": [
+       "ML-T"
+      ]
+     }
+    }
+   },
+   "p3": {
+    "policies": {
+     "R0+": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "ML-T": {
+      "review": 63.3,
+      "miss": 8.02
+     },
+     "ML-TF": {
+      "review": 16.4,
+      "miss": 13.6
+     },
+     "gemma4-12b|K1": {
+      "review": 72.4,
+      "miss": 19.53
+     },
+     "gemma4-12b|K2": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-12b|K3": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-12b|MIX": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-12b|C1": {
+      "review": 75.9,
+      "miss": 16.05
+     },
+     "gemma4-12b|APPS_OR": {
+      "review": 683.4,
+      "miss": 6.98
+     },
+     "gemma4-26b|K1": {
+      "review": 30.1,
+      "miss": 20.58
+     },
+     "gemma4-26b|K2": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-26b|K3": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-26b|MIX": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "gemma4-26b|C1": {
+      "review": 33.5,
+      "miss": 17.09
+     },
+     "gemma4-26b|APPS_OR": {
+      "review": 683.4,
+      "miss": 6.98
+     },
+     "qwen2.5-32b|K1": {
+      "review": 649.0,
+      "miss": 10.47
+     },
+     "qwen2.5-32b|K2": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-32b|K3": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-32b|C1": {
+      "review": 655.6,
+      "miss": 3.84
+     },
+     "qwen2.5-32b|APPS_OR": {
+      "review": 686.6,
+      "miss": 3.84
+     },
+     "qwen2.5-14b|K1": {
+      "review": 669.3,
+      "miss": 10.81
+     },
+     "qwen2.5-14b|K2": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-14b|K3": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "qwen2.5-14b|C1": {
+      "review": 675.9,
+      "miss": 4.19
+     },
+     "qwen2.5-14b|APPS_OR": {
+      "review": 686.6,
+      "miss": 3.84
+     },
+     "llama3.1-8b|K1": {
+      "review": 58.6,
+      "miss": 23.02
+     },
+     "llama3.1-8b|K2": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "llama3.1-8b|K3": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "llama3.1-8b|MIX": {
+      "review": 680.0,
+      "miss": 10.47
+     },
+     "llama3.1-8b|C1": {
+      "review": 58.6,
+      "miss": 23.02
+     },
+     "llama3.1-8b|APPS_OR": {
+      "review": 680.0,
+      "miss": 10.47
+     }
+    },
+    "pareto": [
+     "ML-TF",
+     "ML-T",
+     "qwen2.5-32b|C1"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 30.0,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "3": {
+      "cost": 57.2,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "5": {
+      "cost": 84.4,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "10": {
+      "cost": 143.5,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "20": {
+      "cost": 223.7,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "50": {
+      "cost": 464.3,
+      "policies": [
+       "ML-T"
+      ]
+     }
+    }
+   },
+   "p5": {
+    "policies": {
+     "R0+": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "ML-T": {
+      "review": 77.1,
+      "miss": 13.37
+     },
+     "ML-TF": {
+      "review": 27.3,
+      "miss": 22.67
+     },
+     "gemma4-12b|K1": {
+      "review": 78.1,
+      "miss": 32.56
+     },
+     "gemma4-12b|K2": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-12b|K3": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-12b|MIX": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-12b|C1": {
+      "review": 83.9,
+      "miss": 26.74
+     },
+     "gemma4-12b|APPS_OR": {
+      "review": 685.2,
+      "miss": 11.63
+     },
+     "gemma4-26b|K1": {
+      "review": 35.9,
+      "miss": 34.3
+     },
+     "gemma4-26b|K2": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-26b|K3": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-26b|MIX": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "gemma4-26b|C1": {
+      "review": 41.7,
+      "miss": 28.49
+     },
+     "gemma4-26b|APPS_OR": {
+      "review": 685.2,
+      "miss": 11.63
+     },
+     "qwen2.5-32b|K1": {
+      "review": 649.0,
+      "miss": 17.44
+     },
+     "qwen2.5-32b|K2": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-32b|K3": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-32b|C1": {
+      "review": 660.1,
+      "miss": 6.4
+     },
+     "qwen2.5-32b|APPS_OR": {
+      "review": 690.4,
+      "miss": 6.4
+     },
+     "qwen2.5-14b|K1": {
+      "review": 668.7,
+      "miss": 18.02
+     },
+     "qwen2.5-14b|K2": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-14b|K3": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "qwen2.5-14b|C1": {
+      "review": 679.7,
+      "miss": 6.98
+     },
+     "qwen2.5-14b|APPS_OR": {
+      "review": 690.4,
+      "miss": 6.4
+     },
+     "llama3.1-8b|K1": {
+      "review": 62.2,
+      "miss": 38.37
+     },
+     "llama3.1-8b|K2": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "llama3.1-8b|K3": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "llama3.1-8b|MIX": {
+      "review": 679.4,
+      "miss": 17.44
+     },
+     "llama3.1-8b|C1": {
+      "review": 62.2,
+      "miss": 38.37
+     },
+     "llama3.1-8b|APPS_OR": {
+      "review": 679.4,
+      "miss": 17.44
+     }
+    },
+    "pareto": [
+     "ML-TF",
+     "ML-T",
+     "qwen2.5-32b|C1"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 50.0,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "3": {
+      "cost": 95.3,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "5": {
+      "cost": 140.7,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "10": {
+      "cost": 210.8,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "20": {
+      "cost": 344.5,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "50": {
+      "cost": 745.6,
+      "policies": [
+       "ML-T"
+      ]
+     }
+    }
+   },
+   "p10": {
+    "policies": {
+     "R0+": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "ML-T": {
+      "review": 111.6,
+      "miss": 26.74
+     },
+     "ML-TF": {
+      "review": 54.7,
+      "miss": 45.35
+     },
+     "gemma4-12b|K1": {
+      "review": 92.3,
+      "miss": 65.12
+     },
+     "gemma4-12b|K2": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-12b|K3": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-12b|MIX": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-12b|C1": {
+      "review": 104.0,
+      "miss": 53.49
+     },
+     "gemma4-12b|APPS_OR": {
+      "review": 689.5,
+      "miss": 23.26
+     },
+     "gemma4-26b|K1": {
+      "review": 50.5,
+      "miss": 68.6
+     },
+     "gemma4-26b|K2": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-26b|K3": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-26b|MIX": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "gemma4-26b|C1": {
+      "review": 62.2,
+      "miss": 56.98
+     },
+     "gemma4-26b|APPS_OR": {
+      "review": 689.5,
+      "miss": 23.26
+     },
+     "qwen2.5-32b|K1": {
+      "review": 649.2,
+      "miss": 34.88
+     },
+     "qwen2.5-32b|K2": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-32b|K3": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-32b|MIX": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-32b|C1": {
+      "review": 671.3,
+      "miss": 12.79
+     },
+     "qwen2.5-32b|APPS_OR": {
+      "review": 700.0,
+      "miss": 12.79
+     },
+     "qwen2.5-14b|K1": {
+      "review": 667.1,
+      "miss": 36.05
+     },
+     "qwen2.5-14b|K2": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-14b|K3": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-14b|MIX": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "qwen2.5-14b|C1": {
+      "review": 689.2,
+      "miss": 13.95
+     },
+     "qwen2.5-14b|APPS_OR": {
+      "review": 700.0,
+      "miss": 12.79
+     },
+     "llama3.1-8b|K1": {
+      "review": 71.1,
+      "miss": 76.74
+     },
+     "llama3.1-8b|K2": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "llama3.1-8b|K3": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "llama3.1-8b|MIX": {
+      "review": 677.9,
+      "miss": 34.88
+     },
+     "llama3.1-8b|C1": {
+      "review": 71.1,
+      "miss": 76.74
+     },
+     "llama3.1-8b|APPS_OR": {
+      "review": 677.9,
+      "miss": 34.88
+     }
+    },
+    "pareto": [
+     "gemma4-26b|K1",
+     "ML-TF",
+     "ML-T",
+     "qwen2.5-32b|C1"
+    ],
+    "cost_optimal": {
+     "1": {
+      "cost": 100.1,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "3": {
+      "cost": 190.8,
+      "policies": [
+       "ML-TF"
+      ]
+     },
+     "5": {
+      "cost": 245.3,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "10": {
+      "cost": 379.0,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "20": {
+      "cost": 646.4,
+      "policies": [
+       "ML-T"
+      ]
+     },
+     "50": {
+      "cost": 1310.8,
+      "policies": [
+       "qwen2.5-32b|C1"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

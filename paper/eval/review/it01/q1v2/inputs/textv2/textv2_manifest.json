@@ -1,0 +1,54 @@
+{
+ "name": "textv2",
+ "seeds": {
+  "eval": 20331115,
+  "train": 20331116
+ },
+ "counts": {
+  "eval": {
+   "total": 360,
+   "by_stratum": {
+    "N1": 45,
+    "N2": 45,
+    "N3": 45,
+    "N4": 45,
+    "T1": 45,
+    "T2": 45,
+    "T3": 45,
+    "T4": 45
+   }
+  },
+  "train": {
+   "total": 160,
+   "by_stratum": {
+    "N1": 20,
+    "N2": 20,
+    "N3": 20,
+    "N4": 20,
+    "T1": 20,
+    "T2": 20,
+    "T3": 20,
+    "T4": 20
+   }
+  }
+ },
+ "labels": "anomaly(T1~T4)=investigate, control(N1~N4)=approve (설계 라벨)",
+ "anomaly_types": {
+  "T1": "업코딩(X3형): 싼 형제 코드 설명 + 비싼 코드 청구",
+  "T2": "치료 부위 불일치: 치아 표기와 설명의 부위가 다름",
+  "T3": "치료 횟수·범위 불일치: 코드보다 좁은 면·치아 수·매복 깊이 설명",
+  "T4": "설명-시간 모순: 가입경과 초과 기간(T4a), 발치(T4b)·신경치료(T4c) 이력 시점과 설명 불일치"
+ },
+ "rule_plus_flags_nonzero": {
+  "eval": 0,
+  "train": 0
+ },
+ "files_sha256": {
+  "textv2_eval_cases.json": "49803d62ef82f905bb9afc79ee7223257e427608131c3709e31d70810781691b",
+  "textv2_eval_claims_blind.csv": "ac95176ee00abd7597373eea2212b5876dd967185cc38cc8ca3f546a96f51b44",
+  "textv2_eval_key.json": "dab2ae847c832dc427eef8f6c7a5a88e797b6bc313453d63994a3efcd1a13ea2",
+  "textv2_train_cases.json": "29bc5e827c1a93c27e49941d3e8a6378b38152c65e54942ac23d26f0e2243d33",
+  "textv2_train_claims_blind.csv": "88c69a53091e6f9f03ef16075d9d1bda521b522fe3ae16327f631b27efa59d80",
+  "textv2_train_key.json": "e524a25ba776c704ab63110a3405b160c2cd28573d9f39a474d3920ec9bd62c2"
+ }
+}

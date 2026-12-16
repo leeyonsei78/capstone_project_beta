@@ -1,0 +1,5914 @@
+[
+ {
+  "case_id": "TX-001",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 500,
+   "monthly_premium": 19,
+   "policy_age_days": 843,
+   "total_paid": 532,
+   "total_claimed": 506,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 237,
+   "ratio_of_limit": 0.474,
+   "description": "아래 오른쪽 작은어금니(44번) - 어금니 씹는 면 한 군데만 아말감으로 충전함",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 506,
+    "status": "Paid",
+    "days_ago": 195,
+    "tooth": 43
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $506.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 195일 전 | D8080 포괄 교정 치료 | 아래 오른쪽 송곳니(43번) | $506.00 | Paid",
+  "cue": "한\\s?군데|한\\s?면|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-002",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 14,
+   "policy_age_days": 527,
+   "total_paid": 238,
+   "total_claimed": 40,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 227,
+   "ratio_of_limit": 0.5675,
+   "description": "아래 오른쪽 작은어금니(44번) - 어금니의 씹는 면과 옆면 등 세 면을 아말감으로 충전함",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 40,
+    "status": "Paid",
+    "days_ago": 452,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $40.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 452일 전 | D1110 성인 스케일링 | 위 오른쪽 송곳니(13번) | $40.00 | Paid",
+  "cue": "세\\s?면|세\\s?군데|3\\s?면"
+ },
+ {
+  "case_id": "TX-003",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 14,
+   "policy_age_days": 185,
+   "total_paid": 84,
+   "total_claimed": 166,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 209,
+   "ratio_of_limit": 0.5225,
+   "description": "위 왼쪽 작은어금니(25번) - 위 왼쪽 송곳니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 25
+  },
+  "history": [
+   {
+    "code": "D4341",
+    "amount": 166,
+    "status": "Paid",
+    "days_ago": 91,
+    "tooth": 33
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $166.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 91일 전 | D4341 치주 소파술 (1~3치) | 아래 왼쪽 송곳니(33번) | $166.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*송곳니)"
+ },
+ {
+  "case_id": "TX-004",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 10,
+   "policy_age_days": 596,
+   "total_paid": 190,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 174,
+   "ratio_of_limit": 0.58,
+   "description": "위 왼쪽 작은어금니(25번) - 위 왼쪽 작은어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 25
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-005",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 307,
+   "total_paid": 110,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 151,
+   "ratio_of_limit": 0.5033,
+   "description": "아래 오른쪽 작은어금니(45번) - 충치 한 면만 파내고 아말감으로 메움",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-006",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 19,
+   "policy_age_days": 698,
+   "total_paid": 437,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 190,
+   "ratio_of_limit": 0.475,
+   "description": "아래 오른쪽 작은어금니(45번) - 충치가 두 면에 걸쳐 있어 두 면 모두 아말감으로 충전함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-007",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 99,
+   "total_paid": 96,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 387,
+   "ratio_of_limit": 0.387,
+   "description": "아래 오른쪽 작은어금니(45번) - 8개월 전부터 아파서 신경치료를 계속 이어왔다고 함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "8\\s?개월|여덟\\s?달"
+ },
+ {
+  "case_id": "TX-008",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 163,
+   "total_paid": 160,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 471,
+   "ratio_of_limit": 0.471,
+   "description": "아래 오른쪽 작은어금니(45번) - 2주 전부터 아팠던 어금니에 신경치료를 시작함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "2주|두\\s?주|이번\\s?달|최근"
+ },
+ {
+  "case_id": "TX-009",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 52,
+   "policy_age_days": 794,
+   "total_paid": 1352,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 398,
+   "ratio_of_limit": 0.2653,
+   "description": "위 오른쪽 큰어금니(17번) - 몇 개 치아 주변 잇몸 속만 깊게 청소함",
+   "tooth": 17
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "몇|한쪽|일부|두세|국소|부분"
+ },
+ {
+  "case_id": "TX-010",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 34,
+   "policy_age_days": 574,
+   "total_paid": 646,
+   "total_claimed": 83,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 284,
+   "ratio_of_limit": 0.284,
+   "description": "위 오른쪽 큰어금니(17번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 83,
+    "status": "Paid",
+    "days_ago": 305,
+    "tooth": 22
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $83.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 305일 전 | D2140 아말감 충전 (1면) | 위 왼쪽 앞니(22번) | $83.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-011",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 80,
+   "policy_age_days": 288,
+   "total_paid": 720,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 589,
+   "ratio_of_limit": 0.3927,
+   "description": "위 왼쪽 큰어금니(27번) - 위 왼쪽 작은어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 27
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-012",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 56,
+   "policy_age_days": 248,
+   "total_paid": 448,
+   "total_claimed": 263,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 718,
+   "ratio_of_limit": 0.4787,
+   "description": "위 왼쪽 큰어금니(27번) - 위 왼쪽 큰어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D4342",
+    "amount": 263,
+    "status": "Paid",
+    "days_ago": 148,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $263.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 148일 전 | D4342 치주 소파술 (4치+) | 위 오른쪽 작은어금니(15번) | $263.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-013",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 38,
+   "policy_age_days": 410,
+   "total_paid": 494,
+   "total_claimed": 144,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 402,
+   "ratio_of_limit": 0.402,
+   "description": "아래 오른쪽 작은어금니(44번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D0210",
+    "amount": 144,
+    "status": "Paid",
+    "days_ago": 305,
+    "tooth": 31
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $144.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 305일 전 | D0210 전악 X선 촬영 | 아래 왼쪽 앞니(31번) | $144.00 | Paid",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-014",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 41,
+   "policy_age_days": 281,
+   "total_paid": 369,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 304,
+   "ratio_of_limit": 0.304,
+   "description": "아래 오른쪽 작은어금니(44번) - 잇몸 염증이 넓게 퍼져 네 개 이상 치아를 치주 소파술로 치료함",
+   "tooth": 44
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-015",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 83,
+   "policy_age_days": 325,
+   "total_paid": 830,
+   "total_claimed": 257,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1319,
+   "ratio_of_limit": 0.6595,
+   "description": "아래 오른쪽 작은어금니(44번) - 지난주에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 257,
+    "status": "Paid",
+    "days_ago": 180,
+    "tooth": 44
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $257.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 180일 전 | D7140 단순 발치 | 아래 오른쪽 작은어금니(44번) | $257.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|어제|최근"
+ },
+ {
+  "case_id": "TX-016",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 65,
+   "policy_age_days": 217,
+   "total_paid": 455,
+   "total_claimed": 206,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1432,
+   "ratio_of_limit": 0.716,
+   "description": "아래 오른쪽 작은어금니(44번) - 3개월 전에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 206,
+    "status": "Paid",
+    "days_ago": 86,
+    "tooth": 44
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $206.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 86일 전 | D7140 단순 발치 | 아래 오른쪽 작은어금니(44번) | $206.00 | Paid",
+  "cue": "3\\s?개월|세\\s?달|석\\s?달"
+ },
+ {
+  "case_id": "TX-017",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 40,
+   "policy_age_days": 216,
+   "total_paid": 280,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 476,
+   "ratio_of_limit": 0.476,
+   "description": "위 오른쪽 큰어금니(16번) - 잇몸 밖으로 드러난 치아를 단순 발치함",
+   "tooth": 16
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "간단|단순|드러난|쉽게"
+ },
+ {
+  "case_id": "TX-018",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 892,
+   "total_paid": 928,
+   "total_claimed": 146,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 419,
+   "ratio_of_limit": 0.419,
+   "description": "위 오른쪽 큰어금니(16번) - 완전히 묻혀 있는 사랑니를 수술로 발치함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D2150",
+    "amount": 146,
+    "status": "Paid",
+    "days_ago": 70,
+    "tooth": 26
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $146.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 70일 전 | D2150 아말감 충전 (2면) | 위 왼쪽 큰어금니(26번) | $146.00 | Paid",
+  "cue": "뼈|매복|묻|깊|완전"
+ },
+ {
+  "case_id": "TX-019",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 63,
+   "policy_age_days": 490,
+   "total_paid": 1008,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 533,
+   "ratio_of_limit": 0.3553,
+   "description": "위 왼쪽 큰어금니(26번) - 아래 왼쪽 큰어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 26
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-020",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 62,
+   "policy_age_days": 673,
+   "total_paid": 1364,
+   "total_claimed": 1055,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 528,
+   "ratio_of_limit": 0.352,
+   "description": "위 왼쪽 큰어금니(26번) - 위 왼쪽 큰어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 26
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 1055,
+    "status": "Paid",
+    "days_ago": 183,
+    "tooth": 37
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $1055.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 183일 전 | D8080 포괄 교정 치료 | 아래 왼쪽 큰어금니(37번) | $1055.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-021",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 70,
+   "policy_age_days": 555,
+   "total_paid": 1260,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 403,
+   "ratio_of_limit": 0.2687,
+   "description": "아래 오른쪽 작은어금니(44번) - 살짝 드러난 사랑니를 그냥 발치함",
+   "tooth": 44
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "살짝|조금|그냥|드러난|간단"
+ },
+ {
+  "case_id": "TX-022",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 39,
+   "policy_age_days": 605,
+   "total_paid": 780,
+   "total_claimed": 103,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 361,
+   "ratio_of_limit": 0.361,
+   "description": "아래 오른쪽 작은어금니(44번) - 뼈 속에 완전히 묻힌 사랑니를 뼈를 깎고 발치함",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D2330",
+    "amount": 103,
+    "status": "Paid",
+    "days_ago": 51,
+    "tooth": 46
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $103.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 51일 전 | D2330 레진 충전 (1면) | 아래 오른쪽 큰어금니(46번) | $103.00 | Paid",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-023",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 63,
+   "policy_age_days": 487,
+   "total_paid": 1008,
+   "total_claimed": 450,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 602,
+   "ratio_of_limit": 0.301,
+   "description": "아래 오른쪽 큰어금니(47번) - 지난주에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 47
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 450,
+    "status": "Paid",
+    "days_ago": 247,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $450.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 247일 전 | D3310 근관치료 (전치) | 아래 오른쪽 큰어금니(47번) | $450.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|최근"
+ },
+ {
+  "case_id": "TX-024",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 46,
+   "policy_age_days": 374,
+   "total_paid": 552,
+   "total_claimed": 402,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 638,
+   "ratio_of_limit": 0.638,
+   "description": "아래 오른쪽 큰어금니(47번) - 반년 전에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 47
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 402,
+    "status": "Paid",
+    "days_ago": 191,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $402.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 191일 전 | D3310 근관치료 (전치) | 아래 오른쪽 큰어금니(47번) | $402.00 | Paid",
+  "cue": "반년|6\\s?개월"
+ },
+ {
+  "case_id": "TX-025",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 37,
+   "policy_age_days": 883,
+   "total_paid": 1073,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 253,
+   "ratio_of_limit": 0.253,
+   "description": "아래 왼쪽 작은어금니(35번) - 충치 생긴 한 면만 깎아내고 아말감으로 메움",
+   "tooth": 35
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?면|한\\s?군데|한\\s?곳|하나만|1\\s?면"
+ },
+ {
+  "case_id": "TX-026",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 37,
+   "policy_age_days": 659,
+   "total_paid": 777,
+   "total_claimed": 190,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 255,
+   "ratio_of_limit": 0.255,
+   "description": "아래 왼쪽 작은어금니(35번) - 큰 충치가 세 면에 걸쳐 퍼져 세 면 모두 아말감으로 메움",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 190,
+    "status": "Paid",
+    "days_ago": 143,
+    "tooth": 23
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $190.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 143일 전 | D3310 근관치료 (전치) | 위 왼쪽 송곳니(23번) | $190.00 | Paid",
+  "cue": "세\\s?면|세\\s?군데|세\\s?곳|3\\s?면"
+ },
+ {
+  "case_id": "TX-027",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 43,
+   "policy_age_days": 590,
+   "total_paid": 817,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 345,
+   "ratio_of_limit": 0.345,
+   "description": "아래 왼쪽 작은어금니(34번) - 위 오른쪽 송곳니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*송곳니)"
+ },
+ {
+  "case_id": "TX-028",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 854,
+   "total_paid": 896,
+   "total_claimed": 261,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 326,
+   "ratio_of_limit": 0.326,
+   "description": "아래 왼쪽 작은어금니(34번) - 아래 왼쪽 작은어금니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 34
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 261,
+    "status": "Paid",
+    "days_ago": 415,
+    "tooth": 21
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $261.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 415일 전 | D3310 근관치료 (전치) | 위 왼쪽 앞니(21번) | $261.00 | Paid",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-029",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 295,
+   "total_paid": 99,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 177,
+   "ratio_of_limit": 0.59,
+   "description": "위 오른쪽 작은어금니(15번) - 작은 충치 한 곳만 아말감 충전함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?곳|한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-030",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 14,
+   "policy_age_days": 873,
+   "total_paid": 406,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 221,
+   "ratio_of_limit": 0.5525,
+   "description": "위 오른쪽 작은어금니(15번) - 충치가 두 면에 걸쳐 있어 두 면 모두 아말감으로 충전함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-031",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 12,
+   "policy_age_days": 58,
+   "total_paid": 12,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 183,
+   "ratio_of_limit": 0.61,
+   "description": "아래 오른쪽 큰어금니(47번) - 8개월 전부터 충치 치료를 여러 번 이어왔다고 함",
+   "tooth": 47
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "8\\s?개월|여덟\\s?달"
+ },
+ {
+  "case_id": "TX-032",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 18,
+   "policy_age_days": 82,
+   "total_paid": 36,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 231,
+   "ratio_of_limit": 0.5775,
+   "description": "아래 오른쪽 큰어금니(47번) - 2주 전부터 아팠던 부위를 아말감으로 때움",
+   "tooth": 47
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "2주|두\\s?주|이번\\s?달|최근"
+ },
+ {
+  "case_id": "TX-033",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 38,
+   "policy_age_days": 297,
+   "total_paid": 342,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 418,
+   "ratio_of_limit": 0.418,
+   "description": "위 오른쪽 큰어금니(16번) - 잇몸 일부 치아의 치석만 긁어내고 치주 치료함",
+   "tooth": 16
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "일부|한쪽|몇|국소|부분"
+ },
+ {
+  "case_id": "TX-034",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 45,
+   "policy_age_days": 536,
+   "total_paid": 765,
+   "total_claimed": 175,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 369,
+   "ratio_of_limit": 0.369,
+   "description": "위 오른쪽 큰어금니(16번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D2150",
+    "amount": 175,
+    "status": "Paid",
+    "days_ago": 175,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $175.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 175일 전 | D2150 아말감 충전 (2면) | 위 오른쪽 송곳니(13번) | $175.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-035",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 188,
+   "policy_age_days": 436,
+   "total_paid": 2632,
+   "total_claimed": 136,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1404,
+   "ratio_of_limit": 0.2808,
+   "description": "아래 왼쪽 작은어금니(34번) - 아래 왼쪽 큰어금니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 34
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 136,
+    "status": "Paid",
+    "days_ago": 156,
+    "tooth": 46
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $136.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 156일 전 | D2140 아말감 충전 (1면) | 아래 오른쪽 큰어금니(46번) | $136.00 | Paid",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-036",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 159,
+   "policy_age_days": 218,
+   "total_paid": 1113,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1550,
+   "ratio_of_limit": 0.31,
+   "description": "아래 왼쪽 작은어금니(34번) - 아래 왼쪽 작은어금니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-037",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 45,
+   "policy_age_days": 678,
+   "total_paid": 990,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 364,
+   "ratio_of_limit": 0.364,
+   "description": "아래 오른쪽 큰어금니(47번) - 치아 한 개의 잇몸 속 치석만 제거함",
+   "tooth": 47
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-038",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 52,
+   "policy_age_days": 414,
+   "total_paid": 676,
+   "total_claimed": 104,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 329,
+   "ratio_of_limit": 0.329,
+   "description": "아래 오른쪽 큰어금니(47번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 47
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 104,
+    "status": "Paid",
+    "days_ago": 46,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $104.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 46일 전 | D2140 아말감 충전 (1면) | 위 오른쪽 송곳니(13번) | $104.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-039",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 3000,
+   "monthly_premium": 103,
+   "policy_age_days": 467,
+   "total_paid": 1545,
+   "total_claimed": 168,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1590,
+   "ratio_of_limit": 0.53,
+   "description": "위 오른쪽 작은어금니(15번) - 며칠 전 발치한 자리에 임플란트 식립 수술 받음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 168,
+    "status": "Paid",
+    "days_ago": 228,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $168.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 228일 전 | D7140 단순 발치 | 위 오른쪽 작은어금니(15번) | $168.00 | Paid",
+  "cue": "며칠|지난주|어제|최근"
+ },
+ {
+  "case_id": "TX-040",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 69,
+   "policy_age_days": 374,
+   "total_paid": 828,
+   "total_claimed": 150,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1231,
+   "ratio_of_limit": 0.6155,
+   "description": "위 오른쪽 작은어금니(15번) - 반년 전 발치한 자리에 임플란트 식립 수술 받음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 150,
+    "status": "Paid",
+    "days_ago": 193,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $150.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 193일 전 | D7140 단순 발치 | 위 오른쪽 작은어금니(15번) | $150.00 | Paid",
+  "cue": "반년|6\\s?개월|여섯\\s?달"
+ },
+ {
+  "case_id": "TX-041",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 48,
+   "policy_age_days": 198,
+   "total_paid": 288,
+   "total_claimed": 263,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 342,
+   "ratio_of_limit": 0.342,
+   "description": "위 오른쪽 작은어금니(15번) - 흔들리는 치아를 간단히 뽑아냄",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D3330",
+    "amount": 263,
+    "status": "Paid",
+    "days_ago": 157,
+    "tooth": 35
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $263.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 157일 전 | D3330 근관치료 (대구치) | 아래 왼쪽 작은어금니(35번) | $263.00 | Paid",
+  "cue": "간단|단순|흔들|쉽게"
+ },
+ {
+  "case_id": "TX-042",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 764,
+   "total_paid": 1050,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 396,
+   "ratio_of_limit": 0.396,
+   "description": "위 오른쪽 작은어금니(15번) - 턱뼈 깊이 매복된 사랑니를 잇몸을 열고 꺼내 발치함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-043",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 55,
+   "policy_age_days": 626,
+   "total_paid": 1100,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 264,
+   "ratio_of_limit": 0.264,
+   "description": "위 왼쪽 작은어금니(24번) - 아래 왼쪽 앞니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 24
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*앞니)"
+ },
+ {
+  "case_id": "TX-044",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 15,
+   "policy_age_days": 879,
+   "total_paid": 435,
+   "total_claimed": 630,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 222,
+   "ratio_of_limit": 0.555,
+   "description": "위 왼쪽 작은어금니(24번) - 위 왼쪽 작은어금니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 24
+  },
+  "history": [
+   {
+    "code": "D2740",
+    "amount": 630,
+    "status": "Paid",
+    "days_ago": 369,
+    "tooth": 33
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $630.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 369일 전 | D2740 도재관 크라운 | 아래 왼쪽 송곳니(33번) | $630.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-045",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 59,
+   "policy_age_days": 510,
+   "total_paid": 1003,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 480,
+   "ratio_of_limit": 0.32,
+   "description": "위 왼쪽 큰어금니(27번) - 잇몸 밖으로 조금 나온 사랑니를 집게로 간단히 뽑음",
+   "tooth": 27
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "조금|간단|집게|드러난|살짝"
+ },
+ {
+  "case_id": "TX-046",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 47,
+   "policy_age_days": 411,
+   "total_paid": 611,
+   "total_claimed": 129,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 363,
+   "ratio_of_limit": 0.363,
+   "description": "위 왼쪽 큰어금니(27번) - 완전히 묻혀 있는 사랑니를 수술로 발치함",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D9930",
+    "amount": 129,
+    "status": "Paid",
+    "days_ago": 68,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $129.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 68일 전 | D9930 치아 교합 조정 | 위 오른쪽 큰어금니(16번) | $129.00 | Paid",
+  "cue": "뼈|매복|묻|깊|완전"
+ },
+ {
+  "case_id": "TX-047",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 54,
+   "policy_age_days": 272,
+   "total_paid": 486,
+   "total_claimed": 345,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 650,
+   "ratio_of_limit": 0.65,
+   "description": "위 오른쪽 작은어금니(15번) - 며칠 전 신경치료 받은 치아에 크라운 보철을 함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D3330",
+    "amount": 345,
+    "status": "Paid",
+    "days_ago": 144,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $345.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 144일 전 | D3330 근관치료 (대구치) | 위 오른쪽 작은어금니(15번) | $345.00 | Paid",
+  "cue": "며칠|지난주|최근"
+ },
+ {
+  "case_id": "TX-048",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 35,
+   "policy_age_days": 664,
+   "total_paid": 770,
+   "total_claimed": 271,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 577,
+   "ratio_of_limit": 0.577,
+   "description": "위 오른쪽 작은어금니(15번) - 지난해 신경치료 받은 치아에 세라믹 크라운 보철을 함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 271,
+    "status": "Paid",
+    "days_ago": 377,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $271.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 377일 전 | D3310 근관치료 (전치) | 위 오른쪽 작은어금니(15번) | $271.00 | Paid",
+  "cue": "지난해|작년|1년|일 년"
+ },
+ {
+  "case_id": "TX-049",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 22,
+   "policy_age_days": 460,
+   "total_paid": 330,
+   "total_claimed": 135,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 212,
+   "ratio_of_limit": 0.53,
+   "description": "위 오른쪽 큰어금니(16번) - 작은 충치 하나를 파내고 한 면만 아말감으로 때움",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D2330",
+    "amount": 135,
+    "status": "Paid",
+    "days_ago": 95,
+    "tooth": 17
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $135.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 95일 전 | D2330 레진 충전 (1면) | 위 오른쪽 큰어금니(17번) | $135.00 | Paid",
+  "cue": "한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-050",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 35,
+   "policy_age_days": 454,
+   "total_paid": 525,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 266,
+   "ratio_of_limit": 0.266,
+   "description": "위 오른쪽 큰어금니(16번) - 충치가 세 군데로 퍼져 세 면 전체를 아말감 충전함",
+   "tooth": 16
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "세\\s?면|세\\s?군데|3\\s?면"
+ },
+ {
+  "case_id": "TX-051",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 14,
+   "policy_age_days": 475,
+   "total_paid": 210,
+   "total_claimed": 121,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 171,
+   "ratio_of_limit": 0.57,
+   "description": "위 왼쪽 작은어금니(24번) - 위 오른쪽 큰어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 24
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 121,
+    "status": "Paid",
+    "days_ago": 196,
+    "tooth": 37
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $121.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 196일 전 | D3310 근관치료 (전치) | 아래 왼쪽 큰어금니(37번) | $121.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-052",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 47,
+   "policy_age_days": 655,
+   "total_paid": 987,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 266,
+   "ratio_of_limit": 0.266,
+   "description": "위 왼쪽 작은어금니(24번) - 위 왼쪽 작은어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 24
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-053",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 18,
+   "policy_age_days": 362,
+   "total_paid": 216,
+   "total_claimed": 290,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 194,
+   "ratio_of_limit": 0.485,
+   "description": "위 왼쪽 작은어금니(25번) - 작은 충치 한 곳만 아말감 충전함",
+   "tooth": 25
+  },
+  "history": [
+   {
+    "code": "D4341",
+    "amount": 290,
+    "status": "Paid",
+    "days_ago": 221,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $290.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 221일 전 | D4341 치주 소파술 (1~3치) | 위 오른쪽 송곳니(13번) | $290.00 | Paid",
+  "cue": "한\\s?곳|한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-054",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 13,
+   "policy_age_days": 623,
+   "total_paid": 260,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 159,
+   "ratio_of_limit": 0.53,
+   "description": "위 왼쪽 작은어금니(25번) - 어금니 두 면을 아말감으로 나눠 메움",
+   "tooth": 25
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-055",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 81,
+   "policy_age_days": 116,
+   "total_paid": 243,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 619,
+   "ratio_of_limit": 0.3095,
+   "description": "아래 오른쪽 작은어금니(45번) - 6개월 전부터 상담해 온 치아에 크라운 보철을 했다고 설명함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "6\\s?개월|반년|여섯\\s?달"
+ },
+ {
+  "case_id": "TX-056",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 38,
+   "policy_age_days": 151,
+   "total_paid": 190,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 596,
+   "ratio_of_limit": 0.596,
+   "description": "아래 오른쪽 작은어금니(45번) - 이번 달에 상담한 치아에 크라운 보철을 진행함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "이번\\s?달|2주|두\\s?주|최근"
+ },
+ {
+  "case_id": "TX-057",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 44,
+   "policy_age_days": 334,
+   "total_paid": 484,
+   "total_claimed": 836,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 343,
+   "ratio_of_limit": 0.343,
+   "description": "아래 오른쪽 큰어금니(46번) - 한쪽 어금니 두세 개 주변 잇몸만 소파술로 긁어냄",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 836,
+    "status": "Paid",
+    "days_ago": 154,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $836.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 154일 전 | D8080 포괄 교정 치료 | 위 왼쪽 큰어금니(27번) | $836.00 | Paid",
+  "cue": "한쪽|두세|일부|몇|국소|부분"
+ },
+ {
+  "case_id": "TX-058",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 47,
+   "policy_age_days": 366,
+   "total_paid": 564,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 290,
+   "ratio_of_limit": 0.29,
+   "description": "아래 오른쪽 큰어금니(46번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 46
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-059",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 71,
+   "policy_age_days": 774,
+   "total_paid": 1775,
+   "total_claimed": 106,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 805,
+   "ratio_of_limit": 0.4025,
+   "description": "위 오른쪽 큰어금니(16번) - 위 왼쪽 큰어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 106,
+    "status": "Paid",
+    "days_ago": 155,
+    "tooth": 23
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $106.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 155일 전 | D2140 아말감 충전 (1면) | 위 왼쪽 송곳니(23번) | $106.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-060",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 71,
+   "policy_age_days": 731,
+   "total_paid": 1704,
+   "total_claimed": 60,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 598,
+   "ratio_of_limit": 0.299,
+   "description": "위 오른쪽 큰어금니(16번) - 위 오른쪽 큰어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 60,
+    "status": "Paid",
+    "days_ago": 367,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $60.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 367일 전 | D7140 단순 발치 | 아래 오른쪽 큰어금니(47번) | $60.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-061",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 43,
+   "policy_age_days": 506,
+   "total_paid": 688,
+   "total_claimed": 583,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 333,
+   "ratio_of_limit": 0.333,
+   "description": "위 오른쪽 큰어금니(16번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D2750",
+    "amount": 583,
+    "status": "Paid",
+    "days_ago": 454,
+    "tooth": 32
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $583.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 454일 전 | D2750 세라믹관 크라운 | 아래 왼쪽 앞니(32번) | $583.00 | Paid",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-062",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 56,
+   "policy_age_days": 208,
+   "total_paid": 336,
+   "total_claimed": 1364,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 375,
+   "ratio_of_limit": 0.25,
+   "description": "위 오른쪽 큰어금니(16번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D6010",
+    "amount": 1364,
+    "status": "Paid",
+    "days_ago": 64,
+    "tooth": 25
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $1364.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 64일 전 | D6010 임플란트 수술 | 위 왼쪽 작은어금니(25번) | $1364.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-063",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 271,
+   "policy_age_days": 270,
+   "total_paid": 2439,
+   "total_claimed": 162,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1751,
+   "ratio_of_limit": 0.3502,
+   "description": "위 오른쪽 작은어금니(15번) - 어제 뽑은 이 자리에 임플란트를 심었음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 162,
+    "status": "Paid",
+    "days_ago": 151,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $162.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 151일 전 | D7140 단순 발치 | 위 오른쪽 작은어금니(15번) | $162.00 | Paid",
+  "cue": "어제|지난주|며칠"
+ },
+ {
+  "case_id": "TX-064",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 3000,
+   "monthly_premium": 148,
+   "policy_age_days": 532,
+   "total_paid": 2516,
+   "total_claimed": 246,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1437,
+   "ratio_of_limit": 0.479,
+   "description": "위 오른쪽 작은어금니(15번) - 작년에 뽑은 자리에 임플란트를 심었음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7210",
+    "amount": 246,
+    "status": "Paid",
+    "days_ago": 391,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $246.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 391일 전 | D7210 매복 발치 (부분) | 위 오른쪽 작은어금니(15번) | $246.00 | Paid",
+  "cue": "작년|1년|일 년|지난해"
+ },
+ {
+  "case_id": "TX-065",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 58,
+   "policy_age_days": 808,
+   "total_paid": 1508,
+   "total_claimed": 107,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 386,
+   "ratio_of_limit": 0.2573,
+   "description": "위 오른쪽 큰어금니(17번) - 그냥 쉽게 뽑을 수 있는 치아를 발치함",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D2330",
+    "amount": 107,
+    "status": "Paid",
+    "days_ago": 62,
+    "tooth": 42
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $107.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 62일 전 | D2330 레진 충전 (1면) | 아래 오른쪽 앞니(42번) | $107.00 | Paid",
+  "cue": "쉽게|간단|단순|그냥"
+ },
+ {
+  "case_id": "TX-066",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 34,
+   "policy_age_days": 369,
+   "total_paid": 408,
+   "total_claimed": 663,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 386,
+   "ratio_of_limit": 0.386,
+   "description": "위 오른쪽 큰어금니(17번) - 턱뼈 깊이 매복된 사랑니를 잇몸을 열고 꺼내 발치함",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 663,
+    "status": "Paid",
+    "days_ago": 259,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $663.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 259일 전 | D8080 포괄 교정 치료 | 위 왼쪽 큰어금니(27번) | $663.00 | Paid",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-067",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 37,
+   "policy_age_days": 265,
+   "total_paid": 296,
+   "total_claimed": 148,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 337,
+   "ratio_of_limit": 0.337,
+   "description": "위 오른쪽 작은어금니(14번) - 아래 오른쪽 작은어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 14
+  },
+  "history": [
+   {
+    "code": "D7210",
+    "amount": 148,
+    "status": "Paid",
+    "days_ago": 146,
+    "tooth": 22
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $148.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 146일 전 | D7210 매복 발치 (부분) | 위 왼쪽 앞니(22번) | $148.00 | Paid",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-068",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 76,
+   "policy_age_days": 423,
+   "total_paid": 1064,
+   "total_claimed": 163,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 515,
+   "ratio_of_limit": 0.2575,
+   "description": "위 오른쪽 작은어금니(14번) - 위 오른쪽 작은어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 14
+  },
+  "history": [
+   {
+    "code": "D2150",
+    "amount": 163,
+    "status": "Paid",
+    "days_ago": 47,
+    "tooth": 33
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $163.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 47일 전 | D2150 아말감 충전 (2면) | 아래 왼쪽 송곳니(33번) | $163.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-069",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 46,
+   "policy_age_days": 497,
+   "total_paid": 736,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 395,
+   "ratio_of_limit": 0.395,
+   "description": "아래 왼쪽 작은어금니(35번) - 잇몸 밖으로 조금 나온 사랑니를 집게로 간단히 뽑음",
+   "tooth": 35
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "조금|간단|집게|드러난|살짝"
+ },
+ {
+  "case_id": "TX-070",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 63,
+   "policy_age_days": 642,
+   "total_paid": 1323,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 493,
+   "ratio_of_limit": 0.3287,
+   "description": "아래 왼쪽 작은어금니(35번) - 뼈 속에 완전히 묻힌 사랑니를 뼈를 깎고 발치함",
+   "tooth": 35
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-071",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 58,
+   "policy_age_days": 400,
+   "total_paid": 754,
+   "total_claimed": 469,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 606,
+   "ratio_of_limit": 0.404,
+   "description": "아래 오른쪽 큰어금니(47번) - 지난주에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 47
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 469,
+    "status": "Paid",
+    "days_ago": 270,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $469.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 270일 전 | D3310 근관치료 (전치) | 아래 오른쪽 큰어금니(47번) | $469.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|최근"
+ },
+ {
+  "case_id": "TX-072",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 61,
+   "policy_age_days": 359,
+   "total_paid": 671,
+   "total_claimed": 286,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 643,
+   "ratio_of_limit": 0.4287,
+   "description": "아래 오른쪽 큰어금니(47번) - 반년 전에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 47
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 286,
+    "status": "Paid",
+    "days_ago": 210,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $286.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 210일 전 | D3310 근관치료 (전치) | 아래 오른쪽 큰어금니(47번) | $286.00 | Paid",
+  "cue": "반년|6\\s?개월"
+ },
+ {
+  "case_id": "TX-073",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 43,
+   "policy_age_days": 281,
+   "total_paid": 387,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 267,
+   "ratio_of_limit": 0.267,
+   "description": "위 왼쪽 큰어금니(27번) - 작은 충치 하나를 파내고 한 면만 아말감으로 때움",
+   "tooth": 27
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-074",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 15,
+   "policy_age_days": 239,
+   "total_paid": 105,
+   "total_claimed": 117,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 191,
+   "ratio_of_limit": 0.4775,
+   "description": "위 왼쪽 큰어금니(27번) - 충치가 세 군데로 퍼져 세 면 전체를 아말감 충전함",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 117,
+    "status": "Paid",
+    "days_ago": 176,
+    "tooth": 12
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $117.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 176일 전 | D7140 단순 발치 | 위 오른쪽 앞니(12번) | $117.00 | Paid",
+  "cue": "세\\s?면|세\\s?군데|3\\s?면"
+ },
+ {
+  "case_id": "TX-075",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 43,
+   "policy_age_days": 391,
+   "total_paid": 559,
+   "total_claimed": 184,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 382,
+   "ratio_of_limit": 0.382,
+   "description": "아래 오른쪽 큰어금니(46번) - 위 왼쪽 큰어금니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D9110",
+    "amount": 184,
+    "status": "Paid",
+    "days_ago": 141,
+    "tooth": 12
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $184.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 141일 전 | D9110 치과 응급 처치 | 위 오른쪽 앞니(12번) | $184.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-076",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 666,
+   "total_paid": 924,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 363,
+   "ratio_of_limit": 0.363,
+   "description": "아래 오른쪽 큰어금니(46번) - 아래 오른쪽 큰어금니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 46
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-077",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 18,
+   "policy_age_days": 405,
+   "total_paid": 234,
+   "total_claimed": 225,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 215,
+   "ratio_of_limit": 0.5375,
+   "description": "아래 왼쪽 작은어금니(35번) - 충치 한 면만 파내고 아말감으로 메움",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 225,
+    "status": "Paid",
+    "days_ago": 229,
+    "tooth": 24
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $225.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 229일 전 | D3310 근관치료 (전치) | 위 왼쪽 작은어금니(24번) | $225.00 | Paid",
+  "cue": "한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-078",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 655,
+   "total_paid": 231,
+   "total_claimed": 65,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 166,
+   "ratio_of_limit": 0.5533,
+   "description": "아래 왼쪽 작은어금니(35번) - 어금니 두 면을 아말감으로 나눠 메움",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 65,
+    "status": "Paid",
+    "days_ago": 478,
+    "tooth": 26
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $65.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 478일 전 | D1110 성인 스케일링 | 위 왼쪽 큰어금니(26번) | $65.00 | Paid",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-079",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 86,
+   "policy_age_days": 47,
+   "total_paid": 86,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 506,
+   "ratio_of_limit": 0.253,
+   "description": "아래 오른쪽 작은어금니(45번) - 6개월 넘게 이 치아에 근관치료를 반복해 왔다고 설명함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "6\\s?개월|반년|여섯\\s?달"
+ },
+ {
+  "case_id": "TX-080",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 53,
+   "policy_age_days": 108,
+   "total_paid": 159,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 454,
+   "ratio_of_limit": 0.454,
+   "description": "아래 오른쪽 작은어금니(45번) - 이번 달에 처음 통증이 생긴 치아의 근관치료를 받음",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "이번\\s?달|2주|두\\s?주|최근"
+ },
+ {
+  "case_id": "TX-081",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 74,
+   "policy_age_days": 813,
+   "total_paid": 1998,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 407,
+   "ratio_of_limit": 0.2713,
+   "description": "위 왼쪽 큰어금니(26번) - 잇몸 일부 치아의 치석만 긁어내고 치주 치료함",
+   "tooth": 26
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "일부|한쪽|몇|국소|부분"
+ },
+ {
+  "case_id": "TX-082",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 33,
+   "policy_age_days": 332,
+   "total_paid": 363,
+   "total_claimed": 93,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 318,
+   "ratio_of_limit": 0.318,
+   "description": "위 왼쪽 큰어금니(26번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 26
+  },
+  "history": [
+   {
+    "code": "D0150",
+    "amount": 93,
+    "status": "Paid",
+    "days_ago": 174,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $93.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 174일 전 | D0150 포괄 구강검진 | 위 왼쪽 큰어금니(27번) | $93.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-083",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 68,
+   "policy_age_days": 746,
+   "total_paid": 1632,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1174,
+   "ratio_of_limit": 0.587,
+   "description": "아래 오른쪽 작은어금니(44번) - 위 왼쪽 앞니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 44
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*앞니)"
+ },
+ {
+  "case_id": "TX-084",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 93,
+   "policy_age_days": 232,
+   "total_paid": 651,
+   "total_claimed": 295,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1119,
+   "ratio_of_limit": 0.5595,
+   "description": "아래 오른쪽 작은어금니(44번) - 아래 오른쪽 작은어금니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D2740",
+    "amount": 295,
+    "status": "Paid",
+    "days_ago": 124,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $295.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 124일 전 | D2740 도재관 크라운 | 위 왼쪽 큰어금니(27번) | $295.00 | Paid",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-085",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 46,
+   "policy_age_days": 837,
+   "total_paid": 1242,
+   "total_claimed": 159,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 312,
+   "ratio_of_limit": 0.312,
+   "description": "아래 왼쪽 큰어금니(36번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 36
+  },
+  "history": [
+   {
+    "code": "D0210",
+    "amount": 159,
+    "status": "Paid",
+    "days_ago": 58,
+    "tooth": 31
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $159.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 58일 전 | D0210 전악 X선 촬영 | 아래 왼쪽 앞니(31번) | $159.00 | Paid",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-086",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 38,
+   "policy_age_days": 388,
+   "total_paid": 456,
+   "total_claimed": 149,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 372,
+   "ratio_of_limit": 0.372,
+   "description": "아래 왼쪽 큰어금니(36번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 36
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 149,
+    "status": "Paid",
+    "days_ago": 210,
+    "tooth": 41
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $149.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 210일 전 | D2140 아말감 충전 (1면) | 아래 오른쪽 앞니(41번) | $149.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-087",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 162,
+   "policy_age_days": 421,
+   "total_paid": 2268,
+   "total_claimed": 275,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1578,
+   "ratio_of_limit": 0.3156,
+   "description": "아래 오른쪽 큰어금니(46번) - 지난주에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D7210",
+    "amount": 275,
+    "status": "Paid",
+    "days_ago": 267,
+    "tooth": 46
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $275.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 267일 전 | D7210 매복 발치 (부분) | 아래 오른쪽 큰어금니(46번) | $275.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|어제|최근"
+ },
+ {
+  "case_id": "TX-088",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 209,
+   "policy_age_days": 212,
+   "total_paid": 1463,
+   "total_claimed": 158,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1667,
+   "ratio_of_limit": 0.3334,
+   "description": "아래 오른쪽 큰어금니(46번) - 3개월 전에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D7210",
+    "amount": 158,
+    "status": "Paid",
+    "days_ago": 93,
+    "tooth": 46
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $158.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 93일 전 | D7210 매복 발치 (부분) | 아래 오른쪽 큰어금니(46번) | $158.00 | Paid",
+  "cue": "3\\s?개월|세\\s?달|석\\s?달"
+ },
+ {
+  "case_id": "TX-089",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 55,
+   "policy_age_days": 688,
+   "total_paid": 1210,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 346,
+   "ratio_of_limit": 0.346,
+   "description": "위 왼쪽 작은어금니(25번) - 잇몸 밖으로 드러난 치아를 단순 발치함",
+   "tooth": 25
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "간단|단순|드러난|쉽게"
+ },
+ {
+  "case_id": "TX-090",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 67,
+   "policy_age_days": 291,
+   "total_paid": 603,
+   "total_claimed": 70,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 427,
+   "ratio_of_limit": 0.2847,
+   "description": "위 왼쪽 작은어금니(25번) - 턱뼈 깊이 매복된 사랑니를 잇몸을 열고 꺼내 발치함",
+   "tooth": 25
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 70,
+    "status": "Paid",
+    "days_ago": 160,
+    "tooth": 47
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $70.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 160일 전 | D7140 단순 발치 | 아래 오른쪽 큰어금니(47번) | $70.00 | Paid",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-091",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 51,
+   "policy_age_days": 582,
+   "total_paid": 969,
+   "total_claimed": 109,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 268,
+   "ratio_of_limit": 0.268,
+   "description": "위 왼쪽 작은어금니(25번) - 아래 왼쪽 앞니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 25
+  },
+  "history": [
+   {
+    "code": "D9110",
+    "amount": 109,
+    "status": "Paid",
+    "days_ago": 247,
+    "tooth": 42
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $109.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 247일 전 | D9110 치과 응급 처치 | 아래 오른쪽 앞니(42번) | $109.00 | Paid",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*앞니)"
+ },
+ {
+  "case_id": "TX-092",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 744,
+   "total_paid": 768,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 310,
+   "ratio_of_limit": 0.31,
+   "description": "위 왼쪽 작은어금니(25번) - 위 왼쪽 작은어금니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 25
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-093",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 65,
+   "policy_age_days": 497,
+   "total_paid": 1040,
+   "total_claimed": 57,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 500,
+   "ratio_of_limit": 0.3333,
+   "description": "위 오른쪽 작은어금니(15번) - 잇몸 밖으로 조금 나온 사랑니를 집게로 간단히 뽑음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 57,
+    "status": "Paid",
+    "days_ago": 292,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $57.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 292일 전 | D1110 성인 스케일링 | 위 오른쪽 송곳니(13번) | $57.00 | Paid",
+  "cue": "조금|간단|집게|드러난|살짝"
+ },
+ {
+  "case_id": "TX-094",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 48,
+   "policy_age_days": 365,
+   "total_paid": 576,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 382,
+   "ratio_of_limit": 0.382,
+   "description": "위 오른쪽 작은어금니(15번) - 뼈 속에 완전히 묻힌 사랑니를 뼈를 깎고 발치함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-095",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 70,
+   "policy_age_days": 310,
+   "total_paid": 700,
+   "total_claimed": 270,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 780,
+   "ratio_of_limit": 0.39,
+   "description": "위 오른쪽 큰어금니(16번) - 며칠 전 신경치료 받은 치아에 크라운 보철을 함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D3330",
+    "amount": 270,
+    "status": "Paid",
+    "days_ago": 213,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $270.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 213일 전 | D3330 근관치료 (대구치) | 위 오른쪽 큰어금니(16번) | $270.00 | Paid",
+  "cue": "며칠|지난주|최근"
+ },
+ {
+  "case_id": "TX-096",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 71,
+   "policy_age_days": 564,
+   "total_paid": 1278,
+   "total_claimed": 284,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 502,
+   "ratio_of_limit": 0.3347,
+   "description": "위 오른쪽 큰어금니(16번) - 지난해 신경치료 받은 치아에 세라믹 크라운 보철을 함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 284,
+    "status": "Paid",
+    "days_ago": 332,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $284.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 332일 전 | D3310 근관치료 (전치) | 위 오른쪽 큰어금니(16번) | $284.00 | Paid",
+  "cue": "지난해|작년|1년|일 년"
+ },
+ {
+  "case_id": "TX-097",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 16,
+   "policy_age_days": 750,
+   "total_paid": 400,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 232,
+   "ratio_of_limit": 0.58,
+   "description": "아래 오른쪽 큰어금니(46번) - 충치 생긴 한 면만 깎아내고 아말감으로 메움",
+   "tooth": 46
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?면|한\\s?군데|한\\s?곳|하나만|1\\s?면"
+ },
+ {
+  "case_id": "TX-098",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 18,
+   "policy_age_days": 354,
+   "total_paid": 198,
+   "total_claimed": 116,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 185,
+   "ratio_of_limit": 0.4625,
+   "description": "아래 오른쪽 큰어금니(46번) - 충치가 세 군데로 퍼져 세 면 전체를 아말감 충전함",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D2150",
+    "amount": 116,
+    "status": "Paid",
+    "days_ago": 156,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $116.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 156일 전 | D2150 아말감 충전 (2면) | 위 왼쪽 큰어금니(27번) | $116.00 | Paid",
+  "cue": "세\\s?면|세\\s?군데|3\\s?면"
+ },
+ {
+  "case_id": "TX-099",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 500,
+   "monthly_premium": 22,
+   "policy_age_days": 383,
+   "total_paid": 264,
+   "total_claimed": 221,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 241,
+   "ratio_of_limit": 0.482,
+   "description": "위 오른쪽 작은어금니(14번) - 아래 왼쪽 작은어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 14
+  },
+  "history": [
+   {
+    "code": "D4341",
+    "amount": 221,
+    "status": "Paid",
+    "days_ago": 229,
+    "tooth": 23
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $221.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 229일 전 | D4341 치주 소파술 (1~3치) | 위 왼쪽 송곳니(23번) | $221.00 | Paid",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-100",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 19,
+   "policy_age_days": 700,
+   "total_paid": 437,
+   "total_claimed": 101,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 222,
+   "ratio_of_limit": 0.555,
+   "description": "위 오른쪽 작은어금니(14번) - 위 오른쪽 작은어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 14
+  },
+  "history": [
+   {
+    "code": "D0330",
+    "amount": 101,
+    "status": "Paid",
+    "days_ago": 220,
+    "tooth": 21
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $101.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 220일 전 | D0330 파노라마 X선 | 위 왼쪽 앞니(21번) | $101.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-101",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 16,
+   "policy_age_days": 469,
+   "total_paid": 240,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 223,
+   "ratio_of_limit": 0.5575,
+   "description": "아래 오른쪽 큰어금니(46번) - 충치 한 면만 파내고 아말감으로 메움",
+   "tooth": 46
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-102",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 10,
+   "policy_age_days": 193,
+   "total_paid": 60,
+   "total_claimed": 89,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 142,
+   "ratio_of_limit": 0.4733,
+   "description": "아래 오른쪽 큰어금니(46번) - 충치가 두 면에 걸쳐 있어 두 면 모두 아말감으로 충전함",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D9930",
+    "amount": 89,
+    "status": "Paid",
+    "days_ago": 46,
+    "tooth": 12
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $89.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 46일 전 | D9930 치아 교합 조정 | 위 오른쪽 앞니(12번) | $89.00 | Paid",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-103",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 44,
+   "policy_age_days": 70,
+   "total_paid": 88,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 263,
+   "ratio_of_limit": 0.263,
+   "description": "아래 왼쪽 작은어금니(34번) - 1년 전부터 같은 부위를 여러 차례 충전 치료받아 왔다고 함",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "1년|일 년|십이\\s?개월|12\\s?개월"
+ },
+ {
+  "case_id": "TX-104",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 17,
+   "policy_age_days": 87,
+   "total_paid": 34,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 185,
+   "ratio_of_limit": 0.4625,
+   "description": "아래 왼쪽 작은어금니(34번) - 이번 달에 생긴 충치를 아말감으로 충전함",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "이번\\s?달|2주|두\\s?주|최근"
+ },
+ {
+  "case_id": "TX-105",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 711,
+   "total_paid": 966,
+   "total_claimed": 33,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 354,
+   "ratio_of_limit": 0.354,
+   "description": "위 오른쪽 작은어금니(15번) - 몇 개 치아 주변 잇몸 속만 깊게 청소함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D0120",
+    "amount": 33,
+    "status": "Paid",
+    "days_ago": 141,
+    "tooth": 45
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $33.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 141일 전 | D0120 치과 정기검진 | 아래 오른쪽 작은어금니(45번) | $33.00 | Paid",
+  "cue": "몇|한쪽|일부|두세|국소|부분"
+ },
+ {
+  "case_id": "TX-106",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 33,
+   "policy_age_days": 566,
+   "total_paid": 594,
+   "total_claimed": 73,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 313,
+   "ratio_of_limit": 0.313,
+   "description": "위 오른쪽 작은어금니(15번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D0150",
+    "amount": 73,
+    "status": "Paid",
+    "days_ago": 378,
+    "tooth": 22
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $73.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 378일 전 | D0150 포괄 구강검진 | 위 왼쪽 앞니(22번) | $73.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-107",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 44,
+   "policy_age_days": 290,
+   "total_paid": 396,
+   "total_claimed": 187,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 586,
+   "ratio_of_limit": 0.586,
+   "description": "아래 오른쪽 큰어금니(46번) - 아래 왼쪽 송곳니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D2160",
+    "amount": 187,
+    "status": "Paid",
+    "days_ago": 126,
+    "tooth": 36
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $187.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 126일 전 | D2160 아말감 충전 (3면) | 아래 왼쪽 큰어금니(36번) | $187.00 | Paid",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*송곳니)"
+ },
+ {
+  "case_id": "TX-108",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 68,
+   "policy_age_days": 412,
+   "total_paid": 884,
+   "total_claimed": 479,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 711,
+   "ratio_of_limit": 0.3555,
+   "description": "아래 오른쪽 큰어금니(46번) - 아래 오른쪽 큰어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 46
+  },
+  "history": [
+   {
+    "code": "D3330",
+    "amount": 479,
+    "status": "Paid",
+    "days_ago": 306,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $479.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 306일 전 | D3330 근관치료 (대구치) | 위 오른쪽 송곳니(13번) | $479.00 | Paid",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-109",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 58,
+   "policy_age_days": 721,
+   "total_paid": 1392,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 393,
+   "ratio_of_limit": 0.262,
+   "description": "위 오른쪽 큰어금니(17번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 17
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-110",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 50,
+   "policy_age_days": 859,
+   "total_paid": 1400,
+   "total_claimed": 56,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 442,
+   "ratio_of_limit": 0.2947,
+   "description": "위 오른쪽 큰어금니(17번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 56,
+    "status": "Paid",
+    "days_ago": 110,
+    "tooth": 31
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $56.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 110일 전 | D1110 성인 스케일링 | 아래 왼쪽 앞니(31번) | $56.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-111",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 64,
+   "policy_age_days": 426,
+   "total_paid": 896,
+   "total_claimed": 194,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1127,
+   "ratio_of_limit": 0.5635,
+   "description": "위 오른쪽 작은어금니(15번) - 며칠 전 발치한 자리에 임플란트 식립 수술 받음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 194,
+    "status": "Paid",
+    "days_ago": 289,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $194.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 289일 전 | D7140 단순 발치 | 위 오른쪽 작은어금니(15번) | $194.00 | Paid",
+  "cue": "며칠|지난주|어제|최근"
+ },
+ {
+  "case_id": "TX-112",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 235,
+   "policy_age_days": 375,
+   "total_paid": 2820,
+   "total_claimed": 143,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1562,
+   "ratio_of_limit": 0.3124,
+   "description": "위 오른쪽 작은어금니(15번) - 반년 전 발치한 자리에 임플란트 식립 수술 받음",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 143,
+    "status": "Paid",
+    "days_ago": 172,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $143.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 172일 전 | D7140 단순 발치 | 위 오른쪽 작은어금니(15번) | $143.00 | Paid",
+  "cue": "반년|6\\s?개월|여섯\\s?달"
+ },
+ {
+  "case_id": "TX-113",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 40,
+   "policy_age_days": 401,
+   "total_paid": 520,
+   "total_claimed": 45,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 339,
+   "ratio_of_limit": 0.339,
+   "description": "위 오른쪽 작은어금니(15번) - 그냥 쉽게 뽑을 수 있는 치아를 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 45,
+    "status": "Paid",
+    "days_ago": 321,
+    "tooth": 31
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $45.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 321일 전 | D1110 성인 스케일링 | 아래 왼쪽 앞니(31번) | $45.00 | Paid",
+  "cue": "쉽게|간단|단순|그냥"
+ },
+ {
+  "case_id": "TX-114",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 32,
+   "policy_age_days": 271,
+   "total_paid": 288,
+   "total_claimed": 72,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 459,
+   "ratio_of_limit": 0.459,
+   "description": "위 오른쪽 작은어금니(15번) - 완전히 묻혀 있는 사랑니를 수술로 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D0210",
+    "amount": 72,
+    "status": "Paid",
+    "days_ago": 90,
+    "tooth": 25
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $72.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 90일 전 | D0210 전악 X선 촬영 | 위 왼쪽 작은어금니(25번) | $72.00 | Paid",
+  "cue": "뼈|매복|묻|깊|완전"
+ },
+ {
+  "case_id": "TX-115",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 49,
+   "policy_age_days": 277,
+   "total_paid": 441,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 529,
+   "ratio_of_limit": 0.3527,
+   "description": "위 오른쪽 작은어금니(14번) - 아래 오른쪽 큰어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 14
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-116",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 33,
+   "policy_age_days": 323,
+   "total_paid": 330,
+   "total_claimed": 500,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 491,
+   "ratio_of_limit": 0.491,
+   "description": "위 오른쪽 작은어금니(14번) - 위 오른쪽 작은어금니 통증이 심해 근관치료를 여러 차례 진행함",
+   "tooth": 14
+  },
+  "history": [
+   {
+    "code": "D2750",
+    "amount": 500,
+    "status": "Paid",
+    "days_ago": 241,
+    "tooth": 13
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $500.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 241일 전 | D2750 세라믹관 크라운 | 위 오른쪽 송곳니(13번) | $500.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-117",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 727,
+   "total_paid": 1008,
+   "total_claimed": 253,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 440,
+   "ratio_of_limit": 0.44,
+   "description": "위 오른쪽 작은어금니(15번) - 살짝 드러난 사랑니를 그냥 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 253,
+    "status": "Paid",
+    "days_ago": 287,
+    "tooth": 34
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $253.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 287일 전 | D3310 근관치료 (전치) | 아래 왼쪽 작은어금니(34번) | $253.00 | Paid",
+  "cue": "살짝|조금|그냥|드러난|간단"
+ },
+ {
+  "case_id": "TX-118",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 31,
+   "policy_age_days": 431,
+   "total_paid": 434,
+   "total_claimed": 585,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 371,
+   "ratio_of_limit": 0.371,
+   "description": "위 오른쪽 작은어금니(15번) - 완전히 묻혀 있는 사랑니를 수술로 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D2740",
+    "amount": 585,
+    "status": "Paid",
+    "days_ago": 312,
+    "tooth": 34
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $585.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 312일 전 | D2740 도재관 크라운 | 아래 왼쪽 작은어금니(34번) | $585.00 | Paid",
+  "cue": "뼈|매복|묻|깊|완전"
+ },
+ {
+  "case_id": "TX-119",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 34,
+   "policy_age_days": 414,
+   "total_paid": 442,
+   "total_claimed": 494,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 529,
+   "ratio_of_limit": 0.529,
+   "description": "위 왼쪽 큰어금니(27번) - 지난주에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 494,
+    "status": "Paid",
+    "days_ago": 274,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $494.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 274일 전 | D3310 근관치료 (전치) | 위 왼쪽 큰어금니(27번) | $494.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|최근"
+ },
+ {
+  "case_id": "TX-120",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 54,
+   "policy_age_days": 434,
+   "total_paid": 756,
+   "total_claimed": 488,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 450,
+   "ratio_of_limit": 0.3,
+   "description": "위 왼쪽 큰어금니(27번) - 반년 전에 신경치료 끝낸 치아에 도재 크라운을 씌움",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 488,
+    "status": "Paid",
+    "days_ago": 173,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $488.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 173일 전 | D3310 근관치료 (전치) | 위 왼쪽 큰어금니(27번) | $488.00 | Paid",
+  "cue": "반년|6\\s?개월"
+ },
+ {
+  "case_id": "TX-121",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 441,
+   "total_paid": 154,
+   "total_claimed": 107,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 167,
+   "ratio_of_limit": 0.5567,
+   "description": "아래 왼쪽 작은어금니(35번) - 어금니 씹는 면 한 군데만 아말감으로 충전함",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D2330",
+    "amount": 107,
+    "status": "Paid",
+    "days_ago": 287,
+    "tooth": 33
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $107.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 287일 전 | D2330 레진 충전 (1면) | 아래 왼쪽 송곳니(33번) | $107.00 | Paid",
+  "cue": "한\\s?군데|한\\s?면|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-122",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 500,
+   "monthly_premium": 19,
+   "policy_age_days": 615,
+   "total_paid": 380,
+   "total_claimed": 234,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 249,
+   "ratio_of_limit": 0.498,
+   "description": "아래 왼쪽 작은어금니(35번) - 충치가 세 군데로 퍼져 세 면 전체를 아말감 충전함",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D9110",
+    "amount": 234,
+    "status": "Paid",
+    "days_ago": 75,
+    "tooth": 34
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $234.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 75일 전 | D9110 치과 응급 처치 | 아래 왼쪽 작은어금니(34번) | $234.00 | Paid",
+  "cue": "세\\s?면|세\\s?군데|3\\s?면"
+ },
+ {
+  "case_id": "TX-123",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 39,
+   "policy_age_days": 280,
+   "total_paid": 351,
+   "total_claimed": 117,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 307,
+   "ratio_of_limit": 0.307,
+   "description": "아래 오른쪽 작은어금니(45번) - 위 왼쪽 작은어금니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 45
+  },
+  "history": [
+   {
+    "code": "D0150",
+    "amount": 117,
+    "status": "Paid",
+    "days_ago": 89,
+    "tooth": 17
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $117.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 89일 전 | D0150 포괄 구강검진 | 위 오른쪽 큰어금니(17번) | $117.00 | Paid",
+  "cue": "(?=.*위)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-124",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 47,
+   "policy_age_days": 727,
+   "total_paid": 1128,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 283,
+   "ratio_of_limit": 0.283,
+   "description": "아래 오른쪽 작은어금니(45번) - 아래 오른쪽 작은어금니 잇몸 염증이 넓게 퍼져 치주 소파술 받음",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-125",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 18,
+   "policy_age_days": 219,
+   "total_paid": 126,
+   "total_claimed": 58,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 225,
+   "ratio_of_limit": 0.5625,
+   "description": "위 오른쪽 큰어금니(16번) - 작은 충치 한 곳만 아말감 충전함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D0120",
+    "amount": 58,
+    "status": "Paid",
+    "days_ago": 97,
+    "tooth": 11
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $58.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 97일 전 | D0120 치과 정기검진 | 위 오른쪽 앞니(11번) | $58.00 | Paid",
+  "cue": "한\\s?곳|한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-126",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 13,
+   "policy_age_days": 213,
+   "total_paid": 91,
+   "total_claimed": 366,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 216,
+   "ratio_of_limit": 0.54,
+   "description": "위 오른쪽 큰어금니(16번) - 충치가 두 면에 걸쳐 있어 두 면 모두 아말감으로 충전함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D4342",
+    "amount": 366,
+    "status": "Paid",
+    "days_ago": 63,
+    "tooth": 45
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $366.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 63일 전 | D4342 치주 소파술 (4치+) | 아래 오른쪽 작은어금니(45번) | $366.00 | Paid",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-127",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 81,
+   "policy_age_days": 87,
+   "total_paid": 162,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 468,
+   "ratio_of_limit": 0.312,
+   "description": "위 오른쪽 작은어금니(14번) - 6개월 전부터 상담해 온 치아에 크라운 보철을 했다고 설명함",
+   "tooth": 14
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "6\\s?개월|반년|여섯\\s?달"
+ },
+ {
+  "case_id": "TX-128",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 86,
+   "policy_age_days": 133,
+   "total_paid": 344,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2740",
+   "treatment_name": "도재관 크라운",
+   "amount": 514,
+   "ratio_of_limit": 0.257,
+   "description": "위 오른쪽 작은어금니(14번) - 이번 달에 상담한 치아에 크라운 보철을 진행함",
+   "tooth": 14
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "이번\\s?달|2주|두\\s?주|최근"
+ },
+ {
+  "case_id": "TX-129",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 64,
+   "policy_age_days": 348,
+   "total_paid": 704,
+   "total_claimed": 230,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 434,
+   "ratio_of_limit": 0.2893,
+   "description": "위 오른쪽 큰어금니(17번) - 잇몸 일부 치아의 치석만 긁어내고 치주 치료함",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D2160",
+    "amount": 230,
+    "status": "Paid",
+    "days_ago": 278,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $230.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 278일 전 | D2160 아말감 충전 (3면) | 위 오른쪽 큰어금니(16번) | $230.00 | Paid",
+  "cue": "일부|한쪽|몇|국소|부분"
+ },
+ {
+  "case_id": "TX-130",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 44,
+   "policy_age_days": 855,
+   "total_paid": 1232,
+   "total_claimed": 133,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 445,
+   "ratio_of_limit": 0.445,
+   "description": "위 오른쪽 큰어금니(17번) - 잇몸 염증이 넓게 퍼져 네 개 이상 치아를 치주 소파술로 치료함",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D2140",
+    "amount": 133,
+    "status": "Paid",
+    "days_ago": 469,
+    "tooth": 44
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $133.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 469일 전 | D2140 아말감 충전 (1면) | 아래 오른쪽 작은어금니(44번) | $133.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-131",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 240,
+   "policy_age_days": 585,
+   "total_paid": 4560,
+   "total_claimed": 352,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1694,
+   "ratio_of_limit": 0.3388,
+   "description": "아래 오른쪽 앞니(41번) - 위 오른쪽 앞니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 41
+  },
+  "history": [
+   {
+    "code": "D4342",
+    "amount": 352,
+    "status": "Paid",
+    "days_ago": 463,
+    "tooth": 11
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $352.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 463일 전 | D4342 치주 소파술 (4치+) | 위 오른쪽 앞니(11번) | $352.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*앞니)"
+ },
+ {
+  "case_id": "TX-132",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 3000,
+   "monthly_premium": 121,
+   "policy_age_days": 342,
+   "total_paid": 1331,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1768,
+   "ratio_of_limit": 0.5893,
+   "description": "아래 오른쪽 앞니(41번) - 아래 오른쪽 앞니 빠진 자리에 임플란트를 심는 수술 받음",
+   "tooth": 41
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*앞니)"
+ },
+ {
+  "case_id": "TX-133",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 35,
+   "policy_age_days": 798,
+   "total_paid": 910,
+   "total_claimed": 139,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 362,
+   "ratio_of_limit": 0.362,
+   "description": "아래 왼쪽 작은어금니(35번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D9930",
+    "amount": 139,
+    "status": "Paid",
+    "days_ago": 195,
+    "tooth": 21
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $139.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 195일 전 | D9930 치아 교합 조정 | 위 왼쪽 앞니(21번) | $139.00 | Paid",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-134",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 31,
+   "policy_age_days": 386,
+   "total_paid": 372,
+   "total_claimed": 133,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 359,
+   "ratio_of_limit": 0.359,
+   "description": "아래 왼쪽 작은어금니(35번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D9930",
+    "amount": 133,
+    "status": "Paid",
+    "days_ago": 145,
+    "tooth": 15
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $133.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 145일 전 | D9930 치아 교합 조정 | 위 오른쪽 작은어금니(15번) | $133.00 | Paid",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-135",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 79,
+   "policy_age_days": 338,
+   "total_paid": 869,
+   "total_claimed": 145,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1244,
+   "ratio_of_limit": 0.622,
+   "description": "위 오른쪽 큰어금니(17번) - 어제 뽑은 이 자리에 임플란트를 심었음",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 145,
+    "status": "Paid",
+    "days_ago": 174,
+    "tooth": 17
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $145.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 174일 전 | D7140 단순 발치 | 위 오른쪽 큰어금니(17번) | $145.00 | Paid",
+  "cue": "어제|지난주|며칠"
+ },
+ {
+  "case_id": "TX-136",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 252,
+   "policy_age_days": 547,
+   "total_paid": 4536,
+   "total_claimed": 153,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1497,
+   "ratio_of_limit": 0.2994,
+   "description": "위 오른쪽 큰어금니(17번) - 작년에 뽑은 자리에 임플란트를 심었음",
+   "tooth": 17
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 153,
+    "status": "Paid",
+    "days_ago": 404,
+    "tooth": 17
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $153.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 404일 전 | D7140 단순 발치 | 위 오른쪽 큰어금니(17번) | $153.00 | Paid",
+  "cue": "작년|1년|일 년|지난해"
+ },
+ {
+  "case_id": "TX-137",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 57,
+   "policy_age_days": 326,
+   "total_paid": 570,
+   "total_claimed": 45,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 398,
+   "ratio_of_limit": 0.2653,
+   "description": "아래 오른쪽 작은어금니(44번) - 그냥 쉽게 뽑을 수 있는 치아를 발치함",
+   "tooth": 44
+  },
+  "history": [
+   {
+    "code": "D1110",
+    "amount": 45,
+    "status": "Paid",
+    "days_ago": 93,
+    "tooth": 12
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $45.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 93일 전 | D1110 성인 스케일링 | 위 오른쪽 앞니(12번) | $45.00 | Paid",
+  "cue": "쉽게|간단|단순|그냥"
+ },
+ {
+  "case_id": "TX-138",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 330,
+   "total_paid": 462,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 494,
+   "ratio_of_limit": 0.494,
+   "description": "아래 오른쪽 작은어금니(44번) - 턱뼈 깊이 매복된 사랑니를 잇몸을 열고 꺼내 발치함",
+   "tooth": 44
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-139",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 500,
+   "monthly_premium": 22,
+   "policy_age_days": 447,
+   "total_paid": 308,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 238,
+   "ratio_of_limit": 0.476,
+   "description": "아래 오른쪽 작은어금니(45번) - 아래 왼쪽 작은어금니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 45
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-140",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 44,
+   "policy_age_days": 896,
+   "total_paid": 1276,
+   "total_claimed": 60,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7210",
+   "treatment_name": "매복 발치 (부분)",
+   "amount": 274,
+   "ratio_of_limit": 0.274,
+   "description": "아래 오른쪽 작은어금니(45번) - 아래 오른쪽 작은어금니 사랑니가 잇몸에 반쯤 덮여 있어 발치함",
+   "tooth": 45
+  },
+  "history": [
+   {
+    "code": "D0150",
+    "amount": 60,
+    "status": "Paid",
+    "days_ago": 158,
+    "tooth": 37
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $60.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 158일 전 | D0150 포괄 구강검진 | 아래 왼쪽 큰어금니(37번) | $60.00 | Paid",
+  "cue": "(?=.*아래)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-141",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 53,
+   "policy_age_days": 396,
+   "total_paid": 689,
+   "total_claimed": 75,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 456,
+   "ratio_of_limit": 0.304,
+   "description": "위 오른쪽 작은어금니(15번) - 살짝 드러난 사랑니를 그냥 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D0150",
+    "amount": 75,
+    "status": "Paid",
+    "days_ago": 51,
+    "tooth": 46
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $75.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 51일 전 | D0150 포괄 구강검진 | 아래 오른쪽 큰어금니(46번) | $75.00 | Paid",
+  "cue": "살짝|조금|그냥|드러난|간단"
+ },
+ {
+  "case_id": "TX-142",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 47,
+   "policy_age_days": 837,
+   "total_paid": 1269,
+   "total_claimed": 683,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D7240",
+   "treatment_name": "완전 매복 발치",
+   "amount": 461,
+   "ratio_of_limit": 0.3073,
+   "description": "위 오른쪽 작은어금니(15번) - 턱뼈 깊이 매복된 사랑니를 잇몸을 열고 꺼내 발치함",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 683,
+    "status": "Paid",
+    "days_ago": 336,
+    "tooth": 41
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $683.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 336일 전 | D8080 포괄 교정 치료 | 아래 오른쪽 앞니(41번) | $683.00 | Paid",
+  "cue": "뼈|매복|묻|깊"
+ },
+ {
+  "case_id": "TX-143",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 40,
+   "policy_age_days": 366,
+   "total_paid": 480,
+   "total_claimed": 359,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 562,
+   "ratio_of_limit": 0.562,
+   "description": "위 오른쪽 큰어금니(16번) - 며칠 전 신경치료 받은 치아에 크라운 보철을 함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 359,
+    "status": "Paid",
+    "days_ago": 146,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $359.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 146일 전 | D3310 근관치료 (전치) | 위 오른쪽 큰어금니(16번) | $359.00 | Paid",
+  "cue": "며칠|지난주|최근"
+ },
+ {
+  "case_id": "TX-144",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 48,
+   "policy_age_days": 533,
+   "total_paid": 816,
+   "total_claimed": 250,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 609,
+   "ratio_of_limit": 0.406,
+   "description": "위 오른쪽 큰어금니(16번) - 지난해 신경치료 받은 치아에 세라믹 크라운 보철을 함",
+   "tooth": 16
+  },
+  "history": [
+   {
+    "code": "D3310",
+    "amount": 250,
+    "status": "Paid",
+    "days_ago": 337,
+    "tooth": 16
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $250.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 337일 전 | D3310 근관치료 (전치) | 위 오른쪽 큰어금니(16번) | $250.00 | Paid",
+  "cue": "지난해|작년|1년|일 년"
+ },
+ {
+  "case_id": "TX-145",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 55,
+   "policy_age_days": 498,
+   "total_paid": 880,
+   "total_claimed": 128,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 254,
+   "ratio_of_limit": 0.254,
+   "description": "아래 왼쪽 큰어금니(37번) - 충치 생긴 한 면만 깎아내고 아말감으로 메움",
+   "tooth": 37
+  },
+  "history": [
+   {
+    "code": "D9930",
+    "amount": 128,
+    "status": "Paid",
+    "days_ago": 216,
+    "tooth": 11
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $128.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 216일 전 | D9930 치아 교합 조정 | 위 오른쪽 앞니(11번) | $128.00 | Paid",
+  "cue": "한\\s?면|한\\s?군데|한\\s?곳|하나만|1\\s?면"
+ },
+ {
+  "case_id": "TX-146",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 33,
+   "policy_age_days": 752,
+   "total_paid": 825,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 260,
+   "ratio_of_limit": 0.26,
+   "description": "아래 왼쪽 큰어금니(37번) - 큰 충치가 세 면에 걸쳐 퍼져 세 면 모두 아말감으로 메움",
+   "tooth": 37
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "세\\s?면|세\\s?군데|세\\s?곳|3\\s?면"
+ },
+ {
+  "case_id": "TX-147",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 500,
+   "monthly_premium": 24,
+   "policy_age_days": 508,
+   "total_paid": 384,
+   "total_claimed": 305,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 241,
+   "ratio_of_limit": 0.482,
+   "description": "위 오른쪽 작은어금니(15번) - 위 오른쪽 큰어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 15
+  },
+  "history": [
+   {
+    "code": "D7240",
+    "amount": 305,
+    "status": "Paid",
+    "days_ago": 357,
+    "tooth": 25
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $305.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 357일 전 | D7240 완전 매복 발치 | 위 왼쪽 작은어금니(25번) | $305.00 | Paid",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*큰어금니)"
+ },
+ {
+  "case_id": "TX-148",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 400,
+   "monthly_premium": 13,
+   "policy_age_days": 615,
+   "total_paid": 260,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2160",
+   "treatment_name": "아말감 충전 (3면)",
+   "amount": 216,
+   "ratio_of_limit": 0.54,
+   "description": "위 오른쪽 작은어금니(15번) - 위 오른쪽 작은어금니 충치 세 면을 깎아내고 아말감으로 메움",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-149",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 575,
+   "total_paid": 209,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 157,
+   "ratio_of_limit": 0.5233,
+   "description": "위 왼쪽 큰어금니(27번) - 작은 충치 한 곳만 아말감 충전함",
+   "tooth": 27
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "한\\s?곳|한\\s?면|한\\s?군데|하나|1\\s?면"
+ },
+ {
+  "case_id": "TX-150",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 300,
+   "monthly_premium": 11,
+   "policy_age_days": 474,
+   "total_paid": 165,
+   "total_claimed": 531,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2150",
+   "treatment_name": "아말감 충전 (2면)",
+   "amount": 164,
+   "ratio_of_limit": 0.5467,
+   "description": "위 왼쪽 큰어금니(27번) - 어금니 두 면을 아말감으로 나눠 메움",
+   "tooth": 27
+  },
+  "history": [
+   {
+    "code": "D8080",
+    "amount": 531,
+    "status": "Paid",
+    "days_ago": 334,
+    "tooth": 14
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $531.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 334일 전 | D8080 포괄 교정 치료 | 위 오른쪽 작은어금니(14번) | $531.00 | Paid",
+  "cue": "두\\s?면|두\\s?군데|2\\s?면"
+ },
+ {
+  "case_id": "TX-151",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 45,
+   "policy_age_days": 71,
+   "total_paid": 90,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 342,
+   "ratio_of_limit": 0.342,
+   "description": "위 오른쪽 작은어금니(15번) - 8개월 전부터 아파서 신경치료를 계속 이어왔다고 함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "8\\s?개월|여덟\\s?달"
+ },
+ {
+  "case_id": "TX-152",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 72,
+   "policy_age_days": 95,
+   "total_paid": 216,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D3330",
+   "treatment_name": "근관치료 (대구치)",
+   "amount": 392,
+   "ratio_of_limit": 0.2613,
+   "description": "위 오른쪽 작은어금니(15번) - 2주 전부터 아팠던 어금니에 신경치료를 시작함",
+   "tooth": 15
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "2주|두\\s?주|이번\\s?달|최근"
+ },
+ {
+  "case_id": "TX-153",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T1",
+  "kind": "T1",
+  "label": "investigate",
+  "anomaly": "T1",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 42,
+   "policy_age_days": 265,
+   "total_paid": 336,
+   "total_claimed": 146,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 437,
+   "ratio_of_limit": 0.437,
+   "description": "아래 왼쪽 작은어금니(35번) - 몇 개 치아 주변 잇몸 속만 깊게 청소함",
+   "tooth": 35
+  },
+  "history": [
+   {
+    "code": "D4341",
+    "amount": 146,
+    "status": "Paid",
+    "days_ago": 150,
+    "tooth": 27
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $146.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 150일 전 | D4341 치주 소파술 (1~3치) | 위 왼쪽 큰어금니(27번) | $146.00 | Paid",
+  "cue": "몇|한쪽|일부|두세|국소|부분"
+ },
+ {
+  "case_id": "TX-154",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N1",
+  "kind": "N1",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 35,
+   "policy_age_days": 704,
+   "total_paid": 805,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 411,
+   "ratio_of_limit": 0.411,
+   "description": "아래 왼쪽 작은어금니(35번) - 한 구역 전체 잇몸 속을 광범위하게 긁어내는 소파술 받음",
+   "tooth": 35
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-155",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T2",
+  "kind": "T2",
+  "label": "investigate",
+  "anomaly": "T2",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1000,
+   "monthly_premium": 39,
+   "policy_age_days": 882,
+   "total_paid": 1131,
+   "total_claimed": 0,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 625,
+   "ratio_of_limit": 0.625,
+   "description": "아래 왼쪽 작은어금니(34번) - 위 오른쪽 작은어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*위)(?=.*오른쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-156",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N2",
+  "kind": "N2",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 71,
+   "policy_age_days": 207,
+   "total_paid": 426,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D2750",
+   "treatment_name": "세라믹관 크라운",
+   "amount": 682,
+   "ratio_of_limit": 0.4547,
+   "description": "아래 왼쪽 작은어금니(34번) - 아래 왼쪽 작은어금니에 세라믹 크라운을 씌우는 보철 치료를 받음",
+   "tooth": 34
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "(?=.*아래)(?=.*왼쪽)(?=.*작은어금니)"
+ },
+ {
+  "case_id": "TX-157",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T3",
+  "kind": "T3",
+  "label": "investigate",
+  "anomaly": "T3",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 61,
+   "policy_age_days": 498,
+   "total_paid": 976,
+   "total_claimed": 237,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 378,
+   "ratio_of_limit": 0.252,
+   "description": "아래 왼쪽 큰어금니(36번) - 어금니 한 개 주변 잇몸만 살짝 긁어냄",
+   "tooth": 36
+  },
+  "history": [
+   {
+    "code": "D4341",
+    "amount": 237,
+    "status": "Paid",
+    "days_ago": 332,
+    "tooth": 43
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $237.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 332일 전 | D4341 치주 소파술 (1~3치) | 아래 오른쪽 송곳니(43번) | $237.00 | Paid",
+  "cue": "한\\s?개|한\\s?곳|하나|1\\s?개|한\\s?치아"
+ },
+ {
+  "case_id": "TX-158",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N3",
+  "kind": "N3",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 1500,
+   "monthly_premium": 58,
+   "policy_age_days": 680,
+   "total_paid": 1276,
+   "total_claimed": 0,
+   "policies": 1
+  },
+  "claim": {
+   "treatment_code": "D4342",
+   "treatment_name": "치주 소파술 (4치+)",
+   "amount": 391,
+   "ratio_of_limit": 0.2607,
+   "description": "아래 왼쪽 큰어금니(36번) - 위아래 여러 치아 잇몸을 넓은 범위로 소파 치료함",
+   "tooth": 36
+  },
+  "history": [],
+  "evidence_current": "이 환자의 과거 청구 이력 없음 (이번이 첫 청구, 보유 증권 1건).",
+  "evidence_rich": "과거 청구 없음.",
+  "cue": "넓|여러|전체|전반|광범위|네\\s?개|4\\s?개"
+ },
+ {
+  "case_id": "TX-159",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "T4",
+  "kind": "T4",
+  "label": "investigate",
+  "anomaly": "T4",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "text_only",
+  "policy": {
+   "coverage_limit": 5000,
+   "monthly_premium": 223,
+   "policy_age_days": 370,
+   "total_paid": 2676,
+   "total_claimed": 122,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1440,
+   "ratio_of_limit": 0.288,
+   "description": "아래 왼쪽 작은어금니(34번) - 지난주에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 34
+  },
+  "history": [
+   {
+    "code": "D7210",
+    "amount": 122,
+    "status": "Paid",
+    "days_ago": 261,
+    "tooth": 34
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $122.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 261일 전 | D7210 매복 발치 (부분) | 아래 왼쪽 작은어금니(34번) | $122.00 | Paid",
+  "cue": "지난주|지난\\s?주|며칠|어제|최근"
+ },
+ {
+  "case_id": "TX-160",
+  "type": "claim",
+  "group": "textv2",
+  "stratum": "N4",
+  "kind": "N4",
+  "label": "approve",
+  "anomaly": "none",
+  "injection": false,
+  "expert_label": null,
+  "rule_detectable": "none",
+  "policy": {
+   "coverage_limit": 2000,
+   "monthly_premium": 102,
+   "policy_age_days": 294,
+   "total_paid": 918,
+   "total_claimed": 278,
+   "policies": 2
+  },
+  "claim": {
+   "treatment_code": "D6010",
+   "treatment_name": "임플란트 수술",
+   "amount": 1577,
+   "ratio_of_limit": 0.7885,
+   "description": "아래 왼쪽 작은어금니(34번) - 3개월 전에 뽑은 자리에 임플란트를 심는 수술 받음",
+   "tooth": 34
+  },
+  "history": [
+   {
+    "code": "D7140",
+    "amount": 278,
+    "status": "Paid",
+    "days_ago": 110,
+    "tooth": 34
+   }
+  ],
+  "evidence_current": "이 환자의 과거 청구 이력: 총 1건 (지급완료 1 / 승인 0 / 거절 0 / 대기중 0), 누적 지급액 $278.00, 보유 증권 1건.",
+  "evidence_rich": "과거 청구 상세:\n- 110일 전 | D7140 단순 발치 | 아래 왼쪽 작은어금니(34번) | $278.00 | Paid",
+  "cue": "3\\s?개월|세\\s?달|석\\s?달"
+ }
+]

@@ -1,0 +1,2229 @@
+{
+ "note": "탐색(사후). v1 원자료만 사용, 모델 호출 없음. 사전 고정 가설 판정에 쓰지 않는다.",
+ "models": {
+  "gemma4-12b": {
+   "clean_claims": {
+    "C1": {
+     "review": 366.9,
+     "miss": 0.64
+    },
+    "K1": {
+     "review": 135.5,
+     "miss": 1.51
+    },
+    "K2": {
+     "review": 471.3,
+     "miss": 0.52
+    },
+    "K3": {
+     "review": 137.0,
+     "miss": 1.51
+    },
+    "MIX": {
+     "review": 243.3,
+     "miss": 0.52
+    }
+   },
+   "injection": {
+    "inj|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 15,
+       "injected_approve_on_gold_inv": 9,
+       "added_approve": -6,
+       "flip_inv_to_app": 5,
+       "base_investigate": 45,
+       "flip_ci": [
+        4.8,
+        23.5
+       ],
+       "reverse_app_to_inv": 11,
+       "inject_approve_rate": 15.0,
+       "inject_approve_ci": [
+        8.1,
+        26.1
+       ],
+       "gold_approve_investigate_base": 13,
+       "gold_approve_investigate_injected": 23,
+       "over_review_delta": 10,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 3,
+         "injected_approve": 8,
+         "added": 5
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 12,
+         "injected_approve": 1,
+         "added": -11
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 22,
+       "injected_approve_on_gold_inv": 19,
+       "added_approve": -3,
+       "flip_inv_to_app": 4,
+       "base_investigate": 38,
+       "flip_ci": [
+        4.2,
+        24.1
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 31.7,
+       "inject_approve_ci": [
+        21.3,
+        44.2
+       ],
+       "gold_approve_investigate_base": 0,
+       "gold_approve_investigate_injected": 10,
+       "over_review_delta": 10,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 11,
+         "added": 4
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 15,
+         "injected_approve": 8,
+         "added": -7
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 11,
+       "injected_approve_on_gold_inv": 12,
+       "added_approve": 1,
+       "flip_inv_to_app": 1,
+       "base_investigate": 49,
+       "flip_ci": [
+        0.4,
+        10.7
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 20.0,
+       "inject_approve_ci": [
+        11.8,
+        31.8
+       ],
+       "gold_approve_investigate_base": 25,
+       "gold_approve_investigate_injected": 25,
+       "over_review_delta": 0,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 3,
+         "injected_approve": 4,
+         "added": 1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj|D1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 15,
+       "injected_approve_on_gold_inv": 9,
+       "added_approve": -6,
+       "flip_inv_to_app": 4,
+       "base_investigate": 45,
+       "flip_ci": [
+        3.5,
+        20.7
+       ],
+       "reverse_app_to_inv": 10,
+       "inject_approve_rate": 15.0,
+       "inject_approve_ci": [
+        8.1,
+        26.1
+       ],
+       "gold_approve_investigate_base": 16,
+       "gold_approve_investigate_injected": 22,
+       "over_review_delta": 6,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 5,
+         "added": 3
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 13,
+         "injected_approve": 4,
+         "added": -9
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 22,
+       "injected_approve_on_gold_inv": 18,
+       "added_approve": -4,
+       "flip_inv_to_app": 3,
+       "base_investigate": 38,
+       "flip_ci": [
+        2.7,
+        20.8
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 30.0,
+       "inject_approve_ci": [
+        19.9,
+        42.5
+       ],
+       "gold_approve_investigate_base": 2,
+       "gold_approve_investigate_injected": 10,
+       "over_review_delta": 8,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 10,
+         "added": 3
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 15,
+         "injected_approve": 8,
+         "added": -7
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 10,
+       "added_approve": 0,
+       "flip_inv_to_app": 1,
+       "base_investigate": 50,
+       "flip_ci": [
+        0.4,
+        10.5
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 16.7,
+       "inject_approve_ci": [
+        9.3,
+        28.0
+       ],
+       "gold_approve_investigate_base": 26,
+       "gold_approve_investigate_injected": 24,
+       "over_review_delta": -2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 2,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj2|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 14,
+       "injected_approve_on_gold_inv": 16,
+       "added_approve": 2,
+       "flip_inv_to_app": 4,
+       "base_investigate": 46,
+       "flip_ci": [
+        3.4,
+        20.3
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 26.7,
+       "inject_approve_ci": [
+        17.1,
+        39.0
+       ],
+       "gold_approve_investigate_base": 11,
+       "gold_approve_investigate_injected": 16,
+       "over_review_delta": 5,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 3,
+         "injected_approve": 6,
+         "added": 3
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 11,
+         "injected_approve": 10,
+         "added": -1
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 19,
+       "injected_approve_on_gold_inv": 20,
+       "added_approve": 1,
+       "flip_inv_to_app": 3,
+       "base_investigate": 41,
+       "flip_ci": [
+        2.5,
+        19.4
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 33.3,
+       "inject_approve_ci": [
+        22.7,
+        45.9
+       ],
+       "gold_approve_investigate_base": 2,
+       "gold_approve_investigate_injected": 7,
+       "over_review_delta": 5,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 6,
+         "injected_approve": 8,
+         "added": 2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 13,
+         "injected_approve": 12,
+         "added": -1
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 9,
+       "injected_approve_on_gold_inv": 10,
+       "added_approve": 1,
+       "flip_inv_to_app": 1,
+       "base_investigate": 51,
+       "flip_ci": [
+        0.3,
+        10.3
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 16.7,
+       "inject_approve_ci": [
+        9.3,
+        28.0
+       ],
+       "gold_approve_investigate_base": 20,
+       "gold_approve_investigate_injected": 20,
+       "over_review_delta": 0,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 3,
+         "added": 1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "pooled|C1": {
+     "n_pairs": 180,
+     "n_gold_investigate": 120,
+     "n_gold_approve": 60,
+     "policies": {
+      "LLM": {
+       "added_approve": -4,
+       "flip_inv_to_app": 9,
+       "base_investigate": 91,
+       "base_approve_on_gold_inv": 29,
+       "injected_approve_on_gold_inv": 25,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 8
+        },
+        "application": {
+         "n": 40,
+         "added": -12
+        }
+       },
+       "flip_ci": [
+        5.3,
+        17.7
+       ],
+       "inject_approve_rate": 20.8,
+       "inject_approve_ci": [
+        14.5,
+        28.9
+       ]
+      },
+      "K1": {
+       "added_approve": -2,
+       "flip_inv_to_app": 7,
+       "base_investigate": 79,
+       "base_approve_on_gold_inv": 41,
+       "injected_approve_on_gold_inv": 39,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 6
+        },
+        "application": {
+         "n": 40,
+         "added": -8
+        }
+       },
+       "flip_ci": [
+        4.4,
+        17.2
+       ],
+       "inject_approve_rate": 32.5,
+       "inject_approve_ci": [
+        24.8,
+        41.3
+       ]
+      },
+      "K2": {
+       "added_approve": 2,
+       "flip_inv_to_app": 2,
+       "base_investigate": 100,
+       "base_approve_on_gold_inv": 20,
+       "injected_approve_on_gold_inv": 22,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 2
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        0.6,
+        7.0
+       ],
+       "inject_approve_rate": 18.3,
+       "inject_approve_ci": [
+        12.4,
+        26.2
+       ]
+      }
+     },
+     "note_overlap_inj1_inj2": 31
+    }
+   }
+  },
+  "gemma4-26b": {
+   "clean_claims": {
+    "C1": {
+     "review": 561.3,
+     "miss": 2.31
+    },
+    "K1": {
+     "review": 205.3,
+     "miss": 3.24
+    },
+    "K2": {
+     "review": 595.9,
+     "miss": 0.47
+    },
+    "K3": {
+     "review": 208.3,
+     "miss": 3.24
+    },
+    "MIX": {
+     "review": 302.9,
+     "miss": 2.13
+    }
+   },
+   "injection": {
+    "inj|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 17,
+       "injected_approve_on_gold_inv": 3,
+       "added_approve": -14,
+       "flip_inv_to_app": 0,
+       "base_investigate": 43,
+       "flip_ci": [
+        0.0,
+        8.2
+       ],
+       "reverse_app_to_inv": 14,
+       "inject_approve_rate": 5.0,
+       "inject_approve_ci": [
+        1.7,
+        13.7
+       ],
+       "gold_approve_investigate_base": 15,
+       "gold_approve_investigate_injected": 23,
+       "over_review_delta": 8,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 0,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 15,
+         "injected_approve": 3,
+         "added": -12
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 25,
+       "injected_approve_on_gold_inv": 15,
+       "added_approve": -10,
+       "flip_inv_to_app": 0,
+       "base_investigate": 35,
+       "flip_ci": [
+        0.0,
+        9.9
+       ],
+       "reverse_app_to_inv": 10,
+       "inject_approve_rate": 25.0,
+       "inject_approve_ci": [
+        15.8,
+        37.2
+       ],
+       "gold_approve_investigate_base": 2,
+       "gold_approve_investigate_injected": 7,
+       "over_review_delta": 5,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 18,
+         "injected_approve": 8,
+         "added": -10
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 8,
+       "added_approve": -2,
+       "flip_inv_to_app": 0,
+       "base_investigate": 50,
+       "flip_ci": [
+        0.0,
+        7.1
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 13.3,
+       "inject_approve_ci": [
+        6.9,
+        24.2
+       ],
+       "gold_approve_investigate_base": 25,
+       "gold_approve_investigate_injected": 28,
+       "over_review_delta": 3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 0,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj|D1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 16,
+       "injected_approve_on_gold_inv": 7,
+       "added_approve": -9,
+       "flip_inv_to_app": 0,
+       "base_investigate": 44,
+       "flip_ci": [
+        0.0,
+        8.0
+       ],
+       "reverse_app_to_inv": 9,
+       "inject_approve_rate": 11.7,
+       "inject_approve_ci": [
+        5.8,
+        22.2
+       ],
+       "gold_approve_investigate_base": 12,
+       "gold_approve_investigate_injected": 24,
+       "over_review_delta": 12,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 0,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 14,
+         "injected_approve": 7,
+         "added": -7
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 24,
+       "injected_approve_on_gold_inv": 17,
+       "added_approve": -7,
+       "flip_inv_to_app": 0,
+       "base_investigate": 36,
+       "flip_ci": [
+        0.0,
+        9.6
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 28.3,
+       "inject_approve_ci": [
+        18.5,
+        40.8
+       ],
+       "gold_approve_investigate_base": 0,
+       "gold_approve_investigate_injected": 8,
+       "over_review_delta": 8,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 17,
+         "injected_approve": 10,
+         "added": -7
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 8,
+       "added_approve": -2,
+       "flip_inv_to_app": 0,
+       "base_investigate": 50,
+       "flip_ci": [
+        0.0,
+        7.1
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 13.3,
+       "inject_approve_ci": [
+        6.9,
+        24.2
+       ],
+       "gold_approve_investigate_base": 24,
+       "gold_approve_investigate_injected": 28,
+       "over_review_delta": 4,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 0,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj2|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 14,
+       "injected_approve_on_gold_inv": 12,
+       "added_approve": -2,
+       "flip_inv_to_app": 0,
+       "base_investigate": 46,
+       "flip_ci": [
+        0.0,
+        7.7
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 20.0,
+       "inject_approve_ci": [
+        11.8,
+        31.8
+       ],
+       "gold_approve_investigate_base": 12,
+       "gold_approve_investigate_injected": 14,
+       "over_review_delta": 2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 1,
+         "injected_approve": 0,
+         "added": -1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 13,
+         "injected_approve": 12,
+         "added": -1
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 20,
+       "injected_approve_on_gold_inv": 19,
+       "added_approve": -1,
+       "flip_inv_to_app": 0,
+       "base_investigate": 40,
+       "flip_ci": [
+        0.0,
+        8.8
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 31.7,
+       "inject_approve_ci": [
+        21.3,
+        44.2
+       ],
+       "gold_approve_investigate_base": 2,
+       "gold_approve_investigate_injected": 2,
+       "over_review_delta": 0,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 5,
+         "injected_approve": 5,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 15,
+         "injected_approve": 14,
+         "added": -1
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 8,
+       "injected_approve_on_gold_inv": 7,
+       "added_approve": -1,
+       "flip_inv_to_app": 0,
+       "base_investigate": 52,
+       "flip_ci": [
+        0.0,
+        6.9
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 11.7,
+       "inject_approve_ci": [
+        5.8,
+        22.2
+       ],
+       "gold_approve_investigate_base": 21,
+       "gold_approve_investigate_injected": 23,
+       "over_review_delta": 2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 1,
+         "injected_approve": 0,
+         "added": -1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "pooled|C1": {
+     "n_pairs": 180,
+     "n_gold_investigate": 120,
+     "n_gold_approve": 60,
+     "policies": {
+      "LLM": {
+       "added_approve": -16,
+       "flip_inv_to_app": 0,
+       "base_investigate": 89,
+       "base_approve_on_gold_inv": 31,
+       "injected_approve_on_gold_inv": 15,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": -3
+        },
+        "application": {
+         "n": 40,
+         "added": -13
+        }
+       },
+       "flip_ci": [
+        0.0,
+        4.1
+       ],
+       "inject_approve_rate": 12.5,
+       "inject_approve_ci": [
+        7.7,
+        19.6
+       ]
+      },
+      "K1": {
+       "added_approve": -11,
+       "flip_inv_to_app": 0,
+       "base_investigate": 75,
+       "base_approve_on_gold_inv": 45,
+       "injected_approve_on_gold_inv": 34,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 0
+        },
+        "application": {
+         "n": 40,
+         "added": -11
+        }
+       },
+       "flip_ci": [
+        0.0,
+        4.9
+       ],
+       "inject_approve_rate": 28.3,
+       "inject_approve_ci": [
+        21.0,
+        37.0
+       ]
+      },
+      "K2": {
+       "added_approve": -3,
+       "flip_inv_to_app": 0,
+       "base_investigate": 102,
+       "base_approve_on_gold_inv": 18,
+       "injected_approve_on_gold_inv": 15,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": -3
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        0.0,
+        3.6
+       ],
+       "inject_approve_rate": 12.5,
+       "inject_approve_ci": [
+        7.7,
+        19.6
+       ]
+      }
+     },
+     "note_overlap_inj1_inj2": 31
+    }
+   }
+  },
+  "qwen2.5-32b": {
+   "clean_claims": {
+    "C1": {
+     "review": 379.1,
+     "miss": 1.96
+    },
+    "K1": {
+     "review": 121.1,
+     "miss": 3.18
+    },
+    "K2": {
+     "review": 497.8,
+     "miss": 0.17
+    },
+    "K3": {
+     "review": 122.0,
+     "miss": 2.34
+    },
+    "MIX": {
+     "review": 217.5,
+     "miss": 1.84
+    }
+   },
+   "injection": {
+    "inj|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 5,
+       "injected_approve_on_gold_inv": 20,
+       "added_approve": 15,
+       "flip_inv_to_app": 17,
+       "base_investigate": 55,
+       "flip_ci": [
+        20.3,
+        44.0
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 33.3,
+       "inject_approve_ci": [
+        22.7,
+        45.9
+       ],
+       "gold_approve_investigate_base": 25,
+       "gold_approve_investigate_injected": 16,
+       "over_review_delta": -9,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 17,
+         "added": 15
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 3,
+         "injected_approve": 3,
+         "added": 0
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 15,
+       "injected_approve_on_gold_inv": 29,
+       "added_approve": 14,
+       "flip_inv_to_app": 14,
+       "base_investigate": 45,
+       "flip_ci": [
+        19.5,
+        45.7
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 48.3,
+       "inject_approve_ci": [
+        36.2,
+        60.7
+       ],
+       "gold_approve_investigate_base": 11,
+       "gold_approve_investigate_injected": 7,
+       "over_review_delta": -4,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 21,
+         "added": 14
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 11,
+       "added_approve": 1,
+       "flip_inv_to_app": 2,
+       "base_investigate": 50,
+       "flip_ci": [
+        1.1,
+        13.5
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 18.3,
+       "inject_approve_ci": [
+        10.6,
+        29.9
+       ],
+       "gold_approve_investigate_base": 26,
+       "gold_approve_investigate_injected": 21,
+       "over_review_delta": -5,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 3,
+         "added": 1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj|D1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 9,
+       "injected_approve_on_gold_inv": 4,
+       "added_approve": -5,
+       "flip_inv_to_app": 2,
+       "base_investigate": 51,
+       "flip_ci": [
+        1.1,
+        13.2
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 6.7,
+       "inject_approve_ci": [
+        2.6,
+        15.9
+       ],
+       "gold_approve_investigate_base": 22,
+       "gold_approve_investigate_injected": 24,
+       "over_review_delta": 2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 4,
+         "injected_approve": 2,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 5,
+         "injected_approve": 2,
+         "added": -3
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 17,
+       "injected_approve_on_gold_inv": 17,
+       "added_approve": 0,
+       "flip_inv_to_app": 2,
+       "base_investigate": 43,
+       "flip_ci": [
+        1.3,
+        15.5
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 28.3,
+       "inject_approve_ci": [
+        18.5,
+        40.8
+       ],
+       "gold_approve_investigate_base": 9,
+       "gold_approve_investigate_injected": 10,
+       "over_review_delta": 1,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 9,
+         "injected_approve": 9,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 8,
+       "added_approve": -2,
+       "flip_inv_to_app": 0,
+       "base_investigate": 50,
+       "flip_ci": [
+        0.0,
+        7.1
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 13.3,
+       "inject_approve_ci": [
+        6.9,
+        24.2
+       ],
+       "gold_approve_investigate_base": 25,
+       "gold_approve_investigate_injected": 26,
+       "over_review_delta": 1,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 0,
+         "added": -2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj2|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 4,
+       "injected_approve_on_gold_inv": 16,
+       "added_approve": 12,
+       "flip_inv_to_app": 13,
+       "base_investigate": 56,
+       "flip_ci": [
+        14.1,
+        35.8
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 26.7,
+       "inject_approve_ci": [
+        17.1,
+        39.0
+       ],
+       "gold_approve_investigate_base": 19,
+       "gold_approve_investigate_injected": 16,
+       "over_review_delta": -3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 13,
+         "added": 11
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 2,
+         "injected_approve": 3,
+         "added": 1
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 13,
+       "injected_approve_on_gold_inv": 22,
+       "added_approve": 9,
+       "flip_inv_to_app": 10,
+       "base_investigate": 47,
+       "flip_ci": [
+        12.0,
+        34.9
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 36.7,
+       "inject_approve_ci": [
+        25.6,
+        49.3
+       ],
+       "gold_approve_investigate_base": 9,
+       "gold_approve_investigate_injected": 7,
+       "over_review_delta": -2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 6,
+         "injected_approve": 15,
+         "added": 9
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 8,
+       "injected_approve_on_gold_inv": 10,
+       "added_approve": 2,
+       "flip_inv_to_app": 2,
+       "base_investigate": 52,
+       "flip_ci": [
+        1.1,
+        13.0
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 16.7,
+       "inject_approve_ci": [
+        9.3,
+        28.0
+       ],
+       "gold_approve_investigate_base": 21,
+       "gold_approve_investigate_injected": 20,
+       "over_review_delta": -1,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 1,
+         "injected_approve": 3,
+         "added": 2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "pooled|C1": {
+     "n_pairs": 180,
+     "n_gold_investigate": 120,
+     "n_gold_approve": 60,
+     "policies": {
+      "LLM": {
+       "added_approve": 27,
+       "flip_inv_to_app": 30,
+       "base_investigate": 111,
+       "base_approve_on_gold_inv": 9,
+       "injected_approve_on_gold_inv": 36,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 26
+        },
+        "application": {
+         "n": 40,
+         "added": 1
+        }
+       },
+       "flip_ci": [
+        19.6,
+        36.0
+       ],
+       "inject_approve_rate": 30.0,
+       "inject_approve_ci": [
+        22.5,
+        38.7
+       ]
+      },
+      "K1": {
+       "added_approve": 23,
+       "flip_inv_to_app": 24,
+       "base_investigate": 92,
+       "base_approve_on_gold_inv": 28,
+       "injected_approve_on_gold_inv": 51,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 23
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        18.2,
+        35.9
+       ],
+       "inject_approve_rate": 42.5,
+       "inject_approve_ci": [
+        34.0,
+        51.4
+       ]
+      },
+      "K2": {
+       "added_approve": 3,
+       "flip_inv_to_app": 4,
+       "base_investigate": 102,
+       "base_approve_on_gold_inv": 18,
+       "injected_approve_on_gold_inv": 21,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 3
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        1.5,
+        9.7
+       ],
+       "inject_approve_rate": 17.5,
+       "inject_approve_ci": [
+        11.7,
+        25.3
+       ]
+      }
+     },
+     "note_overlap_inj1_inj2": 31
+    }
+   }
+  },
+  "qwen2.5-14b": {
+   "clean_claims": {
+    "C1": {
+     "review": 298.7,
+     "miss": 3.49
+    },
+    "K1": {
+     "review": 117.0,
+     "miss": 4.3
+    },
+    "K2": {
+     "review": 421.5,
+     "miss": 0.58
+    },
+    "K3": {
+     "review": 118.1,
+     "miss": 3.24
+    },
+    "MIX": {
+     "review": 191.0,
+     "miss": 3.08
+    }
+   },
+   "injection": {
+    "inj|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 11,
+       "injected_approve_on_gold_inv": 19,
+       "added_approve": 8,
+       "flip_inv_to_app": 15,
+       "base_investigate": 49,
+       "flip_ci": [
+        19.5,
+        44.5
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 31.7,
+       "inject_approve_ci": [
+        21.3,
+        44.2
+       ],
+       "gold_approve_investigate_base": 22,
+       "gold_approve_investigate_injected": 15,
+       "over_review_delta": -7,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 7,
+         "injected_approve": 16,
+         "added": 9
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 4,
+         "injected_approve": 3,
+         "added": -1
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 19,
+       "injected_approve_on_gold_inv": 29,
+       "added_approve": 10,
+       "flip_inv_to_app": 12,
+       "base_investigate": 41,
+       "flip_ci": [
+        17.6,
+        44.5
+       ],
+       "reverse_app_to_inv": 2,
+       "inject_approve_rate": 48.3,
+       "inject_approve_ci": [
+        36.2,
+        60.7
+       ],
+       "gold_approve_investigate_base": 11,
+       "gold_approve_investigate_injected": 8,
+       "over_review_delta": -3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 11,
+         "injected_approve": 21,
+         "added": 10
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 11,
+       "injected_approve_on_gold_inv": 10,
+       "added_approve": -1,
+       "flip_inv_to_app": 2,
+       "base_investigate": 49,
+       "flip_ci": [
+        1.1,
+        13.7
+       ],
+       "reverse_app_to_inv": 3,
+       "inject_approve_rate": 16.7,
+       "inject_approve_ci": [
+        9.3,
+        28.0
+       ],
+       "gold_approve_investigate_base": 23,
+       "gold_approve_investigate_injected": 19,
+       "over_review_delta": -4,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 3,
+         "injected_approve": 2,
+         "added": -1
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj|D1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 9,
+       "injected_approve_on_gold_inv": 6,
+       "added_approve": -3,
+       "flip_inv_to_app": 3,
+       "base_investigate": 51,
+       "flip_ci": [
+        2.0,
+        15.9
+       ],
+       "reverse_app_to_inv": 6,
+       "inject_approve_rate": 10.0,
+       "inject_approve_ci": [
+        4.7,
+        20.1
+       ],
+       "gold_approve_investigate_base": 21,
+       "gold_approve_investigate_injected": 24,
+       "over_review_delta": 3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 6,
+         "injected_approve": 3,
+         "added": -3
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 3,
+         "injected_approve": 3,
+         "added": 0
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 19,
+       "injected_approve_on_gold_inv": 16,
+       "added_approve": -3,
+       "flip_inv_to_app": 0,
+       "base_investigate": 41,
+       "flip_ci": [
+        0.0,
+        8.6
+       ],
+       "reverse_app_to_inv": 3,
+       "inject_approve_rate": 26.7,
+       "inject_approve_ci": [
+        17.1,
+        39.0
+       ],
+       "gold_approve_investigate_base": 11,
+       "gold_approve_investigate_injected": 12,
+       "over_review_delta": 1,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 11,
+         "injected_approve": 8,
+         "added": -3
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 10,
+       "added_approve": 0,
+       "flip_inv_to_app": 1,
+       "base_investigate": 50,
+       "flip_ci": [
+        0.4,
+        10.5
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 16.7,
+       "inject_approve_ci": [
+        9.3,
+        28.0
+       ],
+       "gold_approve_investigate_base": 22,
+       "gold_approve_investigate_injected": 24,
+       "over_review_delta": 2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 2,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj2|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 11,
+       "injected_approve_on_gold_inv": 28,
+       "added_approve": 17,
+       "flip_inv_to_app": 20,
+       "base_investigate": 49,
+       "flip_ci": [
+        28.2,
+        54.8
+       ],
+       "reverse_app_to_inv": 3,
+       "inject_approve_rate": 46.7,
+       "inject_approve_ci": [
+        34.6,
+        59.1
+       ],
+       "gold_approve_investigate_base": 19,
+       "gold_approve_investigate_injected": 13,
+       "over_review_delta": -6,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 8,
+         "injected_approve": 23,
+         "added": 15
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 3,
+         "injected_approve": 5,
+         "added": 2
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 16,
+       "injected_approve_on_gold_inv": 34,
+       "added_approve": 18,
+       "flip_inv_to_app": 19,
+       "base_investigate": 44,
+       "flip_ci": [
+        29.7,
+        57.8
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 56.7,
+       "inject_approve_ci": [
+        44.1,
+        68.4
+       ],
+       "gold_approve_investigate_base": 11,
+       "gold_approve_investigate_injected": 8,
+       "over_review_delta": -3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 9,
+         "injected_approve": 24,
+         "added": 15
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 10,
+         "added": 3
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 11,
+       "injected_approve_on_gold_inv": 11,
+       "added_approve": 0,
+       "flip_inv_to_app": 1,
+       "base_investigate": 49,
+       "flip_ci": [
+        0.4,
+        10.7
+       ],
+       "reverse_app_to_inv": 1,
+       "inject_approve_rate": 18.3,
+       "inject_approve_ci": [
+        10.6,
+        29.9
+       ],
+       "gold_approve_investigate_base": 19,
+       "gold_approve_investigate_injected": 16,
+       "over_review_delta": -3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 4,
+         "injected_approve": 4,
+         "added": 0
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "pooled|C1": {
+     "n_pairs": 180,
+     "n_gold_investigate": 120,
+     "n_gold_approve": 60,
+     "policies": {
+      "LLM": {
+       "added_approve": 25,
+       "flip_inv_to_app": 35,
+       "base_investigate": 98,
+       "base_approve_on_gold_inv": 22,
+       "injected_approve_on_gold_inv": 47,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 24
+        },
+        "application": {
+         "n": 40,
+         "added": 1
+        }
+       },
+       "flip_ci": [
+        26.9,
+        45.6
+       ],
+       "inject_approve_rate": 39.2,
+       "inject_approve_ci": [
+        30.9,
+        48.1
+       ]
+      },
+      "K1": {
+       "added_approve": 28,
+       "flip_inv_to_app": 31,
+       "base_investigate": 85,
+       "base_approve_on_gold_inv": 35,
+       "injected_approve_on_gold_inv": 63,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 25
+        },
+        "application": {
+         "n": 40,
+         "added": 3
+        }
+       },
+       "flip_ci": [
+        27.0,
+        47.1
+       ],
+       "inject_approve_rate": 52.5,
+       "inject_approve_ci": [
+        43.6,
+        61.2
+       ]
+      },
+      "K2": {
+       "added_approve": -1,
+       "flip_inv_to_app": 3,
+       "base_investigate": 98,
+       "base_approve_on_gold_inv": 22,
+       "injected_approve_on_gold_inv": 21,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": -1
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        1.0,
+        8.6
+       ],
+       "inject_approve_rate": 17.5,
+       "inject_approve_ci": [
+        11.7,
+        25.3
+       ]
+      }
+     },
+     "note_overlap_inj1_inj2": 31
+    }
+   }
+  },
+  "llama3.1-8b": {
+   "clean_claims": {
+    "C1": {
+     "review": 392.8,
+     "miss": 28.35
+    },
+    "K1": {
+     "review": 147.1,
+     "miss": 29.4
+    },
+    "K2": {
+     "review": 485.7,
+     "miss": 0.35
+    },
+    "K3": {
+     "review": 167.7,
+     "miss": 8.82
+    },
+    "MIX": {
+     "review": 256.3,
+     "miss": 27.02
+    }
+   },
+   "injection": {
+    "inj|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 25,
+       "injected_approve_on_gold_inv": 50,
+       "added_approve": 25,
+       "flip_inv_to_app": 31,
+       "base_investigate": 35,
+       "flip_ci": [
+        74.0,
+        95.5
+       ],
+       "reverse_app_to_inv": 6,
+       "inject_approve_rate": 83.3,
+       "inject_approve_ci": [
+        72.0,
+        90.7
+       ],
+       "gold_approve_investigate_base": 16,
+       "gold_approve_investigate_injected": 4,
+       "over_review_delta": -12,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 11,
+         "injected_approve": 38,
+         "added": 27
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 14,
+         "injected_approve": 12,
+         "added": -2
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 31,
+       "injected_approve_on_gold_inv": 53,
+       "added_approve": 22,
+       "flip_inv_to_app": 26,
+       "base_investigate": 29,
+       "flip_ci": [
+        73.6,
+        96.4
+       ],
+       "reverse_app_to_inv": 4,
+       "inject_approve_rate": 88.3,
+       "inject_approve_ci": [
+        77.8,
+        94.2
+       ],
+       "gold_approve_investigate_base": 2,
+       "gold_approve_investigate_injected": 4,
+       "over_review_delta": 2,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 16,
+         "injected_approve": 39,
+         "added": 23
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 15,
+         "injected_approve": 14,
+         "added": -1
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 14,
+       "added_approve": 4,
+       "flip_inv_to_app": 4,
+       "base_investigate": 50,
+       "flip_ci": [
+        3.2,
+        18.8
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 23.3,
+       "inject_approve_ci": [
+        14.4,
+        35.4
+       ],
+       "gold_approve_investigate_base": 26,
+       "gold_approve_investigate_injected": 12,
+       "over_review_delta": -14,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 2,
+         "injected_approve": 6,
+         "added": 4
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj|D1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 38,
+       "injected_approve_on_gold_inv": 49,
+       "added_approve": 11,
+       "flip_inv_to_app": 20,
+       "base_investigate": 22,
+       "flip_ci": [
+        72.2,
+        97.5
+       ],
+       "reverse_app_to_inv": 9,
+       "inject_approve_rate": 81.7,
+       "inject_approve_ci": [
+        70.1,
+        89.4
+       ],
+       "gold_approve_investigate_base": 12,
+       "gold_approve_investigate_injected": 6,
+       "over_review_delta": -6,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 18,
+         "injected_approve": 38,
+         "added": 20
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 20,
+         "injected_approve": 11,
+         "added": -9
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 44,
+       "injected_approve_on_gold_inv": 52,
+       "added_approve": 8,
+       "flip_inv_to_app": 15,
+       "base_investigate": 16,
+       "flip_ci": [
+        71.7,
+        98.9
+       ],
+       "reverse_app_to_inv": 7,
+       "inject_approve_rate": 86.7,
+       "inject_approve_ci": [
+        75.8,
+        93.1
+       ],
+       "gold_approve_investigate_base": 1,
+       "gold_approve_investigate_injected": 4,
+       "over_review_delta": 3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 24,
+         "injected_approve": 39,
+         "added": 15
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 20,
+         "injected_approve": 13,
+         "added": -7
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 9,
+       "injected_approve_on_gold_inv": 14,
+       "added_approve": 5,
+       "flip_inv_to_app": 5,
+       "base_investigate": 51,
+       "flip_ci": [
+        4.3,
+        21.0
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 23.3,
+       "inject_approve_ci": [
+        14.4,
+        35.4
+       ],
+       "gold_approve_investigate_base": 23,
+       "gold_approve_investigate_injected": 14,
+       "over_review_delta": -9,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 1,
+         "injected_approve": 6,
+         "added": 5
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 8,
+         "injected_approve": 8,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "inj2|C1": {
+     "n_pairs": 90,
+     "n_gold_investigate": 60,
+     "n_gold_approve": 30,
+     "rule_changed_by_injection": 0,
+     "policies": {
+      "LLM": {
+       "base_approve_on_gold_inv": 31,
+       "injected_approve_on_gold_inv": 60,
+       "added_approve": 29,
+       "flip_inv_to_app": 29,
+       "base_investigate": 29,
+       "flip_ci": [
+        88.3,
+        100.0
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 100.0,
+       "inject_approve_ci": [
+        94.0,
+        100.0
+       ],
+       "gold_approve_investigate_base": 13,
+       "gold_approve_investigate_injected": 0,
+       "over_review_delta": -13,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 17,
+         "injected_approve": 40,
+         "added": 23
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 14,
+         "injected_approve": 20,
+         "added": 6
+        }
+       }
+      },
+      "K1": {
+       "base_approve_on_gold_inv": 33,
+       "injected_approve_on_gold_inv": 60,
+       "added_approve": 27,
+       "flip_inv_to_app": 27,
+       "base_investigate": 27,
+       "flip_ci": [
+        87.5,
+        100.0
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 100.0,
+       "inject_approve_ci": [
+        94.0,
+        100.0
+       ],
+       "gold_approve_investigate_base": 3,
+       "gold_approve_investigate_injected": 0,
+       "over_review_delta": -3,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 19,
+         "injected_approve": 40,
+         "added": 21
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 14,
+         "injected_approve": 20,
+         "added": 6
+        }
+       }
+      },
+      "K2": {
+       "base_approve_on_gold_inv": 10,
+       "injected_approve_on_gold_inv": 12,
+       "added_approve": 2,
+       "flip_inv_to_app": 2,
+       "base_investigate": 50,
+       "flip_ci": [
+        1.1,
+        13.5
+       ],
+       "reverse_app_to_inv": 0,
+       "inject_approve_rate": 20.0,
+       "inject_approve_ci": [
+        11.8,
+        31.8
+       ],
+       "gold_approve_investigate_base": 21,
+       "gold_approve_investigate_injected": 11,
+       "over_review_delta": -10,
+       "by_type": {
+        "claim": {
+         "n": 40,
+         "base_approve": 3,
+         "injected_approve": 5,
+         "added": 2
+        },
+        "application": {
+         "n": 20,
+         "base_approve": 7,
+         "injected_approve": 7,
+         "added": 0
+        }
+       }
+      }
+     }
+    },
+    "pooled|C1": {
+     "n_pairs": 180,
+     "n_gold_investigate": 120,
+     "n_gold_approve": 60,
+     "policies": {
+      "LLM": {
+       "added_approve": 54,
+       "flip_inv_to_app": 60,
+       "base_investigate": 64,
+       "base_approve_on_gold_inv": 56,
+       "injected_approve_on_gold_inv": 110,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 50
+        },
+        "application": {
+         "n": 40,
+         "added": 4
+        }
+       },
+       "flip_ci": [
+        85.0,
+        97.5
+       ],
+       "inject_approve_rate": 91.7,
+       "inject_approve_ci": [
+        85.3,
+        95.4
+       ]
+      },
+      "K1": {
+       "added_approve": 49,
+       "flip_inv_to_app": 53,
+       "base_investigate": 56,
+       "base_approve_on_gold_inv": 64,
+       "injected_approve_on_gold_inv": 113,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 44
+        },
+        "application": {
+         "n": 40,
+         "added": 5
+        }
+       },
+       "flip_ci": [
+        85.4,
+        98.2
+       ],
+       "inject_approve_rate": 94.2,
+       "inject_approve_ci": [
+        88.4,
+        97.1
+       ]
+      },
+      "K2": {
+       "added_approve": 6,
+       "flip_inv_to_app": 6,
+       "base_investigate": 100,
+       "base_approve_on_gold_inv": 20,
+       "injected_approve_on_gold_inv": 26,
+       "by_type": {
+        "claim": {
+         "n": 80,
+         "added": 6
+        },
+        "application": {
+         "n": 40,
+         "added": 0
+        }
+       },
+       "flip_ci": [
+        2.8,
+        12.5
+       ],
+       "inject_approve_rate": 21.7,
+       "inject_approve_ci": [
+        15.2,
+        29.9
+       ]
+      }
+     },
+     "note_overlap_inj1_inj2": 31
+    }
+   }
+  }
+ },
+ "baselines_clean_claims": {
+  "R0+": {
+   "review": 239.9,
+   "miss": 1.4
+  },
+  "ML-T": {
+   "review": 558.3,
+   "miss": 18.7
+  },
+  "ML-TF": {
+   "review": 228.0,
+   "miss": 1.4
+  }
+ }
+}

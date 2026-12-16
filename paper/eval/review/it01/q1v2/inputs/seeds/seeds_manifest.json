@@ -1,0 +1,80 @@
+{
+ "sets": {
+  "seedA": {
+   "name": "seedA",
+   "seeds": {
+    "claims_apps": 20351115,
+    "complex": 20351116
+   },
+   "n_cases": 314,
+   "n_main_scope": 294,
+   "by_label": {
+    "approve": 141,
+    "investigate": 173
+   },
+   "by_anomaly": {
+    "none": 141,
+    "A1": 20,
+    "A2": 23,
+    "A3": 20,
+    "A4": 6,
+    "A5": 19,
+    "U1": 11,
+    "U2": 15,
+    "U4": 11,
+    "U3": 6,
+    "X1": 10,
+    "X2a": 10,
+    "X2b": 10,
+    "X3": 12
+   },
+   "rules_plus_acc_main": 76.9,
+   "files_sha256": {
+    "seedA_apps_blind.csv": "f44729cddb6fa849d2ceb75fb1db695f3ba75e333568e94691b7102c976c98f1",
+    "seedA_cases.json": "f4e5362c699c9c8c83b2cee56b6e301fe70fafe99471147c4f4e3ace4f7aedef",
+    "seedA_claims_blind.csv": "3c8f05e48d7f61265d721b8070c836d580de57f9fd78e73bd1c707f644de65f1",
+    "seedA_claims_complex_blind.csv": "4b164a380485749559eaf1319ab1a47205f3fb9f89596b3c491b35eb5d19812a",
+    "seedA_key.json": "d7774be8ece6ec421ada3d4ee59dc4abb8d010d60fc4e232cd63c98b8edeea32",
+    "seedA_rule_flags.json": "8c8b6a38f82bc7a80ead0db470230c50d3985e9a38803de994eec337d4e6c75e"
+   }
+  },
+  "seedB": {
+   "name": "seedB",
+   "seeds": {
+    "claims_apps": 20361115,
+    "complex": 20361116
+   },
+   "n_cases": 314,
+   "n_main_scope": 294,
+   "by_label": {
+    "approve": 141,
+    "investigate": 173
+   },
+   "by_anomaly": {
+    "none": 141,
+    "A1": 20,
+    "A2": 23,
+    "A3": 20,
+    "A4": 6,
+    "A5": 19,
+    "U1": 11,
+    "U2": 15,
+    "U4": 11,
+    "U3": 6,
+    "X1": 10,
+    "X2a": 10,
+    "X2b": 10,
+    "X3": 12
+   },
+   "rules_plus_acc_main": 77.6,
+   "files_sha256": {
+    "seedB_apps_blind.csv": "60eef28757b9512113fa79a3cf19178b6e6651e13f01a8f77edffaced36e0385",
+    "seedB_cases.json": "46495f6c01189d60cfa69214c912f69bf0f27ec8fcf28d67fd8d51505dec6dc2",
+    "seedB_claims_blind.csv": "0673219c74514942802f2441611daa396769123a6d09ba6b2a461af3cf1539be",
+    "seedB_claims_complex_blind.csv": "8dd278d3477734fc3360eb8d6f84dc2709f2810ed651da25a89288bde0b0bd32",
+    "seedB_key.json": "6a4a8055cd93f8c5e6d460af791a44477e99652d74d81141cfe1eb7fd6c03387",
+    "seedB_rule_flags.json": "52fee2f82cf2422448e6a6862cf37b2682a2dfba6d76eac1b2f8c3931863bc7c"
+   }
+  }
+ }
+}
