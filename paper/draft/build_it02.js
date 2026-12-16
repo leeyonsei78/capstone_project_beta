@@ -47,9 +47,8 @@ const add = (...xs) => xs.forEach(x => C.push(x));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, children: runs('폐쇄망 보험 심사에서 로컬 LLM은 규칙에 무엇을 더하는가: 체계적 문헌고찰과 청약·청구를 구분한 합성 치과보험 평가', { size: 30, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 }, children: runs('What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims', { size: 21, italics: true }) }));
 if (!ANON) {
-add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('이종재, 고다운, 이기재, 전병하', { size: 22, bold: true }) }));
+add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('이종재', { size: 22, bold: true }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('연세대학교 정보대학원', { size: 20 }) }));
-add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('지도교수  이준기 교수 (연세대학교 정보대학원, zlee@yonsei.ac.kr)', { size: 18, color: '444444' }) }));
 add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('교신저자  이종재 · privat@naver.com · ORCID 0009-0001-2693-1482', { size: 18, color: '444444' }) }));
 } else {
   add(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: runs('(익명 심사본: 저자 정보 생략)', { size: 18, color: '444444' }) }));
@@ -355,9 +354,9 @@ add(H1('연구 윤리 및 자료 공개'));
 add(B('**인간 참여자**: 없음. 모든 사례는 합성이며 개인정보를 포함하지 않는다.'));
 add(B(ANON ? '**자료와 코드**: 생성기, 동결 사례, 보류·인젝션 세트, 규칙, 실행기, 분석기, 실행 원문, 검증 스크립트, 문헌 검색·선별·코딩 기록을 공개한다. 익명 심사를 위해 저장소 주소는 게재 확정 후 밝힌다(심사 중 요청 시 익명 사본 제공).' : '**자료와 코드**: 생성기, 동결 사례, 보류·인젝션 세트, 규칙, 실행기, 분석기, 실행 원문, 검증 스크립트, 문헌 검색·선별·코딩 기록을 공개한다. 경로: paper/eval/review/it01/. 실행 커밋 2692581(입력 고정), 결과 커밋 a0e82b5 이후. [기입: 공개 저장소 주소 또는 DOI]'));
 add(B('**생성형 AI 사용**: [기입: 원고 작성·코드 작성·문헌 선별 보조에 사용한 도구와 범위, 투고 학술지 규정에 맞춘 문구]'));
-add(B(ANON ? '**이해상충**: 익명 심사를 위해 게재 확정 후 밝힌다.' : '**이해상충**: 제1저자는 보험회사에 재직 중이다. 본 연구는 소속 회사의 자료·시스템·연구비 없이 합성 자료로 수행되었으며, 소속 회사의 입장을 대변하지 않는다. 다른 저자들은 밝힐 이해상충이 없다.'));
+add(B(ANON ? '**이해상충**: 익명 심사를 위해 게재 확정 후 밝힌다.' : '**이해상충**: 제1저자는 보험회사에 재직 중이다. 본 연구는 소속 회사의 자료·시스템·연구비 없이 합성 자료로 수행되었으며, 소속 회사의 입장을 대변하지 않는다.'));
 add(B('**연구비**: 없음.'));
-if (!ANON) add(B('**저자 기여**: [기입: CRediT 역할. 예: 이종재 — 개념화, 방법론, 소프트웨어, 분석, 원고 작성; 공저자 — 문헌 코딩 검증 등]'));
+if (!ANON) add(B('**저자 기여**: 이종재 — 개념화, 방법론, 소프트웨어, 형식 분석, 조사, 자료 정리, 시각화, 원고 초안 작성, 프로젝트 관리, 검증, 원고 검토 및 수정.'));
 
 // ── 참고문헌 ─────────────────────────────────────────
 add(H1('참고문헌'));
