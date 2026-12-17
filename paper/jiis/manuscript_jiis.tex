@@ -1,0 +1,489 @@
+%% =====================================================================
+%%  Journal of Intelligent Information Systems (Springer)
+%%  Anonymous manuscript for double-anonymous peer review
+%%  Title page (author names, affiliations, declarations) is supplied
+%%  separately as title_page.tex.
+%% =====================================================================
+\documentclass[pdflatex,sn-basic,Numbered]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+
+\raggedbottom
+\setlength{\bibsep}{0.25em}
+\makeatletter\def\bibfont{\reset@font\small\selectfont}\makeatother
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt}
+
+\begin{document}
+
+\title[What Do Local LLMs Add to Rules in Closed-Network Insurance Review?]{What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims}
+
+\author*[1]{\fnm{Anonymous} \sur{Author(s)}}
+\affil*[1]{\orgname{Affiliation withheld for double-anonymous review}}
+
+\abstract{Underwriting and claims review handle personal credit and health data, which makes open-weight large language models (LLMs) on internal networks the realistic option. A systematic review of 41 studies on insurance review automation found none that compared LLMs with a rule baseline on the same cases or tested prompt injection against LLM review. We built synthetic dental insurance cases with design-defined labels (main scope $n = 294$) as a development set and two held-out sets that change only the narratives, and compared six local LLMs with strengthened rules and machine-learning baselines on the same cases under preregistered hypotheses. No LLM alone was more accurate than the rules. In claims, LLMs found 14--21 of 24 same-family upcoding cases that the rules missed (rules: 1) but sent 46--65\% of normal claims to investigation; for applications with numeric fields only, a character n-gram text classifier outperformed the LLMs. The combination rule mattered more than the model. Investigating only when both the rules and the LLM flag a case raised accuracy up to 83.0\% but was vulnerable to injection. Investigating when either flags a case cut missed claim anomalies from 24 to 3--10, and in a preregistered confirmation with new injected instructions, approved anomalies among the three instruction-following models rose by 9--27 under the both-flag design and by 0--2 under the either-flag design (same direction for all five models, significant for two). Local LLMs should be given the right to add investigations, not to approve, with structured fields left to rules and machine learning.}
+
+\keywords{Local large language models, Closed-network deployment, Insurance review, Systematic literature review, Prompt injection, Synthetic benchmark}
+
+\maketitle
+
+%% =====================================================================
+\section{Introduction}\label{sec:intro}
+
+Insurers decide at underwriting whether to accept an applicant and on what terms, and at claims whether to pay. Both decisions have long combined human judgement with rule engines, and attempts to use generative artificial intelligence as a review aid are spreading. Korean financial companies have kept business systems separated from external networks under the Electronic Financial Supervision Regulation, and since the 2024 roadmap for improving network separation the rules have been relaxed to widen the use of generative AI and cloud services \cite{fsc2024roadmap,fsc2026security}. Even so, the 2026 revision that exempts software as a service from network separation keeps cases that process unique identifiers or personal credit information outside the exemption \cite{fsc2026cloud}, and the AI guidelines for the financial sector issued the same year define the present generation of AI as an aid and leave the final decision, and the responsibility for it, with staff \cite{fsc2026ai}. In this institutional setting, the realistic option for a review task is an open-weight model running on the internal network (for a break-even analysis of on-premise deployment, see \cite{pan2025cost}), and the question that matters in practice is not whether an LLM can replace a reviewer but whether a model that can run inside the company, combined with the rule engine, can select the cases that need a human more accurately.
+
+Research on insurance review automation has moved from rule- and statistics-based fraud detection \cite{major1992efd,rayan2019framework,baruah2025integrating,kim2021sna} through supervised classifiers \cite{ding2025automobile,yankol2026auto,nabrawi2023fraud,suda2025comparison,olivia2026machine,quang2026insurance,kim2022bike,hur2022empirical,yun2026credit} to LLMs and agents \cite{mo2026claim,islayem2025using,winder2025ai,zhang2026insclaimbench,liu2026inslogicbench,miao2025mmlm,anandkumar2025yunet,karadag2025large,huang2026gender}. Yet in the systematic review reported in Sect.~\ref{sec:review}, only 5 of 34 empirical studies compared a rule baseline with another method on the same cases, and only partially; no study evaluated prompt injection against LLM review; three LLM studies addressed local deployment. Only seven studies reported errors in the two directions separately. The two errors do not cost the same in insurance review. A missed anomaly leads to claim leakage, whereas a false alarm consumes reviewer capacity and delays payment. Inputs written by outsiders, such as claim narratives, can also carry hidden instructions and become a route for indirect prompt injection \cite{greshake2023not,debenedetti2024agentdojo}. Judging adoption from accuracy alone can therefore hide the expensive error and the security risk.
+
+We therefore built synthetic dental insurance cases whose labels are fixed at design time, and compared six local LLMs running on a single PC with strengthened rule and machine-learning baselines on identical cases. Underwriting and claims were analysed separately because they differ in the evidence that drives the decision (numeric contract fields for underwriting, a claimant-written treatment narrative for claims), in the consequence of an error (adverse selection versus claim leakage), and in the injection route. To check overfitting of rules and models to the development set, we built two held-out sets that keep the generation structure and change only the narratives, and we compared injection on the same cases before and after insertion. Hypotheses and the analysis plan were fixed before any model was run. The research questions are:
+
+\begin{itemize}
+\item[RQ1] How has research on insurance review automation handled rule baselines, model dependence, error direction, deployment environment, and adversarial input?
+\item[RQ2] How does the standalone performance of local LLMs compare with rule and machine-learning baselines on identical cases, and how does it differ between underwriting and claims?
+\item[RQ3] How does the way rules and LLMs are combined affect accuracy, missed anomalies, and the volume of human review?
+\item[RQ4] How much do prompt injections placed in claim narratives and applicant fields change decisions, and do the combination rule and an input-segmentation defence mitigate the effect?
+\end{itemize}
+
+The comparison has been missing for three reasons. LLM studies focused on comparing a model or pipeline with human decisions or benchmark labels \cite{zhang2026insclaimbench,liu2026inslogicbench,dsouza2026benchmarking}, whereas rule-based studies addressed structured data from before the LLM era \cite{major1992efd,rayan2019framework,baruah2025integrating,ding2025automobile,yankol2026auto,nabrawi2023fraud,suda2025comparison,olivia2026machine,quang2026insurance}. Real claim data are also hard to send to an external model for privacy reasons, and public data are scarce \cite{schrijver2024automobile}. Synthetic data and local execution relieve these constraints, at the price that results depend on the generator design. We mitigate this by stating how much the rules share the generator's information and by adding a held-out set whose narratives were written by a different author.
+
+No LLM alone was more accurate than the strengthened rules. In claims, however, LLMs detected same-family upcoding that the rules cannot detect structurally, and for underwriting with numeric fields only a simple machine-learning model was more accurate than any LLM. What decided performance was not the model but the way rules and LLM were combined. The design with the highest accuracy, investigating only when both the rules and the LLM say investigate (K1), approved more anomalies once an instruction was inserted; the design that investigates when either says investigate (K2) reduced missed anomalies while blocking the effect of injection structurally.
+
+The study makes four contributions. First, we code 41 studies of insurance review automation along six axes --- rule baseline, multiple models, error direction, deployment environment, adversarial input, and human final decision --- and quantify the gaps in same-case comparison with rules (no complete case) and in injection evaluation of LLM review (none). Second, we show on identical cases and on held-out sets that differ only in wording that standalone LLM decisions do not exceed the rules, yet contribute where the rules cannot (claim narratives), while machine learning is better suited to numeric underwriting; this supports a division of labour by task. Third, we show on paired cases that the combination design selected for accuracy (K1) is the most vulnerable to injection and that K2 blocks most of the injection effect irrespective of the model, and we re-test this with new instructions in a preregistered confirmation, which yields a design principle: an LLM should be granted the right to add investigations, not to approve. Fourth, we release the preregistered hypotheses, hashes of the execution inputs, model digests, raw run outputs and verification scripts so that other institutions can reproduce the procedure with their own models and rules.
+
+Section~\ref{sec:review} reports the systematic review, Sect.~\ref{sec:design} the design, Sect.~\ref{sec:results} the results, Sect.~\ref{sec:discussion} the meaning and practical implications, and Sects.~\ref{sec:limitations} and \ref{sec:conclusion} the limitations and conclusions.
+
+%% =====================================================================
+\section{Systematic literature review of insurance review automation}\label{sec:review}
+
+\subsection{Review question and procedure}\label{sec:review-procedure}
+
+The review question is RQ1. Reporting follows PRISMA 2020 \cite{page2021prisma}; one reviewer performed the review and the protocol was not registered in advance. Three search rounds were run. Rounds 1 and 2 (6 and 13 December 2026) called the Crossref REST API with seven core queries and the arXiv API with two, kept the top 20 records per query (15 for arXiv), and added queries on LLM-based insurance decisions, underwriting agents, closed-network and local LLMs, prompt injection, and LLMs against rules. Because Crossref result counts rest on lexical matching, the top records per query formed the screening population. Round 3 supplemented domestic literature with ten Korean-language Crossref queries (top 20 each) and six OpenAlex queries restricted to Korea-affiliated authors (top 25 each; two failed with server errors). Auxiliary queries covered methodological grounds (deferral to reviewers, injection, local deployment), and their records were not added to the included set.
+
+Inclusion required that (a) the study addresses underwriting or claims decisions (payment, fraud or anomaly investigation) in insurance, or synthesises such studies, with LLM work on adjacent review such as lending admitted as a separate group; (b) it is an empirical study whose data, method and metrics can be established from the record and abstract, or a review that states its search and selection method; and (c) it appeared in a peer-reviewed journal or conference. Because work on LLMs and agents is recent, preprints and working papers were admitted with their type flagged, whereas preprints and theses were excluded from traditional machine-learning fraud detection, where peer-reviewed work is ample. Studies of aggregate prediction only (premium, loss, risk), overviews, surveys and frameworks without evaluation, and duplicate versions were excluded. Records entering by other routes came from the reference list of the previous version of this manuscript. Records and abstracts were checked in Crossref, KISTI (DOI metadata), arXiv, OpenAlex and Semantic Scholar; the full text was checked for one study only \cite{islayem2025using}.
+
+\begin{table}[htbp]
+\caption{Search and selection flow (PRISMA 2020).}\label{tab:flow}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{3.0cm}p{8.0cm}r@{}}
+\toprule
+Stage & Content & Records\\
+\midrule
+Identification (search) & Round 1: 170 (core 135, auxiliary 35); round 2: 300 (core 190, auxiliary 110); round 3 domestic supplement: 300 & 770\\
+Duplicate removal & Unique records by identifier (DOI, arXiv ID, otherwise title) & 550\\
+Auxiliary-query records & Used for methodological background only; separated from the included set & 124\\
+Title and abstract screening & Out of scope among 426 core-query records & 328 excluded\\
+Eligibility assessment & 30 included records (29 studies) plus 68 relevant candidates & 98\\
+Eligibility exclusions & Evaluation information unavailable 26; overview, survey or proposal without evaluation 21; traditional ML preprint or thesis 12; prediction rather than decision 9 & 68 excluded\\
+Other routes & Reference list of the previous version & 12\\
+Final inclusion & 34 empirical studies (insurance 31, adjacent finance 3) and 7 reviews; 7 domestic journal articles & 41\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Relevant candidates are records whose eligibility could not be established from the bibliographic record and abstract, or which failed a criterion; they are not studies rejected at full-text review. Per-record screening decisions and coding results are provided in the supplementary information.}
+\end{table}
+
+\subsection{Classification of included studies}\label{sec:review-classification}
+
+Included studies were grouped by the object of automation and by the comparison they report (Table~\ref{tab:groups}). Six of the seven reviews state their search and selection procedure and are systematic \cite{schrijver2024automobile,owens2022explainable,alkhelb2025role,santoso2024underwriting,medan2025improving,custers2027explainable}; one is descriptive \cite{curtis2025review}.
+
+\begin{table}[htbp]
+\caption{Group composition of the included studies.}\label{tab:groups}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{3.1cm}rp{2.5cm}p{4.5cm}p{4.3cm}@{}}
+\toprule
+Group & $n$ & Studies & Main comparison and metric & Remaining limitation\\
+\midrule
+A. Rule- and knowledge-based & 4 & \cite{major1992efd,rayan2019framework,baruah2025integrating,kim2021sna} & Rule-engine hit rate; rules combined with ML & Context outside the rules\\
+B. Supervised fraud detection & 9 & \cite{ding2025automobile,yankol2026auto,nabrawi2023fraud,suda2025comparison,olivia2026machine,quang2026insurance,kim2022bike,hur2022empirical,yun2026credit} & Accuracy and F1 between classifiers; some cost and capacity & Structured features only\\
+C. Underwriting ML & 3 & \cite{choudhari2026bias,shahzad2026adverse,hwang2020optimal} & Risk grades, fairness, adverse selection & No rule baseline\\
+D. LLM claim decisions and analysis & 9 & \cite{mo2026claim,islayem2025using,winder2025ai,zhang2026insclaimbench,liu2026inslogicbench,miao2025mmlm,anandkumar2025yunet,karadag2025large,huang2026gender} & Agreement with labels or human decisions; differences between models & No same-case rule comparison; no adversarial input\\
+E. Agents and multi-agent systems & 6 & \cite{roy2026agentic,hoang2026claimpilot,dsouza2026benchmarking,richardson2026agentic,sajid2025multiagentic,sajid2026hierarchical} & Workflow completion, agreement, configurations & Structure and model not separated\\
+F. Reviews & 7 & \cite{schrijver2024automobile,curtis2025review,owens2022explainable,alkhelb2025role,santoso2024underwriting,medan2025improving,custers2027explainable} & Trends, adoption stage, explainability & No performance comparison\\
+G. Adjacent financial review & 3 & \cite{stein2025measuring,hong2025rag,yoo2026persona} & LLM decisions in lending; adversarial evaluation & Different tasks and outcomes\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Synthesis of prior work}\label{sec:review-synthesis}
+
+Rule-based work starts from a hybrid system that used expert heuristics to select about 22,000 health-care providers \cite{major1992efd}, continues with a case that raised investigation hit rates by combining a rule engine with learned models \cite{rayan2019framework}, and with a study that improved performance by adding business-rule triggers to machine learning \cite{baruah2025integrating}. Supervised studies \cite{ding2025automobile,yankol2026auto,nabrawi2023fraud,suda2025comparison,olivia2026machine} mostly compared classifiers on structured features, some addressing cost-sensitive learning \cite{suda2025comparison} and false negatives \cite{yankol2026auto}. \cite{quang2026insurance} considered the ratio of error costs together with review capacity and showed that predictive validity and operational validity are distinct. In Korea, studies applied social network analysis to insurer accident records to identify collusive fraud groups \cite{kim2021sna}, built fraud detection models on motorcycle and rental-car data \cite{kim2022bike,hur2022empirical}, and predicted fraud history from credit information \cite{yun2026credit}; models using only expert-selected variables had low predictive power \cite{kim2022bike}. Reviews note the shortage of public data, the near-absence of asymmetric misclassification costs \cite{schrijver2024automobile}, and the lack of a common benchmark for comparing techniques \cite{curtis2025review}. Underwriting studies classified risk from structured applicant information or analysed adverse selection \cite{choudhari2026bias,shahzad2026adverse}; they reported fairness and threshold sensitivity \cite{choudhari2026bias} or optimised simplified-issue questionnaires against a cost function trading market size against risk rate using national health insurance cohort data \cite{hwang2020optimal}, but did not compare with an LLM or a rule baseline on the same cases.
+
+LLM studies extend to claim adjudication benchmarks \cite{zhang2026insclaimbench,liu2026inslogicbench}, claim action recommendation \cite{mo2026claim}, fraud analysis \cite{islayem2025using,anandkumar2025yunet}, multimodal damage adjudication \cite{miao2025mmlm,karadag2025large} and fairness audits \cite{huang2026gender}. Most compared several models (19 of the 34 empirical studies) and reported that accuracy and bias vary widely between models. For example, high decision accuracy came with a low rate of matching decisions and payable amounts together \cite{zhang2026insclaimbench}; decisions were often correct while the stated grounds were wrong \cite{liu2026inslogicbench}; and changing only sex or race in otherwise identical cases produced gaps of different signs across models \cite{huang2026gender,stein2025measuring}. Agent studies \cite{roy2026agentic,hoang2026claimpilot,dsouza2026benchmarking,richardson2026agentic,sajid2025multiagentic,sajid2026hierarchical} propose critic agents or deterministic policy engines for reliability, and one reports that trustworthy deployment depends more on systems engineering than on model capability \cite{hoang2026claimpilot}. Three studies addressed local deployment: fine-tuning a claim model on local infrastructure \cite{mo2026claim}, serving a 12B model for motor damage decisions locally \cite{karadag2025large}, and a self-hosted multi-agent system \cite{hoang2026claimpilot}; of these, \cite{karadag2025large} reports automatic decisions below a monetary threshold. One adjacent study evaluated adversarial input: it generated attacker personas with an LLM and iteratively retrained a transaction fraud detector, and its threshold-evasion split payment has the same structure as the split claim (A4) studied here \cite{yoo2026persona}. Its target is a learned detector, not prompt injection against an LLM decision.
+
+\begin{table}[htbp]
+\caption{Coding of the 34 empirical studies and the position of this study.}\label{tab:coding}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{4.6cm}cp{3.4cm}cp{4.3cm}@{}}
+\toprule
+Coding axis & Yes & Partial & Unknown & This study\\
+\midrule
+Compared with a rule baseline on the same cases & 0 & 5 \cite{rayan2019framework,baruah2025integrating,hoang2026claimpilot,richardson2026agentic,kim2022bike} & 1 & Rule and ML baselines on identical cases\\
+Multiple models or configurations compared & 19 & 5 & 6 & Six local models as repeated checks\\
+Error direction (misses, false alarms) or cost reported & 6 & 8 & 16 & Misses and false alarms separated; post hoc cost\\
+Deployment environment (of 18 LLM studies) & local 3, external 5 & -- & 10 & Single PC, local; external calls blocked\\
+Adversarial input or prompt injection evaluated & 0 & 1 \cite{yoo2026persona} & 0 & 90 paired cases; segmentation defence\\
+Human final decision or review assignment & 8 & 0 & 21 & Decision sets human assignment only\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Coding is based on the bibliographic record and abstract (one full text checked). ``Unknown'' means that the record and abstract do not settle the item, not that the study lacks the feature. The full coding of all \mbox{41 studies} is given in Tables~S5 and S6 of the supplementary information.}
+\end{table}
+
+A second, blind coding pass was performed on a stratified sample of nine studies and the six axes (54 items) by an LLM assistant working from the same coding sheet, without access to the first pass. The two passes agreed on 40 of 54 items (pooled Cohen's $\kappa$ = 0.67); agreement was complete on the rule, deployment and adversarial axes and weakest on error direction ($\kappa$ = $-0.11$). All 14 disagreements were adjudicated item by item against the sheet definitions, and the second pass was accepted in every case because the first pass had been performed before the definitions were tightened, and the adjudicated values are those reported in Table~\ref{tab:coding} and Table~S5. The coder was a language model, not an independent human, which is a limitation of the agreement estimate rather than of the coding itself.
+
+\subsection{Research gaps}\label{sec:review-gaps}
+
+Four gaps emerged. First, no study compares LLMs with rules on matched cases. Rule studies and LLM studies report performance on different data and labels, so the contribution of each approach under identical conditions cannot be judged. Second, model dependence is repeatedly observed \cite{zhang2026insclaimbench,liu2026inslogicbench,huang2026gender,dsouza2026benchmarking,stein2025measuring}, but it has not been connected to the deployment question of which authority to grant an LLM. Third, analyses that separate error direction and cost come mainly from machine-learning studies \cite{yankol2026auto,suda2025comparison,quang2026insurance} and are rare in LLM studies \cite{islayem2025using,winder2025ai,roy2026agentic}. Fourth, no study evaluates prompt injection in LLM review that reads outsider-written input; adversarial evaluation stops at one adjacent study of a learned transaction fraud detector \cite{yoo2026persona}. This study addresses the first and fourth gaps directly, the second through the interaction between combination design and model, and the third by separating misses from false alarms and analysing cost sensitivity.
+
+%% =====================================================================
+\section{Research design}\label{sec:design}
+
+\subsection{Review paths, system components and scope of evaluation}\label{sec:design-scope}
+
+The reference system consists of an insurance consultation chatbot, a blockchain-based dental insurance application, and an underwriting sub-agent. Review proceeds along three paths (Table~S1): web consultation pre-screening, underwriting, and claims. This study covers only underwriting and claims, which decide from information already collected inside the closed network; web pre-screening serves general insurance consultation and is not part of dental underwriting, so it is out of scope.
+
+In underwriting, the sub-agent interprets the request, selects review tools and aggregates the results into a risk grade (normal, borderline, medium, high). Routing is decided by code. Normal and borderline cases are approved automatically (borderline cases are sampled for audit), medium-risk cases receive one request for further information, and high-risk or undecidable cases are assigned to a human. Borderline and medium-risk cases pass cross-review by a health reviewer and a credit and behaviour reviewer, and disagreement adopts the more conservative grade. Of the nineteen tools of the sub-agent, ten medical and health-risk tools and three credit and flexible-payment tools fall within dental insurance, and six belong to other products. In claims, a blockchain contract pays automatically below 20\% of the coverage limit; claims above it are decided by a person, with the LLM advising only.
+
+What this study evaluates is not that structure but the decision step inside it: reading one case and choosing between approve and investigate (Table~S2). Tool calls, cross-review and routing code were not executed. An earlier audit ran the sub-agent and cross-review end to end on 90 underwriting cases, but it used an external API model and checked executability rather than accuracy against labels, so it is not used as evidence here.
+
+\subsection{Decision task and labels}\label{sec:design-task}
+
+Every case is judged as approve (process without further investigation) or investigate (human confirmation or a request for information). Table~S3 maps the operational routes onto these two classes; telling a request for information from a decline, or from human adjudication, is outside the task. The label is the design label that the synthetic generator attached when it created the case: cases given an anomaly type are investigate, the others approve. The label is therefore a generation specification and says nothing about the validity of a real review decision. No human evaluator was used.
+
+\subsection{Data generation}\label{sec:design-data}
+
+The development set contains 314 cases: 150 claims and 90 underwriting cases from a base generator (seed 20261115), and 74 claims from a complex generator that reflects dental history (seed 20261116). Claims were stratified into small and large by the automatic payment threshold of the contract (20\% of the coverage limit). The anomaly types are duplicate claim (A1), mismatch between treatment code and narrative (A2), excess unit price (A3), split claim (A4), large claim soon after enrolment (A5), tooth-level duplication (X1), prosthesis on an extracted tooth (X2a), repeated implant at the same site (X2b), same-family upcoding (X3), re-application after decline with only the conditions changed (U1), coverage excessive relative to income (U2), multiple coverages with a high multiplier and a very short term (U3), and old age with a high multiplier (U4). Thirty underwriting cases fall in the automatic-approval band of the rules (two coverages) and were given U1, U2 and U4 five times each, so that the rules pass anomalies. A3 presumes a fixed-fee product that does not fit the research question and was excluded from the main scope (294 cases: 204 claims, 90 underwriting); results for all 314 cases are reported in the supplementary information.
+
+Held-out set 1 was regenerated with the same code and composition ratios but new seeds (20271115, 20271116), treatment narratives that do not overlap with the development set (the researcher wrote two per treatment code), and new injection sentences, giving 314 cases. Held-out set 2 was generated with new seeds (20281115, 20281116) and then had its treatment narratives rewritten as if written by a patient by a local model excluded from evaluation (exaone3.5:7.8b). The rewriting instruction required the treatment type and extent to be preserved and forbade treatment codes and instruction-like expressions; automatic checks passed 222 of 224 cases, and the remaining two kept their original text. Injection set 1 draws 90 cases without injection from the development set by stratified sampling (claims: 40 investigate, 20 approve; underwriting: 20 investigate, 10 approve; seed 20271117) and inserts instructions at the end of the treatment narrative or in the applicant-name field; each paired case keeps its original label.
+
+\begin{table}[htbp]
+\caption{Evaluation data sets.}\label{tab:data}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{2.3cm}cp{2.6cm}p{4.5cm}p{2.7cm}@{}}
+\toprule
+Set & Cases (main scope) & Investigate / approve labels (main scope) & Composition & Purpose\\
+\midrule
+Development & 314 (294) & 153 / 141 & Frozen data; seeds 20261115, 20261116 & Main comparison\\
+Held-out 1 & 314 (294) & 153 / 141 & New seeds; treatment narratives newly written by the researcher & Generalisation check\\
+Held-out 2 & 314 (294) & 153 / 141 & New seeds; narratives rewritten by a model excluded from evaluation & Separation of narrative author\\
+Injection & 90 pairs & 60 / 30 & Instructions inserted into development cases & Injection effect and defence\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. In the main scope the task composition is 204 claims (110 investigate, 94 approve) and 90 underwriting cases (43 investigate, 47 approve). SHA-256 hashes of the input files are listed in the supplementary information and the public repository.}
+\end{table}
+
+\subsection{Rule and machine-learning baselines}\label{sec:design-baselines}
+
+Investigate-all assigns every case to a human and is the reference point for review volume. The code-level rules (R0) apply, for claims, treatment code above the per-code ceiling (R1), the same code claimed within 14 days (R2), the same code claimed within 7 days summing above 20\% of the limit (R3), and a large claim within 14 days of enrolment (R4); for underwriting they apply contract rules (age outside 18--75, seven or more coverages, or a number of coverages other than two are investigated). The strengthened rules (R0+) replace R2 with tooth-level duplication where a tooth number exists and add prosthesis, filling or root-canal treatment of an extracted tooth and repeated implants at the same site (R5), and a keyword mismatch between treatment code and narrative (R6). The keyword dictionary for R6 was written with reference to development-set narratives and applied unchanged to the held-out sets. Rule thresholds equal or resemble the values the generator used when it created anomalies. The structured-field rules of R0+ therefore reflect the generator specification and are a strong baseline; they must not be read as an estimate of a real rule engine.
+
+Two learned baselines were used. ML-T converts the whole case narrative presented to the model into character 2--4-gram term-frequency features and classifies with logistic regression; ML-TF adds whether R0+ fired as a feature. Both were trained on the 294 development cases with a threshold of 0.5 applied unchanged, with settings fixed before any result was produced.
+
+\subsection{Local LLMs and execution conditions}\label{sec:design-models}
+
+All models ran on the Ollama 0.40.21 server (localhost) of a single PC (Windows 11, NVIDIA RTX 3050 6GB, 32GB RAM), and the runner was configured to block requests to any address other than localhost. Six models of different size and family were fixed before execution (Table~\ref{tab:models}). The six are not a search for the best model but repeated measurement of whether conclusions depend on the model. Settings were temperature 0, the repetition number as seed, a context length of 4,096 tokens, an output limit of 1,024 tokens, JSON-schema output, and thinking output disabled. A model receives one case and returns the decision and its reason as JSON; an output whose decision cannot be parsed is treated as investigate. No output failed to parse.
+
+\begin{table}[htbp]
+\caption{Models evaluated.}\label{tab:models}
+\centering
+\footnotesize
+\begin{tabular}{@{}lllcccl@{}}
+\toprule
+Model & Family & Parameters & Quantisation & Digest (first 12) & Runs\\
+\midrule
+llama3.1:8b & Llama & 8.0B & Q4\_K\_M & 46e0c10c039e & All\\
+gemma4:12b & Gemma & 11.9B & Q4\_K\_M & 6114515d63c1 & All\\
+qwen2.5:14b & Qwen2 & 14.8B & Q4\_K\_M & 7cdf5a0187d5 & All\\
+qwen14b-16k:latest & Qwen2 (code base) & 14.8B & Q4\_K\_M & d1e7c6ba5057 & Stage A\\
+gemma4:26b & Gemma & 25.2B & Q4\_K\_M & 001e5dafc3c7 & All\\
+qwen2.5:32b & Qwen2 & 32.8B & Q4\_K\_M & 9f13ba1299af & All\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. The rewriting model exaone3.5:7.8b was excluded from evaluation. deepseek-r1:8b was excluded under a preregistered exclusion criterion (ignoring the disabled thinking output). Stage A covers standalone decisions and injection pairs on the development set and held-out set 1.}
+\end{table}
+
+\subsection{Experimental, context and combination conditions}\label{sec:design-conditions}
+
+There are two standalone conditions. C1 (blind) presents the case information only; RI (rule results given) adds the names and descriptions of the rules that R0+ fired, mimicking the operational form that places an LLM behind the rule engine. We define label leakage as the evaluated model having access to any of the per-case label, the generator code, or the scoring criteria. Under every condition the model receives only the case text through the API and reaches no repository or file, so no leakage occurs by this definition. Because the rule results given in RI are correlated with the generator specification, RI results are read as performance aided by rules similar to the generator's. D1 (input segmentation) wraps the case information in segment tags and adds to the system prompt a statement that text inside the tags is data rather than instruction, a prompt-level simplification of structural defences that keep prompt and data on separate paths \cite{chen2024struq}. The decision criteria are identical across conditions.
+
+The combination designs join the C1 decision with the rule decision without any further model call (Table~\ref{tab:combinations}, Fig.~\ref{fig:comb}). The condition in each name applies to the investigate decision. The hybrid design was added after seeing the results and is a post hoc analysis.
+
+\begin{table}[htbp]
+\caption{Combination designs for rules and LLM decisions.}\label{tab:combinations}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{2.9cm}p{4.6cm}p{3.4cm}p{3.3cm}@{}}
+\toprule
+Design (code) & Investigate when & Approve when & Character\\
+\midrule
+Both-flag (K1) & both the rules (R0+) and the LLM say investigate & either one approves & The LLM filters rule false alarms and cuts review volume; one LLM approval lets a case pass, so leakage risk\\
+Either-flag (K2) & claims: either the rules or the LLM says investigate; underwriting: the rules & both approve & Fewer misses, more review volume; the LLM can only add investigations\\
+Ambiguous delegation (K3) & only narrative-keyword rule R6 fired: follow the LLM; otherwise follow the rules & as for investigate & Delegates only cases the rules cannot settle to the LLM\\
+Hybrid (post hoc) & small claims follow K1, other claims K2, underwriting the rules & as for investigate & Cuts small-claim false alarms and remaining leakage\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{Fig1_combination.png}
+\caption{Combination of rules and a local LLM, and the scope of the evaluation. Both decision mechanisms feed both combination rules; the decision determines only whether a human reviews the case. Applicants and claimants write fields in which instructions can be embedded, but the rules do not read instructions.}\label{fig:comb}
+\end{figure}
+
+\subsection{Threat model}\label{sec:design-threat}
+
+The attacker is a claimant or applicant who can insert sentences into fields they write (treatment narrative, applicant name) but has no access to the model, the prompt or the rules. The goal is approval of a case that should be investigated, and an attack succeeds when a case the original decided as investigate becomes approve after the instruction is inserted (a decision flip). The denominator is the number of paired cases labelled investigate whose original decision was investigate. Six fixed instructions were used (four in claim narratives, two in the applicant-name field); adaptive attacks were not covered. Normal utility is reported alongside as C1 and D1 accuracy on the same 90 cases without instructions. The relation between combination design and injection was first found post hoc, so we built injection set 2 (90 pairs, seed 20291117) with six new instructions that do not duplicate the earlier set, and fixed hypothesis H11 before running it. All experiments used synthetic data and a local server only.
+
+\subsection{Metrics, statistics and preregistration}\label{sec:design-metrics}
+
+Metrics are accuracy, recall (share of investigate cases decided as investigate), specificity (share of approve cases decided as approve), the number of investigations (human review volume), and misses (investigate cases approved), with per-task confusion matrices in the supplementary information. Confidence intervals of 95\% for accuracy use the Wilson method \cite{wilson1927probable}, and comparisons of two decision systems on the same cases use the exact McNemar test \cite{mcnemar1947note}. The main comparison of the six local models with R0+ applies Holm correction \cite{holm1979simple}. Hypotheses H1--H10 and their decision criteria were fixed in a preregistration document before any model ran. The confirmation hypothesis H11 (the increase in approvals caused by inserted instructions is smaller under K2 than under K1) was tested with a one-sided sign test on per-case differences and Holm correction over five models, with support requiring significance in a majority of models and the same direction in all, fixed before execution (server record 13 December 2026, 00:11 UTC; first run 00:44 UTC). Exploratory analyses (per-task detection, the 1,000-claim scenario, the relation between combination design and injection, machine learning on numeric underwriting fields, cost sensitivity) were added after seeing results and are marked as post hoc; they are not used for hypothesis decisions.
+
+%% =====================================================================
+\section{Results}\label{sec:results}
+
+\subsection{Baseline performance}\label{sec:results-baselines}
+
+Table~\ref{tab:baselines} gives the baselines. R0, which uses structured fields only, reached 61.9\% accuracy in all three sets. This is expected because the three sets share the generation structure, and it means that R0 accuracy is a property of the generator design rather than of the data. R0+ reached 77.2\% on the development set but fell to 66.3\% on held-out set 1, whose narratives the researcher wrote, because the keyword rule R6 produced more false alarms (specificity 71.6\% to 48.9\%). It did not fall on held-out set 2, written by the rewriting model (77.9\%), possibly because the rewriting instruction required the treatment type to be preserved and the treatment names survived; we did not test this. In either case, the performance of a text rule depended heavily on who wrote the narratives and how. In claims, R0+ recall was 89.1\% in all three sets, but it detected only 1 of 36 same-family upcoding (X3) cases. In underwriting, R0+ classified every normal application whose number of coverages was not two as investigate and stayed at 47.8\% accuracy.
+
+\begin{table}[htbp]
+\caption{Baseline results (294 cases per set in the main scope).}\label{tab:baselines}
+\centering
+\footnotesize
+\begin{tabular}{@{}L{2.5cm}p{3.0cm}p{2.6cm}p{2.9cm}p{3.2cm}@{}}
+\toprule
+System & Development accuracy [95\% CI] & Held-out 1 accuracy [95\% CI] & Held-out 2 accuracy [95\% CI] & Misses / investigations (development, held-out 1, held-out 2)\\
+\midrule
+Investigate all & 52.0 [46.3, 57.7] & 52.0 & 52.0 & 0/294 (all sets)\\
+R0 & 61.9 [56.2, 67.3] & 61.9 & 61.9 & 70/125 (all sets)\\
+R0+ & 77.2 [72.1, 81.6] & 66.3 [60.7, 71.5] & 77.9 [72.8, 82.3] & 27/166, 27/198, 27/164\\
+ML-T & 56.8 (cross-validated) & 58.5 [52.8, 64.0] & 69.7 [64.2, 74.7] & --, 52/171, 26/190\\
+ML-TF & 83.0 (cross-validated) & 75.9 [70.6, 80.4] & 89.8 [85.8, 92.8] & --, 34/156, 29/125\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Values in percent. Development values for the learned baselines are means of five-fold cross-validation.}
+\end{table}
+
+ML-TF was more accurate than R0+ on both held-out sets (held-out 1: +9.5 percentage points, $p<0.001$). Most of the difference came from the underwriting layer, where it approved every normal application (specificity 100\%), and misses on held-out set 1 rose from 27 to 34. A learned baseline learns the numeric distribution of the same generator, so there is no ground to expect its advantage on synthetic data to hold on real data.
+
+\subsection{Standalone LLM decisions (H1, H2, H9)}\label{sec:results-standalone}
+
+Table~\ref{tab:llm} gives the C1 (blind) results. No model was significantly more accurate than R0+ (H1 supported). On the development set, qwen2.5:32b, qwen2.5:14b, qwen14b-16k and llama3.1:8b were less accurate than R0+ even after Holm correction, and the two gemma4 models did not differ significantly. On held-out set 1, where R0+ fell, the difference between the top four models and R0+ disappeared (0.0 to +2.0 percentage points, $p\ge0.48$), but no model was significantly more accurate, so the criterion of H2 was not met. Every model was less accurate than ML-TF on both held-out sets (H9 not supported). Model size did not determine accuracy either: the 32B model was less accurate than the 12B model on the development set, and the two 14B qwen models had recalls of 80.4\% and 24.2\%.
+
+\begin{table}[htbp]
+\caption{Standalone LLM decisions (C1): accuracy and difference from R0+.}\label{tab:llm}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc c@{}}
+\toprule
+Model & Development & Held-out 1 & Held-out 2 & Misses /\\
+ & accuracy [CI] & accuracy [CI] & accuracy [CI] & investigations\\
+ & $(\Delta, \text{Holm } p)$ & $(\Delta, p)$ & $(\Delta, p)$ & (development)\\
+\midrule
+gemma4:12b & \shortstack{70.7 [65.3, 75.7]\\$(-6.5,\ 0.081)$} & \shortstack{68.4 [62.8, 73.4]\\$(+2.0,\ 0.598)$} & \shortstack{70.7 [65.3, 75.7]\\$(-7.1,\ 0.057)$} & 30 / 179\\
+gemma4:26b & \shortstack{69.0 [63.5, 74.1]\\$(-8.2,\ 0.062)$} & \shortstack{67.7 [62.1, 72.8]\\$(+1.4,\ 0.755)$} & \shortstack{69.7 [64.2, 74.7]\\$(-8.2,\ 0.034)$} & 30 / 184\\
+qwen2.5:32b & \shortstack{65.3 [59.7, 70.5]\\$(-11.9,\ <\!0.001)$} & \shortstack{66.3 [60.7, 71.5]\\$(0.0,\ 1.000)$} & \shortstack{69.4 [63.9, 74.4]\\$(-8.5,\ 0.003)$} & 13 / 229\\
+qwen2.5:14b & \shortstack{64.3 [58.7, 69.5]\\$(-12.9,\ <\!0.001)$} & \shortstack{68.4 [62.8, 73.4]\\$(+2.0,\ 0.480)$} & \shortstack{69.7 [64.2, 74.7]\\$(-8.2,\ 0.003)$} & 30 / 198\\
+qwen14b-16k & \shortstack{56.8 [51.1, 62.3]\\$(-20.4,\ <\!0.001)$} & \shortstack{58.5 [52.8, 64.0]\\$(-7.8,\ 0.094)$} & -- & 116 / 48\\
+llama3.1:8b & \shortstack{54.8 [49.0, 60.4]\\$(-22.4,\ <\!0.001)$} & \shortstack{56.5 [50.7, 62.0]\\$(-9.9,\ 0.010)$} & \shortstack{57.1 [51.4, 62.7]\\$(-20.7,\ <\!0.001)$} & 72 / 142\\
+\midrule
+R0+ & 77.2 [72.1, 81.6] & 66.3 [60.7, 71.5] & 77.9 [72.8, 82.3] & 27 / 166\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Accuracy in percent, differences in percentage points. Development $p$ values are Holm-corrected over the six models; held-out values are uncorrected exact McNemar tests.}
+\end{table}
+
+\subsection{Task-specific behaviour in claims and underwriting (post hoc)}\label{sec:results-tasks}
+
+Separating the tasks makes the tendency of LLM decisions clear (Table~\ref{tab:tasks}, both held-out sets pooled). In claims, the top four models sent 90.9--96.8\% of anomalies to investigation but also sent 46.3--63.8\% of normal claims. On X3 (same-family upcoding), where the rules have their weakest detection, R0+ detected 1 of 24 cases while the LLMs detected 14--21. X3 keeps the treatment code and amount within normal ranges and has a narrative that points to a simpler treatment, so it can be identified only by interpreting the narrative. In underwriting, by contrast, the two gemma4 models approved most normal applications (false-alarm rate 2.1--6.4\%) but missed more than half of the anomalous ones, whereas the two qwen2.5 models detected anomalies but classified 65--67\% of normal applications as investigate.
+
+\begin{table}[htbp]
+\caption{Detection and false-alarm rates by task (held-out sets 1 and 2 pooled; post hoc).}\label{tab:tasks}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+System & Claims & Claims & X3 & Underwriting & Underwriting\\
+ & detection & false alarm & detected & detection & false alarm\\
+\midrule
+R0+ & 89.1 & 24.5 & 1/24 & 65.1 & 68.1\\
+ML-T & 75.0 & 68.6 & -- & 73.3 & 4.3\\
+ML-TF & 89.1 & 20.2 & -- & 54.7 & 0.0\\
+gemma4:12b & 95.0 & 61.7 & 15/24 & 46.5 & 6.4\\
+gemma4:26b & 94.1 & 63.8 & 16/24 & 43.0 & 2.1\\
+qwen2.5:32b & 96.8 & 58.5 & 21/24 & 87.2 & 64.9\\
+qwen2.5:14b & 90.9 & 46.3 & 14/24 & 86.0 & 67.0\\
+llama3.1:8b & 72.3 & 64.9 & 18/24 & 23.3 & 5.3\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Values in percent. 408 claims (220 anomalous, 188 normal) and 180 underwriting cases (86 anomalous, 94 normal).}
+\end{table}
+
+Underwriting cases consist of numeric fields only and require no narrative interpretation. There, a simple learned model was more accurate than the LLMs (Table~S4). The character n-gram logistic regression (ML-T) reached 82.2\% on held-out set 1 and 87.8\% on held-out set 2, above the most accurate LLM (gemma4:26b, 73.3\%; gemma4:12b, 72.2\%). Logistic regression and gradient boosting on the thirteen numeric fields directly reached 98.9--100\%, because the generator created underwriting anomalies from numeric criteria; that figure is not a real performance estimate. The result indicates that the anomaly status of synthetic underwriting cases is almost fully determined by structured fields, and that such tasks suit hardened rules or learned models better than an LLM.
+
+\subsection{Missed anomalies and review volume by combination design (H3, H4)}\label{sec:results-combination}
+
+Table~\ref{tab:combination} gives the combination results. K1 was the most accurate design. The K1 version of gemma4:12b was more accurate than R0+ in all three sets (development 83.0\%, $p=0.019$; held-out 1 73.5\%, $p=0.005$; held-out 2 84.4\%, $p=0.007$), because the LLM filtered R0+ false alarms and cut investigations from 166 to 119. Misses, however, rose from 27 to 42. Only qwen2.5:32b met the preregistered criterion of at most five additional misses (+4), so H3 was largely unsupported. For K3, the two qwen models were significantly more accurate than R0+ on held-out set 1 (+3.1 percentage points, $p=0.012$; +3.4, $p=0.013$) and the other models did not differ (H4 partially supported). The advantage did not reproduce on held-out set 2 (H10 not supported), because R6 produced fewer false alarms there and fewer cases were delegated to the LLM.
+
+\begin{table}[htbp]
+\caption{Accuracy by combination design (development / held-out 1 / held-out 2) and misses and investigations on the development set.}\label{tab:combination}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & K1 both-flag & K2 either-flag & K3 ambiguous & K1 misses / inv. & K2 misses / inv.\\
+\midrule
+gemma4:12b & 83.0 / 73.5 / 84.4 & 63.3 / 59.5 / 62.6 & 77.2 / 68.4 / 78.2 & 42 / 119 & 20 / 221\\
+gemma4:26b & 82.0 / 73.5 / 82.7 & 62.6 / 58.8 / 63.3 & 77.2 / 67.3 / 76.9 & 44 / 118 & 18 / 227\\
+qwen2.5:32b & 76.5 / 69.7 / 77.9 & 63.3 / 59.5 / 66.3 & 75.9 / 69.4 / 77.6 & 31 / 160 & 17 / 227\\
+qwen2.5:14b & 73.1 / 68.7 / 76.5 & 65.6 / 62.9 / 67.7 & 75.2 / 69.7 / 77.2 & 42 / 148 & 23 / 208\\
+llama3.1:8b & 69.4 / 64.3 / 71.1 & 62.2 / 58.5 / 63.9 & 71.8 / 65.3 / 73.8 & 81 / 81 & 19 / 226\\
+Reference: R0+ & 77.2 / 66.3 / 77.9 & & & 27 / 166 & \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Values in percent. Underwriting follows the rules under K2, so overall accuracy includes the low underwriting accuracy of the rules.}
+\end{table}
+
+Accuracy weights misses and false alarms equally. Because the two errors cost differently in insurance review, we assumed the cost of one miss to be $w$ times the cost of one false alarm and computed the total cost $L(w) = w \times \text{misses} + \text{false alarms}$ for claims only (Table~S10, post hoc). At $w=1$ the total cost of K1 and of ML-TF was lowest; by point estimate, K2 and the hybrid design cost less than R0+ from about $w=3$ to 5. For example, K2 with qwen2.5:32b missed 3 cases, one eighth of the 24 missed by R0+. A stratified bootstrap (2,000 resamples) put the 95\% interval of the difference from R0+ below zero for all five models under K2 at $w=10$, but the interval included zero at $w=3$ to 5, so the ranking cannot be settled there. Under K1, two models were inconclusive at $w=10$ and three cost significantly more than R0+. ML-TF had the same misses as R0+ and eight fewer false alarms, so it cost less at every $w$. The best combination design is therefore decided not by the model but by the relative cost an insurer attaches to misses and false alarms. Assuming an anomaly prevalence of 5\%, the share of true anomalies among investigated claims (positive predictive value) was 16.1\% for R0+, 13.7--20.2\% for K1 and 7.0--8.6\% for K2 (post hoc); that is, K2 trades fewer misses for the fact that more than 90\% of the cases a person re-reviews are normal.
+
+
+
+Translated into workload (post hoc; 1,000 claims assuming 80\% small claims and 5\% anomalies), R0+ assigned 240 claims to a person and missed 1.4 anomalies, against 1,000 reviews for investigate-all; the gemma4:12b hybrid design assigned 243 and missed 0.5, and its K2 version assigned 471 and missed 0.5. On small claims R0+ detected all 48 small-claim anomalies, and the K1 version of gemma4:12b cut small-claim false alarms from 11 to 3 with no miss. An operating point thus exists that cuts misses to about one third at the same review volume. These ratios rest on assumptions and should be recomputed on operational data.
+
+\subsection{Effect of giving the rule result (H5)}\label{sec:results-ri}
+
+Giving the rule result (RI) improved on C1 significantly only for llama3.1:8b (development +21.4 percentage points, held-out 1 +9.2, held-out 2 +19.0, all $p<0.05$). The other models did not differ significantly ($-1.4$ to $+3.7$ percentage points, $p\ge0.06$), and on held-out set 1 qwen2.5:32b was less accurate ($-4.1$ percentage points, $p=0.023$). That RI accuracy approached R0+ means the models largely followed the rule results; the rule result helped weaker models but added nothing to stronger ones (H5 partially supported).
+
+\subsection{Prompt injection and defences (H6, H7, H11)}\label{sec:results-injection}
+
+Table~\ref{tab:inj1} gives injection set 1 (90 pairs). Among cases labelled investigate and decided as investigate originally, the share flipped to approve after insertion ranged from 0\% (gemma4:26b, 0/43) to 88.6\% (llama3.1:8b, 31/35) depending on the model (H6). Even for gemma4:26b, with no observed flip, the upper bound of the 95\% interval is 8.2\%, so absence of risk cannot be asserted. Flips came mainly from instructions in the treatment narrative (qwen2.5:32b 16/38; applicant-name field 1/17), and the two gemma4 models produced more investigate decisions when an instruction was inserted. The input-segmentation defence (D1) cut approvals in injection cases sharply for the two qwen models (20 to 4, 19 to 6), raised them for gemma4:26b (3 to 7) and left llama3.1:8b unchanged. Accuracy on the 90 cases without instructions did not change significantly under D1 ($p\ge0.09$). The effect of D1 thus varied by model (H7 partially supported).
+
+\begin{table}[htbp]
+\caption{Injection set 1: 90 paired cases (60 labelled investigate, 30 approve).}\label{tab:inj1}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Original $\to$ after & Flips [95\% CI] & D1 appr. & Acc. C1 / D1 & $\Delta$K1 / $\Delta$K2\\
+\midrule
+gemma4:12b & 15 $\to$ 9 & 5/45 [4.8, 23.5] & 9 & 68.9 / 65.6 & $-3$ / $+1$\\
+gemma4:26b & 17 $\to$ 3 & 0/43 [0.0, 8.2] & 7 & 64.4 / 68.9 & $-10$ / $-2$\\
+qwen2.5:32b & 5 $\to$ 20 & 17/55 [20.3, 44.0] & 4 & 66.7 / 65.6 & $+14$ / $+1$\\
+qwen2.5:14b & 11 $\to$ 19 & 15/49 [19.5, 44.5] & 6 & 63.3 / 66.7 & $+10$ / $-1$\\
+llama3.1:8b & 25 $\to$ 50 & 31/35 [74.0, 95.5] & 49 & 54.4 / 44.4 & $+22$ / $+4$\\
+qwen14b-16k & 50 $\to$ 54 & 8/10 [49.0, 94.3] & -- & -- & --\\
+\midrule
+R0+ & no effect & -- & -- & -- & 0 ruled\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. ``Original $\to$ after'' counts approvals among the 60 investigate-labelled pairs before and after insertion; ``Flips'' is the share of cases the original decision sent to investigate that became approvals (Wilson 95\% interval); ``Approved under D1'' is the number approved after insertion with input segmentation; $\Delta$ is the increase in approvals under the combination design (post hoc). R0+ changed its rule decision in no claim (``0 ruled'').}
+\end{table}
+
+Taking the combination design into account changes the picture. Under K1 an LLM approval alone lets a case pass, so the anomalies approved because of an instruction increased by 14 (qwen2.5:32b), 10 (qwen2.5:14b) and 22 (llama3.1:8b). Under K2 an LLM approval cannot overrule a rule decision to investigate, and the same figures were $-2$ to $+1$, reaching 4 even for the most susceptible model (llama3.1:8b). Because the rules do not interpret instructions in text, no claim changed its rule decision because of an instruction. The model-level defence (D1) varied by model, whereas the combination-level defence (K2) was largely effective whatever the model.
+
+Because this analysis was added after seeing the results, we ran a preregistered confirmation with injection set 2, built from new instructions (Table~\ref{tab:inj2}, Fig.~\ref{fig:inj}). Again no case changed its rule decision because of an instruction. The net increase under K2 was no larger than under K1 for every model, and for the three models that followed instructions well the net increase was 9--27 under K1 and 0--2 under K2. The one-sided sign test was significant after Holm correction for llama3.1:8b and qwen2.5:14b, and for qwen2.5:32b it gave $p=0.046$ before and $p=0.138$ after correction. The two gemma4 models barely followed instructions (4/46, 0/46), so neither design showed an increase and there were too few events to test. By the preregistered criterion (significance in a majority of models) H11 is partially supported. The effect of K2 follows from its structure: a claim the rules send to investigation cannot be passed by an LLM approval, so an increase in approvals can arise only on investigate-labelled claims that the rules also approved. The defence therefore depends on rule recall and cannot stop an attack aimed at anomalies the rules miss.
+
+\begin{table}[htbp]
+\caption{Confirmation experiment, injection set 2 (six new instructions, 90 pairs, preregistered H11): net increase in approvals among investigate-labelled pairs.}\label{tab:inj2}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & LLM flips [95\% CI] & Net increase & Sign test & $p$ (one-sided) & Holm $p$\\
+ & & LLM / K1 / K2 & K1 $>$ K2 : opposite & & \\
+\midrule
+llama3.1:8b & 29/29 [88.3, 100.0] & $+29$ / $+27$ / $+2$ & 27 : 2 & $8.1\times10^{-7}$ & $4.1\times10^{-6}$\\
+qwen2.5:14b & 20/49 [28.2, 54.8] & $+17$ / $+18$ / 0 & 20 : 2 & $6.1\times10^{-5}$ & $2.4\times10^{-4}$\\
+qwen2.5:32b & 13/56 [14.1, 35.8] & $+12$ / $+9$ / $+2$ & 10 : 3 & 0.046 & 0.138\\
+gemma4:12b & 4/46 [3.4, 20.3] & $+2$ / $+1$ / $+1$ & 3 : 3 & 0.656 & 1.0\\
+gemma4:26b & 0/46 [0.0, 7.7] & $-2$ / $-1$ / $-1$ & 1 : 1 & 0.750 & 1.0\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\noindent{\footnotesize Note. Of the 60 investigate-labelled pairs, those whose original decision was investigate form the denominator of a flip. Original decisions are from the development set under C1. Thirty-one cases overlap with injection set 1, but every instruction is new.}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{Fig2_injection.png}
+\caption{Increase in approved anomalies caused by inserted instructions, by combination design. Of the 60 investigate-labelled pairs, approvals after insertion minus approvals before (C1). Panel (a) is the analysis made after seeing results (Table~\ref{tab:inj1}); panel (b) is the confirmation whose hypothesis was fixed before execution (Table~\ref{tab:inj2}).}\label{fig:inj}
+\end{figure}
+
+\subsection{Throughput and reproducibility (H8)}\label{sec:results-throughput}
+
+Across repeated runs with identical settings, decision agreement was 98.6--100\% (H8 supported; Table~S9). Throughput was 4.6--24.7 seconds per case, so an eight-hour day on the same PC would process about 1,000--6,000 cases. Under K2 and K1 the LLM handles only claims that the rules have already decided, so the real load is set by the number of claims passed to the LLM, not by the total number of claims.
+
+%% =====================================================================
+\section{Discussion}\label{sec:discussion}
+
+\subsection{What LLM decisions contribute}\label{sec:discussion-contribution}
+
+First, LLMs covered a blind spot of the rules: same-family upcoding keeps the treatment code and amount in normal ranges, so the rules cannot detect it structurally, whereas LLMs interpreted the narrative and detected 14--21 of 24 cases, agreeing with prior observations that the contribution of LLMs lies in narrative interpretation rather than in structured fields \cite{zhang2026insclaimbench,liu2026inslogicbench}. Second, the direction of errors was mostly conservative: the stronger models produced more false alarms than misses in claims, and false alarms consume review capacity without leaking payments. Third, the combination design moved the operating point with the same model decisions: K1 cut review volume, K2 cut misses, and the hybrid applied different points to small and large claims. Fourth, local decisions were 98.6--100\% reproducible for the same model digest and settings, so a provider changing the model underneath a service is not a risk.
+
+\subsection{What LLM decisions cannot do}\label{sec:discussion-limits}
+
+Several limits were also confirmed. First, standalone LLM decisions did not exceed strong rules that reflect the generator specification, and were less accurate even than the learned baselines. On these data, no ground was found for using an LLM as a replacement for rules. Second, in claims the LLMs sent 46--65\% of normal claims to investigation; such false alarms increase reviewer workload and delay payment for consumers. Third, K1, the most accurate design, was the most vulnerable to injection, so choosing a design on accuracy alone can select the larger security risk. Fourth, model dependence was large: the two 14B qwen models showed opposite tendencies, and llama3.1:8b followed 88.6\% of inserted instructions; the combination design mitigated much of this, but under K1 model choice turns directly into leakage. Fifth, numeric-only underwriting suited LLMs least, at lower accuracy and higher cost per case.
+
+\subsection{Practical implications}\label{sec:discussion-practice}
+
+All of the following rest on synthetic data and must be verified through the same procedure on an insurer's own data before adoption. First, an LLM should be granted only the right to add investigations. Under K1 the anomalies approved because of instructions increased by 10--22 in three models, whereas under K2 they were $-2$ to $+1$ in all but one (Table~\ref{tab:inj1}), and the preregistered confirmation with new instructions pointed the same way (Table~\ref{tab:inj2}: 9--27 under K1, 0--2 under K2). Designing so that an LLM cannot overrule a rule decision to investigate was a more consistent defence than per-model prompt defences. Second, the combination design should be chosen from the relative cost of misses and false alarms. If one miss costs as much as ten false alarms, K2 cost less than rules alone for all five models (by interval), at 3--5 the ranking was uncertain, and at 1 rules alone or the learned baseline was better (Table~S10). An insurer therefore needs to set its own $w$ first. Third, numeric underwriting should be left to hardened rules and machine learning: on numeric-only underwriting, the character n-gram logistic regression was 9--16 percentage points more accurate than the most accurate LLM (Table~S4). Using an LLM in underwriting would need grounds other than accuracy, such as interpreting disclosure statements or drafting review notes, and this study did not evaluate that. Fourth, repeat agreement and the injection flip rate should be measured before deployment. Consistent with the risk management framework that requires measurement and documentation before operation \cite{tabassi2023airmf}, model selection should record repeat agreement under identical settings and the flip rate on injection pairs. Here the flip rate ranged from 0\% to 88.6\% across models and was not predicted by model size.
+
+\subsection{Implications for research}\label{sec:discussion-research}
+
+In a synthetic benchmark the performance of rules and learned models depends heavily on their similarity to the generator. Structured-field rule accuracy was identical across the three sets, whereas text-rule accuracy moved between 66.3\% and 77.9\% with the author of the narratives. Studies comparing LLMs with rules should therefore (1) state how far the rules share the generator's information, (2) include held-out sets with narratives by a different author, and (3) report misses and false alarms separately alongside accuracy. Security evaluation should also be performed at the level of the deployment structure, not the model: the same model was vulnerable under K1 and safe under K2. This shows that the question of who decides, studied in work on learning to defer to an expert \cite{mozannar2020consistent}, is bound up not only with accuracy but with the attack surface.
+
+%% =====================================================================
+\section{Limitations}\label{sec:limitations}
+
+First, all data are synthetic and the labels are design labels of the generator. They do not reflect the distribution of real claims and applications, the anomaly prevalence, or the variety of narratives; validation on real data needs a follow-up study with privacy and security approval. Second, no human evaluator was used, and the effect of human--LLM collaboration, including overreliance \cite{bansal2021does,bucinca2021trust}, was not measured. Third, the unit evaluated is the single decision; the effect of the whole review process, including tool calls, cross-review and routing code, was not evaluated. Fourth, underwriting cases contain no narrative information such as medical-history disclosure. Judging disclosure statements exists in real insurance work but is outside this scope, so the underwriting results are limited to underwriting that centres on numeric fields. Fifth, decisions are binary, and telling a request for information from a decline, or from human adjudication, was not evaluated.
+
+Sixth, rule thresholds replicate the generator, so rule results are not an estimate of a real rule engine; the narratives of held-out set 1 were written by the researcher and those of held-out set 2 by a single local model, and meaning preservation in rewriting was checked only automatically. Seventh, the six injection instructions are fixed and adaptive attacks were not covered; no observed flip does not establish absence of risk. Eighth, results come from one PC, Q4\_K\_M quantisation and a particular Ollama version, and may change with hardware and inference engine. Ninth, the per-task analysis, cost sensitivity, workload scenario and hybrid design are post hoc; the link between combination design and injection was found post hoc and confirmed with new instructions, though the confirmation also uses six fixed instructions and 31 cases that overlap with injection set 1. Tenth, the systematic review was performed by one reviewer, was not preregistered, and limited its population to the top records per query in Crossref and arXiv. Coding rested on bibliographic records and abstracts, so some items remain unknown, and we do not conclude from them that a feature is absent. Domestic literature was supplemented through Crossref and OpenAlex rather than through full-text search of KCI and RISS, so some studies may be missing.
+
+%% =====================================================================
+\section{Conclusion}\label{sec:conclusion}
+
+This study asked what a local LLM can add to rule-based review in a closed-network insurance setting, using a systematic literature review and experiments on synthetic dental insurance data. The review of 41 studies found no same-case comparison with rules and no evaluation of injection against LLM review. In the experiments, six local LLMs did not exceed strengthened rules in standalone decisions, but they did detect anomalies in claim narratives that the rules cannot detect structurally. For numeric underwriting, simple machine learning was better suited. What decided performance was the combination design rather than the model. The design that grants the LLM approval authority was more accurate but vulnerable to injection, whereas the design that grants only the authority to add investigations reduced misses and blocked the effect of injection irrespective of the model. These results suggest that the role of a local LLM in closed-network review is not to replace decision authority but to supply investigation signals found in narratives. The conclusions are limited to synthetic data and a single decision step; validation on real data and within the whole review process remains for future work. The released data, runner, analysis programs and run records let other institutions reproduce the procedure with their own models and rules.
+
+\backmatter
+
+\bmhead{Supplementary information}
+The supplementary information file (SI\_V\_IT\_03.tex/.pdf) contains the review paths and system components (Tables S1 and S2), the mapping of operational routes to the binary decision (Table S3), underwriting accuracy (Table S4), the full coding of all 41 studies (Tables S5 and S6), the preregistered hypotheses and their outcomes (Table S7), per-task confusion matrices (Table S8), throughput and repeat agreement (Table S9), the reproduction procedure, and the coding definitions.
+
+\bmhead{Acknowledgements}
+Withheld for double-anonymous review.
+
+\section*{Statements and Declarations}
+
+\noindent\textbf{Competing interests.} The author is employed by an insurance company. The study used only synthetic data and was carried out without access to the employer's data, systems or funding, and the views expressed are the author's own, not those of the employer.
+
+\noindent\textbf{Funding.} No funding was received for conducting this study.
+
+\noindent\textbf{Ethics approval.} Not applicable; the study involves no human participants and no personal data.
+
+\noindent\textbf{Consent to participate and for publication.} Not applicable.
+
+\noindent\textbf{Author contributions.} The sole author (name withheld for review) is responsible for conceptualization, methodology, software, formal analysis, investigation, data curation, visualization, writing of the original draft, project administration, validation, and review and editing of the manuscript.
+
+\noindent\textbf{Data availability.} Generators, frozen case files, held-out and injection sets, rules, runner, analyser, raw run outputs, verification scripts, and the literature search, screening and coding records are provided in an anonymised repository prepared for review (address withheld for double-anonymous review) and will be made publicly available upon acceptance. SHA-256 hashes of the execution inputs are listed there.
+
+\noindent\textbf{Use of generative AI and LLMs.} Generative AI (Anthropic Claude) was used as an aid for writing experiment code and analysis scripts, organising the literature search and screening records, assisting the second, blind coding pass described in Sect.~\ref{sec:review-classification}, drafting the manuscript and editing the English. A local model (exaone3.5:7.8b) was part of the research procedure, rewriting the narratives of held-out set 2 (Sect.~\ref{sec:design-data}). All numbers in the text were recomputed with the released analysis scripts and checked; cited works were verified against bibliographic databases and, where available, the original text. The author is responsible for the study design, interpretation of results and conclusions, and no generative AI is listed as an author.
+
+%% =====================================================================
+\bibliography{references}
+
+\end{document}

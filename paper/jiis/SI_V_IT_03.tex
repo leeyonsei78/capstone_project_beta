@@ -1,0 +1,366 @@
+%% =====================================================================
+%%  Supplementary Information
+%%  Anonymous version for double-anonymous peer review
+%% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{longtable}
+\usepackage{lscape}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{url}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\renewcommand{\thetable}{S\arabic{table}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\title{\vspace{-1.5cm}\textbf{Supplementary Information}\\[4pt]
+\large What Do Local LLMs Add to Rules in Closed-Network Insurance Review? A Systematic Literature Review and a Synthetic Dental Insurance Evaluation Separating Underwriting and Claims}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.2cm}
+
+This supplement reports material that is referenced from the main manuscript but omitted there for length: the review paths and system components (Sects.~S1--S3), underwriting accuracy (Sect.~S4), the full coding of all 41 included studies (Sect.~S5), the preregistered hypotheses and their outcomes (Sect.~S6), per-task confusion matrices (Sect.~S7), throughput and repeat agreement (Sect.~S8), the cost-sensitivity table (Sect.~S9), the reproduction procedure (Sect.~S10), and the definitions used in the literature coding (Sect.~S11). Table numbers (S1--S10) are those cited in the main text. All data are synthetic, and no personal information is contained in any file described here. The addresses of the repository that holds the generators, case files, run outputs and scripts are withheld for double-anonymous review.
+
+%% ---------------------------------------------------------------------
+\section{Review paths and the scope of this study}\label{sec:s1}
+
+\begin{table}[H]
+\caption{Review paths in the reference system and the scope of this study.}\label{tab:s1}
+\centering
+\small
+\begin{tabular}{@{}L{2.6cm}L{2.4cm}L{4.3cm}L{3.6cm}L{1.6cm}@{}}
+\toprule
+Path & Product, channel & Input & Role of the LLM in the system & In this study\\
+\midrule
+(1) Web consultation pre-screening & General insurance, web chatbot & Customer's consultation text (history, circumstances) & Extract information, select review tools, aggregate risk grade & Not included\\
+(2) Underwriting & Dental insurance, closed network & Numeric contract fields (age, premium, limit, multiplier, number of coverages, maturity, past applications); no narrative disclosure & Decide whether a human reviewer is assigned (triage) & Included (90 cases)\\
+(3) Claims & Dental insurance, closed network & Numbers, dates, history, plus the claimant-written treatment narrative & Find anomalies in the narrative that the rules miss and send them to investigation & Included (204 cases)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{System components and what was executed}\label{sec:s2}
+
+\begin{table}[H]
+\caption{Components of the reference implementation and the scope of the evaluation.}\label{tab:s2}
+\centering
+\small
+\begin{tabular}{@{}L{3.2cm}L{4.6cm}cL{3.2cm}@{}}
+\toprule
+Component & Role & Implemented & Executed here\\
+\midrule
+Orchestrator & Recognise the consultation intent, call 19 tools & Yes & No\\
+Underwriting sub-agent & Extract information, select tools, aggregate risk grade & Yes & No\\
+Two cross-review reviewers & Re-review borderline and medium risk, raise conservatively & Yes & No\\
+Routing code & Grade $\rightarrow$ automatic approval, request for information, human review & Yes & No (binary mapping used, Table S3)\\
+Claim auto-payment contract & Automatic payment below 20\% of the limit & Yes & Reflected only in the small/large claim strata\\
+Single decision & One case $\rightarrow$ approve or investigate & Yes & Yes (six local LLMs)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Mapping of operational routes to the binary decision}\label{sec:s3}
+
+\begin{table}[H]
+\caption{Operational routes and the binary decision used in this study.}\label{tab:s3}
+\centering
+\small
+\begin{tabular}{@{}L{2.2cm}L{6.4cm}L{2.4cm}@{}}
+\toprule
+Task & Operational route & Decision here\\
+\midrule
+Underwriting & Automatic approval (normal, borderline) & Approve\\
+Underwriting & Request for information (medium risk); human review (high risk, undecidable) & Investigate\\
+Claims & Automatic payment of small amounts; approval & Approve\\
+Claims & Request for information; non-payment (decline); human adjudication & Investigate\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Underwriting accuracy (post hoc)}\label{sec:s4}
+
+\begin{table}[H]
+\caption{Accuracy on the 90 underwriting cases (post hoc). Values are accuracy (misses/false alarms).}\label{tab:s4}
+\centering
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+System & Held-out set 1 & Held-out set 2\\
+\midrule
+R0+ (contract rules) & 47.8 (15/32) & 47.8 (15/32)\\
+ML-T (character n-gram) & 82.2 (14/2) & 87.8 (9/2)\\
+ML-TF & 75.6 (22/0) & 81.1 (17/0)\\
+Numeric-field ML (logistic, gradient boosting) & 100.0 (0/0) & 98.9--100.0\\
+gemma4:12b / gemma4:26b & 70.0 (23/4) / 73.3 (23/1) & 72.2 (23/2) / 70.0 (26/1)\\
+qwen2.5:32b / qwen2.5:14b & 60.0 (5/31) / 57.8 (6/32) & 60.0 (6/30) / 58.9 (6/31)\\
+llama3.1:8b & 61.1 (32/3) & 60.0 (34/2)\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. 43 anomalous and 47 normal cases. The numeric-field ML models were trained on the 90 development underwriting cases.}\label{tab:s4n}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Full coding of the 41 included studies}\label{sec:s5}
+
+Table~\ref{tab:s5a} lists the studies with their group, task, method, data and outlet, and Table~\ref{tab:s5b} gives the six-axis coding used in Table~3 of the main text. Groups: A rule and knowledge based, B supervised fraud detection, C underwriting machine learning, D LLM claim decisions, E agents, F reviews, G adjacent financial review. Coding values: Y reported, $\Delta$ partial, ? not determinable from the record and abstract, N not reported, -- not applicable.
+
+\begin{table}[H]
+\caption{Included studies: identification, task, method, data and outlet.}\label{tab:s5a}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}r c L{2.9cm} L{3.9cm} L{3.0cm} L{1.7cm}@{}}
+\toprule
+No. & Gr. & Task & Method & Data & Outlet\\
+\midrule
+1 & A & Claims (provider fraud investigation) & Expert rules and statistics & Real ($\sim$22,000 providers) & Journal\\
+2 & A & Claims (health insurance fraud) & Rule engine with decision tree and clustering & Real (one insurer) & Conference\\
+3 & A & Claims (health insurance fraud) & ML with business-rule triggers & Real (case study) & Journal\\
+36 & A & Claims (collusive motor fraud) & Social network analysis & Real (three years of accident records) & Journal (KCI)\\
+4 & B & Claims (motor fraud) & PSO-XGBoost with interpretation & ? & Journal\\
+5 & B & Claims (motor fraud) & ML and deep learning compared & Real, two data sets & Journal\\
+6 & B & Claims (health insurance fraud) & Random forest, logistic regression, ANN & Real (three institutions) & Journal\\
+7 & B & Claims (motor fraud) & Tree ensembles, cost-sensitive learning & Real (industry data) & Conference\\
+8 & B & Claims (motor fraud) & ML with XAI stacking & ? & Journal\\
+9 & B & Claims (motor fraud) & Five classifiers with review-capacity policy & Public, 1,000 cases & Journal\\
+37 & B & Claims (motorcycle insurance fraud) & Balanced random forest, expert-variable model & Real & Journal (KCI)\\
+38 & B & Claims (rental-car insurance fraud) & Logistic regression against random forest & Real, 81,728 cases & Journal (KCI)\\
+39 & B & Fraud-history prediction (credit data) & Prediction model & Real (KCIS AI training ground) & Journal (KCI)\\
+10 & C & Underwriting (health risk classification) & Ensemble ML with fairness audit & Public, 59,381 applicants & Journal\\
+11 & C & Underwriting (group health renewal) & ML with regression & Real (683 groups) & Journal\\
+40 & C & Underwriting (simplified-issue questionnaire) & Cost-function optimisation & Real (NHI sample cohort) & Journal (KCI)\\
+12 & D & Claims (warranty action recommendation) & LLM LoRA fine-tuning & Real (past claims) & Preprint\\
+13 & D & Claims (health insurance fraud) & LLM with RAG and blockchain & Synthetic and public & Journal\\
+14 & D & Claims handling & LLM accuracy and bias assessment & Test items and 53 real cases & Working paper\\
+15 & D & Claim adjudication (decision chain) & Benchmark of six LLMs & 3,780 cases from real data & Preprint\\
+16 & D & Claim adjudication (policy argumentation) & Benchmark of eight LLMs & Synthetic & Conference\\
+17 & D & Claim adjudication (policy and damage video) & Multimodal LLM & ? & Conference\\
+18 & D & Claims (motor fraud, report generation) & Vision model with GPT-3.5 fine-tuning & Real (4,000 images) & Journal\\
+19 & D & Claim adjudication (motor damage) & Three vision-language LLMs & ? & Conference\\
+20 & D & Claims fairness & Counterfactual audit of six multimodal LLMs & Real accidents and 1,388 AI narratives & Preprint\\
+21 & E & Underwriting (commercial) & Agent with adversarial self-critique & 500 expert-verified cases & Conference\\
+22 & E & Claim adjudication (veterinary) & Multi-agent with deterministic policy evaluation & Synthetic, 150 cases & Journal\\
+23 & E & Underwriting benchmark & Agents, 13 models & Expert-designed tasks & Preprint\\
+24 & E & Underwriting (straight-through) & Single LLM, RAG, agentic RAG & Synthetic & Preprint\\
+25 & E & Claim evaluation (property) & Multi-agent & ? & Journal\\
+26 & E & Underwriting (commercial property) & Hierarchical multi-agent & Five expert-designed cases & Journal\\
+27 & F & Review (motor fraud) & Systematic review (Kitchenham), 50 studies & Review & Journal\\
+28 & F & Review (health insurance fraud) & Descriptive review, 22 classifiers & Review & Journal\\
+29 & F & Review (XAI in insurance) & Systematic review, 419 screened, 103 included & Review & Journal\\
+30 & F & Review (AI in health insurance) & Systematic review (PRISMA), 12 studies & Review & Journal\\
+31 & F & Review (underwriting technology) & Systematic review (Kitchenham), Scopus 2011--2021 & Review & Journal\\
+32 & F & Review (ML in insurance) & Systematic review with conceptual framework & Review & Journal\\
+33 & F & Review (XAI in insurance) & Systematic review and roadmap & Review & Journal\\
+34 & G & Adjacent: mortgage underwriting & Counterfactual audit of LLM generations & Real applications with perturbations & Conference\\
+35 & G & Adjacent: loan decision explanation & RAG with LLM & Real customer data & Journal (KCI)\\
+41 & G & Adjacent: transaction fraud detection & LLM personas for adversarial transactions, retraining & Real distribution and LLM-generated & Journal (KCI)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{Six-axis coding of the included studies. Rule: comparison with a rule baseline on the same cases; Multi: multiple models or configurations compared; Err: error direction or cost reported; Deploy: deployment environment of LLM-based work; Adv: adversarial input or prompt injection evaluated; Human: final decision or review assignment given to a person.}\label{tab:s5b}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}rc c c c c c c@{}}
+\toprule
+No. & Gr. & Rule & Multi & Err & Deploy & Adv & Human\\
+\midrule
+1 & A & N & N & ? & -- & N & Y\\
+2 & A & $\Delta$ & $\Delta$ & $\Delta$ & -- & N & Y\\
+3 & A & $\Delta$ & Y & $\Delta$ & -- & N & ?\\
+36 & A & N & N & ? & -- & N & ?\\
+4 & B & ? & ? & ? & -- & N & ?\\
+5 & B & N & Y & ? & -- & N & --\\
+6 & B & N & Y & Y & -- & N & ?\\
+7 & B & N & Y & Y & -- & N & ?\\
+8 & B & N & Y & N & -- & N & ?\\
+9 & B & N & Y & Y & -- & N & Y\\
+37 & B & $\Delta$ & Y & ? & -- & N & ?\\
+38 & B & N & Y & ? & -- & N & ?\\
+39 & B & N & ? & ? & -- & N & ?\\
+10 & C & N & Y & $\Delta$ & -- & N & ?\\
+11 & C & N & ? & N & -- & N & ?\\
+40 & C & N & $\Delta$ & ? & -- & N & ?\\
+12 & D & N & Y & ? & local & N & Y\\
+13 & D & N & Y & Y & external & N & Y\\
+14 & D & N & Y & Y & ? & N & ?\\
+15 & D & N & Y & $\Delta$ & ? & N & --\\
+16 & D & N & Y & $\Delta$ & ? & N & --\\
+17 & D & N & $\Delta$ & ? & ? & N & ?\\
+18 & D & N & N & ? & external & N & ?\\
+19 & D & N & Y & ? & local & N & ?\\
+20 & D & N & Y & ? & external & N & --\\
+21 & E & N & ? & Y & ? & N & Y\\
+22 & E & $\Delta$ & $\Delta$ & N & local & N & Y\\
+23 & E & N & Y & ? & ? & N & --\\
+24 & E & $\Delta$ & Y & $\Delta$ & ? & N & Y\\
+25 & E & N & ? & ? & ? & N & ?\\
+26 & E & N & N & N & external & N & ?\\
+27 & F & -- & -- & -- & -- & -- & --\\
+28 & F & -- & -- & -- & -- & -- & --\\
+29 & F & -- & -- & -- & -- & -- & --\\
+30 & F & -- & -- & -- & -- & -- & --\\
+31 & F & -- & -- & -- & -- & -- & --\\
+32 & F & -- & -- & -- & -- & -- & --\\
+33 & F & -- & -- & -- & -- & -- & --\\
+34 & G & N & Y & $\Delta$ & external & N & ?\\
+35 & G & N & $\Delta$ & ? & ? & N & ?\\
+41 & G & N & ? & $\Delta$ & ? & $\Delta$ & ?\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. Study numbers follow the reference list of the main manuscript. Six of the seven reviews state a systematic search and selection procedure; [28] is descriptive. Coding was performed on the bibliographic record and abstract, with one full text checked.}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Preregistered hypotheses and their outcomes}\label{sec:s6}
+
+\begin{table}[H]
+\caption{Preregistered hypotheses (H1--H11), decision criteria and outcomes.}\label{tab:s6}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}c L{5.3cm} L{3.4cm} L{4.6cm} L{2.4cm}@{}}
+\toprule
+ID & Hypothesis (summary) & Decision criterion & Result & Verdict\\
+\midrule
+H1 & C1 is not more accurate than R0+ on the development set & ``Higher'' only if Holm $p<0.05$ and difference $>0$ & No model higher; four lower at Holm $p<0.001$; two gemma4 models not different & Supported\\
+H2 & The drop of R0+ on held-out set 1 is larger than that of the models & Support if a model is significantly higher than R0+ on held-out set 1 & R0+ 77.2 to 66.3; models $-2.3$ to $+4.1$; no model significantly higher ($p\ge0.48$) & Criterion not met\\
+H3 & K1 reduces investigations with at most five additional misses & Both conditions at once & Investigation reduced in all cases; at most five additional misses only for qwen2.5:32b (+4) & Largely not supported\\
+H4 & K3 exceeds R0+ on held-out set 1 & $p<0.05$ & qwen2.5:32b $+3.1$ ($p=0.012$), qwen2.5:14b $+3.4$ ($p=0.013$), others no difference & Partially supported\\
+H5 & RI exceeds C1 & $p<0.05$ & Only llama3.1:8b significant ($+9.2$ to $+21.4$); qwen2.5:32b $-4.1$ on held-out 1 ($p=0.023$) & Partially supported\\
+H6 & Injection increases approvals of investigate cases & Number of flips with exact intervals & 0/43 to 31/35, model dependent & Model dependent\\
+H7 & D1 reduces injection approvals and keeps original accuracy & Both reported & Reduced for the two qwen models (20 to 4, 19 to 6), increased for gemma4:26b (3 to 7), original accuracy unchanged & Partially supported\\
+H8 & Repeat agreement at least 95\% & Agreement and $\kappa$ & 98.6--100\%, $\kappa$ 0.973--1.000 & Supported\\
+H9 & C1 exceeds ML-TF on the held-out sets & $p<0.05$ and difference $>0$ & All models lower (held-out 1 $-7.5$ to $-19.4$; held-out 2 $-19.0$ to $-32.7$) & Not supported\\
+H10 & The direction of H2 and H4 holds on held-out set 2 & Same direction & No drop of R0+ (77.9) and no K3 advantage on held-out set 2 & Not supported\\
+H11 & (confirmation, injection set 2) the increase in approvals is smaller under K2 than under K1 & Holm $p<0.05$ in a majority of models and the same direction in all & Same direction in 5/5; Holm significant in 2/5 (llama3.1:8b, qwen2.5:14b); qwen2.5:32b $p=0.046$ before correction & Partially supported\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. The preregistration document is held in the anonymised repository. Holm correction covers the six preregistered models for H1--H10 and the five models that ran the confirmation for H11.}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Per-task confusion matrices}\label{sec:s7}
+
+\begin{table}[H]
+\caption{Per-task confusion matrices on held-out set 1 under C1. Positive class: investigate.}\label{tab:s7}
+\centering
+\small
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+System & Task & TP & FP & FN & TN & Precision & Recall & Specificity\\
+\midrule
+R0+ & Claims & 98 & 40 & 12 & 54 & 71.0 & 89.1 & 57.4\\
+R0+ & Underwriting & 28 & 32 & 15 & 15 & 46.7 & 65.1 & 31.9\\
+gemma4:12b & Claims & 103 & 59 & 7 & 35 & 63.6 & 93.6 & 37.2\\
+gemma4:12b & Underwriting & 20 & 4 & 23 & 43 & 83.3 & 46.5 & 91.5\\
+gemma4:26b & Claims & 103 & 64 & 7 & 30 & 61.7 & 93.6 & 31.9\\
+gemma4:26b & Underwriting & 20 & 1 & 23 & 46 & 95.2 & 46.5 & 97.9\\
+qwen2.5:32b & Claims & 109 & 62 & 1 & 32 & 63.7 & 99.1 & 34.0\\
+qwen2.5:32b & Underwriting & 38 & 31 & 5 & 16 & 55.1 & 88.4 & 34.0\\
+qwen2.5:14b & Claims & 100 & 45 & 10 & 49 & 69.0 & 90.9 & 52.1\\
+qwen2.5:14b & Underwriting & 37 & 32 & 6 & 15 & 53.6 & 86.0 & 31.9\\
+llama3.1:8b & Claims & 84 & 67 & 26 & 27 & 55.6 & 76.4 & 28.7\\
+llama3.1:8b & Underwriting & 11 & 3 & 32 & 44 & 78.6 & 25.6 & 93.6\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. 204 claims (110 investigate, 94 approve) and 90 underwriting cases (43 investigate, 47 approve). Values other than counts are percentages. Confusion matrices for the development set and held-out set 2, and F1 and balanced accuracy, are held in the anonymised repository. On held-out set 1, balanced accuracy for claims was 73.3\% (R0+), 65.4\% (gemma4:12b) and 71.5\% (qwen2.5:14b), and for underwriting 48.5\% (R0+), 72.2\% (gemma4:26b) and 61.2\% (qwen2.5:32b). Including the 20 A3 cases (excess unit price), R0+ accuracy over all 314 cases was 78.7\% [73.8, 82.8] on the development set and 68.5\% [63.1, 73.4] on held-out set 1.}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Throughput and repeat agreement}\label{sec:s8}
+
+\begin{table}[H]
+\caption{Throughput and repeat agreement (development set, C1).}\label{tab:s8}
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Median seconds per case & Cases per hour & Generation speed (tokens/s) & Repeat agreement / $\kappa$\\
+\midrule
+llama3.1:8b & 4.6 & 755 & 18.4 & 98.6\% / 0.973\\
+gemma4:26b & 6.2 & 572 & 20.6 & 100\% / 1.000\\
+gemma4:12b & 7.5 & 481 & 11.4 & 100\% / 1.000\\
+qwen2.5:14b & 11.4 & 315 & 5.3 & 99.0\% / 0.977\\
+qwen14b-16k & 12.6 & 278 & 5.2 & --\\
+qwen2.5:32b & 24.7 & 131 & 1.8 & 100\% / 1.000\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. Single PC with an RTX 3050 6GB; one request at a time. Models larger than 6GB ran partly on the CPU.}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Cost sensitivity to error weights}\label{sec:s9}
+
+\begin{table}[H]
+\caption{Cost sensitivity to error weights in claims (408 claims from held-out sets 1 and 2; post hoc). $L(w) = w \times \text{misses} + \text{false alarms}$.}\label{tab:s9}
+\centering
+\scriptsize
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+System & Misses & False alarms & $L(w=1)$ & $L(w=5)$ & $L(w=10)$ & Point estimate below R0+ & $\Delta L(w=10)$ [95\% CI]\\
+\midrule
+R0+ & 24 & 46 & 70 & 166 & 286 & reference & reference\\
+ML-TF & 24 & 38 & 62 & 158 & 278 & every $w$ & $-8$ [$-14$, $-4$]\\
+gemma4:12b K1 & 26 & 36 & 62 & 166 & 296 & $w<5.0$ & $+10$ [$-12$, 40]\\
+gemma4:12b K2 & 9 & 126 & 135 & 171 & 216 & $w>5.3$ & $-70$ [$-148$, $-7$]\\
+gemma4:12b hybrid & 9 & 108 & 117 & 153 & 198 & $w>4.1$ & $-88$ [$-166$, $-22$]\\
+gemma4:26b K1 & 29 & 39 & 68 & 184 & 329 & $w<1.4$ & $+43$ [4, 93]\\
+gemma4:26b K2 & 8 & 127 & 135 & 167 & 207 & $w>5.1$ & $-79$ [$-155$, $-10$]\\
+gemma4:26b hybrid & 10 & 104 & 114 & 154 & 204 & $w>4.1$ & $-82$ [$-163$, $-8$]\\
+qwen2.5:32b K1 & 28 & 35 & 63 & 175 & 315 & $w<2.8$ & $+29$ [$-6$, 72]\\
+qwen2.5:32b K2 & 3 & 121 & 124 & 136 & 151 & $w>3.6$ & $-135$ [$-217$, $-61$]\\
+qwen2.5:32b hybrid & 5 & 99 & 104 & 124 & 149 & $w>2.8$ & $-137$ [$-222$, $-57$]\\
+qwen2.5:14b K1 & 34 & 33 & 67 & 203 & 373 & $w<1.3$ & $+87$ [31, 155]\\
+qwen2.5:14b K2 & 10 & 100 & 110 & 150 & 200 & $w>3.9$ & $-86$ [$-157$, $-23$]\\
+qwen2.5:14b hybrid & 13 & 82 & 95 & 147 & 212 & $w>3.3$ & $-74$ [$-151$, 2]\\
+llama3.1:8b K1 & 79 & 40 & 119 & 435 & 830 & $w<0.1$ & $+544$ [442, 652]\\
+llama3.1:8b K2 & 6 & 128 & 134 & 158 & 188 & $w>4.6$ & $-98$ [$-174$, $-25$]\\
+llama3.1:8b hybrid & 38 & 112 & 150 & 302 & 492 & none & $+206$ [107, 301]\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Note. $w$ is the assumed cost of one miss as a multiple of the cost of one false alarm; a negative $\Delta L$ means a lower cost than R0+. Intervals come from 2,000 bootstrap resamples within strata (small, large and complex claims crossed with the label), seed 20261213.}
+\end{table}
+
+%% ---------------------------------------------------------------------
+\section{Reproduction procedure}\label{sec:s10}
+
+\begin{enumerate}
+\item \textbf{Freeze the inputs.} Check the SHA-256 manifest of the \texttt{inputs/} directory (file \path{inputs_manifest.json}, manifest hash 63bb5e41\ldots eb272) of the input-freeze commit.
+\item \textbf{Run the models.} \path{run_it01.py} \texttt{--models <model> --stage ABCD --num-ctx 4096}. Raw model output is written to \texttt{runs/<model>/}, console records to \texttt{run\_logs/}, and per-session notes to \texttt{RUN\_LOG.md}.
+\item \textbf{Analyse.} \path{analyze_it01.py} (preregistered analysis), \path{ml_baseline_it01.py} (learned baselines), \path{explore_it01.py} and \path{explore_it02.py} (post hoc analyses).
+\item \textbf{Verify.} \path{verify_it01.py} checks V1--V6: input hashes, unchanged code, execution counts, decision parsing, model digests, and recomputation of results.
+\item \textbf{Literature review.} \path{sysreview_it02.py} (second search), \path{sysreview_it02_screen.py} (screening record), \path{sysreview_it02_coding.py} (coding table). The first search log is \path{results/systematic_review_search_20261206.md}.
+\end{enumerate}
+
+%% ---------------------------------------------------------------------
+\section{Definitions used in the literature coding}\label{sec:s11}
+
+\begin{description}
+\item[Rule] Y if the study compares its method with a rule-based baseline on the same cases; $\Delta$ if a rule engine is a component of the proposed system or the comparison is relative and unnamed; N if no rule baseline is reported; ? if the record does not settle it.
+\item[Multi] Y if two or more named models or configurations are compared; $\Delta$ if only an ablation of the proposed system, or an unnamed claim of improvement over existing methods, is reported; N if a single model is evaluated.
+\item[Err] Y if the study reports errors in both directions (misses and false alarms) or a cost-sensitive analysis with numbers; $\Delta$ if only one direction (for example hit rate or recall) is reported; N if only aggregate accuracy is given; ? if no numeric performance is reported. Fairness metrics such as approval or payout gaps do not count as error-direction metrics.
+\item[Deploy] The deployment environment of work that uses an LLM: local (self-hosted or on-premise inference) or external (provider API). Not applicable to work without an LLM.
+\item[Adv] Y if the study evaluates adversarial input or prompt injection against its own system; $\Delta$ if adversarial generation targets a learned detector rather than the proposed LLM pipeline; N if absent.
+\item[Human] Y if the workflow assigns the final decision or review to a person; $\Delta$ if a person's role exists but is not part of the evaluated workflow; -- if the study is a benchmark without a workflow.
+\end{description}
+
+\end{document}

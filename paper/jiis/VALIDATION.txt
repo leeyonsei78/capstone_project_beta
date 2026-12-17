@@ -1,0 +1,20 @@
+== abstract ==
+  abstract in manuscript_jiis.tex: 248 words -> OK
+  abstract in title_page.tex: 248 words -> OK
+== keywords ==
+  keywords in manuscript_jiis.tex: 6 -> OK
+  keywords in title_page.tex: 6 -> OK
+== citations ==
+  bib keys: 57, cited keys: 57
+== structure ==
+  manuscript_jiis.tex: 28 begin / 28 end, braces balanced=True
+  SI_V_IT_03.tex: 23 begin / 23 end, braces balanced=True
+  title_page.tex: 1 begin / 1 end, braces balanced=True
+== anonymisation ==
+  identifying strings checked in manuscript_jiis.tex, SI_V_IT_03.tex (14 patterns)
+== pdfs ==
+  manuscript_jiis.pdf: 25 pages
+  SI_V_IT_03.pdf: 7 pages
+  title_page.pdf: 3 pages
+
+ALL CHECKS PASSED
