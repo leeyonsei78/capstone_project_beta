@@ -1,6 +1,6 @@
-# S2 2차 코딩 불일치 합의 기록 (초안)
+# S2 2차 코딩 불일치 합의 기록 (확정)
 
-날짜: 2026-12-17 · 상태: **초안 — 저자 확인 전**
+날짜: 2026-12-17 · 상태: **확정 — 저자 확인 완료 (2026-12-18)**
 입력: `coding_s2/results/second_coding_llm.json` (LLM 보조 2차 코딩, 9편×6축), `results/sysreview_it02_coding.json` (1차).
 기준: `coding_s2/second_coding_sheet.html`의 6축 정의(초록 기준).
 
@@ -43,4 +43,4 @@
   빈도: multi Y19·△5·?6·N4 / err Y6·△8·?16·N4 / human Y8·?21·-5.
 - `score_second_coding.py` 재실행 → 9편×6축 54/54 일치, κ 1.0 (합의 전: 40/54, κ 0.671 — `results/s2_agreement_pre_adjudication.{md,json}`에 보존).
 - `main_draft_V_IT_03_ko.docx` 표 3(축별 빈도)과 부록 A1(행별 코드) 갱신, `build_it03.js`의 빈도 숫자도 동일하게 수정.
-- 남은 것: 저자 확인 후 이 파일을 확정본으로.
+- 확정: 저자(이종재) 14건 합의 판정 확인 및 동의 완료 (2026-12-18).
