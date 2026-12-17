@@ -16,6 +16,7 @@
 \usepackage{url}
 \usepackage{textcomp}
 \usepackage{manyfoot}
+\usepackage{enumitem}
 
 \raggedbottom
 \setlength{\bibsep}{0.25em}
@@ -48,7 +49,7 @@ Research on insurance review automation has moved from rule- and statistics-base
 
 We therefore built synthetic dental insurance cases whose labels are fixed at design time, and compared six local LLMs running on a single PC with strengthened rule and machine-learning baselines on identical cases. Underwriting and claims were analysed separately because they differ in the evidence that drives the decision (numeric contract fields for underwriting, a claimant-written treatment narrative for claims), in the consequence of an error (adverse selection versus claim leakage), and in the injection route. To check overfitting of rules and models to the development set, we built two held-out sets that keep the generation structure and change only the narratives, and we compared injection on the same cases before and after insertion. Hypotheses and the analysis plan were fixed before any model was run. The research questions are:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt,parsep=0pt]
 \item[RQ1] How has research on insurance review automation handled rule baselines, model dependence, error direction, deployment environment, and adversarial input?
 \item[RQ2] How does the standalone performance of local LLMs compare with rule and machine-learning baselines on identical cases, and how does it differ between underwriting and claims?
 \item[RQ3] How does the way rules and LLMs are combined affect accuracy, missed anomalies, and the volume of human review?
