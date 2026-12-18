@@ -9,7 +9,9 @@ UPLOAD AS "MANUSCRIPT" (review copy, double-anonymous):
   sn-basic.bst             Springer Nature numbered reference style
   Fig1_combination.png     Figure 1
   Fig2_injection.png       Figure 2
-  (compiled: manuscript_jiis.pdf, 25 pages)
+  (compiled: manuscript_jiis.pdf, 25 pages; anonymised repository link
+   https://anonymous.4open.science/r/capstone_project_beta-0BF7/ is in the
+   Data availability statement)
 
 UPLOAD AS "TITLE PAGE" (NOT for reviewers -- contains author identity):
   title_page.tex           title, author, affiliation, e-mail, ORCID,
