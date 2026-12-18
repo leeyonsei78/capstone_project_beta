@@ -29,7 +29,7 @@ or, on Overleaf, upload the ZIP and let the default compiler run (class option `
 
 ## Anonymisation (double-anonymous review)
 
-`manuscript_jiis.tex` and `SI_V_IT_03.tex` contain no author name, affiliation, e-mail address, ORCID, GitHub handle or identifiable repository URL. The author block reads "Anonymous Author(s)", the affiliation "Affiliation withheld for double-anonymous review", the acknowledgements "Withheld for double-anonymous review", and the data-availability statement and the SI give the anonymised review repository at `https://anonymous.4open.science/r/capstone_project_beta-0BF7/`, which carries no account handle. `title_page.tex` carries all identifying information and is uploaded separately as the title page.
+`manuscript_jiis.tex` and `SI_V_IT_03.tex` contain no author name, affiliation, e-mail address, ORCID, GitHub handle or identifiable repository URL. The author block reads "Anonymous Author(s)", the affiliation "Affiliation withheld for double-anonymous review", the acknowledgements "Withheld for double-anonymous review", and the data-availability statement and the SI give the anonymised review repository at `https://anonymous.4open.science/r/capstone_project_beta-6A11/`, which carries no account handle. `title_page.tex` carries all identifying information and is uploaded separately as the title page.
 
 The repository is named in `title_page.tex` by its project name only (`capstone_project_beta`), without the owner account handle or a URL, so that no account name (and nothing derived from one) appears anywhere in the package. The affiliation everywhere in the package is `Independent Researcher, Seoul, Republic of Korea`.
 
