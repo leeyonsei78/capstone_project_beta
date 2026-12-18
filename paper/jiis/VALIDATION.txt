@@ -12,6 +12,7 @@
   title_page.tex: 1 begin / 1 end, braces balanced=True
 == anonymisation ==
   identifying strings checked in manuscript_jiis.tex, SI_V_IT_03.tex (14 patterns)
+  institutional traces checked in title_page.tex (8 patterns)
 == pdfs ==
   manuscript_jiis.pdf: 25 pages
   SI_V_IT_03.pdf: 7 pages

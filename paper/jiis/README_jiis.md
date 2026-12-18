@@ -8,7 +8,7 @@ LaTeX submission of the manuscript *"What Do Local LLMs Add to Rules in Closed-N
 |---|---|---|
 | `manuscript_jiis.tex` | Anonymised main manuscript | yes (review copy) |
 | `SI_V_IT_03.tex` | Anonymised Supplementary Information (Tables S1–S10, reproduction procedure, coding definitions) | yes (review copy) |
-| `title_page.tex` | Title page: author, affiliation, e-mail, ORCID, acknowledgements, full Statements and Declarations, repository URL | **no** — editor only |
+| `title_page.tex` | Title page: author, affiliation, e-mail, ORCID, acknowledgements, full Statements and Declarations, repository name | **no** — editor only |
 | `references.bib` | 57 references (53 cited works plus 4 Korean regulatory documents) | yes |
 | `sn-jnl.cls`, `sn-basic.bst` | Springer Nature LaTeX class and numbered reference style | build files |
 | `Fig1_combination.png`, `Fig2_injection.png` | Figures 1 and 2 | yes |
@@ -30,6 +30,8 @@ or, on Overleaf, upload the ZIP and let the default compiler run (class option `
 ## Anonymisation (double-anonymous review)
 
 `manuscript_jiis.tex` and `SI_V_IT_03.tex` contain no author name, affiliation, e-mail address, ORCID, GitHub handle or repository URL. The author block reads "Anonymous Author(s)", the affiliation "Affiliation withheld for double-anonymous review", the acknowledgements "Withheld for double-anonymous review", and the data-availability statement refers to an anonymised repository whose address is withheld. `title_page.tex` carries all identifying information and is uploaded separately as the title page.
+
+The repository is named in `title_page.tex` by its project name only (`capstone_project_beta`), without the owner account handle or a URL, so that no account name (and nothing derived from one) appears anywhere in the package. The affiliation everywhere in the package is `Independent Researcher, Seoul, Republic of Korea`.
 
 ## Verification
 

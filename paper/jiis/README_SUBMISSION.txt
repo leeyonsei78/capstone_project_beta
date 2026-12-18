@@ -14,6 +14,7 @@ UPLOAD AS "MANUSCRIPT" (review copy, double-anonymous):
 UPLOAD AS "TITLE PAGE" (NOT for reviewers -- contains author identity):
   title_page.tex           title, author, affiliation, e-mail, ORCID,
                            acknowledgements, full Statements and Declarations
+                           (repository named without its URL or account handle)
   (compiled: title_page.pdf, 3 pages)
 
 UPLOAD AS "SUPPLEMENTARY MATERIAL" (review copy, separate ZIP):

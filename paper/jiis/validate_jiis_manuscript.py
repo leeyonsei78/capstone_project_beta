@@ -27,6 +27,13 @@ FORBIDDEN = [
     "Independent Researcher", "leejongjae",
 ]
 
+# The title page is identifying by design (name, e-mail, ORCID), but it must carry no
+# institutional trace of the author and no account handle or repository URL.
+TITLE_FORBIDDEN = [
+    "Yonsei", "연세", "정보대학원", "Graduate School of Information",
+    "leeyonsei78", "leejongjae", "github.com", "url{",
+]
+
 problems = []
 notes = []
 
@@ -139,6 +146,11 @@ def check_identifying():
             if bad.lower() in low:
                 problems.append(f"{f}: identifying string found: {bad!r}")
     print(f"  identifying strings checked in {', '.join(REVIEW_FILES)} ({len(FORBIDDEN)} patterns)")
+    tex = strip_comments(read(TITLE_FILE)).lower().replace("\\_", "_")
+    for bad in TITLE_FORBIDDEN:
+        if bad.lower() in tex:
+            problems.append(f"{TITLE_FILE}: institutional or account trace found: {bad!r}")
+    print(f"  institutional traces checked in {TITLE_FILE} ({len(TITLE_FORBIDDEN)} patterns)")
 
 
 def check_pages():
