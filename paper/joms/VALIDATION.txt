@@ -1,0 +1,75 @@
+== Journal of Medical Systems submission validation ==
+manuscript MD: paper/joms/manuscript_joms.md
+== abstract ==
+  243 words (limit 250, structured) -> OK
+== keywords ==
+  6 -> OK
+== word counts ==
+  main text (Sect. 1-7, excluding abstract, tables, figure captions, declarations): 4895 words
+  + section/subsection headings: 5001 words
+  + Statements and Declarations: 5426 words
+  Review limit: 5,500 words -> OK
+== section word counts ==
+  1. Introduction: rationale and question: 665
+  2. Methods: 1380
+  3. Results: 1574
+  4. Critical synthesis: 381
+  5. Practice and research implications: 465
+  6. Limitations: 263
+  7. Conclusions: 167
+== tables / figures ==
+  tables: 12; figures: 2; references cited: 59
+== checks ==
+  [PASS] abstract word count 150-250 — 243 words
+  [PASS] keywords 4-6 — 6 keywords
+  [PASS] main text (Sect. 1-7, excl. headings) <= 5500 — 4895 words
+  [PASS] main text with headings <= 5500 — 5001 words
+  [PASS] body + headings + declarations <= 5500 (worst case) — 5426 words
+  [PASS] 12 tables in manuscript — 12
+  [PASS] 2 figures in manuscript — 2
+  [PASS] Table 1 cited in text
+  [PASS] Table 2 cited in text
+  [PASS] Table 3 cited in text
+  [PASS] Table 4 cited in text
+  [PASS] Table 5 cited in text
+  [PASS] Table 6 cited in text
+  [PASS] Table 7 cited in text
+  [PASS] Table 8 cited in text
+  [PASS] Table 9 cited in text
+  [PASS] Table 10 cited in text
+  [PASS] Table 11 cited in text
+  [PASS] Table 12 cited in text
+  [PASS] Fig. 1 cited in text
+  [PASS] Fig. 2 cited in text
+  [PASS] no unresolved xref
+  [PASS] all cited keys exist in references_joms.json — 59 cited
+  [PASS] all 59 reference entries are cited — 59 cited / 59 entries
+  [PASS] no unresolved citation marker in md
+  [PASS] table numeric tokens match JIIS source (12 tables) — all equal
+  [PASS] manuscript md has no identifying strings — []
+  [PASS] manuscript_joms.pdf: no identifying strings — []
+  [PASS] manuscript_joms.pdf: no unresolved [@ markers — 14 pages
+  [PASS] SI_JOMS.pdf: no identifying strings — []
+  [PASS] SI_JOMS.pdf: no unresolved [@ markers — 8 pages
+  [PASS] PRISMA_2020_checklist_JOMS.pdf: no identifying strings — []
+  [PASS] PRISMA_2020_checklist_JOMS.pdf: no unresolved [@ markers — 2 pages
+  [PASS] PRISMA_S_checklist_JOMS.pdf: no identifying strings — []
+  [PASS] PRISMA_S_checklist_JOMS.pdf: no unresolved [@ markers — 1 pages
+  [PASS] title page contains Jongjae Lee
+  [PASS] title page contains privat@naver.com
+  [PASS] title page contains 0009-0001-2693-1482
+  [PASS] title page contains Independent Researcher
+  [PASS] title page has no Yonsei/Laina traces — []
+  [PASS] manuscript PDF: anonymous author block
+  [PASS] manuscript PDF: contains Table 12 and Fig. 2 — 14 pages
+  [PASS] manuscript PDF: reference list 1..59 in order — 59 entries
+  [PASS] manuscript PDF: page footer present
+  [PASS] manuscript DOCX: 12 tables — 12
+  [PASS] manuscript DOCX: 2 figures — 2
+  [PASS] manuscript DOCX: no identifying strings — []
+  [PASS] manuscript DOCX: contains References heading and [59]
+  [PASS] SI contains 41 executable search requests — 41
+  [PASS] SI search dates present
+  [PASS] SI contains Korean queries
+
+RESULT: ALL CHECKS PASSED
