@@ -5,13 +5,13 @@ manuscript MD: paper/joms/manuscript_joms.md
 == keywords ==
   6 -> OK
 == word counts ==
-  main text (Sect. 1-7, excluding abstract, tables, figure captions, declarations): 4895 words
-  + section/subsection headings: 5001 words
-  + Statements and Declarations: 5426 words
+  main text (Sect. 1-7, excluding abstract, tables, figure captions, declarations): 4907 words
+  + section/subsection headings: 5013 words
+  + Statements and Declarations: 5438 words
   Review limit: 5,500 words -> OK
 == section word counts ==
   1. Introduction: rationale and question: 665
-  2. Methods: 1380
+  2. Methods: 1392
   3. Results: 1574
   4. Critical synthesis: 381
   5. Practice and research implications: 465
@@ -22,9 +22,9 @@ manuscript MD: paper/joms/manuscript_joms.md
 == checks ==
   [PASS] abstract word count 150-250 — 243 words
   [PASS] keywords 4-6 — 6 keywords
-  [PASS] main text (Sect. 1-7, excl. headings) <= 5500 — 4895 words
-  [PASS] main text with headings <= 5500 — 5001 words
-  [PASS] body + headings + declarations <= 5500 (worst case) — 5426 words
+  [PASS] main text (Sect. 1-7, excl. headings) <= 5500 — 4907 words
+  [PASS] main text with headings <= 5500 — 5013 words
+  [PASS] body + headings + declarations <= 5500 (worst case) — 5438 words
   [PASS] 12 tables in manuscript — 12
   [PASS] 2 figures in manuscript — 2
   [PASS] Table 1 cited in text
