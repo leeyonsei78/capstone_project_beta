@@ -29,6 +29,28 @@ from flask import Flask, request, jsonify, render_template_string, Response, str
 
 app = Flask(__name__)
 
+# ── [aladdinx 브랜치] 안전 모드 ─────────────────────────────
+# 공개 시연·대회용으로 띄울 때 돈이 움직이거나 외부 서비스를 기동하는 기능을 막는다.
+# 기본값은 켜짐(CARELINK_SAFE_MODE=1). 로컬에서 원래 기능이 필요하면 .env에 0을 넣는다.
+CARELINK_SAFE_MODE = os.environ.get('CARELINK_SAFE_MODE', '1') != '0'
+SAFE_MODE_BLOCKED_PATHS = {
+    '/api/blockchain/dental/enroll',      # 로컬 블록체인 스택 기동 + 브라우저 자동 실행
+    '/api/crypto/reserve/start',          # 준비금 자동매매 기동
+    '/api/crypto/personal/register',      # 고객 거래소 API 키 수신
+    '/api/crypto/personal/approve',       # 실거래 승인 (session_id만으로 호출 가능)
+}
+# 업로드 크기 제한 (건강검진 PDF·이미지). 기본 10MB.
+app.config['MAX_CONTENT_LENGTH'] = int(os.environ.get('MAX_UPLOAD_MB', '10')) * 1024 * 1024
+
+
+@app.before_request
+def _safe_mode_guard():
+    if CARELINK_SAFE_MODE and request.path in SAFE_MODE_BLOCKED_PATHS:
+        return jsonify({'error': '안전 모드에서는 이 기능을 쓸 수 없습니다. '
+                                 '(CARELINK_SAFE_MODE=0 으로 끄면 원래대로 동작)'}), 403
+    return None
+
+
 SLACK_SIGNING_SECRET = os.environ.get('SLACK_SIGNING_SECRET', '')
 
 # ── 세션 저장소 ───────────────────────────────────────────
@@ -7891,4 +7913,5 @@ if __name__ == '__main__':
     print("  접속 주소: http://localhost:5000")
     print("  종료: Ctrl+C")
     print("=" * 50)
-    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', '5000')), debug=False)
+    # [aladdinx 브랜치] 기본은 내 PC에서만 접속(127.0.0.1). 다른 기기에서 열어야 하면 HOST=0.0.0.0.
+    app.run(host=os.environ.get('HOST', '127.0.0.1'), port=int(os.environ.get('PORT', '5000')), debug=False)
