@@ -1,0 +1,23 @@
+[
+  {
+    "name": "하늘 (가상, 30대)",
+    "answers": {"age": "30대", "smoking": "피움", "drinking": "주 1~2회", "exercise": "거의 안 함", "sleep": "6시간", "body": "조금 난 편", "stress": "많음", "famCancer": "예", "famStroke": "아니오", "famHeart": "아니오"},
+    "input": {"incomeBand": "200~400만", "premium": 25, "coverage": {"death": 5000, "cancer": 1000, "stroke": 0, "heart": 0, "silson": true, "daily": 3}},
+    "expected": {"gauge": 64, "levels": {"cancer": "높음", "cardio": "높음", "lifestyle": "높음"},
+      "verdicts": {"death": "적정", "cancer": "부족", "stroke": "부족", "heart": "부족", "silson": "적정"}, "premium": "점검 권장"}
+  },
+  {
+    "name": "바다 (가상, 40대)",
+    "answers": {"age": "40대", "smoking": "안 함", "drinking": "거의 안 함", "exercise": "주 3회 이상", "sleep": "7시간 이상", "body": "보통", "stress": "보통", "famCancer": "아니오", "famStroke": "아니오", "famHeart": "아니오"},
+    "input": {"incomeBand": "400~600만", "premium": 70, "coverage": {"death": 30000, "cancer": 5000, "stroke": 2000, "heart": 2000, "silson": true, "daily": null}},
+    "expected": {"gauge": 14, "levels": {"cancer": "낮음", "cardio": "낮음", "lifestyle": "낮음"},
+      "verdicts": {"death": "과잉", "cancer": "과잉", "stroke": "적정", "heart": "적정", "silson": "적정"}, "premium": "부담 큼"}
+  },
+  {
+    "name": "별 (가상, 50대)",
+    "answers": {"age": "50대", "smoking": "끊음", "drinking": "거의 안 함", "exercise": "주 1~2회", "sleep": "5시간 이하", "body": "조금 난 편", "stress": "보통", "famCancer": "아니오", "famStroke": "예", "famHeart": "모름"},
+    "input": {"incomeBand": "200만 미만", "premium": 10, "coverage": {"death": null, "cancer": 2000, "stroke": 1000, "heart": null, "silson": false, "daily": null}},
+    "expected": {"gauge": 45, "levels": {"cancer": "보통", "cardio": "높음", "lifestyle": "보통"},
+      "verdicts": {"death": "증권에서 확인 필요", "cancer": "적정", "stroke": "부족", "heart": "증권에서 확인 필요", "silson": "부족"}, "premium": "적정"}
+  }
+]
